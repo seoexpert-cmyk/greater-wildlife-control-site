@@ -41,7 +41,7 @@ If you have a photo, send it. We'd rather confirm a raccoon from a picture than 
 
 **Roundworm and other illness.** Alberta notes that some raccoons here can carry raccoon roundworm, canine distemper or leptospirosis. Roundworm eggs are shed in droppings and last a long time, which is why we treat latrines as the most dangerous part of the job.
 
-**The law.** Under Alberta rules, a raccoon can be hunted or trapped in any season by the owner or occupant of the land, someone they authorize, or a person who holds a furbearer licence. Raccoons are on the province's non-licence animal list, and the list says a live raccoon may only be kept for the purpose of relocating it. The province tells people to check with their municipality about firearm rules, and in a residential yard shooting isn't something we'd ever do. Alberta has no rule like Ontario's 1 km release limit, so where an animal goes is a decision we make carefully, not by habit.
+**The law.** Under Alberta rules, a raccoon can be hunted or trapped in any season by the owner or occupant of the land, someone they authorize, or a person who holds a furbearer licence. Raccoons are on the province's non-licence animal list, and Alberta says live raccoons can't be possessed. Check with Alberta Fish and Wildlife before moving one. The province tells people to check with their municipality about firearm rules, and in a residential yard shooting isn't something we'd ever do. Alberta has no rule like Ontario's 1 km release limit, so where an animal goes is a decision we make carefully, not by habit.
 
 ## How we handle a raccoon in an Airdrie home
 

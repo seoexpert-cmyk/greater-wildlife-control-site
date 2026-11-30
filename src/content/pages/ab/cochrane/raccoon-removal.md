@@ -39,7 +39,7 @@ Cochrane has more wildlife walking through yards than most towns its size. Skunk
 
 **Roundworm and other disease.** Alberta notes some raccoons here may carry raccoon roundworm, canine distemper or leptospirosis. Roundworm eggs are passed in droppings and survive for a long time. Wear gloves and a mask around a latrine, and cover sandboxes.
 
-**Trapping rules.** In Alberta, the owner or occupant of the land, someone they authorize, or a furbearer licence holder may trap a raccoon in any season. Raccoons are on the province's non-licence animal list, which says a live raccoon may only be kept to relocate it. Alberta has no 1 km release rule like Ontario's.
+**Trapping rules.** In Alberta, the owner or occupant of the land, someone they authorize, or a furbearer licence holder may trap a raccoon in any season. Raccoons are on the province's non-licence animal list, and Alberta says live raccoons can't be possessed. Check with Alberta Fish and Wildlife before moving one. Alberta has no 1 km release rule like Ontario's.
 
 **Who helps.** Fish and Wildlife officers mainly respond to bears, cougars, moose and dangerous wildlife. The Cochrane Ecological Institute has said it takes orphaned or injured animals, not nuisance animals. For a raccoon in your attic, it's up to the homeowner, which is where we come in.
 

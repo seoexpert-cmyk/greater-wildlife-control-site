@@ -45,7 +45,7 @@ Where you live in the city shapes the list too. On a lot that backs onto Mill Cr
 
 **Rats.** Edmonton asks residents to report suspected Norway rats to Animal Care and Control through 311. Rats can do damage quickly, which is why the City wants a report right away rather than a wait-and-see.
 
-**Who can deal with which animal.** Porcupines, striped skunks and raccoons are all non-licence animals in Alberta. The landowner or occupant, or someone they authorize, can deal with skunks and raccoons in any season, and a live skunk or raccoon can only be held to relocate it. The City's Animal Care and Control Centre no longer rents wildlife traps, and it points residents to private wildlife and pest control companies.
+**Who can deal with which animal.** Porcupines, striped skunks and raccoons are all non-licence animals in Alberta. The landowner or occupant, or someone they authorize, can trap skunks and raccoons in any season, but Alberta says they can't be possessed live. Check with Alberta Fish and Wildlife before moving one. The City's Animal Care and Control Centre no longer rents wildlife traps, and it points residents to private wildlife and pest control companies.
 
 ## How I handle the animal that's actually there
 

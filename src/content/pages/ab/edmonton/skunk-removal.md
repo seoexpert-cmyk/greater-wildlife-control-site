@@ -43,7 +43,7 @@ Weather matters as well. A local wildlife control operator told Global News the 
 
 **Spray.** A skunk can spray about six metres and is accurate to about three. Most sprays happen because a dog got too close. Keep dogs leashed or watched in the yard at dusk once you know a skunk is near.
 
-**What Alberta allows.** The striped skunk is a non-licence animal in Alberta. The owner or occupant of the land, someone they authorize, or a furbearer trapper can trap skunks in any season. A live skunk can be possessed only to relocate it. Alberta Fish and Wildlife officers concentrate on dangerous wildlife such as bears, cougars and moose, so they won't come for a skunk under your deck.
+**What Alberta allows.** The striped skunk is a non-licence animal in Alberta. The owner or occupant of the land, someone they authorize, or a furbearer trapper can trap skunks in any season. Alberta says skunks can't be possessed live, so check with Alberta Fish and Wildlife before moving one. Alberta Fish and Wildlife officers concentrate on dangerous wildlife such as bears, cougars and moose, so they won't come for a skunk under your deck.
 
 ## How I get a skunk out
 

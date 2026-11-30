@@ -37,7 +37,7 @@ Here's what causes calls in Airdrie, how the City and the province split the job
 
 The City of Airdrie runs its ground squirrel control on public land. Crews start in March as the squirrels come out of hibernation, and they have a zero-tolerance approach on sports fields because of injuries. City staff have also noted that badgers and hawks help keep numbers down. None of that extends into your backyard.
 
-Provincially, Alberta lets the owner or occupant of land, or someone they authorize, trap skunks in any season. A live skunk can only be kept to relocate it. Richardson's ground squirrels are listed as a nuisance under the Agricultural Pests Act, but landowners aren't required to control them, and the province says strychnine can't be sold or used in urban areas.
+Provincially, Alberta lets the owner or occupant of land, or someone they authorize, trap skunks in any season. Alberta says live skunks can't be possessed, so check with Alberta Fish and Wildlife before moving one. Richardson's ground squirrels are listed as a nuisance under the Agricultural Pests Act, but landowners aren't required to control them, and the province says strychnine can't be sold or used in urban areas.
 
 Bats are protected under Alberta's Wildlife Act and can't be killed. Little brown bats are endangered in Alberta and federally, and roosting bats can't be disturbed from June 1 to September 1. Most native birds, flickers included, are protected by the federal Migratory Birds Convention Act. Starlings, house sparrows and pigeons aren't.
 

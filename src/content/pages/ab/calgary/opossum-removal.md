@@ -43,7 +43,7 @@ If you're positive it was an opossum, with a long, hairless, rat-like tail, a wh
 
 **Rabies.** In Alberta, bats are the only animals that carry rabies. No skunk has tested positive since 1994, and no raccoons tested positive from 2023 to 2025. Still, don't handle any wild animal. If anyone is bitten or scratched, call Health Link at 811.
 
-**The law.** Porcupines, striped skunks and raccoons are all non-licence animals in Alberta, and they can be live-trapped without a licence. Skunks and raccoons can only be kept alive in order to relocate them. The City of Calgary doesn't remove wildlife from private property, and Alberta Fish and Wildlife told one Calgary family that porcupines aren't its responsibility. That leaves it to the homeowner, or to us.
+**The law.** Porcupines, striped skunks and raccoons are all non-licence animals in Alberta. The landowner or occupant, or someone they authorize, can trap skunks and raccoons in any season, but Alberta says they can't be possessed live. Check with Alberta Fish and Wildlife before moving one. The City of Calgary doesn't remove wildlife from private property, and Alberta Fish and Wildlife told one Calgary family that porcupines aren't its responsibility. That leaves it to the homeowner, or to us.
 
 ## How we handle the animal that's actually there
 

@@ -37,7 +37,7 @@ What we handle is everything else: the skunk under the shed, the red squirrel in
 
 In Alberta, the province's mandate is mainly the dangerous animals. A Cochrane couple who found a skunk under their shed learned that Fish and Wildlife doesn't remove nuisance animals, and the Cochrane Ecological Institute's mandate is orphaned and injured animals. So the work falls to the homeowner or someone they hire.
 
-The province lets landowners, occupants and anyone they authorize trap skunks and raccoons in any season. Holding one alive is allowed only for the purpose of relocating it. Red squirrels can be trapped on private land by a resident with access, with no permit needed in any season. Porcupines aren't under Fish and Wildlife's jurisdiction.
+The province lets landowners, occupants and anyone they authorize trap skunks and raccoons in any season. Alberta says live skunks and raccoons can't be possessed, so check with Alberta Fish and Wildlife before moving one. Red squirrels can be trapped on private land by a resident with access, with no permit needed in any season. Porcupines aren't under Fish and Wildlife's jurisdiction.
 
 Bats are fully protected under Alberta's Wildlife Act. Little brown bats are endangered in Alberta and federally, and roosting bats can't be disturbed from June 1 to September 1. In February 2026, white-nose syndrome was confirmed in bats hibernating in Cadomin Cave, so bat populations need every break they can get.
 
@@ -89,7 +89,7 @@ That's mating season. Skunks move around more, fight more and spray more.
 
 ### Can I trap a skunk and drive it out of town?
 
-Alberta lets a landowner trap a skunk and keep it alive only to relocate it, but moving one rarely ends well. A skunk dropped far from its home range often doesn't survive, and a mother moved in spring leaves her kits to starve under your shed. Closing the den with a one-way door lets the skunk leave on its own terms and keeps the next one out.
+Alberta lets a landowner trap a skunk, but live skunks can't be possessed, so check with Alberta Fish and Wildlife before moving one. Moving one rarely ends well. A skunk dropped far from its home range often doesn't survive, and a mother moved in spring leaves her kits to starve under your shed. Closing the den with a one-way door lets the skunk leave on its own terms and keeps the next one out.
 
 ### What can I do about a porcupine chewing my deck?
 

@@ -37,7 +37,7 @@ That's where we come in. Here's what actually causes calls in Edmonton, how the 
 
 The City lets residents trap some species on their own property, but it doesn't remove animals for you, and it no longer rents traps. It also tells residents never to poison squirrels.
 
-Provincially, skunks and raccoons can be trapped in any season by the owner or occupant of land, or someone they authorize, and a live animal can only be kept to relocate it. Red squirrels can be trapped on private land by a resident with access in any season, without a permit.
+Provincially, skunks and raccoons can be trapped in any season by the owner or occupant of land, or someone they authorize, but Alberta says they can't be possessed live. Check with Alberta Fish and Wildlife before moving one. Red squirrels can be trapped on private land by a resident with access in any season, without a permit.
 
 Bats are fully protected under Alberta's Wildlife Act, and it's illegal to kill them. Little brown bats are endangered in Alberta and federally. Alberta doesn't allow roosting bats to be disturbed from June 1 to September 1. The province confirmed white-nose syndrome in Alberta in 2024, and it has spread across much of eastern Alberta.
 

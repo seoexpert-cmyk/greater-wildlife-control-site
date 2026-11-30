@@ -49,7 +49,7 @@ Because so few are here, I always want proof before I treat a call as a raccoon.
 
 **Roundworm.** St. Clair has pointed out that raccoon roundworm is a bigger worry than rabies. The parasite lives in raccoon droppings, and it can seriously harm people and dogs. Don't sweep up a latrine. It needs gloves, a mask and careful bagging.
 
-**What Alberta allows.** Raccoons are non-licence animals in Alberta. The owner or occupant of the land, someone they authorize, or a person with a furbearer trapping licence can hunt or trap them in any season. You can hold a live raccoon only to relocate it, not to keep it. Ontario's one-kilometre release rule doesn't exist here.
+**What Alberta allows.** Raccoons are non-licence animals in Alberta. The owner or occupant of the land, someone they authorize, or a person with a furbearer trapping licence can hunt or trap them in any season. Alberta says raccoons can't be possessed live, so check with Alberta Fish and Wildlife before moving one. Ontario's one-kilometre release rule doesn't exist here.
 
 **What the City does.** Edmonton's Animal Care and Control Centre no longer rents out wildlife traps. For a problem on private property, the City points residents to private wildlife or pest control companies, or to changes that make the yard less attractive.
 

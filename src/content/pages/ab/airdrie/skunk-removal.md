@@ -37,7 +37,7 @@ That's still the gap we fill. Here's why skunks pick Airdrie yards, how to tell 
 
 **Spray.** A skunk can spray up to about 6 metres and is accurate to around 3. It's not dangerous, but it's miserable, and a direct hit to a dog's eyes is painful. Rinse the eyes and call your vet if your dog is pawing at its face.
 
-**What the law says.** Under Alberta rules, a skunk can be hunted or trapped in any season by the owner or occupant of the land, someone they authorize, or a furbearer licence holder. Striped skunks are on the province's non-licence animal list, and a live skunk may only be kept to relocate it. Alberta Fish and Wildlife officers focus on bears, cougars, moose and other dangerous wildlife, and the province recommends calling a pest control company for skunks. The City of Airdrie, as noted above, doesn't remove them either.
+**What the law says.** Under Alberta rules, a skunk can be hunted or trapped in any season by the owner or occupant of the land, someone they authorize, or a furbearer licence holder. Striped skunks are on the province's non-licence animal list, but Alberta says skunks can't be possessed live, so check with Alberta Fish and Wildlife before moving one. Alberta Fish and Wildlife officers focus on bears, cougars, moose and other dangerous wildlife, and the province recommends calling a pest control company for skunks. The City of Airdrie, as noted above, doesn't remove them either.
 
 ## How we remove skunks from Airdrie properties
 

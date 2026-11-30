@@ -47,7 +47,7 @@ They're also a key part of the prairie. The City calls them a keystone food sour
 
 **Safety.** Gophers aren't dangerous to people, but the burrows are. The City warns that burrow openings can create safety hazards for people and pets on playgrounds and sports fields. Burrows can also damage underground structures and increase erosion on slopes. Don't handle a gopher with bare hands. Rabies isn't the concern here, since bats are the only animals that carry it in Alberta, but any rodent can bite.
 
-**Pest status.** Under Alberta's Agricultural Pests Act, Richardson's ground squirrels are a nuisance species. Landowners may control them but aren't required to. They're also non-licence animals under the Wildlife Act, and the province says some ground squirrels can be live-trapped without a licence.
+**Pest status.** Under Alberta's Agricultural Pests Act, Richardson's ground squirrels are a nuisance species. Landowners may control them but aren't required to. They're also non-licence animals under the Wildlife Act, and the province says no licence is needed to remove one from your property. Check with Alberta Fish and Wildlife on which methods are legal.
 
 **Poison.** In 2026, Alberta brought back 2% liquid strychnine for emergency use by trained rural landowners, but it can't be sold or used in urban areas or on acreages. Other baits carry a real risk to pets, hawks and owls that eat poisoned gophers. We don't use poison in Calgary yards.
 

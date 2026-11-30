@@ -49,7 +49,7 @@ Chinooks complicate this. A warm spell in February can bring squirrels out onto 
 
 ## What Alberta's rules allow
 
-In Alberta, the eastern grey squirrel and the red squirrel are both non-licence animals. The province says non-licence animals can be live-trapped without a licence. For red squirrels, a resident can hunt or trap them on private land they have access to, in any season, without a licence. Always check City bylaws before you use any kind of trap.
+In Alberta, the eastern grey squirrel and the red squirrel are both non-licence animals. The province says no licence is needed to remove a non-licence animal from your property, but check with Alberta Fish and Wildlife on which methods are legal. For red squirrels, a resident can hunt or trap them on private land they have access to, in any season, without a licence. Always check City bylaws before you use any kind of trap.
 
 Rabies isn't the worry with squirrels here. In Alberta, bats are the only animals that carry the virus. That still doesn't make it safe to grab a cornered squirrel. They bite hard.
 

@@ -47,7 +47,7 @@ Gophers are also a big part of the food web. Badgers, hawks, owls, eagles, foxes
 
 **Holes and ankles.** Burrows are the real hazard. Calgary notes they can injure people and pets on playgrounds and sports fields. They also damage underground structures. Don't handle a gopher with bare hands; rabies isn't the worry, since bats are the only animals carrying it in Alberta, but rodents bite.
 
-**Pest status.** Richardson's ground squirrels are a nuisance species under Alberta's Agricultural Pests Act. Landowners may control them but don't have to. They're non-licence animals under the Wildlife Act, and the province says ground squirrels can be live-trapped without a licence.
+**Pest status.** Richardson's ground squirrels are a nuisance species under Alberta's Agricultural Pests Act. Landowners may control them but don't have to. They're non-licence animals under the Wildlife Act, and the province says no licence is needed to remove one from your property. Check with Alberta Fish and Wildlife on which methods are legal.
 
 **Poison.** Alberta's emergency allowance for 2% liquid strychnine is only for trained rural landowners, and it can't be sold or used in urban areas or on acreages. Other baits risk poisoning pets and the badgers, hawks and owls that eat gophers. We don't use poison in Cochrane.
 

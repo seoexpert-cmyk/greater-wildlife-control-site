@@ -51,9 +51,9 @@ If a raccoon looks sick, is wandering in daylight with no fear of people, or som
 
 ## What Alberta law says
 
-Alberta handles raccoons very differently from Ontario. Raccoons are listed as non-licence animals in this province. Under the Alberta Wildlife Act, the owner or occupant of land, someone they authorize, or a trapper who holds a furbearer licence can hunt or trap raccoons in any season. Live trapping is allowed without a licence. Ontario's one-kilometre release rule doesn't apply here.
+Alberta handles raccoons very differently from Ontario. Raccoons are listed as non-licence animals in this province. Under Alberta's wildlife rules, the owner or occupant of land, someone they authorize, or a trapper who holds a furbearer licence can hunt or trap raccoons in any season. Live trapping is allowed without a licence. Ontario's one-kilometre release rule doesn't apply here.
 
-There's one important limit. You're allowed to possess a live raccoon only to relocate it. You can't keep one.
+There's one important limit. Alberta says raccoons can't be possessed live, so you can't keep one. Check with Alberta Fish and Wildlife before moving one.
 
 The City of Calgary doesn't remove wildlife from private property. Its own wildlife page tells residents to call a pest control company for raccoons. Alberta Fish and Wildlife officers mainly respond to bears, cougars, moose and other dangerous animals, not a raccoon under your deck.
 

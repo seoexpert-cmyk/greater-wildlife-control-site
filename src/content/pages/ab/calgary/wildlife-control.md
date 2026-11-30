@@ -39,7 +39,7 @@ This page covers which animals actually cause calls here, how we find out what y
 
 Alberta's rules are different from Ontario's, and they vary by species.
 
-Skunks and raccoons can be trapped in any season by the owner or occupant of the land, or someone they authorize. A live skunk or raccoon can only be kept to relocate it. Grey squirrels and ground squirrels have fewer restrictions. Bats are fully protected under Alberta's Wildlife Act, and it's illegal to kill them. Little brown bats are the species most often found in buildings, and they're listed as endangered in Alberta and federally. Roosting bats can't be disturbed from June 1 to September 1 while they raise pups.
+Skunks and raccoons can be trapped in any season by the owner or occupant of the land, or someone they authorize. Alberta says live skunks and raccoons can't be possessed, so check with Alberta Fish and Wildlife before moving one. Ask them about grey squirrels and ground squirrels too. Bats are fully protected under Alberta's Wildlife Act, and it's illegal to kill them. Little brown bats are the species most often found in buildings, and they're listed as endangered in Alberta and federally. Roosting bats can't be disturbed from June 1 to September 1 while they raise pups.
 
 Most native birds, flickers included, are covered by the federal Migratory Birds Convention Act. Active nests can't be removed. Starlings, house sparrows and pigeons aren't covered. Magpies and crows aren't either.
 

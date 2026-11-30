@@ -43,7 +43,7 @@ If you really believe you saw one, with a bare pinkish tail as long as its body,
 
 **Rabies.** Bats are the only animals that carry rabies in Alberta, and all rabies-positive animals from 2023 to 2025 were bats. If any wild animal bites someone, call Health Link at 811. The Rabies Hotline is 1-844-427-6847.
 
-**Who handles what.** Alberta Fish and Wildlife officers focus on bears, cougars, moose and other dangerous wildlife, and the province has said porcupines aren't under its jurisdiction. The Cochrane Ecological Institute helps orphaned and injured wild animals, not healthy ones in a shed. Porcupines, raccoons and skunks are on Alberta's non-licence list, and live raccoons and skunks may only be kept for relocation.
+**Who handles what.** Alberta Fish and Wildlife officers focus on bears, cougars, moose and other dangerous wildlife, and the province has said porcupines aren't under its jurisdiction. The Cochrane Ecological Institute helps orphaned and injured wild animals, not healthy ones in a shed. Porcupines, raccoons and skunks are on Alberta's non-licence list. Alberta says live raccoons and skunks can't be possessed, so check with Alberta Fish and Wildlife before moving one.
 
 ## How we handle the animal that's actually there
 

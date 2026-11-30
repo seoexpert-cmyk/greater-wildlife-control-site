@@ -37,7 +37,7 @@ That's the gap we fill. Here's why skunks do well in Cochrane, what to look for,
 
 **Spray.** Skunk spray can reach about 6 metres and is accurate to about 3. It isn't dangerous, but a direct hit to the eyes hurts. Rinse your dog's eyes with water and call your vet if they stay red.
 
-**What the law allows.** In Alberta, the landowner or occupant, someone they authorize, or a furbearer licence holder can trap a skunk in any season. Striped skunks are non-licence animals, and a live skunk may only be kept to relocate it. In that CTV story, the couple trapped the skunk themselves and drove it to the Waiparous area. We don't recommend doing that yourself. A trapped skunk can spray, and moving an animal a long way from its home range doesn't guarantee it survives.
+**What the law allows.** In Alberta, the landowner or occupant, someone they authorize, or a furbearer licence holder can trap a skunk in any season. Striped skunks are non-licence animals, but Alberta says skunks can't be possessed live, so check with Alberta Fish and Wildlife before moving one. In that CTV story, the couple trapped the skunk themselves and drove it to the Waiparous area. We don't recommend doing that yourself. A trapped skunk can spray, and moving an animal a long way from its home range doesn't guarantee it survives.
 
 ## How we deal with skunks in Cochrane
 

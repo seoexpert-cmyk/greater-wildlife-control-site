@@ -43,7 +43,7 @@ Spray is a much more common problem than rabies. A skunk can reach about six met
 
 ## What Alberta law says
 
-In Alberta, striped skunks are non-licence animals. The province says the owner or occupant of land, someone they authorize, or a trapper who holds a furbearer licence can hunt or trap skunks in any season. Live trapping is allowed without a licence, but you can only possess a live skunk to relocate it. Ontario's one-kilometre release rule doesn't apply here. Check City bylaws about firearms in city limits before you do anything other than trapping.
+In Alberta, striped skunks are non-licence animals. The province says the owner or occupant of land, someone they authorize, or a trapper who holds a furbearer licence can hunt or trap skunks in any season. Alberta also says skunks can't be possessed live, so check with Alberta Fish and Wildlife before moving one. Ontario's one-kilometre release rule doesn't apply here. Check City bylaws about firearms in city limits before you do anything other than trapping.
 
 Even so, a box trap isn't our first choice. Trap a mother in May and her young starve under the deck. Trap a male in a chinook thaw and you're holding a stressed skunk that's ready to spray. We use exclusion, because it works with how skunks behave.
 
