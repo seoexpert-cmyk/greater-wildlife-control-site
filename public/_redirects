@@ -1,55 +1,31 @@
-# Old sitemap location (Search Console may still have it).
-/sitemap.xml /sitemap-index.xml 301
+# Static rules first: Cloudflare counts every rule after the first splat as
+# dynamic (limit 100).
 
-# Hub pages renamed to the "Area" version (Nov 2026).
+/sitemap.xml /sitemap-index.xml 301
 /ab/greater-calgary /ab/greater-calgary-area 301
-/ab/greater-calgary/* /ab/greater-calgary-area/:splat 301
 /ab/greater-edmonton /ab/greater-edmonton-area 301
-/ab/greater-edmonton/* /ab/greater-edmonton-area/:splat 301
 /bc/greater-vancouver /bc/greater-vancouver-area 301
-/bc/greater-vancouver/* /bc/greater-vancouver-area/:splat 301
 /bc/greater-victoria /bc/greater-victoria-area 301
-/bc/greater-victoria/* /bc/greater-victoria-area/:splat 301
 /mb/greater-brandon /mb/greater-brandon-area 301
-/mb/greater-brandon/* /mb/greater-brandon-area/:splat 301
 /mb/greater-winnipeg /mb/greater-winnipeg-area 301
-/mb/greater-winnipeg/* /mb/greater-winnipeg-area/:splat 301
 /nb/greater-moncton /nb/greater-moncton-area 301
-/nb/greater-moncton/* /nb/greater-moncton-area/:splat 301
 /nb/greater-saint-john /nb/greater-saint-john-area 301
-/nb/greater-saint-john/* /nb/greater-saint-john-area/:splat 301
 /nb/greater-st-johns /nb/greater-st-johns-area 301
-/nb/greater-st-johns/* /nb/greater-st-johns-area/:splat 301
 /nl/greater-corner-brook /nl/greater-corner-brook-area 301
-/nl/greater-corner-brook/* /nl/greater-corner-brook-area/:splat 301
 /nl/greater-st-johns /nl/greater-st-johns-area 301
-/nl/greater-st-johns/* /nl/greater-st-johns-area/:splat 301
 /ns/greater-halifax /ns/greater-halifax-area 301
-/ns/greater-halifax/* /ns/greater-halifax-area/:splat 301
 /ns/greater-sydney /ns/greater-sydney-area 301
-/ns/greater-sydney/* /ns/greater-sydney-area/:splat 301
 /on/greater-hamilton /on/greater-hamilton-area 301
-/on/greater-hamilton/* /on/greater-hamilton-area/:splat 301
 /on/greater-ottawa /on/greater-ottawa-area 301
-/on/greater-ottawa/* /on/greater-ottawa-area/:splat 301
 /on/greater-toronto /on/greater-toronto-area 301
-/on/greater-toronto/* /on/greater-toronto-area/:splat 301
 /pe/greater-charlottetown /pe/greater-charlottetown-area 301
-/pe/greater-charlottetown/* /pe/greater-charlottetown-area/:splat 301
 /pe/greater-summerside /pe/greater-summerside-area 301
-/pe/greater-summerside/* /pe/greater-summerside-area/:splat 301
 /qc/greater-montreal /qc/greater-montreal-area 301
-/qc/greater-montreal/* /qc/greater-montreal-area/:splat 301
 /fr/qc/greater-montreal /fr/qc/greater-montreal-area 301
 /qc/greater-quebec-city /qc/greater-quebec-city-area 301
-/qc/greater-quebec-city/* /qc/greater-quebec-city-area/:splat 301
 /fr/qc/greater-quebec-city /fr/qc/greater-quebec-city-area 301
 /sk/greater-regina /sk/greater-regina-area 301
-/sk/greater-regina/* /sk/greater-regina-area/:splat 301
 /sk/greater-saskatoon /sk/greater-saskatoon-area 301
-/sk/greater-saskatoon/* /sk/greater-saskatoon-area/:splat 301
-
-# City pages moved to the keyword URL (Nov 2026). Service pages stay at /<prov>/<city>/<service>.
 /ab/airdrie /ab/airdrie-wildlife-removal 301
 /ab/calgary /ab/calgary-wildlife-removal 301
 /ab/cochrane /ab/cochrane-wildlife-removal 301
@@ -119,3 +95,28 @@
 /sk/saskatoon /sk/saskatoon-wildlife-removal 301
 /sk/warman /sk/warman-wildlife-removal 301
 /sk/white-city /sk/white-city-wildlife-removal 301
+
+# Old hub sub-pages (/on/greater-toronto/<service>) -> new hub URL.
+
+/ab/greater-calgary/* /ab/greater-calgary-area/:splat 301
+/ab/greater-edmonton/* /ab/greater-edmonton-area/:splat 301
+/bc/greater-vancouver/* /bc/greater-vancouver-area/:splat 301
+/bc/greater-victoria/* /bc/greater-victoria-area/:splat 301
+/mb/greater-brandon/* /mb/greater-brandon-area/:splat 301
+/mb/greater-winnipeg/* /mb/greater-winnipeg-area/:splat 301
+/nb/greater-moncton/* /nb/greater-moncton-area/:splat 301
+/nb/greater-saint-john/* /nb/greater-saint-john-area/:splat 301
+/nb/greater-st-johns/* /nb/greater-st-johns-area/:splat 301
+/nl/greater-corner-brook/* /nl/greater-corner-brook-area/:splat 301
+/nl/greater-st-johns/* /nl/greater-st-johns-area/:splat 301
+/ns/greater-halifax/* /ns/greater-halifax-area/:splat 301
+/ns/greater-sydney/* /ns/greater-sydney-area/:splat 301
+/on/greater-hamilton/* /on/greater-hamilton-area/:splat 301
+/on/greater-ottawa/* /on/greater-ottawa-area/:splat 301
+/on/greater-toronto/* /on/greater-toronto-area/:splat 301
+/pe/greater-charlottetown/* /pe/greater-charlottetown-area/:splat 301
+/pe/greater-summerside/* /pe/greater-summerside-area/:splat 301
+/qc/greater-montreal/* /qc/greater-montreal-area/:splat 301
+/qc/greater-quebec-city/* /qc/greater-quebec-city-area/:splat 301
+/sk/greater-regina/* /sk/greater-regina-area/:splat 301
+/sk/greater-saskatoon/* /sk/greater-saskatoon-area/:splat 301
