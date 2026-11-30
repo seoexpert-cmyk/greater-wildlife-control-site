@@ -33,15 +33,15 @@ Our spring comes late and fast. When the snow goes in April, cavity-nesting bird
 
 ## The law: which birds are protected
 
-**Federal law.** The Migratory Birds Convention Act protects most native birds in Canada, along with their nests while they're in use. That includes flickers and other woodpeckers, swallows and robins. You can't remove or destroy an active nest of a protected bird. Once the young have left, the nest can be removed and the opening sealed.
+**Federal law.** The Migratory Birds Convention Act protects most native birds in Canada, along with their eggs and, for most species, their nests while they hold eggs or young. That includes flickers and other woodpeckers, swallows and robins. You can't remove or destroy an active nest of a protected bird. Once the young have left, the nest can be removed and the opening sealed.
 
-**The exceptions.** House sparrows, European starlings and rock pigeons are not native and aren't covered by that act. Saskatchewan's own rules treat several of these birds differently too. A Ministry of Environment conservation officer, writing about The Wildlife Regulations, 1981, lists house sparrows, crows, magpies, common pigeons and certain blackbirds as unprotected wildlife in the province.
+**The exceptions.** House sparrows, European starlings and rock pigeons are not native and aren't covered by that act. Saskatchewan's own rules treat several of these birds differently too. A Ministry of Environment conservation officer, writing about The Wildlife Regulations, 1981, lists house sparrows, crows, magpies, common pigeons and certain blackbirds as unprotected wildlife in the province, and the regulations put starlings in the same group of birds that can be hunted without a licence.
 
 **What that means in practice.** A starling nest in your dryer vent can be removed. A flicker nest in your siding has to wait until the young fledge. If I'm not sure which bird it is, I treat the nest as protected until I am.
 
 **Timing protected nests.** Most native songbirds nest from spring into midsummer, and many raise their young in just a few weeks. When I find a protected bird nesting in a soffit gap or a hole in the siding, I note the opening, come back once the young have flown, and seal it then. That way the house gets fixed and nobody breaks the law. If you're planning siding, stucco or roof work, book an inspection before the birds return in April, so openings can be closed while they're empty.
 
-**Poison isn't the answer.** Global News has reported on a Saskatoon wildlife rehabilitation group calling on the City to ban toxins that were poisoning pigeons. Poison doesn't just kill the target bird. It can harm hawks, falcons and pets that eat a sick bird.
+**Poison isn't the answer.** In 2021, Global News reported that Living Sky Wildlife Rehabilitation was calling on the City to ban poisoned corn used to kill pigeons, saying its centre sees hundreds of poisoned pigeons a year. Poison doesn't just kill the target bird. Crows, ravens and squirrels can eat the bait, and the rehab centre's director said dogs and cats have died after eating poisoned pigeons.
 
 ## Health risks from droppings and nests
 

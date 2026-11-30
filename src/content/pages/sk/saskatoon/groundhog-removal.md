@@ -8,7 +8,7 @@ source: "Claude draft"
 
 I get asked about groundhogs in Saskatoon every spring, and I always start the same way: let's figure out what's really digging. Woodchucks, which is the proper name for groundhogs, do live in Saskatchewan. But they're animals of the forest edge, and I haven't found reliable records of them living inside Saskatoon.
 
-What Saskatoon has in huge numbers is the Richardson's ground squirrel, the animal everybody here calls a gopher. It's the province's unofficial mascot. The Saskatchewan Roughriders' mascot, Gainer, is a gopher, and a 2023 CTV Regina piece pointed out that Saskatchewan has never had an official Groundhog Day groundhog, while Moose Jaw once used a costumed gopher for the job.
+What Saskatoon has in huge numbers is the Richardson's ground squirrel, the animal everybody here calls a gopher. It's the province's unofficial mascot. The Saskatchewan Roughriders' mascot, Gainer, is a gopher, and a 2023 CTV Regina piece pointed out that Saskatchewan doesn't have an official Groundhog Day groundhog, while Moose Jaw once used a costumed gopher for the job.
 
 So this page is honest about what's in your yard, how to tell the diggers apart, and how we handle the one you actually have.
 
@@ -66,7 +66,6 @@ Where removal is needed, we use humane methods suited to a city lot and the numb
 ### 4. Fill and block
 
 The City also notes that first-year ground squirrels may stay above ground until September, long after the adults have gone down for the year. So a yard that looks quiet in August can still have young animals using the burrows. We confirm a burrow is empty before we fill it.
-
 
 We fill the burrows and, where gophers are coming in from a neighbouring field or green space, install buried mesh along the fence line or under patios and sheds.
 

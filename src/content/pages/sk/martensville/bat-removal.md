@@ -47,7 +47,7 @@ Older buildings around town and on nearby farms give bats even more choice, with
 
 **Timing is set by the province.** The province says the best months to install one-way exits are May and September. June is a sensitive month, when pups are born and can't fly yet. October is also sensitive, as bats mate and move to winter roosts, and new one-way exits should be avoided then. The province allows exceptions for an immediate human health and safety concern or a major problem using the building.
 
-**Federal protection.** Little brown and northern long-eared bats are Endangered under the federal Species at Risk Act. Harming them or their roosts carries serious consequences, so we never seal a colony in.
+**Federal protection.** Little brown and northern long-eared bats are Endangered under the federal Species at Risk Act. The little brown is one of the two species most likely to be in a Martensville attic, which is one more reason we never seal a colony in.
 
 **Rabies.** Saskatchewan says rabies is found most often in skunks and, to a lesser extent, bats. If you've had contact with a bat, the province says to call HealthLine at 811. Anyone who slept unattended in a room with a bat should see a family doctor or go to emergency. Bites can be tiny. Don't handle a bat with bare hands, even a dead one.
 

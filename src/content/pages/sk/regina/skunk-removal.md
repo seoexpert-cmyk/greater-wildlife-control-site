@@ -6,9 +6,9 @@ path: "/sk/regina/skunk-removal"
 source: "Claude draft"
 ---
 
-Regina has a bylaw written for one wild animal. The City's Skunk Control Bylaw, No. 4362, opens by saying that skunks are known to carry rabies and other diseases, and that the bylaw exists to protect the health and welfare of Regina residents. That tells you how seriously skunks are taken here.
+Regina has a bylaw written just for skunks. The City's Skunk Control Bylaw, No. 4362, opens by saying that skunks are known to carry rabies and other diseases, and that the bylaw exists to protect the health and welfare of Regina residents. That tells you how seriously skunks are taken here.
 
-It isn't an overreaction. The Saskatchewan government says rabies in this province is most often found in skunks, with bats a distant second. In Ontario, the rabies conversation is usually about raccoons. On the Prairies, it's about the striped skunk.
+It isn't an overreaction. The Saskatchewan government says rabies in this province is most often found in skunks and, to a lesser extent, bats. In Ontario, the rabies conversation is usually about raccoons. On the Prairies, it's about the striped skunk.
 
 Most skunk calls I get in Regina are about the same three places: under a deck, under a shed, or under a front step or porch. Here's how to tell what's going on, what the rules are, and how we move a skunk out without anyone getting sprayed or bitten.
 
@@ -39,11 +39,11 @@ The City of Saskatoon's skunk guide makes the same point for that city: skunks d
 
 This is the section I'd ask you to read twice.
 
-**Rabies.** The province says rabies here is most often found in skunks, and that all strains can infect other mammals, including dogs, cats and people. Global News reported a rabies case within Regina in 2018, and the Regina Humane Society reminded residents then that wildlife can carry the disease and that it's fatal to dogs. A skunk that's wandering in daylight, staggering, unafraid, or acting aggressive should be treated as possibly rabid.
+**Rabies.** The province says rabies here is most often found in skunks, and that all strains can infect other mammals, including dogs, cats and people. In November 2018, the Regina Humane Society told Global News there had been a rabies case in Regina earlier that year, and reminded residents that wildlife can carry the disease and that it's fatal to dogs. A skunk that's wandering in daylight, staggering, unafraid, or acting aggressive should be treated as possibly rabid.
 
 **If anyone is bitten or scratched,** flush the wound right away with soap and water, call HealthLine at 811 and see a doctor as soon as possible. If a pet tangles with a skunk, call your vet, and keep your pet's rabies vaccination current. Don't touch a sick or dead skunk with bare hands. Report a wild animal you think is rabid to a conservation officer at 1-800-667-7561. The province also runs a rabies hotline at 1-844-772-2437.
 
-**The law.** Skunks are wildlife under Saskatchewan's Wildlife Act, 1998. The province's 2026-27 Trappers Guide lists skunks as a furbearing animal, and it says traps set within five kilometres of urban limits must be checked within one day. Inside Regina, the City's Skunk Control Bylaw also applies; call Service Regina at 306-777-7000 for what it means for your property. We didn't find a Saskatchewan rule on how far a captured skunk may be moved, and we don't relocate them. Moving skunks around is how rabies spreads to new places.
+**The law.** Skunks are wildlife under Saskatchewan's Wildlife Act, 1998. The Wildlife Regulations, 1981 let people hunt skunks without a licence outside parks and other protected areas, which is why you'll sometimes hear them called unprotected wildlife. That's no free pass inside a city. The province's 2026-27 Trappers Guide also lists skunks with an open trapping season province-wide, and it says traps set within five kilometres of urban limits must be checked within one day. Inside Regina, the City's Skunk Control Bylaw also applies; call Service Regina at 306-777-7000 for what it means for your property. We didn't find a Saskatchewan rule on how far a captured skunk may be moved, and we don't relocate them. Moving skunks around is how rabies spreads to new places.
 
 **Spray.** Skunk spray isn't dangerous the way rabies is, but a direct hit in the eyes stings badly. Flush with water and call your doctor if irritation doesn't settle.
 

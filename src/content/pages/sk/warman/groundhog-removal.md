@@ -10,7 +10,7 @@ People search for groundhog removal in Warman every spring, usually after findin
 
 Woodchucks, the proper name for groundhogs, are found in Saskatchewan, but they're mainly animals of the forest edge and clearings. Notes in the provincial natural history journal Blue Jay describe them in parts of the province, and a 2023 CTV story pointed out that Saskatchewan's best-known recent groundhog came from Whelan Bay in the north. I haven't found reliable evidence of woodchucks living in or around Warman, so I won't pretend they're a local problem.
 
-Ground squirrels are another story. Warman sits in open farm country in the Rural Municipality of Corman Park, and the City's history says it has been Saskatchewan's fastest-growing city since gaining city status in 2012. When fields turn into streets, the gophers that lived in those fields don't simply disappear.
+Ground squirrels are another story. Warman sits in open farm country in the Rural Municipality of Corman Park, and the City's history calls it Saskatchewan's fastest-growing city. It only gained city status in 2012. When fields turn into streets, the gophers that lived in those fields don't simply disappear.
 
 ## How gophers end up in Warman yards
 
@@ -34,7 +34,7 @@ They also disappear early. Adult males go back into hibernation from mid-June to
 
 ## The predators already on the job
 
-Ground squirrels sit near the bottom of the prairie food chain, and that's worth remembering before anyone reaches for a quick fix. The City of Saskatoon's pamphlet lists badgers, coyotes, hawks, weasels and foxes among their predators, and the province notes that raptors help keep ground squirrel numbers down on farmland.
+Ground squirrels sit near the bottom of the prairie food chain, and that's worth remembering before anyone reaches for a quick fix. The City of Saskatoon's pamphlet lists badgers, coyotes, hawks, weasels and foxes among their predators, and the province suggests raptor platforms and nest boxes near colonies on farmland to increase predation.
 
 Around Warman, the open fields and road allowances give hawks good hunting, and badgers dig after ground squirrels wherever a colony settles. A badger hole in your yard can actually be a sign the local gopher population is being dealt with, though it leaves a big hole of its own.
 

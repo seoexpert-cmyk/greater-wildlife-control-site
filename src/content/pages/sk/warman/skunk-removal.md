@@ -6,7 +6,7 @@ path: "/sk/warman/skunk-removal"
 source: "Claude draft"
 ---
 
-In most of Canada, a skunk under the deck is a smelly nuisance. In Saskatchewan it's that and a health question, because the province says rabies here is found most often in skunks. Next door in Alberta, the government reports that the prairie skunk strain of rabies has been eliminated, but it's still present in Saskatchewan. That's the backdrop for every skunk job in Warman.
+In most of Canada, a skunk under the deck is a smelly nuisance. In Saskatchewan it's that and a health question, because the province says rabies here is found most often in skunks. Next door in Alberta, the government reports that outbreaks of the skunk rabies variant there were controlled and eradicated, but the variant remains present in Saskatchewan. That's the backdrop for every skunk job in Warman.
 
 Warman has grown from a small railway village into one of the province's newest cities. It reincorporated as a village in 1962, became a town in 1966 and was named Saskatchewan's 16th city in October 2012, according to the City's own history. Growth since then has been steady, and each new street adds decks, sheds and landscaped yards on what used to be open land in the Rural Municipality of Corman Park.
 
@@ -47,7 +47,7 @@ One more thing about timing: skunk activity changes with the season. In late win
 
 **The spray.** Skunk spray is an oily irritant that can burn the eyes and cause nausea. It's unpleasant, not dangerous, but it can make a house unlivable for a day or two if it gets into a foundation vent.
 
-**The law.** Saskatchewan's wildlife is managed under The Wildlife Act, 1998, by the Ministry of Environment, which also regulates trapping. Skunks appear in the province's trappers guide, which also requires traps set within five kilometres of urban limits to be checked within a day. Before you try anything yourself, call the ministry's Inquiry Centre at 1-800-567-4224. Trapping and moving a skunk risks spray, can leave young behind and can carry rabies into a new area.
+**The law.** Saskatchewan's wildlife is managed under The Wildlife Act, 1998, by the Ministry of Environment, which also regulates trapping. The Wildlife Regulations, 1981 let people hunt skunks without a licence outside parks and other protected areas, and skunks have an open trapping season in the province's trappers guide, which also requires traps set within five kilometres of urban limits to be checked within a day. Before you try anything yourself, call the ministry's Inquiry Centre at 1-800-567-4224. Trapping and moving a skunk risks spray, can leave young behind and can carry rabies into a new area.
 
 ## How we remove skunks in Warman
 

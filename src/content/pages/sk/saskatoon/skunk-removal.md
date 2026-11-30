@@ -14,7 +14,7 @@ Here's what to look for, what the province and the City say, and how I get a sku
 
 ## Why skunks matter more here
 
-The Government of Saskatchewan says rabies in this province is found most often in skunks, and less often in bats. Next door, Alberta's own rabies page says the prairie skunk variant was pushed out of that province but remains in Saskatchewan and Montana. So the same black-and-white animal that's a smelly nuisance in Calgary or Edmonton carries a real disease risk on this side of the border.
+The Government of Saskatchewan says rabies in this province is found most often in skunks, and less often in bats. Next door, Alberta's own rabies page says outbreaks of the skunk rabies variant there were controlled and eradicated, but that the variant remains present in Saskatchewan and Montana. So the same black-and-white animal that's a smelly nuisance in Calgary or Edmonton carries a real disease risk on this side of the border.
 
 That doesn't mean every skunk in your yard is sick. Most aren't. But it does mean nobody in a Saskatoon household should be grabbing a skunk, letting a dog corner one, or reaching under a deck to see what's in there.
 
@@ -43,7 +43,9 @@ Skunks also like the edges of green space. Houses that back onto the riverbank t
 
 **Rabies.** A skunk that's moving oddly, stumbling, unusually aggressive or showing no fear of people should be treated as a possible rabies case. Keep pets and kids inside and call the Ministry of Environment's conservation officer line at 1-800-667-7561. If a person is bitten or scratched, wash the wound well with soap and warm water and get medical care right away. HealthLine 811 can help, and the province runs a rabies hotline at 1-844-772-2437. If your pet tangles with a skunk, call your vet, and keep your pets' rabies shots up to date.
 
-**The law.** A Ministry of Environment conservation officer, writing about The Wildlife Regulations, 1981, lists skunks among Saskatchewan's unprotected wildlife. That's not a licence to do whatever you like in the city. Animal welfare rules still apply, and moving a skunk across town just moves the problem, and any disease, to someone else's yard. I evict skunks from the structure they're under and close it so they can't come back.
+**The City.** The City's skunk pamphlet tells residents to contact Urban Biological Services at 306-975-3300, and a technician will inspect and decide what to do. If the City issues a trap, you're responsible for checking it every morning and evening.
+
+**The law.** Under The Wildlife Regulations, 1981, skunks are among the animals people may hunt without a licence outside parks and other protected areas, which is why a Ministry of Environment conservation officer's column calls them unprotected wildlife. They're also on the province's fur list, with an open trapping season in the 2026-27 Trappers Guide. None of that is a licence to do whatever you like in the city. Animal welfare rules still apply, and moving a skunk across town just moves the problem, and any disease, to someone else's yard. I evict skunks from the structure they're under and close it so they can't come back.
 
 **Spray.** Skunk spray isn't dangerous the way rabies is, but a direct hit to the eyes hurts and the smell can linger for weeks in a house. That's another reason to keep your distance.
 

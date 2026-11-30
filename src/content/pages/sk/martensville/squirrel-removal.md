@@ -49,7 +49,7 @@ Red squirrels are good climbers and very good chewers. Rodent teeth never stop g
 
 **Bites and disease.** Red squirrels aren't a typical rabies carrier. The Government of Saskatchewan says rabies here shows up most often in skunks and less often in bats. Still, a cornered squirrel will bite. If it happens, wash the bite with soap and water and call HealthLine at 811.
 
-**The rules.** Saskatchewan's wildlife falls under The Wildlife Act, 1998, administered by the Ministry of Environment. Some small mammals are classed as fur animals, with seasons and trapping rules. If you're thinking about trapping a squirrel yourself, check with the ministry's Inquiry Centre at 1-800-567-4224 first. I'd rather exclude a squirrel than trap it. Moving it a few kilometres usually means it dies in unfamiliar territory or comes back.
+**The rules.** Saskatchewan's wildlife falls under The Wildlife Act, 1998, administered by the Ministry of Environment. The Wildlife Regulations, 1981 leave red squirrels off the list of rodents people may hunt without a licence, and the province's 2026-27 Trappers Guide sets a squirrel trapping season of November 1 to March 15. If you're thinking about trapping a squirrel yourself, check with the ministry's Inquiry Centre at 1-800-567-4224 first. I'd rather exclude a squirrel than trap it. Moving it a few kilometres usually means it dies in unfamiliar territory or comes back.
 
 **Tree work timing.** If cutting back branches near your roof is part of the fix, remember that Saskatchewan bans elm pruning from April 1 to August 31 to slow Dutch elm disease. Plan elm trimming for fall or winter.
 

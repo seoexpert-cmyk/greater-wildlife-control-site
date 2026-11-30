@@ -43,7 +43,7 @@ That timing shapes everything. From May into early summer, a skunk under your de
 
 ## Rabies, spray and the law
 
-**Rabies first.** In Saskatchewan, rabies is most often found in skunks. Alberta's government notes the prairie skunk strain of rabies has been eliminated in Alberta but is still present in Saskatchewan. A skunk that's out in broad daylight and acting strangely, staggering, showing no fear or attacking objects, should be reported to a conservation officer at 1-800-667-7561. Keep people and pets well away.
+**Rabies first.** In Saskatchewan, rabies is most often found in skunks. Alberta's government says outbreaks of the skunk rabies variant in that province were controlled and eradicated, but the variant remains present in Saskatchewan. A skunk that's out in broad daylight and acting strangely, staggering, showing no fear or attacking objects, should be reported to a conservation officer at 1-800-667-7561. Keep people and pets well away.
 
 **If there's contact.** If a person is bitten or scratched, wash the area with soap and warm water and call HealthLine at 811, or the province's rabies hotline at 1-844-772-2437. If your pet tangles with a skunk, call your vet about its rabies vaccination status, even if all you see is the spray.
 

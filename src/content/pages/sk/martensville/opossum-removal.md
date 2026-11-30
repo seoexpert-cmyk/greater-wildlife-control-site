@@ -53,7 +53,7 @@ Opossums also don't hibernate, which is part of why the Prairie winter is so har
 
 **Porcupines and pets.** Quills work deeper over time. If your dog gets into a porcupine, take it to a vet rather than pulling quills out at home.
 
-**The law.** Wildlife in Saskatchewan falls under The Wildlife Act, 1998, managed by the Ministry of Environment. A ministry conservation officer has written that porcupines are fully protected, while skunks and raccoons are among the species treated differently under the Wildlife Regulations. Rules can change, so if you're thinking of trapping anything yourself, call the ministry's Inquiry Centre at 1-800-567-4224 first.
+**The law.** Wildlife in Saskatchewan falls under The Wildlife Act, 1998, managed by the Ministry of Environment. A ministry conservation officer has written that porcupines are fully protected, while skunks and raccoons are treated differently: under the Wildlife Regulations, 1981, people may hunt them without a licence outside parks and other protected areas, and both have an open trapping season in the province's Trappers Guide. Rules can change, so if you're thinking of trapping anything yourself, call the ministry's Inquiry Centre at 1-800-567-4224 first.
 
 ## How we handle the animal you actually have
 

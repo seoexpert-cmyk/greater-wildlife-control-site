@@ -18,7 +18,7 @@ Raccoons want water, shelter and a reliable meal. In a prairie city, all three t
 
 **Wascana Creek and Wascana Centre.** Wascana Lake was made in 1883 by damming Wascana Creek, and the park around it now covers about 930 hectares in the middle of the city. Researchers from the Royal Saskatchewan Museum, who have run trail cameras and microphones at 28 stations across Regina since 2021, describe a green corridor running from the northwest of the city to the southeast. That's exactly the kind of route a raccoon follows from den to food without crossing much open ground.
 
-**The older neighbourhoods near the water.** Lakeview was subdivided in 1906 and mostly built up by the 1930s, with a mix of Craftsman, Tudor Revival and Prairie School houses on narrow lots, many of them shaded by elms. Older houses like these have the details raccoons exploit: wooden soffits, porch roofs added on decades later, chimneys that haven't been capped, and detached garages off the back lane.
+**The older neighbourhoods near the water.** Lakeview was subdivided in 1906 and largely developed by the Great Depression, with a mix of Craftsman, Tudor Revival and Prairie School houses on narrow lots, many of them shaded by elms. Older houses like these have the details raccoons exploit: wooden soffits, porch roofs added on decades later, chimneys that haven't been capped, and detached garages off the back lane.
 
 **Back lanes and carts.** In much of the older city, the garbage and green carts live along the lane, next to the garage. A raccoon working a lane at night can climb a fence, then a garage roof, then a low eave on the house. Every step is within reach of the last.
 
@@ -35,13 +35,13 @@ Skunks and raccoons share a lot of territory in Regina, and the clues can overla
 
 ## Rabies, roundworm and Saskatchewan's rules
 
-Rabies is the reason I tell people not to handle a raccoon, even a sick-looking one. The Saskatchewan government says rabies in this province is most often found in skunks and bats, and that every strain can infect other mammals. A raccoon that fights a rabid skunk under a deck can carry the disease too.
+Rabies is the reason I tell people not to handle a raccoon, even a sick-looking one. The Saskatchewan government says rabies in this province is most often found in skunks and, to a lesser extent, bats, and that every strain can infect other mammals. A raccoon that fights a rabid skunk under a deck can carry the disease too.
 
 The province's advice is simple. If you're bitten or scratched, flush the wound right away with soap and water, call HealthLine at 811, and see a doctor as soon as possible. Don't handle sick or dead wild animals with bare hands. Report a wild animal you suspect is rabid to a conservation officer through the Ministry of Environment line at 1-800-667-7561. Keep your pets' rabies shots up to date, and call your vet if a pet may have been exposed.
 
 Raccoon droppings carry a second risk: the eggs of raccoon roundworm. The City of Saskatoon's raccoon guide warns about this parasite in raccoon feces and suggests talking to public health about cleaning a latrine. We clean latrines in respirators and protective gear, bag the waste and HEPA-vacuum the area.
 
-On the law: raccoons are managed under Saskatchewan's Wildlife Act, 1998, and the province's trapping rules treat them as furbearers. The current Trappers Guide says traps set within five kilometres of urban limits must be checked within one day. We didn't find an Ontario-style rule telling a homeowner how far an animal may be moved, and we don't apply one here. What we do know is that hauling raccoons around is how disease travels, so we don't do it. Eviction keeps the animal in its own territory and out of your house.
+On the law: raccoons are managed under Saskatchewan's Wildlife Act, 1998. The Wildlife Regulations, 1981 let people hunt raccoons without a licence outside parks and other protected areas, and the province's 2026-27 Trappers Guide gives them an open trapping season province-wide. The same guide says traps set within five kilometres of urban limits must be checked within one day. We didn't find an Ontario-style rule telling a homeowner how far an animal may be moved, and we don't apply one here. What we do know is that hauling raccoons around is how disease travels, so we don't do it. Eviction keeps the animal in its own territory and out of your house.
 
 ## How we get raccoons out
 
@@ -78,7 +78,7 @@ Putting the cart out the morning of pickup, not the night before, takes a whole 
 ## Keeping raccoons away after we leave
 
 - **Store carts inside:** a garage or closed shed is best. A cart against the house is a step up to the eaves.
-- **Prune in the right window:** keep branches at least two metres from the roof, but prune elms only between September 1 and March 31, the City's window for limiting Dutch elm disease.
+- **Prune in the right window:** keep branches at least two metres from the roof, but prune elms only between September 1 and March 31, the City's window for limiting Dutch elm disease. That matches the province's ban on elm pruning from April 1 to August 31.
 - **Cap the chimney:** a steel wildlife cap stops the smoke shelf from becoming a nursery.
 - **Screen the deck:** steel mesh buried in an L-shape around decks and sheds keeps out raccoons and skunks alike.
 - **Bring pet food in:** bowls on the back step feed more than the cat.

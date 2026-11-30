@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Regina's tree squirrels are newer arrivals than most people think. A 1984 article in Saskatchewan's Blue Jay journal records the first known fox squirrel sighting in the city on November 10, 1979, in the Regina Cemetery. By 1984, an adult was seen with three young in a spruce behind the Legislative Building, which the author called the first evidence of fox squirrels breeding in the province.
 
-Four decades later they're a fixture. Back in 2013, Global News talked to a couple in the Crescents who'd found holes up to a foot or two across in their cedar roof, and a pest company that was getting calls about squirrel damage every day. In 2025, CBC reported squirrels carrying walnuts along the power lines in Broders Annex and burying them all over people's yards.
+Four decades later they're a fixture. Back in 2013, Global News talked to a couple in the Crescents who'd found holes up to a foot or two across in their cedar roof, and a pest company that was getting about two calls a day about squirrel damage. In 2025, CBC reported squirrels carrying walnuts along the power lines in Broders Annex and burying them all over people's yards.
 
 So if you're hearing scratching in the ceiling, you're in good company. Here's what squirrels do to Regina houses, how we get them out, and how to keep them from coming back.
 
@@ -43,7 +43,7 @@ Fox squirrels chew to get in, and they chew to keep their teeth worn down. On an
 
 ## Squirrels and the law in Saskatchewan
 
-Squirrels are wildlife under Saskatchewan's Wildlife Act, 1998, and the province's trapping rules set a fur season for them. The City of Regina told Global News in 2013 that it had no bylaw or control program for squirrels, and that its only real tool was asking neighbours to stop leaving food out.
+Squirrels are wildlife under Saskatchewan's Wildlife Act, 1998, and the province's 2026-27 Trappers Guide sets a squirrel trapping season of November 1 to March 15. Global News reported in 2013 that the City of Regina had no bylaw or control plan for squirrels, and that its only real option was asking a neighbour to stop leaving food out.
 
 That's why we don't recommend trapping squirrels and driving them out of town. Another squirrel moves into the same hole, and if it's spring, the babies left behind in your attic die in the insulation. Saskatchewan's trapping rules also require traps set within five kilometres of a town or city to be checked within one day, which is a lot to ask of a homeowner during a busy week.
 
@@ -59,7 +59,7 @@ We go over the whole roof, the eaves, the soffits and any addition, then into th
 
 ### 2. Check for a litter
 
-Tree squirrels can have young in spring and again in summer. In 2013, a Regina pest manager told Global News that April was mating season and females were about to move into attics to have their litters. If there are young, we wait until they're old enough to leave or move them by hand to a warmed box at the entry so the mother can carry them off.
+Tree squirrels can have young in spring and again in summer. In April 2013, Global News reported that it was mating season, with most females trying to have a litter over the following two weeks. If there are young, we wait until they're old enough to leave or move them by hand to a warmed box at the entry so the mother can carry them off.
 
 ### 3. Install a one-way door
 
@@ -76,7 +76,7 @@ We remove nesting material and droppings, vacuum the area and replace insulation
 ## Keeping squirrels off your roof
 
 - **Stop feeding them:** the City's own forestry and pest staff have asked Regina residents not to feed wildlife, because it brings animals back and makes them dependent on people.
-- **Prune in the elm window:** keep branches about two metres from the roof, and prune elms only between September 1 and March 31, the City's rule for limiting Dutch elm disease.
+- **Prune in the elm window:** keep branches about two metres from the roof, and prune elms only between September 1 and March 31, the City's rule for limiting Dutch elm disease, which matches the province's April 1 to August 31 pruning ban.
 - **Use squirrel-proof feeders:** feeders with weighted perches and baffles on poles keep the birdseed for the birds.
 - **Upgrade vents:** swap plastic roof and dryer vents for steel guards before a squirrel finds them.
 - **Watch the corners:** check fascia, soffits and addition joints each spring and fall, especially in older, tree-lined neighbourhoods.

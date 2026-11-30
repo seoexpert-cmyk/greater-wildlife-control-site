@@ -18,7 +18,7 @@ The Government of Saskatchewan lists eight bat species in the province. Two of t
 
 The bat I most often find in buildings is the big brown bat. The province says it hibernates through our long, cold winters, which is why a colony in a wall can still be there in January. For little brown bats, the province says no hibernation sites are known in Saskatchewan yet.
 
-Bat numbers across North America are falling. The province points to shrinking insect populations, wind turbine collisions, habitat loss and white-nose syndrome. The province's species page says about 90 per cent of North America's northern long-eared bats have been lost to white-nose syndrome and habitat destruction. Losing a single summer colony to a badly timed sealing job matters.
+Bat numbers across North America are falling. The province points to shrinking insect populations, wind turbine collisions, habitat loss and white-nose syndrome. The province's species page says about 90 per cent of North America's northern long-eared bats have been lost to white-nose syndrome and habitat destruction. White-nose syndrome has reached this province too: the Ministry of Environment confirmed Saskatchewan's first case in 2022, in a little brown bat at Grasslands National Park. Losing a single summer colony to a badly timed sealing job matters.
 
 ## The permit and the timing windows
 
@@ -47,7 +47,7 @@ In practice, if you call us in July about bats, we'll inspect, map the entry poi
 
 ## Rabies and bats in the house
 
-The Government of Saskatchewan says rabies in this province is found most often in skunks and, less often, in bats. CTV Saskatoon has reported on a rabid bat confirmed in a Saskatoon neighbourhood, so it isn't just a rural issue.
+The Government of Saskatchewan says rabies in this province is found most often in skunks and, less often, in bats. CTV Saskatoon reported on a bat found dead in Nutana that tested positive for rabies after a dog came across it, and a provincial wildlife health specialist said rabies is endemic in Saskatchewan's bat and skunk populations. So it isn't just a rural issue.
 
 - **Never touch a bat bare-handed.** Bat teeth are tiny, and a bite or scratch can go unnoticed.
 - **If a bat was in a room with a sleeping person,** a young child or anyone who can't say for sure they weren't touched, call HealthLine at 811 or the province's rabies hotline at 1-844-772-2437 before letting the bat go.

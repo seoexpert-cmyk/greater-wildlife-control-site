@@ -53,7 +53,7 @@ Opossums don't hibernate, and those bare ears and that bare tail make them prone
 
 **Quills.** Porcupines can't throw quills, but a curious dog can get a mouthful. Quills work their way deeper, so take the dog to a vet.
 
-**The law.** Wildlife in Saskatchewan is governed by The Wildlife Act, 1998, and managed by the Ministry of Environment. A ministry conservation officer has written that porcupines are fully protected under the province's rules, while skunks and raccoons are treated differently. Rules change, so check with the ministry's Inquiry Centre at 1-800-567-4224 before trapping anything yourself.
+**The law.** Wildlife in Saskatchewan is governed by The Wildlife Act, 1998, and managed by the Ministry of Environment. A ministry conservation officer has written that porcupines are fully protected under the province's rules, while skunks and raccoons are treated differently: under the Wildlife Regulations, 1981, people may hunt them without a licence outside parks and other protected areas, and both have an open trapping season in the province's Trappers Guide. Rules change, so check with the ministry's Inquiry Centre at 1-800-567-4224 before trapping anything yourself.
 
 ## How we handle the real animal
 

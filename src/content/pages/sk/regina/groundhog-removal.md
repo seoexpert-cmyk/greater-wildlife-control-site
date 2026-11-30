@@ -16,7 +16,7 @@ So this page is mostly about gophers: why they're in your yard, what the provinc
 
 A few, maybe, but not many. A Saskatchewan naturalist's note in the Blue Jay journal described the woodchuck as originally "an inhabitant of the forest edge and glades." The same note mentioned a photograph of a woodchuck taken at Craven, northwest of Regina in the Qu'Appelle Valley, and asked whether the species might be spreading into prairie farmland. That's about as close as the record gets.
 
-When Saskatchewan has tried to have a Groundhog Day forecaster of its own, it has mostly leaned on gophers. CTV recounted Moose Jaw's "Snewsie," a resident dressed as a gopher in the mid-2000s, picked because the gopher is the groundhog's cousin and native to the area. The province's one real woodchuck forecaster, Woody, was found as a baby near Whelan Bay in northern Saskatchewan.
+When Saskatchewan has tried to have a Groundhog Day forecaster of its own, it has mostly leaned on gophers. CTV recounted Moose Jaw's "Snewsie," a resident dressed as a gopher in the mid-2000s, picked because the gopher is the groundhog's cousin and native to the area. The province's one real woodchuck forecaster, Woody, was found at the side of a road near Whelan Bay in northern Saskatchewan.
 
 Unless you've got a photo of something big, dark and heavy, I'll assume your digger is a gopher until we see otherwise.
 

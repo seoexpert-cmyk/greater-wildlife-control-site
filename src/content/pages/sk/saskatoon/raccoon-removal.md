@@ -45,7 +45,7 @@ On the house itself, the trouble spots are predictable:
 
 ## Saskatchewan's rules, rabies and roundworm
 
-**The law.** A Ministry of Environment conservation officer, writing about The Wildlife Regulations, 1981, lists raccoons and skunks among Saskatchewan's unprotected wildlife. That doesn't mean anything goes inside a city. Firearms are off the table, animal welfare still applies, and the City of Saskatoon's Urban Biological Services (306-975-3300) is the number its pamphlet gives for injured, trapped or diseased raccoons. I don't haul raccoons across the city and dump them in a park. Eviction at the house, with the family intact, is the method I use.
+**The law.** Under The Wildlife Regulations, 1981, skunks and raccoons are among the animals people may hunt without a licence outside parks and other protected areas, which is why a Ministry of Environment conservation officer's column calls them unprotected wildlife. They're also on the province's fur list: the 2026-27 Trappers Guide gives both an open trapping season province-wide. That doesn't mean anything goes inside a city. Firearms are off the table, animal welfare still applies, and the City of Saskatoon's Urban Biological Services (306-975-3300) is the number its pamphlet gives for injured, trapped or diseased raccoons. I don't haul raccoons across the city and dump them in a park. Eviction at the house, with the family intact, is the method I use.
 
 **Rabies.** The Government of Saskatchewan says rabies here is found most often in skunks and, less often, in bats. Raccoons can carry it too. If a raccoon is staggering, circling or strangely bold, keep people and pets away and call the conservation officer line at 1-800-667-7561. If anyone is bitten or scratched, wash the wound with soap and warm water and see a doctor or call HealthLine at 811.
 
@@ -79,7 +79,7 @@ Once the attic or garage is clear, openings get heavy-gauge galvanized mesh, ste
 
 - **Lock the carts down:** keep black, blue and green cart lids fully closed and store carts in the garage or against a wall between collection days.
 - **Close up the garage:** fix a warped overhead door seal and any gap under a side door. The garage is where Saskatoon raccoons often start.
-- **Trim the ladders:** cut branches back from the roof. The City suggests pruning limbs that give access to buildings and wrapping trunks in sheet metal so raccoons can't climb. Check before pruning an elm, because Saskatchewan restricts elm pruning in spring and summer.
+- **Trim the ladders:** cut branches back from the roof. The City suggests pruning limbs that give access to buildings and wrapping trunks in sheet metal so raccoons can't climb. Check before pruning an elm, because Saskatchewan bans elm pruning from April 1 to August 31.
 - **Move the food:** the City lists garbage, compost, bird seed and pet food as things to keep out of reach.
 - **Cap the chimney:** a stainless steel cap with mesh sides is cheap insurance on an older house.
 - **Screen the deck:** dig galvanized mesh into the ground around the base of a deck or shed so nothing can tunnel under.

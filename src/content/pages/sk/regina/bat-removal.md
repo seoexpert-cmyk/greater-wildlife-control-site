@@ -29,9 +29,9 @@ Regina gives bats what they need. Wascana Lake and the marshes around it produce
 
 ## Protection, permits and the federal list
 
-**Federal status.** The province's species page notes that the little brown bat and the northern long-eared bat are listed as endangered under the federal Species at Risk Act. It also notes that the eastern red, hoary and silver-haired bats are under consideration for an endangered listing. The little brown is one of the two species most likely to be in a Regina attic.
+**Federal status.** The province's species page notes that the little brown bat and the northern long-eared bat are listed as endangered under the federal Species at Risk Act. It also notes that the eastern red, hoary and silver-haired bats are under consideration for an endangered listing. The little brown is one of the two species most likely to be in a Regina attic. White-nose syndrome, the fungal disease behind steep bat declines in the east, was confirmed in Saskatchewan for the first time in 2022, in a little brown bat at Grasslands National Park.
 
-**Provincial rules.** In 2026, the province reminded building owners that a bat eviction permit is required. It's free and comes from the Ministry of Environment through its Inquiry Centre at 1-800-567-4224. Building owners pay for the eviction work themselves. The timing rules don't apply when there's an immediate human health and safety concern or a major impediment to using the building, and that's what the permit process is for.
+**Provincial rules.** In 2026, the province reminded building owners that a bat eviction permit is required. It's free and comes from the Ministry of Environment through its Inquiry Centre at 1-800-567-4224. Building owners pay for the eviction work themselves. The timing rules don't apply when there's an immediate human health and safety concern or a major impediment to using the building. In that case, the province says to get a bat eviction permit and submit its Bat Removal Form.
 
 **What the calendar means.** In May, bats are pregnant but can still move to a new roost. June is a sensitive period: pups are born and can't fly. In September, the young are flying and bats are heading to winter roosts. October is sensitive again, and the province advises against installing new one-way exits.
 

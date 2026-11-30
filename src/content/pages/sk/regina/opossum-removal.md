@@ -41,7 +41,7 @@ None of the range sources we checked place the opossum anywhere in Saskatchewan.
 
 Because the animal under your deck in Regina could be a skunk, treat it as a possible rabies risk until you know otherwise. Saskatchewan's advice: don't handle sick or dead wild animals with bare hands. If anyone is bitten or scratched, flush the wound with soap and water, call HealthLine at 811 and see a doctor quickly. Report a wild animal you think is rabid to a conservation officer at 1-800-667-7561. Keep your pets' rabies vaccinations current, and call your vet if a pet may have been exposed.
 
-Skunks and raccoons are wildlife under Saskatchewan's Wildlife Act, 1998, and the province's trapping rules treat them as furbearers. Inside Regina, the City's Skunk Control Bylaw also applies to skunks. Rats are a separate case: the City's rat bylaw puts the duty on the property owner or tenant to deal with them.
+Skunks and raccoons are wildlife under Saskatchewan's Wildlife Act, 1998. The Wildlife Regulations, 1981 let people hunt both without a licence outside parks and other protected areas, and the province's Trappers Guide gives both an open trapping season. Inside Regina, the City's Skunk Control Bylaw also applies to skunks. Rats are a separate case: the City's rat bylaw puts the duty on the property owner or tenant to deal with them.
 
 We don't trap and relocate skunks or raccoons. Moving them spreads disease, and another animal often moves into the empty den.
 
