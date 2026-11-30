@@ -7,10 +7,10 @@ import Base from '@/layouts/Base.astro';
 import DynamicHero from '@/components/DynamicHero.jsx';
 import heroImages from '@/data/heroImages.json';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
+import ArticleSections from '@/components/ArticleSections.astro';
 import {
   cities, services, findCity, parentHubOf, pageTitle, breadcrumbSchema, extractFaqs, faqSchema,
-  PHONE_DISPLAY, PHONE_TEL, BRAND,
-} from '@/lib/site.js';
+  PHONE_DISPLAY, PHONE_TEL, BRAND, cityPath } from '@/lib/site.js';
 import { provinceLabel } from '@/lib/formatSlug';
 
 export async function getStaticPaths() {
@@ -39,6 +39,12 @@ const path = `/${city.province}/${city.slug}/${service.slug}`;
 // Use the article's own hero if it has one, otherwise the city page's hero
 const heroImage = article?.data.hero_image ?? heroImages[`/${city.province}/${city.slug}`];
 const otherServices = services.filter((s) => s.slug !== service.slug);
+// Side images for article sections (stock site photos, alt text tied to this page).
+const sectionImages = [
+  { src: '/images/home/humane-wildlife-removal-process-toronto.webp', alt: `Technician inspecting a roofline entry point during ${service.name.toLowerCase()} in ${city.name}` },
+  ...(service.slug === 'raccoon-removal' ? [{ src: '/images/home/humane-raccoon-trapping-toronto.webp', alt: `Humane raccoon removal in ${city.name}` }] : []),
+  { src: '/images/home/wildlife-prevention-roof-vent-screening-toronto.webp', alt: `Steel vent screening installed to keep wildlife out of a ${city.name} home` },
+];
 
 const schema = [
   {
@@ -53,7 +59,7 @@ const schema = [
   breadcrumbSchema(site, [
     ['Home', '/'],
     ...(hub ? [[hub.name, `/${hub.province}/${hub.slug}`]] : []),
-    [city.name, `/${city.province}/${city.slug}`],
+    [city.name, cityPath(city)],
     [service.name, path],
   ]),
   ...(faqs.length ? [faqSchema(faqs)] : []),
@@ -68,12 +74,36 @@ const schema = [
     imageSrc={heroImage}
   />
 
+  {article ? (
+    <>
+      <nav aria-label="Breadcrumb" class="border-b border-stone-200 bg-white px-6 py-3">
+        <div class="mx-auto flex max-w-[72rem] flex-wrap items-center gap-1 text-sm text-stone-500">
+          <a href="/" class="hover:text-emerald-700">Home</a><span>/</span>
+          {hub && <><a href={`/${hub.province}/${hub.slug}`} class="hover:text-emerald-700">{hub.name}</a><span>/</span></>}
+          <a href={cityPath(city)} class="hover:text-emerald-700">{city.name}</a><span>/</span>
+          <span class="text-stone-700">{service.name}</span>
+        </div>
+      </nav>
+      <ArticleSections body={article.body} cityName={city.name} serviceName={service.name} images={sectionImages} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
+      <section class="border-t border-stone-200 bg-stone-50 px-6 py-14">
+        <div class="mx-auto max-w-[72rem]">
+          <h2 class="text-2xl font-bold text-stone-900">Other services in {city.name}</h2>
+          <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            {otherServices.map((s) => (
+              <a href={`/${city.province}/${city.slug}/${s.slug}`} class="rounded-xl border border-stone-200 bg-white px-4 py-3 text-sm font-semibold text-stone-700 transition hover:border-[#e8732e] hover:text-[#c2561a]">{s.name}</a>
+            ))}
+          </div>
+          <a href={cityPath(city)} class="mt-6 inline-block text-sm font-semibold text-[#c2561a] hover:underline">{city.name} wildlife removal &rarr;</a>
+        </div>
+      </section>
+    </>
+  ) : (
   <section class="mx-auto grid max-w-[72rem] grid-cols-1 gap-10 px-6 py-16 sm:py-24 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
     <div class="min-w-0">
       <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-1 text-sm text-stone-500">
         <a href="/" class="hover:text-emerald-700">Home</a><span>/</span>
         {hub && <><a href={`/${hub.province}/${hub.slug}`} class="hover:text-emerald-700">{hub.name}</a><span>/</span></>}
-        <a href={`/${city.province}/${city.slug}`} class="hover:text-emerald-700">{city.name}</a><span>/</span>
+        <a href={cityPath(city)} class="hover:text-emerald-700">{city.name}</a><span>/</span>
         <span class="text-stone-700">{service.name}</span>
       </nav>
 
@@ -97,7 +127,7 @@ const schema = [
         <a href={`tel:${PHONE_TEL}`} class="font-semibold text-emerald-700">{PHONE_DISPLAY}</a>
       </div>
 
-      <a href={`/${city.province}/${city.slug}`} class="mt-8 inline-block text-sm font-semibold text-stone-500 underline-offset-4 hover:text-emerald-700 hover:underline">
+      <a href={cityPath(city)} class="mt-8 inline-block text-sm font-semibold text-stone-500 underline-offset-4 hover:text-emerald-700 hover:underline">
         See all services in {city.name} &rarr;
       </a>
     </div>
@@ -119,6 +149,7 @@ const schema = [
       </div>
     </aside>
   </section>
+  )}
 
   <LeadCaptureForm
     client:visible

@@ -30,6 +30,11 @@ export const parentHubOf = (city) => (city.parentHub ? findCity(city.province, c
 
 export const pageTitle = (core) => `${core} | ${BRAND}`;
 
+// Public URL of a hub or city page. City pages carry the keyword phrase
+// (/on/toronto-wildlife-removal); their service pages stay at /on/toronto/<service>.
+export const citySlug = (c) => (c.isHub ? c.slug : `${c.slug}-wildlife-removal`);
+export const cityPath = (c) => `/${c.province}/${citySlug(c)}`;
+
 export function breadcrumbSchema(site, crumbs) {
   return {
     '@context': 'https://schema.org',

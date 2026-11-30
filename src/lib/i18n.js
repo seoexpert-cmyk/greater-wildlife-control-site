@@ -5,9 +5,9 @@ export const FR_PROVINCES = { qc: 'QC' };
 
 // French place names where they differ from the English ones in cities.json.
 export const FR_CITY_NAMES = {
-  'greater-montreal': 'Grand Montréal',
+  'greater-montreal-area': 'Grand Montréal',
   montreal: 'Montréal',
-  'greater-quebec-city': 'Grande région de Québec',
+  'greater-quebec-city-area': 'Grande région de Québec',
   'quebec-city': 'Québec',
   levis: 'Lévis',
 };

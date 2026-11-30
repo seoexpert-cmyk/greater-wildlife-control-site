@@ -1,0 +1,187 @@
+---
+// Renders a local service article as a series of visually distinct page
+// sections instead of one long block of text:
+//   - text before the first H2       -> intro band
+//   - "- **Label:** text" lists      -> 2-per-row cards
+//   - H3 sub-steps ("### 1. ...")    -> numbered step cards
+//   - FAQ section                    -> accordion
+//   - everything else                -> alternating shaded prose sections,
+//                                       some with a side image
+// A call-to-action band is dropped in after the third section.
+import { createMarkdownProcessor } from '@astrojs/markdown-remark';
+
+interface Props {
+  body: string;
+  cityName: string;
+  serviceName: string;
+  images?: { src: string; alt: string }[];
+  phoneDisplay: string;
+  phoneTel: string;
+}
+const { body, cityName, serviceName, images = [], phoneDisplay, phoneTel } = Astro.props;
+
+const md = await createMarkdownProcessor();
+const toHtml = async (s: string) => (await md.render(s.trim())).code;
+const inline = async (s: string) => (await toHtml(s)).replace(/^<p>([\s\S]*)<\/p>\s*$/, '$1');
+
+const FAQ = /faq|frequently asked|questions/i;
+const CARD_LINE = /^[-*]\s+\*\*(.+?)\*\*\s*(.*)$/;
+
+const parts = body.split(/^(?=##\s)/m);
+const introMd = parts[0].startsWith('## ') ? '' : parts.shift() ?? '';
+const intro = introMd.trim() ? await toHtml(introMd) : '';
+
+type Block =
+  | { type: 'html'; html: string }
+  | { type: 'cards'; items: { title: string; html: string }[] }
+  | { type: 'steps'; items: { title: string; html: string }[] }
+  | { type: 'faq'; items: { q: string; html: string }[] };
+
+let imgIndex = 0;
+const sections = [];
+for (const part of parts) {
+  const [headingLine, ...rest] = part.split('\n');
+  const title = headingLine.replace(/^##\s+/, '').trim();
+  const text = rest.join('\n');
+  const blocks: Block[] = [];
+
+  if (FAQ.test(title)) {
+    const qs = text.split(/^(?=###\s)/m).filter((q) => q.startsWith('###'));
+    blocks.push({
+      type: 'faq',
+      items: await Promise.all(qs.map(async (q) => {
+        const [h, ...a] = q.split('\n');
+        return { q: h.replace(/^###\s+/, '').replace(/\*\*/g, ''), html: await toHtml(a.join('\n')) };
+      })),
+    });
+  } else {
+    // Split out ### sub-steps first.
+    const [lead, ...subs] = text.split(/^(?=###\s)/m);
+    // Within the lead, turn "- **Label:** text" lists into cards.
+    const lines = lead.split('\n');
+    let buf: string[] = [];
+    let cards: { title: string; html: string }[] = [];
+    const flushText = async () => { if (buf.join('').trim()) blocks.push({ type: 'html', html: await toHtml(buf.join('\n')) }); buf = []; };
+    const flushCards = () => { if (cards.length) blocks.push({ type: 'cards', items: cards }); cards = []; };
+    for (const line of lines) {
+      const m = line.match(CARD_LINE);
+      if (m) {
+        await flushText();
+        cards.push({ title: m[1].replace(/[:.,]\s*$/, ''), html: (await inline(m[2] || '')).replace(/^[a-z]/, (ch) => ch.toUpperCase()) });
+      } else if (cards.length && !line.trim()) {
+        continue;
+      } else {
+        flushCards();
+        buf.push(line);
+      }
+    }
+    await flushText();
+    flushCards();
+    if (subs.length) {
+      blocks.push({
+        type: 'steps',
+        items: await Promise.all(subs.map(async (s) => {
+          const [h, ...b] = s.split('\n');
+          return { title: h.replace(/^###\s+(\d+\.\s*)?/, ''), html: await toHtml(b.join('\n')) };
+        })),
+      });
+    }
+  }
+
+  const hasCards = blocks.some((b) => b.type !== 'html');
+  const image = !hasCards && imgIndex < images.length && blocks.length ? images[imgIndex++] : undefined;
+  sections.push({ title, blocks, image });
+}
+
+// Section looks: soft alternating shades, one dark feature band near the middle.
+let featureIndex = sections.findIndex((s, i) => i >= 1 && !s.image && /rabies|health|risk|danger|disease/i.test(s.title));
+if (featureIndex < 0) featureIndex = sections.findIndex((s, i) => i >= 1 && !s.image && !s.blocks.some((b) => b.type === 'steps' || b.type === 'faq'));
+const shade = (i: number) => (i === featureIndex ? 'dark' : i % 2 === 0 ? 'bg-white' : 'bg-stone-50');
+---
+{intro && (
+  <section class="bg-white px-6 pb-4 pt-12 sm:pt-16">
+    <div class="prose mx-auto max-w-3xl text-lg [&>p:first-child]:text-xl [&>p:first-child]:text-stone-800">
+      <Fragment set:html={intro} />
+    </div>
+  </section>
+)}
+
+{sections.map((s, i) => {
+  const look = shade(i);
+  const dark = look === 'dark';
+  return (
+    <>
+      <section class={`px-6 py-14 sm:py-20 ${dark ? 'bg-emerald-950 text-white' : look}`}>
+        <div class="mx-auto max-w-[72rem]">
+          <div class={s.image ? 'grid items-start gap-10 lg:grid-cols-2 lg:gap-14' : ''}>
+            {s.image && (
+              <img src={s.image.src} alt={s.image.alt} loading="lazy" class={`h-64 w-full rounded-2xl object-cover shadow-md sm:h-80 lg:sticky lg:top-28 lg:h-96 ${i % 4 === 1 ? 'lg:order-2' : ''}`} />
+            )}
+            <div class={s.image ? '' : 'mx-auto max-w-3xl'}>
+              <p class={`text-xs font-semibold uppercase tracking-widest ${dark ? 'text-[#f5a46b]' : 'text-[#c2561a]'}`}>{serviceName} · {cityName}</p>
+              <h2 class={`mt-2 text-2xl font-bold sm:text-3xl ${dark ? 'text-white' : 'text-stone-900'}`}>{s.title}</h2>
+              {s.blocks.filter((b) => b.type === 'html').slice(0, 1).map((b) => (
+                <div class={`prose mt-5 max-w-none ${dark ? 'text-emerald-50 [&_p]:text-emerald-50 [&_li]:text-emerald-50 [&_a]:text-[#f5a46b] [&_strong]:text-white' : ''}`}><Fragment set:html={b.html} /></div>
+              ))}
+            </div>
+          </div>
+
+          {s.blocks.slice(s.blocks[0]?.type === 'html' ? 1 : 0).map((b) => (
+            b.type === 'html' ? (
+              <div class={`prose mx-auto mt-6 max-w-3xl ${dark ? 'text-emerald-50 [&_p]:text-emerald-50 [&_li]:text-emerald-50 [&_a]:text-[#f5a46b] [&_strong]:text-white' : ''}`}><Fragment set:html={b.html} /></div>
+            ) : b.type === 'cards' ? (
+              <div class="mt-8 grid grid-cols-2 gap-3 sm:gap-5">
+                {b.items.map((c) => (
+                  <div class={`flex flex-col rounded-2xl border p-4 shadow-sm sm:p-6 ${dark ? 'border-emerald-800 bg-emerald-900' : 'border-stone-200 bg-white'}`}>
+                    <span class={`mb-3 h-1.5 w-10 rounded-full ${dark ? 'bg-[#f08a45]' : 'bg-[#e8732e]'}`}></span>
+                    <p class={`text-base font-bold leading-snug sm:text-lg ${dark ? 'text-white' : 'text-stone-900'}`}>{c.title}</p>
+                    <p class={`mt-2 text-sm leading-relaxed sm:text-base ${dark ? 'text-emerald-50' : 'text-stone-600'} [&_a]:font-semibold [&_a]:text-[#c2561a]`}><Fragment set:html={c.html} /></p>
+                  </div>
+                ))}
+              </div>
+            ) : b.type === 'steps' ? (
+              <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
+                {b.items.map((st, n) => (
+                  <div class="relative overflow-hidden rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+                    <span class="absolute -right-2 -top-6 select-none text-8xl font-black text-orange-50">{n + 1}</span>
+                    <div class="relative">
+                      <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#e8732e] text-sm font-bold text-white">{n + 1}</span>
+                      <p class="mt-3 text-lg font-bold text-stone-900">{st.title}</p>
+                      <div class="prose mt-2 max-w-none text-[0.95rem] [&_p]:mb-3"><Fragment set:html={st.html} /></div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div class="mx-auto mt-8 max-w-3xl divide-y divide-stone-200 rounded-2xl border border-stone-200 bg-white">
+                {b.items.map((f) => (
+                  <details class="group p-5">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-stone-900">
+                      {f.q}<span class="text-[#c2561a] transition group-open:rotate-45">+</span>
+                    </summary>
+                    <div class="prose mt-3 max-w-none"><Fragment set:html={f.html} /></div>
+                  </details>
+                ))}
+              </div>
+            )
+          ))}
+        </div>
+      </section>
+
+      {i === 2 && (
+        <section class="bg-[#d9661f] px-6 py-10 text-white">
+          <div class="mx-auto flex max-w-[72rem] flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
+            <div>
+              <p class="text-xl font-bold">Hearing something in {cityName} right now?</p>
+              <p class="mt-1 text-orange-50">A local technician can usually be there the same day.</p>
+            </div>
+            <div class="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+              <a href={`tel:${phoneTel}`} class="rounded-full bg-white px-6 py-3 text-center font-semibold text-[#b24e17] transition hover:bg-orange-50">Call {phoneDisplay}</a>
+              <a href="#lead-capture" class="rounded-full border border-white/70 px-6 py-3 text-center font-semibold text-white transition hover:bg-white/10">Get a free quote</a>
+            </div>
+          </div>
+        </section>
+      )}
+    </>
+  );
+})}

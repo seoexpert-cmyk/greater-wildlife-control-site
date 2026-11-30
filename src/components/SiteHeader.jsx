@@ -24,16 +24,16 @@ const SERVICE_GROUPS = [
 ];
 
 const PROVINCE_HUBS = [
-  { name: 'Ontario', code: 'on', hubs: [['greater-toronto', 'Greater Toronto Area'], ['greater-ottawa', 'Greater Ottawa Area'], ['greater-hamilton', 'Greater Hamilton Area']] },
-  { name: 'Quebec', code: 'qc', hubs: [['greater-montreal', 'Greater Montreal Area'], ['greater-quebec-city', 'Greater Quebec City Area']] },
-  { name: 'British Columbia', code: 'bc', hubs: [['greater-vancouver', 'Greater Vancouver Area'], ['greater-victoria', 'Greater Victoria Area']] },
-  { name: 'Alberta', code: 'ab', hubs: [['greater-calgary', 'Greater Calgary Area'], ['greater-edmonton', 'Greater Edmonton Area']] },
-  { name: 'Saskatchewan', code: 'sk', hubs: [['greater-saskatoon', 'Greater Saskatoon Area'], ['greater-regina', 'Greater Regina Area']] },
-  { name: 'Manitoba', code: 'mb', hubs: [['greater-winnipeg', 'Greater Winnipeg Area'], ['greater-brandon', 'Greater Brandon Area']] },
-  { name: 'Nova Scotia', code: 'ns', hubs: [['greater-halifax', 'Greater Halifax Area'], ['greater-sydney', 'Greater Sydney Area']] },
-  { name: 'New Brunswick', code: 'nb', hubs: [['greater-moncton', 'Greater Moncton Area'], ['greater-saint-john', 'Greater Saint John Area']] },
-  { name: 'Newfoundland', code: 'nl', hubs: [['greater-st-johns', "Greater St. John's Area"], ['greater-corner-brook', 'Greater Corner Brook Area']] },
-  { name: 'PEI', code: 'pe', hubs: [['greater-charlottetown', 'Greater Charlottetown Area'], ['greater-summerside', 'Greater Summerside Area']] },
+  { name: 'Ontario', code: 'on', hubs: [['greater-toronto-area', 'Greater Toronto Area'], ['greater-ottawa-area', 'Greater Ottawa Area'], ['greater-hamilton-area', 'Greater Hamilton Area']] },
+  { name: 'Quebec', code: 'qc', hubs: [['greater-montreal-area', 'Greater Montreal Area'], ['greater-quebec-city-area', 'Greater Quebec City Area']] },
+  { name: 'British Columbia', code: 'bc', hubs: [['greater-vancouver-area', 'Greater Vancouver Area'], ['greater-victoria-area', 'Greater Victoria Area']] },
+  { name: 'Alberta', code: 'ab', hubs: [['greater-calgary-area', 'Greater Calgary Area'], ['greater-edmonton-area', 'Greater Edmonton Area']] },
+  { name: 'Saskatchewan', code: 'sk', hubs: [['greater-saskatoon-area', 'Greater Saskatoon Area'], ['greater-regina-area', 'Greater Regina Area']] },
+  { name: 'Manitoba', code: 'mb', hubs: [['greater-winnipeg-area', 'Greater Winnipeg Area'], ['greater-brandon-area', 'Greater Brandon Area']] },
+  { name: 'Nova Scotia', code: 'ns', hubs: [['greater-halifax-area', 'Greater Halifax Area'], ['greater-sydney-area', 'Greater Sydney Area']] },
+  { name: 'New Brunswick', code: 'nb', hubs: [['greater-moncton-area', 'Greater Moncton Area'], ['greater-saint-john-area', 'Greater Saint John Area']] },
+  { name: 'Newfoundland', code: 'nl', hubs: [['greater-st-johns-area', "Greater St. John's Area"], ['greater-corner-brook-area', 'Greater Corner Brook Area']] },
+  { name: 'PEI', code: 'pe', hubs: [['greater-charlottetown-area', 'Greater Charlottetown Area'], ['greater-summerside-area', 'Greater Summerside Area']] },
 ];
 
 const SiteHeader = ({ lang = 'en', altHref = '' }) => {

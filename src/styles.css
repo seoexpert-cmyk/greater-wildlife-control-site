@@ -119,18 +119,18 @@ html {
   .prose a,
   .city-page-rich-content a,
   .blog-rich-content a {
-    color: #047857;
+    color: #c2561a;
     font-weight: 600;
     text-decoration: underline;
-    text-decoration-color: #10b981;
+    text-decoration-color: #e8732e;
     text-underline-offset: 2px;
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
   }
   .prose a:hover,
   .city-page-rich-content a:hover,
   .blog-rich-content a:hover {
-    color: #064e3b;
-    text-decoration-color: #064e3b;
+    color: #9a4314;
+    text-decoration-color: #9a4314;
   }
 
   /* Blockquotes — subtle brand accent rail */

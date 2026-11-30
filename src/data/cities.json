@@ -4,7 +4,7 @@
     "slug": "airdrie",
     "name": "Airdrie",
     "isHub": false,
-    "parentHub": "greater-calgary",
+    "parentHub": "greater-calgary-area",
     "franchiseeEmail": ""
   },
   {
@@ -12,7 +12,7 @@
     "slug": "calgary",
     "name": "Calgary",
     "isHub": false,
-    "parentHub": "greater-calgary",
+    "parentHub": "greater-calgary-area",
     "franchiseeEmail": ""
   },
   {
@@ -20,7 +20,7 @@
     "slug": "cochrane",
     "name": "Cochrane",
     "isHub": false,
-    "parentHub": "greater-calgary",
+    "parentHub": "greater-calgary-area",
     "franchiseeEmail": ""
   },
   {
@@ -28,21 +28,21 @@
     "slug": "edmonton",
     "name": "Edmonton",
     "isHub": false,
-    "parentHub": "greater-edmonton",
+    "parentHub": "greater-edmonton-area",
     "franchiseeEmail": ""
   },
   {
     "province": "ab",
-    "slug": "greater-calgary",
-    "name": "Greater Calgary",
+    "slug": "greater-calgary-area",
+    "name": "Greater Calgary Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "ab",
-    "slug": "greater-edmonton",
-    "name": "Greater Edmonton",
+    "slug": "greater-edmonton-area",
+    "name": "Greater Edmonton Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -52,7 +52,7 @@
     "slug": "sherwood-park",
     "name": "Sherwood Park",
     "isHub": false,
-    "parentHub": "greater-edmonton",
+    "parentHub": "greater-edmonton-area",
     "franchiseeEmail": ""
   },
   {
@@ -60,7 +60,7 @@
     "slug": "st-albert",
     "name": "St Albert",
     "isHub": false,
-    "parentHub": "greater-edmonton",
+    "parentHub": "greater-edmonton-area",
     "franchiseeEmail": ""
   },
   {
@@ -68,7 +68,7 @@
     "slug": "burnaby",
     "name": "Burnaby",
     "isHub": false,
-    "parentHub": "greater-vancouver",
+    "parentHub": "greater-vancouver-area",
     "franchiseeEmail": ""
   },
   {
@@ -76,21 +76,21 @@
     "slug": "esquimalt",
     "name": "Esquimalt",
     "isHub": false,
-    "parentHub": "greater-victoria",
+    "parentHub": "greater-victoria-area",
     "franchiseeEmail": ""
   },
   {
     "province": "bc",
-    "slug": "greater-vancouver",
-    "name": "Greater Vancouver",
+    "slug": "greater-vancouver-area",
+    "name": "Greater Vancouver Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "bc",
-    "slug": "greater-victoria",
-    "name": "Greater Victoria",
+    "slug": "greater-victoria-area",
+    "name": "Greater Victoria Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -100,7 +100,7 @@
     "slug": "richmond",
     "name": "Richmond",
     "isHub": false,
-    "parentHub": "greater-vancouver",
+    "parentHub": "greater-vancouver-area",
     "franchiseeEmail": ""
   },
   {
@@ -108,7 +108,7 @@
     "slug": "saanich",
     "name": "Saanich",
     "isHub": false,
-    "parentHub": "greater-victoria",
+    "parentHub": "greater-victoria-area",
     "franchiseeEmail": ""
   },
   {
@@ -116,7 +116,7 @@
     "slug": "surrey",
     "name": "Surrey",
     "isHub": false,
-    "parentHub": "greater-vancouver",
+    "parentHub": "greater-vancouver-area",
     "franchiseeEmail": ""
   },
   {
@@ -124,7 +124,7 @@
     "slug": "vancouver",
     "name": "Vancouver",
     "isHub": false,
-    "parentHub": "greater-vancouver",
+    "parentHub": "greater-vancouver-area",
     "franchiseeEmail": ""
   },
   {
@@ -132,7 +132,7 @@
     "slug": "victoria",
     "name": "Victoria",
     "isHub": false,
-    "parentHub": "greater-victoria",
+    "parentHub": "greater-victoria-area",
     "franchiseeEmail": ""
   },
   {
@@ -140,21 +140,21 @@
     "slug": "brandon",
     "name": "Brandon",
     "isHub": false,
-    "parentHub": "greater-brandon",
+    "parentHub": "greater-brandon-area",
     "franchiseeEmail": ""
   },
   {
     "province": "mb",
-    "slug": "greater-brandon",
-    "name": "Greater Brandon",
+    "slug": "greater-brandon-area",
+    "name": "Greater Brandon Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "mb",
-    "slug": "greater-winnipeg",
-    "name": "Greater Winnipeg",
+    "slug": "greater-winnipeg-area",
+    "name": "Greater Winnipeg Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -164,7 +164,7 @@
     "slug": "headingley",
     "name": "Headingley",
     "isHub": false,
-    "parentHub": "greater-winnipeg",
+    "parentHub": "greater-winnipeg-area",
     "franchiseeEmail": ""
   },
   {
@@ -172,7 +172,7 @@
     "slug": "shilo",
     "name": "Shilo",
     "isHub": false,
-    "parentHub": "greater-brandon",
+    "parentHub": "greater-brandon-area",
     "franchiseeEmail": ""
   },
   {
@@ -180,7 +180,7 @@
     "slug": "west-st-paul",
     "name": "West St Paul",
     "isHub": false,
-    "parentHub": "greater-winnipeg",
+    "parentHub": "greater-winnipeg-area",
     "franchiseeEmail": ""
   },
   {
@@ -188,7 +188,7 @@
     "slug": "winnipeg",
     "name": "Winnipeg",
     "isHub": false,
-    "parentHub": "greater-winnipeg",
+    "parentHub": "greater-winnipeg-area",
     "franchiseeEmail": ""
   },
   {
@@ -196,29 +196,29 @@
     "slug": "dieppe",
     "name": "Dieppe",
     "isHub": false,
-    "parentHub": "greater-moncton",
+    "parentHub": "greater-moncton-area",
     "franchiseeEmail": ""
   },
   {
     "province": "nb",
-    "slug": "greater-moncton",
-    "name": "Greater Moncton",
+    "slug": "greater-moncton-area",
+    "name": "Greater Moncton Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "nb",
-    "slug": "greater-saint-john",
-    "name": "Greater Saint John",
+    "slug": "greater-saint-john-area",
+    "name": "Greater Saint John Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "nb",
-    "slug": "greater-st-johns",
-    "name": "Greater St. John's",
+    "slug": "greater-st-johns-area",
+    "name": "Greater St. John's Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -228,7 +228,7 @@
     "slug": "moncton",
     "name": "Moncton",
     "isHub": false,
-    "parentHub": "greater-moncton",
+    "parentHub": "greater-moncton-area",
     "franchiseeEmail": ""
   },
   {
@@ -236,7 +236,7 @@
     "slug": "quispamsis",
     "name": "Quispamsis",
     "isHub": false,
-    "parentHub": "greater-saint-john",
+    "parentHub": "greater-saint-john-area",
     "franchiseeEmail": ""
   },
   {
@@ -244,7 +244,7 @@
     "slug": "riverview",
     "name": "Riverview",
     "isHub": false,
-    "parentHub": "greater-moncton",
+    "parentHub": "greater-moncton-area",
     "franchiseeEmail": ""
   },
   {
@@ -252,7 +252,7 @@
     "slug": "rothesay",
     "name": "Rothesay",
     "isHub": false,
-    "parentHub": "greater-saint-john",
+    "parentHub": "greater-saint-john-area",
     "franchiseeEmail": ""
   },
   {
@@ -260,7 +260,7 @@
     "slug": "saint-john",
     "name": "Saint John",
     "isHub": false,
-    "parentHub": "greater-saint-john",
+    "parentHub": "greater-saint-john-area",
     "franchiseeEmail": ""
   },
   {
@@ -276,21 +276,21 @@
     "slug": "corner-brook",
     "name": "Corner Brook",
     "isHub": false,
-    "parentHub": "greater-corner-brook",
+    "parentHub": "greater-corner-brook-area",
     "franchiseeEmail": ""
   },
   {
     "province": "nl",
-    "slug": "greater-corner-brook",
-    "name": "Greater Corner Brook",
+    "slug": "greater-corner-brook-area",
+    "name": "Greater Corner Brook Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "nl",
-    "slug": "greater-st-johns",
-    "name": "Greater St. John's",
+    "slug": "greater-st-johns-area",
+    "name": "Greater St. John's Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -300,7 +300,7 @@
     "slug": "massey-drive",
     "name": "Massey Drive",
     "isHub": false,
-    "parentHub": "greater-corner-brook",
+    "parentHub": "greater-corner-brook-area",
     "franchiseeEmail": ""
   },
   {
@@ -308,7 +308,7 @@
     "slug": "mount-pearl",
     "name": "Mount Pearl",
     "isHub": false,
-    "parentHub": "greater-st-johns",
+    "parentHub": "greater-st-johns-area",
     "franchiseeEmail": ""
   },
   {
@@ -316,7 +316,7 @@
     "slug": "paradise",
     "name": "Paradise",
     "isHub": false,
-    "parentHub": "greater-st-johns",
+    "parentHub": "greater-st-johns-area",
     "franchiseeEmail": ""
   },
   {
@@ -324,7 +324,7 @@
     "slug": "st-johns",
     "name": "St. John's",
     "isHub": false,
-    "parentHub": "greater-st-johns",
+    "parentHub": "greater-st-johns-area",
     "franchiseeEmail": ""
   },
   {
@@ -332,7 +332,7 @@
     "slug": "bedford",
     "name": "Bedford",
     "isHub": false,
-    "parentHub": "greater-halifax",
+    "parentHub": "greater-halifax-area",
     "franchiseeEmail": ""
   },
   {
@@ -340,7 +340,7 @@
     "slug": "dartmouth",
     "name": "Dartmouth",
     "isHub": false,
-    "parentHub": "greater-halifax",
+    "parentHub": "greater-halifax-area",
     "franchiseeEmail": ""
   },
   {
@@ -348,21 +348,21 @@
     "slug": "glace-bay",
     "name": "Glace Bay",
     "isHub": false,
-    "parentHub": "greater-sydney",
+    "parentHub": "greater-sydney-area",
     "franchiseeEmail": ""
   },
   {
     "province": "ns",
-    "slug": "greater-halifax",
-    "name": "Greater Halifax",
+    "slug": "greater-halifax-area",
+    "name": "Greater Halifax Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "ns",
-    "slug": "greater-sydney",
-    "name": "Greater Sydney",
+    "slug": "greater-sydney-area",
+    "name": "Greater Sydney Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -372,7 +372,7 @@
     "slug": "halifax",
     "name": "Halifax",
     "isHub": false,
-    "parentHub": "greater-halifax",
+    "parentHub": "greater-halifax-area",
     "franchiseeEmail": ""
   },
   {
@@ -380,7 +380,7 @@
     "slug": "north-sydney",
     "name": "North Sydney",
     "isHub": false,
-    "parentHub": "greater-sydney",
+    "parentHub": "greater-sydney-area",
     "franchiseeEmail": ""
   },
   {
@@ -388,7 +388,7 @@
     "slug": "sackville",
     "name": "Sackville",
     "isHub": false,
-    "parentHub": "greater-halifax",
+    "parentHub": "greater-halifax-area",
     "franchiseeEmail": ""
   },
   {
@@ -396,7 +396,7 @@
     "slug": "sydney",
     "name": "Sydney",
     "isHub": false,
-    "parentHub": "greater-sydney",
+    "parentHub": "greater-sydney-area",
     "franchiseeEmail": ""
   },
   {
@@ -404,7 +404,7 @@
     "slug": "brampton",
     "name": "Brampton",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -412,7 +412,7 @@
     "slug": "burlington",
     "name": "Burlington",
     "isHub": false,
-    "parentHub": "greater-hamilton",
+    "parentHub": "greater-hamilton-area",
     "franchiseeEmail": ""
   },
   {
@@ -420,29 +420,29 @@
     "slug": "dundas",
     "name": "Dundas",
     "isHub": false,
-    "parentHub": "greater-hamilton",
+    "parentHub": "greater-hamilton-area",
     "franchiseeEmail": ""
   },
   {
     "province": "on",
-    "slug": "greater-hamilton",
-    "name": "Greater Hamilton",
+    "slug": "greater-hamilton-area",
+    "name": "Greater Hamilton Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "on",
-    "slug": "greater-ottawa",
-    "name": "Greater Ottawa",
+    "slug": "greater-ottawa-area",
+    "name": "Greater Ottawa Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "on",
-    "slug": "greater-toronto",
-    "name": "Greater Toronto",
+    "slug": "greater-toronto-area",
+    "name": "Greater Toronto Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -452,7 +452,7 @@
     "slug": "hamilton",
     "name": "Hamilton",
     "isHub": false,
-    "parentHub": "greater-hamilton",
+    "parentHub": "greater-hamilton-area",
     "franchiseeEmail": ""
   },
   {
@@ -460,7 +460,7 @@
     "slug": "kanata",
     "name": "Kanata",
     "isHub": false,
-    "parentHub": "greater-ottawa",
+    "parentHub": "greater-ottawa-area",
     "franchiseeEmail": ""
   },
   {
@@ -468,7 +468,7 @@
     "slug": "markham",
     "name": "Markham",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -476,7 +476,7 @@
     "slug": "mississauga",
     "name": "Mississauga",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -484,7 +484,7 @@
     "slug": "nepean",
     "name": "Nepean",
     "isHub": false,
-    "parentHub": "greater-ottawa",
+    "parentHub": "greater-ottawa-area",
     "franchiseeEmail": ""
   },
   {
@@ -492,7 +492,7 @@
     "slug": "oakville",
     "name": "Oakville",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -500,7 +500,7 @@
     "slug": "orleans",
     "name": "Orleans",
     "isHub": false,
-    "parentHub": "greater-ottawa",
+    "parentHub": "greater-ottawa-area",
     "franchiseeEmail": ""
   },
   {
@@ -508,7 +508,7 @@
     "slug": "ottawa",
     "name": "Ottawa",
     "isHub": false,
-    "parentHub": "greater-ottawa",
+    "parentHub": "greater-ottawa-area",
     "franchiseeEmail": ""
   },
   {
@@ -516,7 +516,7 @@
     "slug": "stoney-creek",
     "name": "Stoney Creek",
     "isHub": false,
-    "parentHub": "greater-hamilton",
+    "parentHub": "greater-hamilton-area",
     "franchiseeEmail": ""
   },
   {
@@ -524,7 +524,7 @@
     "slug": "toronto",
     "name": "Toronto",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -532,7 +532,7 @@
     "slug": "vaughan",
     "name": "Vaughan",
     "isHub": false,
-    "parentHub": "greater-toronto",
+    "parentHub": "greater-toronto-area",
     "franchiseeEmail": ""
   },
   {
@@ -540,7 +540,7 @@
     "slug": "charlottetown",
     "name": "Charlottetown",
     "isHub": false,
-    "parentHub": "greater-charlottetown",
+    "parentHub": "greater-charlottetown-area",
     "franchiseeEmail": ""
   },
   {
@@ -548,21 +548,21 @@
     "slug": "cornwall",
     "name": "Cornwall",
     "isHub": false,
-    "parentHub": "greater-charlottetown",
+    "parentHub": "greater-charlottetown-area",
     "franchiseeEmail": ""
   },
   {
     "province": "pe",
-    "slug": "greater-charlottetown",
-    "name": "Greater Charlottetown",
+    "slug": "greater-charlottetown-area",
+    "name": "Greater Charlottetown Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "pe",
-    "slug": "greater-summerside",
-    "name": "Greater Summerside",
+    "slug": "greater-summerside-area",
+    "name": "Greater Summerside Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -572,7 +572,7 @@
     "slug": "kensington",
     "name": "Kensington",
     "isHub": false,
-    "parentHub": "greater-summerside",
+    "parentHub": "greater-summerside-area",
     "franchiseeEmail": ""
   },
   {
@@ -580,7 +580,7 @@
     "slug": "stratford",
     "name": "Stratford",
     "isHub": false,
-    "parentHub": "greater-charlottetown",
+    "parentHub": "greater-charlottetown-area",
     "franchiseeEmail": ""
   },
   {
@@ -588,7 +588,7 @@
     "slug": "summerside",
     "name": "Summerside",
     "isHub": false,
-    "parentHub": "greater-summerside",
+    "parentHub": "greater-summerside-area",
     "franchiseeEmail": ""
   },
   {
@@ -596,7 +596,7 @@
     "slug": "beauport",
     "name": "Beauport",
     "isHub": false,
-    "parentHub": "greater-quebec-city",
+    "parentHub": "greater-quebec-city-area",
     "franchiseeEmail": ""
   },
   {
@@ -604,21 +604,21 @@
     "slug": "brossard",
     "name": "Brossard",
     "isHub": false,
-    "parentHub": "greater-montreal",
+    "parentHub": "greater-montreal-area",
     "franchiseeEmail": ""
   },
   {
     "province": "qc",
-    "slug": "greater-montreal",
-    "name": "Greater Montreal",
+    "slug": "greater-montreal-area",
+    "name": "Greater Montreal Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "qc",
-    "slug": "greater-quebec-city",
-    "name": "Greater Quebec City",
+    "slug": "greater-quebec-city-area",
+    "name": "Greater Quebec City Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -628,7 +628,7 @@
     "slug": "laval",
     "name": "Laval",
     "isHub": false,
-    "parentHub": "greater-montreal",
+    "parentHub": "greater-montreal-area",
     "franchiseeEmail": ""
   },
   {
@@ -636,7 +636,7 @@
     "slug": "levis",
     "name": "Levis",
     "isHub": false,
-    "parentHub": "greater-quebec-city",
+    "parentHub": "greater-quebec-city-area",
     "franchiseeEmail": ""
   },
   {
@@ -644,7 +644,7 @@
     "slug": "longueuil",
     "name": "Longueuil",
     "isHub": false,
-    "parentHub": "greater-montreal",
+    "parentHub": "greater-montreal-area",
     "franchiseeEmail": ""
   },
   {
@@ -652,7 +652,7 @@
     "slug": "montreal",
     "name": "Montreal",
     "isHub": false,
-    "parentHub": "greater-montreal",
+    "parentHub": "greater-montreal-area",
     "franchiseeEmail": ""
   },
   {
@@ -660,21 +660,21 @@
     "slug": "quebec-city",
     "name": "Quebec City",
     "isHub": false,
-    "parentHub": "greater-quebec-city",
+    "parentHub": "greater-quebec-city-area",
     "franchiseeEmail": ""
   },
   {
     "province": "sk",
-    "slug": "greater-regina",
-    "name": "Greater Regina",
+    "slug": "greater-regina-area",
+    "name": "Greater Regina Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
   },
   {
     "province": "sk",
-    "slug": "greater-saskatoon",
-    "name": "Greater Saskatoon",
+    "slug": "greater-saskatoon-area",
+    "name": "Greater Saskatoon Area",
     "isHub": true,
     "parentHub": null,
     "franchiseeEmail": ""
@@ -684,7 +684,7 @@
     "slug": "martensville",
     "name": "Martensville",
     "isHub": false,
-    "parentHub": "greater-saskatoon",
+    "parentHub": "greater-saskatoon-area",
     "franchiseeEmail": ""
   },
   {
@@ -692,7 +692,7 @@
     "slug": "pilot-butte",
     "name": "Pilot Butte",
     "isHub": false,
-    "parentHub": "greater-regina",
+    "parentHub": "greater-regina-area",
     "franchiseeEmail": ""
   },
   {
@@ -700,7 +700,7 @@
     "slug": "regina",
     "name": "Regina",
     "isHub": false,
-    "parentHub": "greater-regina",
+    "parentHub": "greater-regina-area",
     "franchiseeEmail": ""
   },
   {
@@ -708,7 +708,7 @@
     "slug": "saskatoon",
     "name": "Saskatoon",
     "isHub": false,
-    "parentHub": "greater-saskatoon",
+    "parentHub": "greater-saskatoon-area",
     "franchiseeEmail": ""
   },
   {
@@ -716,7 +716,7 @@
     "slug": "warman",
     "name": "Warman",
     "isHub": false,
-    "parentHub": "greater-saskatoon",
+    "parentHub": "greater-saskatoon-area",
     "franchiseeEmail": ""
   },
   {
@@ -724,7 +724,7 @@
     "slug": "white-city",
     "name": "White City",
     "isHub": false,
-    "parentHub": "greater-regina",
+    "parentHub": "greater-regina-area",
     "franchiseeEmail": ""
   }
 ]

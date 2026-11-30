@@ -42,7 +42,7 @@ const ContentSection = ({
 
           {content && (
             <div
-              className="mt-4 flex flex-col gap-3 text-stone-600 [&_li]:text-stone-700 [&_ol]:flex [&_ol]:list-decimal [&_ol]:flex-col [&_ol]:gap-3 [&_ol]:pl-1 [&_p]:leading-relaxed [&_strong]:text-stone-900 [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5"
+              className="mt-4 flex flex-col gap-3 text-stone-600 [&_li]:text-stone-700 [&_ol]:flex [&_ol]:list-decimal [&_ol]:flex-col [&_ol]:gap-3 [&_ol]:pl-1 [&_p]:leading-relaxed [&_strong]:text-stone-900 [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5 [&_a]:font-semibold [&_a]:text-[#c2561a] [&_a]:underline [&_a]:underline-offset-2"
               dangerouslySetInnerHTML={{ __html: content }}
             />
           )}

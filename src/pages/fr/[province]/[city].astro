@@ -4,7 +4,7 @@
 import Base from '@/layouts/Base.astro';
 import DynamicHero from '@/components/DynamicHero.jsx';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
-import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema } from '@/lib/site.js';
+import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema, cityPath } from '@/lib/site.js';
 import { hasFrench, frPath, enPath, frCityName, FR_SERVICE_NAMES, FR_CATEGORIES } from '@/lib/i18n';
 import heroImages from '@/data/heroImages.json';
 
@@ -14,8 +14,8 @@ export function getStaticPaths() {
 
 // "dans le Grand Montréal" / "dans la grande région de Québec"
 const HUB_IN = {
-  'greater-montreal': 'dans le Grand Montréal',
-  'greater-quebec-city': 'dans la grande région de Québec',
+  'greater-montreal-area': 'dans le Grand Montréal',
+  'greater-quebec-city-area': 'dans la grande région de Québec',
 };
 
 const { city } = Astro.props;
@@ -26,7 +26,7 @@ const children = isHub ? childCities(city) : [];
 const hub = parentHubOf(city);
 const hubIn = HUB_IN[city.slug] ?? `dans la région de ${name}`;
 
-const coreTitle = isHub ? `Contrôle de la faune ${hubIn} | Villes desservies` : `Contrôle de la faune et des parasites à ${name}, QC`;
+const coreTitle = isHub ? `Contrôle de la faune ${hubIn} | Villes desservies` : `Retrait d'animaux sauvages à ${name}`;
 const description = isHub
   ? `Contrôle de la faune et des parasites ${hubIn}. Choisissez votre ville et réservez un technicien local expérimenté.`
   : `Techniciens locaux expérimentés en retrait d'animaux sauvages et en contrôle des parasites à ${name}, QC. Service le jour même offert.`;
@@ -34,9 +34,9 @@ const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = frPath(city);
 const heroImage = heroImages[enPath(city)];
 const alternates = [
-  { hreflang: 'en-CA', href: enPath(city) },
+  { hreflang: 'en-CA', href: cityPath(city) },
   { hreflang: 'fr-CA', href: path },
-  { hreflang: 'x-default', href: enPath(city) },
+  { hreflang: 'x-default', href: cityPath(city) },
 ];
 const schema = [
   breadcrumbSchema(site, [['Accueil', '/'], ...(hub ? [[frCityName(hub), frPath(hub)]] : []), [name, path]]),
@@ -45,7 +45,7 @@ const schema = [
 <Base title={title} description={description} schema={schema} image={heroImage} lang="fr" alternates={alternates}>
   <DynamicHero
     eyebrow={isHub ? 'Centre régional' : 'Région desservie'}
-    title={isHub ? `Contrôle de la faune ${hubIn}` : `Contrôle de la faune à ${name}, QC`}
+    title={isHub ? `Contrôle de la faune ${hubIn}` : `Retrait d'animaux sauvages à ${name}`}
     description={description}
     imageSrc={heroImage}
     keepCase
@@ -73,7 +73,7 @@ const schema = [
                   <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent"></div>
                 </div>
                 <div class="flex flex-1 items-center justify-between p-5">
-                  <span class="font-semibold text-stone-900">{frCityName(c)}</span>
+                  <span class="font-semibold text-stone-900">Retrait d'animaux sauvages à {frCityName(c)}</span>
                   <span class="text-stone-400 transition group-hover:translate-x-1 group-hover:text-emerald-700">&rarr;</span>
                 </div>
               </a>
