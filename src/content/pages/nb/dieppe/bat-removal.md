@@ -6,7 +6,7 @@ path: "/nb/dieppe/bat-removal"
 source: "Claude draft"
 ---
 
-On a summer evening along Dieppe's riverfront trail, you can sometimes watch bats sweeping low over the marsh, catching insects as the light fades. That marsh is one of the best feeding areas in the region. The bats that hunt over it need somewhere warm and sheltered to spend the day, and some of them choose Dieppe homes.
+On a summer evening along Dieppe's riverfront trail, you can sometimes watch bats sweeping low over the marsh, catching insects as the light fades. Marsh and wet ground like that produce huge numbers of insects. The bats that hunt over it need somewhere warm and sheltered to spend the day, and some of them choose Dieppe homes.
 
 Bat calls in Dieppe are a bit different from those in older cities. Newer homes have fewer of the classic attic gaps, so bats often roost in smaller spaces: behind decorative shutters, under loose vinyl trim, in the J-channel around a window, or in the gap at the top of a wall where siding meets soffit. Older homes in the city's established core can still have colonies in the attic.
 
@@ -14,7 +14,7 @@ Either way, the work has to be done carefully. Bats in New Brunswick are rare no
 
 ## Why bats matter so much here
 
-White-nose syndrome reached New Brunswick in the early 2010s. It's a fungal disease that grows on bats while they hibernate in caves and mines, waking them repeatedly until they run out of fat and die. News reports through the 2010s described New Brunswick's largest known hibernating colony being wiped out, and later counts in the south of the province finding only a few dozen little brown bats where there had once been many more. By 2018, a provincial zoologist told CBC the tri-coloured bat was likely gone from New Brunswick.
+White-nose syndrome was first found in New Brunswick in March 2011, in a cave in Albert County, across the Petitcodiac. It's a fungal disease that grows on bats while they hibernate in caves and mines, waking them repeatedly until they run out of fat and die. In 2012 CBC reported that the roughly 6,000 bats that wintered in that cave, the province's largest hibernating colony, were all but gone. In 2014 a New Brunswick Museum survey of ten caves in southern New Brunswick found only 22 little brown bats, down from about 7,000 in 2011. By 2018, the museum's head of zoology told CBC the tri-coloured bat looked to be gone from New Brunswick.
 
 The bats that are left matter. A single female raises one pup a year, so recovery is slow. Every colony we move humanely, rather than harm, helps.
 
@@ -45,7 +45,7 @@ A shutter roost is usually smaller than an attic colony, but it can still be a m
 
 ## The law, rabies and what to do
 
-**Protected species.** The little brown myotis, northern myotis and tri-coloured bat are listed as endangered under the federal Species at Risk Act, and New Brunswick protects bats under its own Species at Risk Act as well. Killing, harming or harassing them is against the law, and so is destroying a roost.
+**Protected species.** The little brown myotis, northern myotis and tri-coloured bat are listed as endangered under the federal Species at Risk Act, and New Brunswick lists all three as endangered under its own Species at Risk Act, in the List of Species at Risk Regulation (NB Reg. 2013-38). Killing, harming or harassing them is against the law, and so is destroying a roost.
 
 **Rabies.** Any bat can carry rabies, though most don't. Never handle a bat with bare hands.
 

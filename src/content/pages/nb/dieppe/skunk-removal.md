@@ -20,7 +20,7 @@ Here's how skunks use Dieppe yards, how to tell you have one, and how we deal wi
 
 **Marsh and field edges.** Dieppe has wide marshland along the Petitcodiac and its tributaries, much of it protected by dykes and aboiteaux. Skunks hunt mice, insects and eggs along the edges of those fields and ditches, then move into the subdivisions that border them.
 
-**Food at the curb.** A wet-waste bag left out the night before collection is easy for a skunk to tear open.
+**Food at the curb.** A green organics bag left out the night before collection is easy for a skunk to tear open.
 
 ## Signs of a skunk
 
@@ -73,7 +73,7 @@ We bury galvanized steel mesh around the deck or shed about 30 centimetres deep,
 - **Cover window wells:** clear, sturdy window well covers stop skunks and other animals from falling in.
 - **Skirt the deck:** close in the open sides with buried mesh before an animal moves in.
 - **Treat lawn grubs:** fewer grubs means less digging. Ask a lawn care company about grub control.
-- **Secure wet waste:** keep green wet-waste bags in a latched bin or the garage until pickup day.
+- **Secure organics:** keep green organics bags in a latched bin or the garage until pickup day.
 - **Clean up food:** remove birdseed, fallen fruit and pet food each evening.
 - **Use motion lights:** bright motion-activated lights near decks and sheds discourage skunks.
 

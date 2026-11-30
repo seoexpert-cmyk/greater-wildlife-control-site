@@ -49,7 +49,7 @@ Muskrats are active in the evening and at night, and they do sometimes wander aw
 
 **For any bite,** scrub it with soap and water and then call Tele-Care 811.
 
-**Wildlife law.** Muskrats, raccoons and porcupines are wildlife under New Brunswick's Fish and Wildlife Act, managed by the Department of Natural Resources and Energy Development. Muskrats are also a furbearer, and trapping them is regulated. Don't set traps on your own. Dykes and aboiteaux protect low ground from the tide, so don't dig into or alter one either. If you see a burrow in a dyke, report it to the City of Dieppe rather than dealing with it yourself.
+**Wildlife law.** Muskrats, raccoons and porcupines are wildlife under New Brunswick's Fish and Wildlife Act, managed by the Department of Natural Resources and Energy Development. Muskrats are also a furbearer, and trapping them is regulated. Don't set traps on your own. Dykes and aboiteaux protect low ground from the tide, so don't dig into or alter one either. If you see a burrow in a dyke, report it to the province, whose crews in Moncton and Sackville maintain the marsh dykes and aboiteaux in Westmorland and Albert counties, rather than dealing with it yourself.
 
 ## How we handle the real animal
 
@@ -80,7 +80,7 @@ Whichever animal it turns out to be, the goal is the same: get it out safely, cl
 ## Keeping animals out from under decks and sheds
 
 - **Skirt structures near water:** decks and sheds close to ditches or ponds should have buried mesh around the base.
-- **Secure wet waste:** food scraps attract rats and raccoons, so store the wet-waste bag in a closed bin until the truck comes.
+- **Secure organics:** food scraps attract rats and raccoons, so store the green organics bag in a closed bin until the truck comes.
 - **Remove cover:** clear woodpiles, junk and tall grass from along the foundation.
 - **Watch the compost:** use a closed compost bin and keep meat and dairy out of it.
 

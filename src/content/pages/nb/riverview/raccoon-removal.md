@@ -6,7 +6,7 @@ path: "/nb/riverview/raccoon-removal"
 source: "Claude draft"
 ---
 
-Riverview sits on the south bank of the Petitcodiac, across the river from downtown Moncton. It's a residential town, built mostly as neighbourhoods of single-family houses, with Mill Creek running through wooded valley on one side and pockets of forest in places like Caseley Park. Raccoons live comfortably in all of it.
+Riverview sits on the south bank of the Petitcodiac, across the river from downtown Moncton. It's a residential town, built mostly as neighbourhoods of single-family houses, with the 330-acre Mill Creek Nature Park on one side and marshland along the riverfront on the other. Raccoons live comfortably in all of it.
 
 What makes Riverview raccoon calls distinct, in my experience, is the shape of the houses. Many streets are lined with bungalows, split-levels and side-splits. Those roofs are low. A raccoon that can climb a fence post, a downspout or a deck railing can be on the roof in seconds, and once it's up there, it has plenty of time to find a weak vent or soffit corner.
 
@@ -16,13 +16,13 @@ The bridges and causeway between Moncton and Riverview don't stop raccoons from 
 
 ## How raccoons use Riverview
 
-**Mill Creek Nature Park.** Mill Creek runs through a wooded valley that the town has turned into a nature park with a network of trails. For raccoons, that's a sheltered travel route with water, frogs, crayfish and cover. Houses close to the park and the creek see raccoons regularly.
+**Mill Creek Nature Park.** Mill Creek runs through a 330-acre nature park with forest cover, wetlands, a reservoir and a network of trails. For raccoons, that's a sheltered travel route with water, frogs, crayfish and cover. Houses close to the park and the creek see raccoons regularly.
 
-**Caseley Park and other woodlots.** Wooded parks and green strips between streets let raccoons move between yards without crossing much open ground.
+**Woodlots and green strips.** Wooded lots and green strips between streets let raccoons move between yards without crossing much open ground.
 
-**The riverbank.** The Petitcodiac's banks and mud flats are a feeding area, especially near the marsh edges. Raccoons work the shoreline and then head up into the neighbourhoods.
+**The riverbank.** The Petitcodiac's banks and mud flats are a feeding area, especially near the marsh edges. The town's 5.2-km Riverfront Trail runs past that marshland between the causeway and Outhouse Point. Raccoons work the shoreline and then head up into the neighbourhoods.
 
-**Backyards full of food.** Riverview has a lot of family homes with fruit trees, vegetable gardens, bird feeders and backyard barbecues. Add a wet-waste bag set out the night before pickup, and a raccoon has plenty to eat.
+**Backyards full of food.** Riverview has a lot of family homes with fruit trees, vegetable gardens, bird feeders and backyard barbecues. Add a green organics bag set out the night before pickup, and a raccoon has plenty to eat.
 
 ## Why low roofs are a problem
 
@@ -44,7 +44,7 @@ A raccoon that's found an easy roof often comes back season after season. If you
 - **A torn vent:** a roof vent cover bent back or lying on the ground.
 - **Chimney noise:** scratching, chattering or crying from the chimney, especially in spring.
 - **Muddy prints:** hand-like footprints on a deck railing, downspout or fence near the house.
-- **Raided bags:** wet-waste bags torn open overnight.
+- **Raided bags:** green organics bags torn open overnight.
 - **A latrine:** a pile of droppings on the roof, deck or at the base of a tree.
 
 ## Rabies, roundworm and the law in New Brunswick
@@ -90,7 +90,7 @@ Riverview grew out of older communities on the south bank, and the town today in
 - **Cap the chimney:** a steel cap with mesh sides is the most important fix for an older Riverview home with an unused chimney.
 - **Block the climb:** put metal guards on downspouts near corners, and move fences, woodpiles or trellises away from the roof edge.
 - **Steel vent guards:** replace plastic roof vents or cover them with heavy galvanized mesh.
-- **Store wet waste securely:** keep wet-waste bags in a latched bin or the garage until pickup morning. Riverview follows the same wet and dry sorting as Moncton and Dieppe, and the town's waste page has your schedule.
+- **Store organics securely:** keep green organics bags in a latched bin or the garage until pickup morning. Riverview uses the same blue, green and clear bag system as Moncton and Dieppe. Under the town's Garbage and Refuse By-law, 400-15-05, bags go out no earlier than 6 p.m. the night before and by 6 a.m. on collection day, and the town's waste page has your schedule.
 
 ## Call us before you seal anything
 

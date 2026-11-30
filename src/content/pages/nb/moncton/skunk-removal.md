@@ -20,7 +20,7 @@ Striped skunks are common across New Brunswick, and Moncton gives them plenty of
 
 **Space under structures.** Older houses in the North End and around Sunny Brae often have porches and additions sitting on posts, with open gaps underneath. Newer homes in the north and west often have big decks that were never skirted. Both work as a den.
 
-**Food left out.** Skunks eat almost anything: insects, mice, eggs, fallen fruit, birdseed, pet food and food waste. A wet-waste bag left at the curb overnight under Moncton's wet and dry system is an easy meal.
+**Food left out.** Skunks eat almost anything: insects, mice, eggs, fallen fruit, birdseed, pet food and food waste. A green organics bag left at the curb overnight is an easy meal, which is why the city recommends keeping green bags in a closed container.
 
 **Easy travel.** Skunks walk; they don't climb well. They use the brushy edges of trails, the backs of fences and quiet lanes to move between yards. The riverfront and the wooded areas up toward Irishtown Nature Park connect plenty of backyards.
 
@@ -73,7 +73,7 @@ If anyone got sprayed or the space under the deck smells, we can deodorize the a
 ## Keeping skunks out of Moncton yards
 
 - **Skirt your deck:** close in the open sides of decks and porches with buried, L-shaped steel mesh.
-- **Secure wet waste:** keep wet-waste bags in a latched bin or garage until collection morning.
+- **Secure organics:** keep green organics bags in a latched bin or garage until collection morning.
 - **Clear fallen food:** pick up birdseed, fallen apples and pet food each evening.
 - **Close the shed:** keep shed doors shut and fill gaps under the floor or foundation.
 - **Treat for grubs:** a healthy lawn with fewer grubs gives skunks less reason to dig.

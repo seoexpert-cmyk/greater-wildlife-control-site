@@ -24,7 +24,7 @@ Knowing which one you have matters because flying squirrels can use smaller gaps
 
 **Mature trees.** Many of Riverview's older neighbourhoods have big trees that have had decades to grow, often overhanging roofs. Squirrels use those branches as a bridge to the house.
 
-**Mill Creek and Caseley Park.** The wooded valley at Mill Creek Nature Park and the forest at Caseley Park are good flying squirrel habitat, with mature trees and old cavities. Homes nearby are within easy gliding range.
+**Mill Creek Nature Park.** The 330-acre park has stretches of mature forest along the creek, good flying squirrel habitat with big trees and old cavities. Homes nearby are within easy gliding range.
 
 **Roof details.** Bungalows and split-levels have long soffits and several roof joints. Gaps at the soffit corners, gable vents and where roof sections meet are common entry points.
 

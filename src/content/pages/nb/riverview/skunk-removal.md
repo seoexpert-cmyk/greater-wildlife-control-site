@@ -18,7 +18,7 @@ Here's how to tell you have a skunk, what the law says, and how we get it out an
 
 **Under sheds and decks.** Backyard sheds on skids or blocks, and decks with open sides, are classic skunk spots.
 
-**Near the woods and creek.** Homes near Mill Creek Nature Park, Caseley Park and other wooded areas see more skunk activity, as skunks forage along the edges and move into yards.
+**Near the woods and creek.** Homes near Mill Creek Nature Park, the marsh along the Riverfront Trail and other wooded areas see more skunk activity, as skunks forage along the edges and move into yards.
 
 **Under steps and concrete pads.** Skunks will dig under front steps, walkways or patio slabs where there's a hollow underneath.
 
@@ -79,7 +79,7 @@ If the smell has gotten into the house, we can treat the crawlspace and the den 
 - **Check additions:** make sure skirting around sunrooms, porches and additions is solid and reaches the ground.
 - **Screen crawlspace vents:** use heavy mesh on crawlspace vents and secure access hatches.
 - **Mesh the shed and deck:** install an L-shaped mesh barrier around sheds and decks.
-- **Secure wet waste:** keep green wet-waste bags in a latched bin until collection morning.
+- **Secure organics:** keep green organics bags in a latched bin until collection morning.
 - **Clean up food:** pick up birdseed, fallen fruit and pet food every evening.
 - **Light the yard:** use motion lights near likely den areas.
 

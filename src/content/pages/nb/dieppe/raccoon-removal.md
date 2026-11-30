@@ -29,7 +29,7 @@ People are often surprised that a newer house can have a raccoon problem. They a
 - **Heavy night noise:** thumping, walking and dragging in the attic or ceiling, mostly after dark and again before dawn.
 - **A missing roof vent:** a vent cover lying on the lawn or bent back on the roof.
 - **Soffit pulled down:** a panel hanging loose at a corner, usually near the garage roof.
-- **Tipped bins:** wet-waste bags torn open and food scraps spread around the driveway in the morning.
+- **Tipped bins:** green organics bags torn open and food scraps spread around the driveway in the morning.
 - **Latrine piles:** a heap of droppings on the deck, the garage roof or in one corner of the attic.
 - **Spring chatter:** high-pitched twittering from the attic or a wall from about April to July, which means kits.
 
@@ -69,10 +69,10 @@ We remove the latrine and any soiled insulation, deodorize, and replace insulati
 
 ## Food sources in Dieppe
 
-Dieppe uses the same wet and dry sorting system as Moncton and Riverview, through the Westmorland-Albert Solid Waste Corporation. Wet waste means food scraps, and that's what raccoons are after. A few changes go a long way:
+Dieppe uses the same three-bag system as Moncton and Riverview: blue bags for recycling, green bags for organics and clear bags for garbage. Green bags go out every week, and the food scraps in them are what raccoons are after. A few changes go a long way:
 
-- Store wet-waste bags in a latched, sturdy container or inside the garage until the morning of pickup.
-- Don't put bags out the night before.
+- Store green bags in a latched, sturdy container or inside the garage until the morning of pickup.
+- Don't put bags out before 6 p.m. the evening before. That's the city's earliest setout time, and the later the better.
 - Feed pets indoors.
 - Keep barbecues clean and covered.
 
@@ -87,7 +87,7 @@ The city's garbage and recycling page has the collection calendar for your area.
 
 ## A note on Rotary St-Anselme Park and the trails
 
-Dieppe has a good network of trails, including the riverfront trail along the Petitcodiac and the wooded paths in Rotary St-Anselme Park. Raccoons use the same corridors at night. Homes that back onto a trail or a green strip will see more traffic. That's no reason to avoid living there, but it's a reason to make sure the roof and deck are sealed.
+Dieppe has a good network of trails, including the 10.8-km riverfront trail, which follows an old dyke along the Petitcodiac past Chartersville Marsh, and the walking and cycling paths in Rotary St-Anselme Park on Melanson Road. Raccoons use the same corridors at night. Homes that back onto a trail or a green strip will see more traffic. That's no reason to avoid living there, but it's a reason to make sure the roof and deck are sealed.
 
 Homeowners near the trails sometimes ask whether they should stop composting or remove their gardens. Usually there's no need. A closed compost bin, a garden fence and a well-sealed roof are enough to make a yard much less interesting to a passing raccoon.
 

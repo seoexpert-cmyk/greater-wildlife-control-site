@@ -6,7 +6,7 @@ path: "/nb/moncton/bat-removal"
 source: "Claude draft"
 ---
 
-Bats in New Brunswick have had a terrible run. White-nose syndrome, a fungal disease that attacks bats while they hibernate, reached the province in the early 2010s and swept through the caves where they spend the winter. In 2012 CBC reported that New Brunswick's largest known bat population had been wiped out. Two years later, a count in southern New Brunswick turned up only 22 little brown bats. By 2018, a provincial zoologist was saying the tri-coloured bat was likely gone from the province altogether.
+Bats in New Brunswick have had a terrible run. White-nose syndrome, a fungal disease that attacks bats while they hibernate, was first found in New Brunswick in March 2011, in an Albert County cave that was the province's most important hibernation site, and it swept through the caves where bats spend the winter. In May 2012 CBC reported that the roughly 6,000 bats in that cave had been all but wiped out. Two years later, a New Brunswick Museum survey of ten caves in southern New Brunswick turned up only 22 little brown bats, down from about 7,000 in 2011. By 2018, the museum's head of zoology was telling CBC the tri-coloured bat looked to be gone from the province altogether.
 
 That history is why bat removal in Moncton isn't really removal. The bats in your attic may be some of the last of their kind in the area. Our job is to get them out of your living space without harming them, at the right time of year, and make sure they can't come back.
 
@@ -26,7 +26,7 @@ Tree bats, such as hoary and red bats, migrate and roost in trees rather than ho
 
 A little brown bat can get through a gap about as wide as your finger. The older wood-frame homes in Moncton's North End and older central streets have plenty of those gaps. Siding pulls away from corner boards, gable trim loosens, and flashing around old chimneys lifts with years of freeze and thaw. Each one is a doorway.
 
-Moncton also has good feeding ground. Bats hunt insects over water and open ground at dusk. The Petitcodiac River, the reservoir and wetland at Irishtown Nature Park, and the ponds and clearings in Centennial Park and Mapleton Park all produce insects. A house within a short flight of good feeding is a natural spot for a colony.
+Moncton also has good feeding ground. Bats hunt insects over water and open ground at dusk. The Petitcodiac River, the lake and marshland at Irishtown Nature Park, and the ponds and clearings in Centennial Park and Mapleton Park all produce insects. A house within a short flight of good feeding is a natural spot for a colony.
 
 ## Signs you have bats
 
@@ -39,9 +39,9 @@ Moncton also has good feeding ground. Bats hunt insects over water and open grou
 
 ## The law, white-nose syndrome and rabies
 
-**Bats are protected.** The little brown myotis, northern myotis and tri-coloured bat are all listed as endangered under the federal Species at Risk Act. New Brunswick also protects bats under its own Species at Risk Act. You can't kill, harm or harass these bats, and you can't destroy the places they live.
+**Bats are protected.** The little brown myotis, northern myotis and tri-coloured bat are all listed as endangered under the federal Species at Risk Act. New Brunswick lists all three as endangered under its own Species at Risk Act, in the List of Species at Risk Regulation (NB Reg. 2013-38). You can't kill, harm or harass these bats, and you can't destroy the places they live.
 
-**White-nose syndrome** is caused by a fungus that grows on bats in their hibernation caves. It wakes them over and over, which burns up the fat they need to survive the winter. Bats seen flying in daylight in winter can be a sign of it. The fungus doesn't infect people or pets, but anyone who goes into caves should follow decontamination rules so they don't carry it from one site to another.
+**White-nose syndrome** is caused by a fungus that grows on bats in their hibernation caves. It wakes them over and over, which burns up the fat they need to survive the winter. Bats seen flying in daylight in winter can be a sign of it, and the province asks people to report them to the Atlantic bat hotline at 1-833-434-2287. The fungus doesn't infect people or pets, but anyone who goes into caves should follow decontamination rules so they don't carry it from one site to another.
 
 **Rabies.** Bats can carry rabies anywhere in Canada. Most bats don't, but you can't tell by looking. Never handle a bat with bare hands.
 

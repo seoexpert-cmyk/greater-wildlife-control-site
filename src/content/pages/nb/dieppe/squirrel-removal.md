@@ -16,7 +16,7 @@ Here's what draws them in, how to know you have one, and how we get them out wit
 
 **Leftover woods.** Dieppe's newer neighbourhoods were cut out of forest and farmland, and many still border stands of spruce, fir and mixed hardwood. Those trees are full of red squirrels, which feed heavily on conifer seeds.
 
-**Rotary St-Anselme Park.** The park's wooded trails in the older part of the city hold a healthy squirrel population, and the homes around it see them regularly.
+**Trails and green strips.** Strips of trees left along trails and between subdivisions let squirrels travel from yard to yard without crossing open ground, and the homes that back onto them see squirrels regularly.
 
 **Bird feeders.** In new subdivisions where trees are still small, a bird feeder is often the best food source on the street. Squirrels will cross a lot of open lawn to get to one, and the house next to it is the closest shelter.
 

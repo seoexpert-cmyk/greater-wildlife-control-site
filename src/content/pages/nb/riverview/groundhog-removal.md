@@ -20,7 +20,7 @@ Here's how to recognize a groundhog problem, what the law says, and how we get o
 
 **Sheds and decks.** Backyard sheds on blocks or skids, and decks with open sides, offer cover over loose soil.
 
-**Wooded edges.** The woods along Mill Creek and in places like Caseley Park give groundhogs cover close to the open lawns they feed on.
+**Wooded edges.** The forest along Mill Creek and the town's other wooded lots give groundhogs cover close to the open lawns they feed on.
 
 **Compost and fallen fruit.** An open compost pile or windfall apples under a backyard tree add to the menu. Groundhogs mostly eat plants, and soft fruit on the ground is easy food late in the summer when they're fattening up for winter.
 

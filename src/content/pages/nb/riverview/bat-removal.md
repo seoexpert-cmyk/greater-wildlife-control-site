@@ -30,7 +30,7 @@ This page explains what to do in that moment, why bats in New Brunswick need car
 
 **Riverview housing.** Bungalows and split-levels have long rooflines with soffits, gable vents and several roof joints. Older homes may have gaps behind trim, around chimney flashing and at the gable peak. A gap the width of a finger is enough for a bat.
 
-**Feeding grounds.** Bats hunt insects at dusk over water, wetlands and open spaces. The Petitcodiac's marsh edges and the creek and woods at Mill Creek Nature Park provide plenty of insects.
+**Feeding grounds.** Bats hunt insects at dusk over water, wetlands and open spaces. The marshland along the Petitcodiac and the Riverfront Trail, and the creek, wetlands and forest at Mill Creek Nature Park, provide plenty of insects.
 
 The type of house affects where we look. In a bungalow, the colony is usually in the attic, often near the warmest part of the roof. In a split-level, bats may be in the attic over one level, or in the wall or floor space where two levels meet. Those spaces can be hard to reach, which is one reason we watch the outside at dusk before deciding how to proceed.
 
@@ -45,9 +45,9 @@ The type of house affects where we look. In a bungalow, the colony is usually in
 
 ## Protected bats and white-nose syndrome
 
-**Endangered species.** The little brown myotis, northern myotis and tri-coloured bat are listed as endangered under the federal Species at Risk Act. Provincially, New Brunswick's Species at Risk Act covers bats as well. You can't kill, harm or harass them, or destroy their roosts.
+**Endangered species.** The little brown myotis, northern myotis and tri-coloured bat are listed as endangered under the federal Species at Risk Act. Provincially, all three are listed as endangered under New Brunswick's Species at Risk Act, in the List of Species at Risk Regulation (NB Reg. 2013-38). You can't kill, harm or harass them, or destroy their roosts.
 
-**White-nose syndrome.** This fungal disease reached New Brunswick in the early 2010s and devastated bats that hibernate in caves. News reports have described New Brunswick's largest known colony being wiped out and counts in the south of the province dropping to just a few dozen little brown bats. The disease doesn't affect people, but it has made every surviving colony important.
+**White-nose syndrome.** This fungal disease was first found in New Brunswick in March 2011, in a cave in Albert County, Riverview's own county, and devastated bats that hibernate in caves. The province says 80 to 90 percent of the roughly 6,000 bats in that cave died, and a 2014 New Brunswick Museum survey of ten caves in southern New Brunswick found only 22 little brown bats. The disease doesn't affect people, but it has made every surviving colony important.
 
 **Rabies.** Bats can carry rabies, which is why any possible contact needs a call to 811.
 

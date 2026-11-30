@@ -43,7 +43,7 @@ The Migratory Birds Convention Act protects most native birds in Canada, includi
 
 European starlings, house sparrows and rock pigeons are not protected under that Act. We can remove their nests at any time, but we still check for chicks and handle them humanely.
 
-**Species at risk.** Some birds are also listed under the federal Species at Risk Act, such as the chimney swift, which is listed as threatened and nests inside chimneys. If we find a protected or listed species, we work around it.
+**Species at risk.** Some birds are also listed under the federal Species at Risk Act, such as the chimney swift, which is listed as threatened federally and under New Brunswick's List of Species at Risk Regulation, and nests inside chimneys. If we find a protected or listed species, we work around it.
 
 **Health concerns.** Droppings that build up can carry fungi and bacteria that are harmful if breathed in as dust. Bird nests can also bring mites into a house. We clean up with respirators and protective equipment.
 

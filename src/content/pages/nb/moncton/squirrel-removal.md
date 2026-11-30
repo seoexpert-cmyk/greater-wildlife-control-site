@@ -8,7 +8,7 @@ source: "Claude draft"
 
 If you've heard a squirrel in your Moncton attic, it was almost certainly a red squirrel or a northern flying squirrel. They're both native here, both small, and both very good at finding a gap in an older roof. They behave differently, though, and that changes how I handle the job.
 
-Red squirrels are loud, territorial and busy in daylight. They chatter from the spruce trees in Centennial Park and Mapleton Park and scold anyone who walks past. Flying squirrels are the opposite. Most people never see one, because they come out only after dark. They're the ones that sound like a small party in the ceiling at two in the morning.
+Red squirrels are loud, territorial and busy in daylight. They chatter from the trees along the trails in Centennial Park and Mapleton Park and scold anyone who walks past. Flying squirrels are the opposite. Most people never see one, because they come out only after dark. They're the ones that sound like a small party in the ceiling at two in the morning.
 
 Here's how to tell which one you have, what draws them into Moncton houses, and how we get them out for good.
 

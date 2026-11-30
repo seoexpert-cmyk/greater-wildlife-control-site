@@ -39,7 +39,7 @@ Most native birds in Canada, along with their nests and eggs, are protected by t
 
 Three common introduced birds are not covered by that law: the European starling, the house sparrow and the rock pigeon. Those are the ones we can deal with more directly, but we still handle them humanely.
 
-**Chimney swifts need extra care.** The chimney swift is listed as threatened under the federal Species at Risk Act. If swifts are nesting in your chimney, we don't touch the chimney until the nesting season is over and the birds have gone. Then we can talk about capping it.
+**Chimney swifts need extra care.** The chimney swift is listed as threatened under the federal Species at Risk Act, and also as threatened under New Brunswick's List of Species at Risk Regulation. If swifts are nesting in your chimney, we don't touch the chimney until the nesting season is over and the birds have gone. Then we can talk about capping it.
 
 **Health.** Bird droppings that build up in attics, on ledges or in vents can carry fungi and bacteria. We use respirators and protective gear for cleanup, and you should avoid sweeping up dry droppings without a mask. Blocked dryer vents are also a fire risk.
 

@@ -20,7 +20,7 @@ If an opossum ever did show up in Riverview, it would almost certainly be an esc
 
 ## What Riverview residents are really seeing
 
-**Porcupines.** Porcupines live in wooded areas around Riverview, including along Mill Creek and in the forest at Caseley Park. They're slow, roundish and roughly cat-sized or bigger. In the dark, their quills can look like shaggy, pale fur. Porcupines sometimes shelter under sheds, decks and steps, and they chew wood, especially anything with salt on it, like deck boards, tool handles or plywood.
+**Porcupines.** Porcupines live in wooded areas around Riverview, including the forest along Mill Creek. They're slow, roundish and roughly cat-sized or bigger. In the dark, their quills can look like shaggy, pale fur. Porcupines sometimes shelter under sheds, decks and steps, and they chew wood, especially anything with salt on it, like deck boards, tool handles or plywood.
 
 **Norway rats.** Rats live near creeks, drainage areas, compost piles and sheds. A big rat has a long, scaly tail and a pointed face, which can look like a small opossum at a glance.
 
@@ -81,7 +81,7 @@ We clean up droppings and nesting material, and check back to make sure the barr
 
 - **Skirt sheds and decks:** install buried mesh around the base before an animal moves in.
 - **Store tools inside:** keep tool handles, paddles and gloves, which can be salty from sweat, inside a closed shed.
-- **Secure wet waste:** a latched bin for the wet-waste bag keeps rats and raccoons from treating your yard as a buffet.
+- **Secure organics:** a latched bin for the green organics bag keeps rats and raccoons from treating your yard as a buffet.
 - **Leash your dog:** keep dogs on a leash or close by at dusk near wooded areas.
 
 Trees need protecting too. Porcupines feed on tree bark, especially in winter. In Riverview, you might see bark stripped from the upper trunk or branches of a tree in your yard. A metal band around the trunk, about 60 centimetres wide and set high enough that the porcupine can't reach over it, can protect a valuable tree. Make sure no nearby branches let it climb around the band.

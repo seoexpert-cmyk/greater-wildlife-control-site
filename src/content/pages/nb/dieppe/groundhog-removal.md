@@ -41,7 +41,7 @@ Groundhogs are generally shy and will run for their burrow when they see you. Th
 
 **Digging damage.** The bigger concern is structural. A burrow can undermine a shed floor, deck footing, patio, walkway or even a foundation. On a new home, that can mean cracked concrete and uneven surfaces.
 
-**Dykes.** If you live near the marsh, don't dig into or block any dyke or aboiteau. If you see a burrow in a dyke, report it to the city.
+**Dykes.** If you live near the marsh, don't dig into or block any dyke or aboiteau. If you see a burrow in a dyke, report it to the province. Provincial crews based in Moncton and Sackville inspect and repair the marsh dykes and aboiteaux in Westmorland and Albert counties.
 
 **The law.** In New Brunswick, groundhogs are wildlife under the Fish and Wildlife Act, and the Department of Natural Resources and Energy Development regulates trapping and possession. Rather than trap and move a groundhog, we use exclusion so it leaves on its own and can't get back in.
 

@@ -18,7 +18,7 @@ Groundhogs eat grasses, clover, dandelions and garden vegetables, and they need 
 
 **Big lots near open ground.** Many neighbourhoods on the city's edges have large lots that back onto fields, hydro corridors or woodland. Groundhogs feed in the open and then dig in under the nearest shelter, which is often a shed or deck at the back of the property.
 
-**Park edges.** Centennial Park, Mapleton Park and Irishtown Nature Park all have open grassy areas next to woods. Yards near those edges sometimes see a young groundhog looking for its own territory in midsummer.
+**Park edges.** Centennial Park in the west end, Mapleton Park in the northwest and Irishtown Nature Park in the north end all mix open ground with trails and natural cover. Yards near those edges sometimes see a young groundhog looking for its own territory in midsummer.
 
 **Older sheds and porches.** Older outbuildings in established parts of the city often sit on blocks or skids with soil underneath. That loose soil, with a roof over it, is exactly what a groundhog wants.
 

@@ -26,7 +26,7 @@ More likely, you saw one of the animals below.
 
 **Young raccoons.** In midsummer, half-grown raccoons wander on their own for the first time. They're grey, cat-sized and have pointed faces. In poor light, and especially if the tail is held low, a young raccoon can pass for an opossum. Its tail is bushy and ringed, though, and its face has a black mask.
 
-**Porcupines.** Porcupines live in the wooded parts of the region, including the forest around Irishtown Nature Park. They're slow, roughly cat-sized or bigger, and in the dark their greyish quills can look like coarse, pale fur. They sometimes shelter under decks and sheds, and they chew on wood.
+**Porcupines.** Porcupines live in the wooded parts of southeastern New Brunswick and are on the mammal list for Fundy National Park, just down the coast. They're slow, roughly cat-sized or bigger, and in the dark their greyish quills can look like coarse, pale fur. They sometimes shelter under decks and sheds, and they chew on wood.
 
 **Muskrats.** Near ponds, ditches and wet ground, people sometimes see a muskrat crossing a lawn. Muskrats have a long, scaly tail, flattened side to side, and are about the size of a small cat.
 
@@ -86,7 +86,7 @@ Rats in particular can come back if there's food nearby. We return to check that
 ## Keeping the space under your deck empty
 
 - **Close it off:** screen the open sides of decks, porches and sheds with buried steel mesh before something moves in.
-- **Secure wet waste:** food scraps in the green wet-waste bag draw rats and raccoons. Keep the bags in a latched bin until collection.
+- **Secure organics:** food scraps in the green organics bag draw rats and raccoons. Keep the bags in a latched bin until collection.
 - **Manage compost:** keep compost in a closed bin and don't add meat or dairy.
 - **Clear the clutter:** woodpiles and stored items next to the house give rats cover. Store them off the ground and away from walls.
 

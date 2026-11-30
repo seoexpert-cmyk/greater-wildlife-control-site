@@ -10,7 +10,7 @@ Riverview's bird calls tend to start with a sound. Sometimes it's a loud drummin
 
 Here's how it usually goes. A woodpecker drills a hole in wood siding or trim. It might be looking for insects, or excavating a nest, or just drumming to claim territory. The woodpecker moves on, and a pair of European starlings moves into the hole. Before long, there's a nest inside the wall.
 
-Because Riverview is full of homes surrounded by mature trees, and close to the woods along Mill Creek and in Caseley Park, it has plenty of both woodpeckers and starlings. Here's what to know about each, and how we deal with them.
+Because Riverview is full of homes surrounded by mature trees, and close to the forest at Mill Creek Nature Park, it has plenty of both woodpeckers and starlings. Here's what to know about each, and how we deal with them.
 
 ## The birds behind most Riverview calls
 
@@ -41,7 +41,7 @@ Northern flickers deserve a special mention. They're large woodpeckers, brown wi
 
 **Health concerns.** Bird nests can bring mites into the house, and droppings can carry fungi and bacteria. A nest in a dryer vent is a fire risk. We use protective equipment when removing nests and cleaning up.
 
-If a woodpecker is drilling because there are insects in the siding, chasing the bird away only solves half the problem. The insects need to be dealt with too, or the next woodpecker will find them. Carpenter bees, for example, leave neat round holes in bare wood, and woodpeckers will break those open to get at the larvae inside.
+If a woodpecker is drilling because there are insects in the siding, chasing the bird away only solves half the problem. The insects need to be dealt with too, or the next woodpecker will find them. Beetle larvae and carpenter ants in damp or softening wood are common targets, and a woodpecker will keep opening the siding to reach them.
 
 ## How we deal with bird problems
 
@@ -90,7 +90,7 @@ A few things I see homeowners try that make bird problems worse:
 
 Woodpeckers drum to communicate. In spring, males drum on loud surfaces to attract mates and claim territory. A metal eavestrough or chimney cap makes a great drum. This is noisy but usually doesn't damage the house much.
 
-Drilling is different. A woodpecker may drill into siding to reach insects such as carpenter bees or beetle larvae, or to excavate a nest or roost hole, especially in late summer or fall. Cedar and other wood siding is the most common target.
+Drilling is different. A woodpecker may drill into siding to reach insects such as beetle larvae or carpenter ants, or to excavate a nest or roost hole, especially in late summer or fall. Cedar and other wood siding is the most common target.
 
 If you have a woodpecker problem, figuring out which behaviour it is helps us choose the right fix. Insects need to be dealt with. Drumming may just need a deterrent for a few weeks in spring.
 

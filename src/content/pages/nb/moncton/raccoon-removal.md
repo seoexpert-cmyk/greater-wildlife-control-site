@@ -18,7 +18,7 @@ Raccoons want three things: a safe way to move, steady food and a dry den. Monct
 
 **The river corridor.** The Petitcodiac is famous for its tidal bore, and the trail along the riverfront is busy with walkers all day. At night it belongs to raccoons. Mud flats and the brushy bank give them crayfish, eggs and anything left in a bin near the trail. Houses a few blocks up from the river see raccoons moving between the bank and the residential streets.
 
-**The northern woods.** Irishtown Nature Park sits on the city's northern edge and is one of the largest city-owned natural areas in the region, with a reservoir, wetland and mixed forest. Mapleton Park is closer in, with its own trail network. Neighbourhoods that back onto either one have a raccoon population living right behind the fence.
+**The northern woods.** Irishtown Nature Park covers 890 hectares in the city's north end, and the city calls it one of the largest urban parks in Canada, with a lake, marshland and Acadian forest. Mapleton Park, about 120 hectares in the northwest of the city, has its own trail network and a pond. Neighbourhoods that back onto either one have a raccoon population living right behind the fence.
 
 **The older North End.** Many of the houses north of Main Street and around the downtown are older wood-frame homes with steep roofs, gable vents and additions built decades apart. Where a newer kitchen or porch roof meets the original wall, the flashing tends to lift and the wood underneath gets soft. A raccoon only needs a grip and a bit of rot to open it up.
 
@@ -37,7 +37,7 @@ Red squirrels make a lot of noise for their size, but they're active in daylight
 
 This part matters more here than in some provinces, so I'll be direct about it.
 
-**Raccoon rabies has crossed into New Brunswick before.** The raccoon strain of rabies has come over from Maine several times, mostly into Charlotte County in the southwest. There was a cluster of cases there in 2014 and 2015, and raccoon cases have since been confirmed in western New Brunswick, including Carleton County. The province runs a wildlife rabies control program in those border areas, with surveillance and vaccine baits. Those cases were far from Moncton, but they're the reason nobody should be moving raccoons around the province.
+**Raccoon rabies has crossed into New Brunswick before.** The raccoon strain of rabies has come over from Maine several times, mostly into Charlotte County in the southwest. The province's case list shows the first cases around St. Stephen in 2014, then 24 cases in 2015, mostly around St. Stephen, St. Andrews and Bayside. Raccoon cases were later confirmed in western New Brunswick, including Carleton County in 2022 and 2023, and again near St. Stephen in 2025. None of the 43 cases on the province's list since 2014 was in Westmorland or Albert County. The province runs a wildlife rabies control program in those border areas, with surveillance and vaccine baits. Those cases were far from Moncton, but they're the reason nobody should be moving raccoons around the province.
 
 **Don't handle a raccoon yourself,** alive or dead. If anyone is bitten or scratched, wash the wound well with soap and water and call Tele-Care 811 or your doctor right away. Keep dogs and cats vaccinated.
 
@@ -71,16 +71,16 @@ Once the space is empty, the door comes off and the openings get closed with hea
 
 ## Moncton's sorting system and raccoon food
 
-Most raccoon problems start with food. Moncton, Dieppe and Riverview all use the regional wet and dry sorting system run through the Westmorland-Albert Solid Waste Corporation, and the wet bag, full of food scraps, is exactly what a raccoon wants.
+Most raccoon problems start with food. Moncton, Dieppe and Riverview all use the same three-bag system: blue bags for recycling, green bags for organics and clear bags for garbage. It replaced the older wet and dry system in 2016, when Southeast Eco360, formerly the Westmorland-Albert Solid Waste Corporation, added the clear garbage bag. The green organics bag, full of food scraps, is exactly what a raccoon wants.
 
 A few habits make a big difference:
 
-- Keep wet-waste bags in a sturdy, latched bin or inside the garage until collection morning, not on the step overnight.
+- Keep green organics bags in a sturdy, latched bin or inside the garage until collection morning, not on the step overnight. The city itself recommends a closed container for green bags so animals can't open them.
 - Rinse food containers before they go in the bag.
 - Don't leave pet food or bowls on the deck after dark.
 - Pick up fallen fruit and spilled birdseed under feeders.
 
-Check the city's waste collection page for your street's schedule and setout rules, since those come from the city's own by-law.
+Check the city's waste collection page for your street's schedule. The setout rules come from the city's Waste Collection By-law, P-424, and uncollected bags and containers have to be put away by 7 p.m. on collection day.
 
 ## Keeping raccoons off your roof
 
