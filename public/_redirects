@@ -10,7 +10,8 @@
 /mb/greater-winnipeg /mb/greater-winnipeg-area 301
 /nb/greater-moncton /nb/greater-moncton-area 301
 /nb/greater-saint-john /nb/greater-saint-john-area 301
-/nb/greater-st-johns /nb/greater-st-johns-area 301
+/nb/greater-st-johns /nl/greater-st-johns-area 301
+/nb/greater-st-johns-area /nl/greater-st-johns-area 301
 /nl/greater-corner-brook /nl/greater-corner-brook-area 301
 /nl/greater-st-johns /nl/greater-st-johns-area 301
 /ns/greater-halifax /ns/greater-halifax-area 301
@@ -50,7 +51,8 @@
 /nb/riverview /nb/riverview-wildlife-removal 301
 /nb/rothesay /nb/rothesay-wildlife-removal 301
 /nb/saint-john /nb/saint-john-wildlife-removal 301
-/nb/st-johns /nb/st-johns-wildlife-removal 301
+/nb/st-johns /nl/st-johns-wildlife-removal 301
+/nb/st-johns-wildlife-removal /nl/st-johns-wildlife-removal 301
 /nl/corner-brook /nl/corner-brook-wildlife-removal 301
 /nl/massey-drive /nl/massey-drive-wildlife-removal 301
 /nl/mount-pearl /nl/mount-pearl-wildlife-removal 301
@@ -106,7 +108,9 @@
 /mb/greater-winnipeg/* /mb/greater-winnipeg-area/:splat 301
 /nb/greater-moncton/* /nb/greater-moncton-area/:splat 301
 /nb/greater-saint-john/* /nb/greater-saint-john-area/:splat 301
-/nb/greater-st-johns/* /nb/greater-st-johns-area/:splat 301
+/nb/greater-st-johns/* /nl/greater-st-johns-area/:splat 301
+/nb/greater-st-johns-area/* /nl/greater-st-johns-area/:splat 301
+/nb/st-johns/* /nl/st-johns/:splat 301
 /nl/greater-corner-brook/* /nl/greater-corner-brook-area/:splat 301
 /nl/greater-st-johns/* /nl/greater-st-johns-area/:splat 301
 /ns/greater-halifax/* /ns/greater-halifax-area/:splat 301
