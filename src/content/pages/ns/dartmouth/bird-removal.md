@@ -20,9 +20,9 @@ Here's what nests on and around Dartmouth homes, what the rules are, and how we 
 
 **Gulls on flat roofs.** Gulls nest on flat roofs near the water and defend their chicks aggressively.
 
-**Swallows at the lakes.** Around Lake Banook, Lake Micmac and the other lakes, barn swallows build mud nests under the eaves of garages, sheds and boathouses. Nova Scotia added the barn swallow to its list of species at risk in 2013.
+**Swallows at the lakes.** Around Lake Banook, Lake Micmac and the other lakes, barn swallows build mud nests under the eaves of garages, sheds and boathouses. Nova Scotia added the barn swallow to its list of species at risk as endangered in 2013.
 
-**Geese and ducks.** Canada geese and ducks gather at Sullivan's Pond and along the lakeshores. They don't nest in your attic, but they can make a mess of lawns and docks, and they're protected.
+**Geese and ducks.** Ducks and geese gather at Sullivan's Pond and along the lakeshores. The pond's well-known white geese are domestic birds, but wild ducks and Canada geese are protected. They don't nest in your attic, but they can make a mess of lawns and docks.
 
 ## Why subdivision vents are such a problem
 
@@ -43,7 +43,7 @@ The nest doesn't stay at the opening. Starlings and sparrows push material back 
 
 **Migratory Birds Convention Act.** This federal act protects most native birds, including gulls, swallows, Canada geese and ducks. You can't disturb or destroy their nests while they hold eggs or young. If a protected bird is nesting on your building, we plan the work for after the young have left.
 
-**Species at risk.** The barn swallow is on Nova Scotia's species at risk list. Swallows can be very loyal to a nesting site, so if they've used your garage or boathouse before, they'll likely be back. Talk to us before nesting season if you want to keep them off a building.
+**Species at risk.** The barn swallow is listed as endangered under Nova Scotia's Endangered Species Act. Swallows can be very loyal to a nesting site, so if they've used your garage or boathouse before, they'll likely be back. Talk to us before nesting season if you want to keep them off a building.
 
 **Unprotected birds.** European starlings, house sparrows and rock pigeons were brought to North America from elsewhere and aren't covered by the Migratory Birds Convention Act. Their nests can be removed at any time, and we still do it humanely.
 
@@ -79,7 +79,7 @@ Not every bird problem in Dartmouth is a nesting problem. People who live along 
 
 Because geese, ducks and swallows are protected, the answer is about making the property less welcoming, not removing the birds. Geese prefer open lawns that run right down to the water, where they can see predators coming. A strip of taller plants or a low fence along the shore makes them less comfortable. Swallows can be kept off a building by closing the eaves with netting before they arrive in spring, but never once they've started a nest.
 
-Feeding is the other half. Bread thrown to ducks and geese at Sullivan's Pond or off a dock brings in more birds and, after dark, raccoons and rats looking for leftovers.
+Feeding is the other half. When Global News looked at the pond in 2019, a bylaw already prohibited feeding the waterfowl there, though people kept doing it. Bread thrown to ducks and geese at the pond or off a dock brings in more birds and, after dark, raccoons and rats looking for leftovers.
 
 ## Bird-proofing your Dartmouth home
 

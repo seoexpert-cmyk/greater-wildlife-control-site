@@ -8,7 +8,7 @@ source: "Claude draft"
 
 The groundhog is one of the few animals in Nova Scotia that truly hibernates. The provincially run Shubenacadie Wildlife Park calls it one of only two true hibernators in the province. For about half the year, you'd never know one was around. Then spring comes, and a burrow appears under the corner of your shed.
 
-Dartmouth has a lot of the edge habitat groundhogs like. The wildlife park describes them as common in fields, fence rows and rock piles. In Dartmouth, that translates into the grassy margins of trails and greenways, the open land beside new construction, rock-filled slopes at the back of subdivision lots, and the long strips of lawn that run behind houses near the lakes.
+Dartmouth has a lot of the edge habitat groundhogs like. The wildlife park calls them a familiar sight in fields, fence rows and rock piles. In Dartmouth, that translates into the grassy margins of trails and greenways, the open land beside new construction, rock-filled slopes at the back of subdivision lots, and the long strips of lawn that run behind houses near the lakes.
 
 Here's how groundhogs end up under Dartmouth decks, why their burrows cause problems, and how we move them out humanely.
 
@@ -61,7 +61,7 @@ On newer Dartmouth homes, decks are often built on posts set in the ground. A bu
 
 Abandoned burrows bring their own problem. Nova Scotia's nuisance skunk page notes that skunks often use burrows dug by groundhogs. If you don't close an empty groundhog burrow, a skunk may move in.
 
-**Law and health.** Groundhogs are wildlife under Nova Scotia's Wildlife Act, and questions about trapping or permits go to the province's Department of Natural Resources. We don't trap and relocate groundhogs. In spring, it can separate a mother from her young, and the burrow stays open for the next animal. Groundhogs aren't aggressive, but they can bite when cornered. If anyone is bitten, wash the wound and call 811 or a doctor. Keep dogs away from active burrows.
+**Law and health.** Nova Scotia's General Wildlife Regulations list the woodchuck (groundhog) among the species a property owner or occupier, or their agent, may hunt at any time of year to prevent property damage. Questions about methods go to the province's Department of Natural Resources. We don't trap and relocate groundhogs. In spring, it can separate a mother from her young, and the burrow stays open for the next animal. Groundhogs aren't aggressive, but they can bite when cornered. If anyone is bitten, wash the wound with soap and water, flush it for at least 15 minutes, and call Public Health or 811 for advice. Keep dogs away from active burrows.
 
 ## How we get a groundhog out
 

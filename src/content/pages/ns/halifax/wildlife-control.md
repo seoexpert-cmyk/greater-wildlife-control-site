@@ -43,7 +43,7 @@ In the newer subdivisions toward the city's edges, the weak points are different
 
 Nova Scotia treats different animals differently, and getting it wrong can mean a fine.
 
-- Raccoons are protected furbearers. The province says you need a permit from a Department of Natural Resources office to trap or shoot one.
+- Raccoons are protected furbearers. Current regulations allow a nuisance raccoon to be box-trapped without a permit if it's released right away on Crown land, or on private land with the owner's consent; killing one needs a permit. An older provincial page says trapping needs a permit too, so check with your local Department of Natural Resources office.
 - Skunks may be taken by owners or their agents to prevent property damage, but poisoning is illegal and the province recommends letting a skunk leave a cellar or garage on its own.
 - Flying squirrels are protected and can't be trapped without a permit. Red squirrels can be taken when damaging property, but the province calls that a last resort.
 - Bats: In the consolidated version of the provincial list we checked, little brown myotis, northern myotis and tri-coloured bats are endangered under Nova Scotia's Endangered Species Act. They're also listed as endangered under the federal Species at Risk Act. We don't evict bats while pups can't fly.
@@ -81,7 +81,7 @@ Halifax has a lot of older apartment buildings, converted houses and storefronts
 
 ### Do you relocate animals in Halifax?
 
-Our first choice is eviction: the animal leaves on its own and the house gets sealed. Trapping and moving an animal is regulated, and for raccoons it needs a provincial permit.
+Our first choice is eviction: the animal leaves on its own and the house gets sealed. Trapping and moving an animal is regulated; a box-trapped raccoon, for example, has to be released right away on Crown land or on private land with the owner's consent.
 
 ### Is rabies a worry in Halifax?
 

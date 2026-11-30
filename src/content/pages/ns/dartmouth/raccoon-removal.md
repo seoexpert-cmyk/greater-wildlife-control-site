@@ -6,9 +6,9 @@ path: "/ns/dartmouth/raccoon-removal"
 source: "Claude draft"
 ---
 
-Dartmouth calls itself the City of Lakes, and raccoons take that seriously. Lake Banook, Lake Micmac, Lake Charles and the string of smaller lakes through the middle of town are lined with trees, trails and backyards. Raccoons forage along the water at night, and the houses closest to the shore are the first ones they visit.
+Dartmouth is known as the City of Lakes, and raccoons take that seriously. Lake Banook, Lake Micmac, Lake Charles and the string of smaller lakes through the middle of town are lined with trees, trails and backyards. Raccoons forage along the water at night, and the houses closest to the shore are the first ones they visit.
 
-The Shubenacadie Canal ties those lakes together. Shubie Park, on the shore of Lake Charles, wraps woods and trails around the old canal route, and its greenway runs up toward Dartmouth Crossing and beyond. For a raccoon, that's a long, quiet corridor with water, cover and a neighbourhood on each side.
+The old Shubenacadie Canal ties those lakes together. Shubie Park, between Lake Micmac and Lake Charles, wraps woods and trails around a surviving stretch of the canal, and the Shubie Canal Greenway, a 9.25 km trail, starts from the park. For a raccoon, that's a long, quiet corridor with water, cover and a neighbourhood on each side.
 
 Most of the raccoon removal work I do in Dartmouth falls into two camps. Older homes downtown and in Woodside have tired wood and old chimneys. Newer subdivisions have tight, modern roofs, but also plenty of plastic vents and soffit panels that a raccoon can pop out in a minute. Here's how both play out, and what Nova Scotia's rules mean for you.
 
@@ -16,7 +16,7 @@ Most of the raccoon removal work I do in Dartmouth falls into two camps. Older h
 
 Nova Scotia's raccoon page says raccoons den by day in hollow trees, dense brush, rock crevices, old buildings and chimneys, and that in built-up areas they use mature trees, attics, sheds and storm sewers. Dartmouth gives them every option on that list.
 
-**Lake Banook and Lake Micmac.** These two lakes run side by side through the middle of Dartmouth, with paddling clubs, trails and houses right up to the treeline. Raccoons work the shoreline for food and then cross into the yards along it.
+**Lake Banook and Lake Micmac.** These two lakes run end to end through the middle of Dartmouth, split by the Highway 111 bridge, with paddling clubs, trails and houses right up to the treeline. Raccoons work the shoreline for food and then cross into the yards along it.
 
 **Shubie Park and the canal greenway.** The park's mixed woods and wetland edges are good raccoon habitat. Subdivisions that back onto the park or the greenway see regular traffic.
 
@@ -39,11 +39,11 @@ Nova Scotia's raccoon page says raccoons den by day in hollow trees, dense brush
 
 ## Rules, rabies and roundworm in Nova Scotia
 
-Raccoons in Nova Scotia are furbearers, protected under the provincial Wildlife Act. The province's nuisance raccoon page tells people they need a permit from their local Natural Resources office to trap or shoot a raccoon. Animals caught alive and released fall under a separate part of that guidance, which suggests releasing them in remote woods well away from where they were caught.
+Raccoons in Nova Scotia are classed as furbearers and have legal protection. The province's nuisance raccoon page still tells people they need a permit from their local Natural Resources office to trap or shoot a raccoon, and suggests releasing live-caught ones at least 16 km away in remote woods. The General Wildlife Regulations, as currently consolidated, say a nuisance raccoon may be caught in a box trap without a permit, but it must be released without delay on Crown land, or on private land with the owner's consent. Killing one needs a Nuisance Wildlife Permit. With the province's pages and its regulations out of step, check with your local Department of Natural Resources office before you set anything.
 
 Our view is that trapping is rarely the right answer in a subdivision. A trapped mother in spring means orphaned kits in your attic. A raccoon moved out of town often doesn't survive. And the open vent is still waiting for the next one. We use exclusion instead.
 
-**Rabies.** The province says no rabies cases had been reported in Nova Scotian raccoons, but it treats rabies as a concern. Stay away from any raccoon that's staggering, circling or unusually tame, keep pets back, and report it to Natural Resources. If someone is bitten or scratched, wash the wound and get medical advice quickly. Call 811 if you're unsure.
+**Rabies.** The province says no rabies cases have been reported in Nova Scotian raccoons, but it treats rabies as a concern. Its rabies page says only the bat strain has been found in Nova Scotia, while the raccoon strain has been found in New Brunswick, Ontario and the United States. Stay away from any raccoon that's staggering, circling or unusually tame, keep pets back, and report it to Natural Resources. If someone is bitten or scratched, wash the wound with soap and water, flush it for at least 15 minutes, and contact Public Health quickly. Call 811 if you're unsure.
 
 **Roundworm.** The province also warns that raccoon latrines can hold roundworm eggs that can cause serious illness if swallowed, which is a particular worry where children play. In a Dartmouth subdivision, that's often the deck or the play structure in the backyard. Don't clean a latrine without gloves and a mask, and never use a household vacuum on it.
 

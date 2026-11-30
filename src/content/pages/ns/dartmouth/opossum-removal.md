@@ -6,7 +6,7 @@ path: "/ns/dartmouth/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's clear this up first: Dartmouth doesn't have opossums. The Virginia opossum lives in southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia, and the Canadian Encyclopedia's description of its Canadian range doesn't include Nova Scotia or any other Atlantic province.
+Let's clear this up first: Dartmouth isn't opossum country. The Virginia opossum, Canada's only marsupial, reaches north into southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. The Canadian Encyclopedia says that range is slowly spreading north, but its description doesn't include Nova Scotia or any other Atlantic province.
 
 But people in Dartmouth do search for opossum removal, and they usually have a good reason. They've seen something odd on a trail camera at the edge of Shubie Park, or watched a grey animal shuffle under the deck at dusk, or found a long-tailed visitor near the shed by the lake. That animal is real. It's just something else.
 
@@ -35,7 +35,7 @@ This page walks through what Dartmouth residents usually mistake for an opossum,
 
 Each of these animals has a different solution. A raccoon under your deck can be moved out with a one-way door and kept out with buried steel. Rats need sealing and trapping inside the building. A porcupine usually moves on once the food or shelter that drew it is gone. Muskrats are tied to the water, and the fix is often about protecting a dock or shoreline rather than a building.
 
-The law is different too. Nova Scotia's raccoon guidance says raccoons are protected furbearers under the Wildlife Act, and that trapping or shooting one requires a permit from a local Natural Resources office. Treating a raccoon like a rat, or setting traps without knowing what you're catching, can put you on the wrong side of those rules.
+The law is different too. Raccoons are classed as furbearers in Nova Scotia and have legal protection. The province's raccoon guidance says trapping or shooting one requires a permit from a local Natural Resources office, and while the current General Wildlife Regulations allow a nuisance raccoon to be box-trapped without a permit, it has to be released without delay on Crown land or on private land with the owner's consent. Treating a raccoon like a rat, or setting traps without knowing what you're catching, can put you on the wrong side of those rules.
 
 ## Health and safety notes
 
@@ -45,7 +45,7 @@ The law is different too. Nova Scotia's raccoon guidance says raccoons are prote
 
 **Rats** can spread disease through their droppings and urine. Wet droppings with disinfectant before cleaning up, and wear gloves.
 
-If a wild animal bites or scratches you or your pet, wash the wound and get medical advice. In Nova Scotia, 811 can help you decide what to do next.
+If a wild animal bites or scratches you or your pet, wash the wound with soap and water, flush it for at least 15 minutes, and contact Public Health, or your vet for a pet. In Nova Scotia, 811 can also help you decide what to do next.
 
 ## What to do before we arrive
 

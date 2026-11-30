@@ -65,7 +65,7 @@ We remove nests, cone caches and droppings, replace soiled insulation where need
 
 ## Health and safety
 
-Squirrels aren't a common rabies concern, but they bite hard when cornered, so don't try to grab one or block it inside a room. Their droppings and nesting material carry dust and bacteria, so wear a mask and gloves if you're near a nest, and leave any big clean-up to us.
+Squirrels aren't a common rabies concern, and the province's rabies page says rodents such as squirrels rarely become infected. They do bite hard when cornered, so don't try to grab one or block it inside a room. Their droppings and nesting material carry dust and bacteria, so wear a mask and gloves if you're near a nest, and leave any big clean-up to us.
 
 The bigger risk is fire. Rodents chew to keep their teeth worn down, and the province's guide lists chewed electrical wiring among the damage squirrels cause once they're inside. In older Halifax homes, the attic wiring may already be decades old. If you see bare copper, call an electrician.
 

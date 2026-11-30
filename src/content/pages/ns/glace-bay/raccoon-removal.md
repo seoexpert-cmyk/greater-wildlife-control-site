@@ -51,7 +51,7 @@ Newer homes in town have their own weak spots: plastic roof and gable vents, vin
 
 ## Raccoons, rabies and the rules
 
-Raccoons are furbearers protected under Nova Scotia's Wildlife Act. The province's nuisance raccoon page says a permit from the local Natural Resources office is needed to trap or shoot one. The Department of Natural Resources handles permits and reports of sick animals. The biologist in the CBC piece advised not to corner a raccoon, to give it a way out, and to call Natural Resources if a problem keeps up.
+Raccoons are furbearers protected under Nova Scotia's Wildlife Act. The regulations in force now say no permit is needed to catch a nuisance raccoon in a box trap, provided it goes free straight away on Crown land, or on private land whose owner has agreed. Killing one is permit-only. An older provincial page on nuisance raccoons still calls for a permit to trap, so it's worth checking with the local Department of Natural Resources office. That office also takes reports of sick animals. The biologist in the CBC piece advised not to corner a raccoon, to give it a way out, and to call Natural Resources if a problem keeps up.
 
 We don't rely on trapping and moving raccoons. A mother taken in spring leaves her kits stranded, a moved raccoon often struggles in new territory, and the opening in your roof stays open.
 

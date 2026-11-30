@@ -49,7 +49,7 @@ On these buildings I look at roof parapets, rooftop units, signs and canopies. P
 
 ## Nova Scotia law and health
 
-Nova Scotia's rules apply here. Raccoons are protected furbearers, and trapping or shooting one needs a permit from a Department of Natural Resources office. Flying squirrels are protected, and the province calls taking red squirrels a last resort. Little brown, northern and tri-coloured bats are endangered under the federal Species at Risk Act and on the Nova Scotia list we checked, so exclusion waits until pups can fly. Gulls and most native birds are protected under the Migratory Birds Convention Act, but pigeons, starlings and house sparrows aren't.
+Nova Scotia's rules apply here. Raccoons are protected furbearers. Current rules allow a nuisance raccoon to be live-caught in a box trap with no permit, if it's set free promptly on Crown land or on private land whose owner agrees; you'll need a permit to kill one. An older provincial page says trapping needs a permit, so confirm with the local Department of Natural Resources office. Flying squirrels are protected, and the province calls taking red squirrels a last resort. Little brown, northern and tri-coloured bats are endangered under the federal Species at Risk Act and on the Nova Scotia list we checked, so exclusion waits until pups can fly. Gulls and most native birds are protected under the Migratory Birds Convention Act, but pigeons, starlings and house sparrows aren't.
 
 On rabies, the province says only the bat strain has been found in Nova Scotia. Report bites, scratches and bats found where people sleep to Public Health or 811. Raccoon droppings can carry roundworm eggs, and pigeon droppings build up into a mess that shouldn't be swept dry.
 

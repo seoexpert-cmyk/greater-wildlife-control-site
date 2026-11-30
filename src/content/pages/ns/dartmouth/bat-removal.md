@@ -8,13 +8,13 @@ source: "Claude draft"
 
 Bats feed on insects, and few places in Nova Scotia make insects easier to find than Dartmouth. Lake Banook, Lake Micmac, Lake Charles, Sullivan's Pond and the other lakes through town produce clouds of midges and other flying insects on summer evenings. A colony living in a nearby attic has dinner a short flight away.
 
-That's partly why I take bat calls in Dartmouth seriously, and why I handle them gently. The bats in your attic are probably little brown bats, a species that's been devastated in this province. According to CBC News, little brown bats and northern long-eared bats in Nova Scotia have both declined by more than 90 per cent since white-nose syndrome spread here around 2011. Researchers quoted in early 2025 said the decline may have levelled off, but recovery will take a long time.
+That's partly why I take bat calls in Dartmouth seriously, and why I handle them gently. The bats in your attic are probably little brown bats, a species that's been devastated in this province. According to CBC News, little brown bats and northern long-eared bats in Nova Scotia have both declined by more than 90 per cent, a collapse tied to white-nose syndrome since 2011. A researcher quoted in early 2025 said the population has levelled off, but recovery could take decades.
 
 Here's how bats get into Dartmouth homes, what the law requires, and how we move a colony out without harming it.
 
 ## What white-nose syndrome did to Nova Scotia's bats
 
-White-nose syndrome is caused by a fungus that infects bats while they hibernate in caves and mines. CBC reported that it was first noticed in New York state in 2006 and spread across eastern North America, reaching Nova Scotia and New Brunswick around 2011.
+White-nose syndrome is caused by a fungus that infects bats while they hibernate in caves and mines. CBC reported that it was first noticed in New York state in 2006, and that it's been blamed for the huge decline of hibernating bats in Nova Scotia and New Brunswick since 2011.
 
 When Nova Scotia added three bat species to its list of species at risk in July 2013, the province said the bats had dropped by an estimated 90 per cent over two years. The province also said the disease carries no health risk to people, and asked the public to stay out of caves and old mines to avoid spreading it.
 
@@ -49,13 +49,13 @@ A colony is a different story. If you see bats leaving the same spot on the hous
 
 ## Bats and the law, plus the rabies question
 
-**Species at Risk Act.** The federal government lists little brown myotis, northern myotis and tri-coloured bat as endangered. It added them by emergency order in December 2014.
+**Species at Risk Act.** The federal government lists little brown myotis, northern myotis and tri-coloured bat as endangered. It added them by emergency order in late 2014.
 
-**Nova Scotia's list.** The province added three bat species to its species at risk list in 2013, citing white-nose syndrome.
+**Nova Scotia's list.** The province added three bat species to its species at risk list in 2013, citing white-nose syndrome. Its list under the Endangered Species Act shows little brown myotis, northern myotis and tri-coloured bat as endangered.
 
 In practice, that means we can't harm the bats, and we have to time the work carefully. Sealing an attic in early summer, when pups can't yet fly, would kill the young. Pushing bats out in the cold months, when they can't find insects or a hibernation site, would do the same to the adults.
 
-**Rabies.** Most bats don't carry rabies, but in Canada bats have been the source of most human rabies cases in recent decades. If you wake up with a bat in the room, or if a bat has touched a child or pet, don't release it. Close it into one room or trap it under a container without touching it, and call 811 or a doctor. Public health may want the bat tested. Never pick up a bat with bare hands.
+**Rabies.** Most bats don't carry rabies, but the Public Health Agency of Canada says that since 1967, every human rabies case in Canada has come from bats or from an exposure in another country. In Nova Scotia, the province's rabies page says only the bat strain has been found here. If you wake up with a bat in the room, or if a bat has touched a child or pet, don't release it. Close it into one room or trap it under a container without touching it. Wash any bite or scratch with soap and water, then contact your local Public Health office right away, or your vet if a pet was exposed. Public health may want the bat tested. Never pick up a bat with bare hands.
 
 ## How we exclude bats
 

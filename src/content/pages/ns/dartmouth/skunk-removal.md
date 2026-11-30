@@ -18,7 +18,7 @@ The province's nuisance skunk page says skunks rest by day in burrows, often one
 
 **Decks.** A raised back deck with open sides is a dry, sheltered den site. Many subdivision decks around Portland Hills, Port Wallace and the lakes were built with open framing or loose lattice underneath. A skunk only needs to dig a shallow scrape under one edge.
 
-**Lawns full of grubs.** A big, well-watered lawn can hold a lot of beetle grubs. Skunks dig small cone-shaped holes at night to get at them. When a whole lawn looks like it's been hit with a golf club overnight, it's usually a skunk.
+**Lawns full of grubs.** A big, well-watered lawn can hold a lot of beetle grubs. The province notes that in spring skunks often dig small pits in lawns and gardens looking for grubs, and they do it at night. When a whole lawn looks like it's been hit with a golf club overnight, it's usually a skunk.
 
 **Shed floors.** Small sheds set on blocks or straight on the ground leave a gap that a skunk can tunnel under.
 
@@ -75,7 +75,7 @@ Nova Scotia's rules give property owners a lot of room with skunks. The provinci
 
 Just because you can trap a skunk doesn't mean you should. A trapped skunk is frightened and likely to spray, and doing it in a subdivision means doing it next to your neighbours' windows. A mother trapped in spring leaves her young to starve. The province itself advises letting skunks that wander into garages and cellars leave on their own.
 
-**Disease.** The province says distemper is common in skunks and that rabies is a potential risk. A skunk out in daylight, stumbling, acting aggressive, having seizures or with discharge from the eyes or nose may be sick. Keep away, bring pets in, and report it to Natural Resources. If anyone is bitten or scratched, wash the wound and get medical advice. Call 811 for guidance, and keep pet rabies vaccinations up to date.
+**Disease.** The province says distemper is common in skunks and that rabies is a potential risk. A skunk out in daylight, stumbling, acting aggressive, having seizures or with discharge from the eyes or nose may be sick. Keep away, bring pets in, and report it to Natural Resources. The province's rabies page lists skunks among the wild animals most likely to carry rabies, though only the bat strain has been found in Nova Scotia so far. If anyone is bitten or scratched, wash the wound with soap and water, flush it for at least 15 minutes, and contact Public Health. Call 811 for guidance, and keep pet rabies vaccinations up to date.
 
 ## Keeping skunks out of your Dartmouth yard
 

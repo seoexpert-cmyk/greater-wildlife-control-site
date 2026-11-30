@@ -57,7 +57,7 @@ Commercial buildings see more birds and raccoons than squirrels. Starlings nest 
 
 ## Nova Scotia law and health risks
 
-Nova Scotia's rules differ by species. You need a permit from a Department of Natural Resources office to trap or shoot a raccoon. Owners or their agents can take skunks to prevent damage, without poison. Flying squirrels are protected, and the province calls taking red squirrels a last resort.
+Nova Scotia's rules differ by species. Live-catching a nuisance raccoon in a box trap needs no permit, provided it's released at once on Crown land or on private land with the owner's consent; a permit is needed to kill one. An older provincial page disagrees on trapping, so confirm with a local Department of Natural Resources office. Owners or their agents can take skunks to prevent damage, without poison. Flying squirrels are protected, and the province calls taking red squirrels a last resort.
 
 Bats need special care. In the consolidated Nova Scotia endangered species list we checked, the little brown myotis, northern myotis and tri-coloured bat are endangered, and they're endangered under the federal Species at Risk Act too. We don't exclude bats while pups are flightless.
 

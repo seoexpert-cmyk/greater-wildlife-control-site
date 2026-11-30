@@ -41,7 +41,7 @@ The northern flying squirrel is protected. The province says it can't be trapped
 
 Because a night-time noise could easily be flying squirrels, we don't start with traps. We confirm the species, and then we use exclusion, which works for both and keeps you clear of the rules.
 
-**Health and safety.** Squirrels aren't a typical rabies risk, but a cornered squirrel bites hard, so don't reach for one. The bigger danger is fire. The province lists chewed electrical wiring as part of the damage squirrels do once inside. If you see chewed wires in the attic or garage, have an electrician check them. Wear a mask and gloves around nests and droppings.
+**Health and safety.** Squirrels aren't a typical rabies risk, and the province's rabies page says rodents such as squirrels rarely become infected. Still, a cornered squirrel bites hard, so don't reach for one. The bigger danger is fire. The province lists chewed electrical wiring as part of the damage squirrels do once inside. If you see chewed wires in the attic or garage, have an electrician check them. Wear a mask and gloves around nests and droppings.
 
 ## Red squirrel or flying squirrel: how to tell from inside the house
 

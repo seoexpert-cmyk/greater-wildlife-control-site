@@ -6,7 +6,7 @@ path: "/ns/halifax/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll start with the honest answer: there are no wild opossums in Halifax. The Virginia opossum, the only marsupial in Canada, lives in southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. The Canadian Encyclopedia's account of the species doesn't place it anywhere in the Atlantic provinces, and I've never seen one on the peninsula.
+I'll start with the honest answer: Halifax isn't opossum country. The Virginia opossum, Canada's only marsupial, reaches north into southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. The Canadian Encyclopedia says that range is slowly spreading north, but its account doesn't place the species anywhere in the Atlantic provinces, and I've never seen one on the peninsula.
 
 So why do people search for opossum removal in Halifax? Usually because they saw something at night that didn't look like a cat or a squirrel. A pale, pointed face caught by a doorbell camera. A long bare tail disappearing under a shed. A grey animal waddling along a fence in the North End. Those are real animals, and they're worth dealing with. They just aren't opossums.
 
@@ -35,7 +35,7 @@ This page explains what you probably saw, how to tell, and what we do about each
 
 Every animal on that list needs a different plan, and some have different rules.
 
-Nova Scotia's nuisance raccoon page says raccoons are furbearers protected under the province's Wildlife Act, and that trapping or shooting one requires a permit from the local Natural Resources office. The province's raccoon page also warns about raccoon roundworm in droppings. Rats are handled as a pest problem instead, with sealing, sanitation and trapping inside the building.
+Nova Scotia classes raccoons as furbearers with legal protection. The province's nuisance raccoon page says trapping or shooting one requires a permit from the local Natural Resources office, while the current General Wildlife Regulations allow a nuisance raccoon to be caught in a box trap without a permit, as long as it's released without delay on Crown land or on private land with the owner's consent. Killing one needs a permit. The province's raccoon page also warns about raccoon roundworm in droppings. Rats are handled as a pest problem instead, with sealing, sanitation and trapping inside the building.
 
 Treating a rat like a raccoon wastes time. A one-way door built for a raccoon does nothing about rats chewing through a foundation gap the size of a coin. Treating a raccoon like a rat can mean a mother is trapped and her kits are left in your attic.
 
@@ -43,9 +43,9 @@ Treating a rat like a raccoon wastes time. A one-way door built for a raccoon do
 
 **Rats.** Norway rats can carry diseases and contaminate food and surfaces with urine and droppings. Don't sweep up droppings dry. Wet them with a disinfectant first, wear gloves and a mask, and throw out anything they've soiled.
 
-**Raccoons.** The province warns that raccoon latrines can hold roundworm eggs that cause serious illness if swallowed, especially near where children play. Its raccoon page says no rabies cases had been reported in Nova Scotian raccoons, but it still advises staying away from any raccoon acting strangely and telling Natural Resources.
+**Raccoons.** The province warns that raccoon latrines can hold roundworm eggs that cause serious illness if swallowed, especially near where children play. Its raccoon page says no rabies cases have been reported in Nova Scotian raccoons, and the provincial rabies page says only the bat strain has been found here. The province still advises staying away from any raccoon acting strangely and telling Natural Resources.
 
-If you or a pet is bitten or scratched by any wild animal, wash the wound with soap and water and get medical advice. In Nova Scotia you can call 811 for help deciding what to do.
+If you or a pet is bitten or scratched by any wild animal, wash the wound with soap and water, flush it for at least 15 minutes, and contact Public Health, or your vet for a pet. In Nova Scotia you can also call 811 for help deciding what to do.
 
 ## What to do while you wait
 

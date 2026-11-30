@@ -6,7 +6,7 @@ path: "/ns/halifax/groundhog-removal"
 source: "Claude draft"
 ---
 
-Groundhogs are real Nova Scotians. The Shubenacadie Wildlife Park, run by the province, describes the groundhog as one of only two true hibernators in Nova Scotia. They're common in fields, fence rows and rock piles across the province, and they turn up in Halifax wherever a yard offers soft ground, cover and something green to eat.
+Groundhogs are real Nova Scotians. The Shubenacadie Wildlife Park, run by the province, describes the groundhog as one of only two true hibernators in Nova Scotia. The park calls them a familiar sight in fields, fence rows and rock piles, and they turn up in Halifax wherever a yard offers soft ground, cover and something green to eat.
 
 On the dense middle of the peninsula, groundhog calls are less common than raccoon or squirrel calls. The open, grassy country they prefer is mostly found at the edges: larger lots, yards near bigger green spaces, and the parts of Halifax off the peninsula where the houses spread out and back onto woods. When a groundhog does settle in a city yard, though, it tends to pick the worst possible spot, right under a shed floor, a deck or the corner of a foundation.
 
@@ -55,9 +55,9 @@ Timing helps too. Groundhogs are out in the day, especially morning and late aft
 
 ## What the law and health side looks like
 
-Groundhogs are wildlife under Nova Scotia's Wildlife Act, and the province's Department of Natural Resources is the agency to ask about trapping and permits. We don't trap and haul groundhogs away. Exclusion works better in a city yard, and moving a mother in spring would leave her young behind in the burrow.
+Nova Scotia's General Wildlife Regulations list the woodchuck, which is the same animal as the groundhog, among the species a property owner or occupier, or their agent, may hunt at any time of year to prevent damage to property. Rules on methods still apply, and the province's Department of Natural Resources is the agency to ask. Being allowed to doesn't make it the best plan, and we don't trap and haul groundhogs away. Exclusion works better in a city yard, and moving a mother in spring would leave her young behind in the burrow.
 
-Groundhogs aren't aggressive, but they will bite if cornered, and any wild animal can carry disease. Rabies is rare in Nova Scotia, but if you or your pet is bitten, wash the wound and call 811 or a doctor for advice. Keep dogs away from active burrows; a dog that digs into one can get bitten.
+Groundhogs aren't aggressive, but they will bite if cornered, and any wild animal can carry disease. The province's rabies page says only the bat strain of rabies has been found in Nova Scotia, but if you or your pet is bitten, wash the wound with soap and water and flush it for at least 15 minutes, then call Public Health or 811 for advice, or your vet for a pet. Keep dogs away from active burrows; a dog that digs into one can get bitten.
 
 Collapsing ground is the more common risk. Don't drive a lawn tractor or set heavy items over an active burrow, and keep children from playing on top of one.
 

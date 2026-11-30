@@ -49,9 +49,9 @@ If the attic noise is light and quick, and mostly in the morning, consider squir
 
 ## Rules, rabies and roundworm in Nova Scotia
 
-Nova Scotia's Wildlife Act protects raccoons as furbearers. The province's nuisance raccoon page says anyone who wants to trap or shoot a raccoon needs a permit from the local Natural Resources office first. The Department of Natural Resources is the place to ask about permits or report a raccoon that seems sick.
+Nova Scotia's Wildlife Act protects raccoons as furbearers. The current regulations let you live-catch a nuisance raccoon in a box trap with no permit, provided you release it without delay on Crown land, or on private land where the owner agrees. Killing a raccoon does take a permit. Because the province's older nuisance raccoon page still says a permit is needed to trap, ask your local Department of Natural Resources office before you start. It's also where to report a raccoon that seems sick.
 
-Nova Scotia doesn't use Ontario's 1 km release rule. The provincial guidance suggests that any live-caught raccoon be released in a remote wooded area far from where it was caught. We rarely trap and relocate. A relocated mother leaves her kits behind, a raccoon dropped in strange territory often doesn't make it, and your roof still has a hole in it.
+Nova Scotia doesn't use Ontario's 1 km release rule. Release rules here are the ones in the provincial regulations above. We rarely trap and relocate. A relocated mother leaves her kits behind, a raccoon dropped in strange territory often doesn't make it, and your roof still has a hole in it.
 
 **Rabies.** The province's public health rabies page says the raccoon strain has been found in New Brunswick, Ontario and the United States, but not in Nova Scotia. The only strain found here has been the bat strain, in bats, two foxes and a cat. Raccoons remain on the high-risk list, so stay clear of any raccoon that's stumbling, circling or oddly unafraid, and call Natural Resources. Anyone bitten or scratched should wash the wound with soap and water for a full 15 minutes, then contact Public Health.
 

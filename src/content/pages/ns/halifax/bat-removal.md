@@ -6,7 +6,7 @@ path: "/ns/halifax/bat-removal"
 source: "Claude draft"
 ---
 
-Nova Scotia's bats have had a terrible fifteen years. White-nose syndrome, a fungal disease, reached the region around 2011, and little brown and northern long-eared bats here have dropped by more than 90 per cent, according to CBC reporting from early 2025. Researchers quoted in that story say the population may now have levelled off, and a few caves are holding slightly more bats than before. But recovery could take decades, because a female has only one pup a year.
+Nova Scotia's bats have had a terrible fifteen years. White-nose syndrome, a fungal disease, has been tied to the collapse of hibernating bats in Nova Scotia and New Brunswick since 2011, and little brown and northern long-eared bats here have dropped by more than 90 per cent, according to CBC reporting from early 2025. A researcher quoted in that story says the population has now levelled off, and a few caves are holding slightly more bats than before. But recovery could take decades, because a female has only one pup a year.
 
 So when a Halifax homeowner finds bats in the attic, the bats are often the rarest animals in the building. That's why bat removal in Halifax is mostly about timing and careful sealing, not removal in the usual sense. The bats leave on their own, and we make sure they can't come back in.
 
@@ -35,13 +35,13 @@ Summer colonies of little brown bats are usually females gathering to give birth
 
 Bats are protected in a way that few other house animals are.
 
-**Federally.** Under the Species at Risk Act, little brown myotis, northern myotis and tri-coloured bat are listed as endangered. The federal government added them by emergency order in December 2014 because of white-nose syndrome.
+**Federally.** Under the Species at Risk Act, little brown myotis, northern myotis and tri-coloured bat are listed as endangered. The federal government added them by emergency order in late 2014 because of white-nose syndrome.
 
-**In Nova Scotia.** In July 2013 the province added three bat species, including the tri-coloured bat, to its list of species at risk. The province's news release said the bats had seen an estimated 90 per cent drop in two years from white-nose syndrome. It also asked people to stay out of caves and old mines so the fungus doesn't spread.
+**In Nova Scotia.** In July 2013 the province added three bat species to its list of species at risk. The province's list under the Endangered Species Act shows all three, little brown myotis, northern myotis and tri-coloured bat, as endangered. The province's news release at the time said the bats had seen an estimated 90 per cent drop in two years from white-nose syndrome. It also asked people to stay out of caves and old mines so the fungus doesn't spread.
 
 What that means in practice: you can't harm or kill these bats, and you need to be careful about when you seal them out. If a maternity colony is sealed out in early summer, the flightless pups are trapped inside and die. With populations this low, losing one colony matters.
 
-**Rabies.** Of all the animals that end up inside Halifax homes, bats are the one that raises the rabies question most often. Most bats don't carry it, but you can't tell by looking. If a bat has touched or bitten anyone, or if you wake up with a bat in the room, don't let it go. Close the door, and if it's safe, trap it under a container. Then call 811 or a doctor for advice, since public health may want the bat tested. Never handle a bat with bare hands.
+**Rabies.** Of all the animals that end up inside Halifax homes, bats are the one that raises the rabies question most often. The province's rabies page says only the bat strain of rabies has been found in Nova Scotia, in bats, two foxes and a cat. Most bats don't carry it, but you can't tell by looking, and the province notes that a bat bite can be hard to see. If a bat has touched or bitten anyone, or if you wake up with a bat in the room, don't let it go. Close the door, and if it's safe, trap it under a container. Wash any bite or scratch with soap and water, then contact your local Public Health office right away, as the province advises. Public health may want the bat tested. If a pet was exposed, call your vet. Never handle a bat with bare hands.
 
 ## How we get bats out of Halifax homes
 
