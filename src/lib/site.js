@@ -120,3 +120,6 @@ export function heroFor(city) {
   }
   return undefined;
 }
+
+import SERVICE_IMAGES from '@/data/serviceImages.json';
+export const serviceImage = (slug) => SERVICE_IMAGES[slug];
