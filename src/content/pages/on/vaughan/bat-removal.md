@@ -33,7 +33,7 @@ In York Region, two species turn up in houses far more than the rest.
 
 The **big brown bat** is the one we handle most. It's a sturdy animal, it doesn't mind a chilly attic, and some of them spend the winter inside a building instead of heading to a cave. A colony in a house can be anything from a handful of bats to a few hundred.
 
-The **little brown myotis** used to be everywhere. White-nose syndrome hit it hard, and it's now listed as endangered under [Ontario's Endangered Species Act](https://www.ontario.ca/laws/regulation/260060). The northern myotis and the tri-coloured bat are on that list as well. Other species like the eastern red, hoary and silver-haired bats live around here too, but they mostly roost in trees, not attics.
+The **little brown myotis** used to be everywhere. White-nose syndrome hit it hard, and it's now listed as endangered, both in Ontario and under the federal Species at Risk Act. The northern myotis and the tri-coloured bat are listed as endangered too. Other species like the eastern red, hoary and silver-haired bats live around here too, but they mostly roost in trees, not attics.
 
 Every bat in Ontario is protected under the Fish and Wildlife Conservation Act. So killing them, poisoning them or trapping them isn't on the table, and with the endangered species the penalties are steeper. The only legal way to deal with a colony in a house is exclusion: give the bats a way out that doesn't let them back in, and seal everything else.
 

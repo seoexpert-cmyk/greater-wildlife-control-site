@@ -107,7 +107,7 @@ Wildlife control in Ontario is governed mainly by the Fish and Wildlife Conserva
 
 - **Release distance:** Ontario requires live-captured wildlife to be released within one kilometre of where it was caught. Moving an animal across town is not allowed, and it usually comes back anyway. The province explains the rules on its page about [wild animals damaging private property](https://www.ontario.ca/page/harass-capture-or-kill-wild-animal-damaging-private-property).
 - **Humane treatment:** Animals must not be caused unnecessary suffering, and poisoning wildlife is not an accepted method of removal.
-- **Protected species:** Some animals, including several bat species, are protected under Ontario's Endangered Species Act, which limits what can be done and when.
+- **Protected species:** Some animals, including several bat species, are protected as species at risk in Ontario and under the federal Species at Risk Act, which limits what can be done and when.
 - **Migratory birds:** Many native birds and their active nests are protected under the federal [Migratory Birds Convention Act](https://www.canada.ca/en/environment-climate-change/services/migratory-birds-legal-protection.html).
 - **Municipal bylaws:** Cities and towns set their own rules on matters such as discharging firearms and handling wildlife, and those apply on top of provincial law.
 
