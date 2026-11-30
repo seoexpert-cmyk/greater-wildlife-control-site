@@ -29,7 +29,7 @@ In established parts of Dieppe, the story is more about age: foundations that ha
 
 ## Rats and mice
 
-Dieppe shares the regional wet and dry sorting system with Moncton and Riverview, which means bags of food waste go out to the curb on a schedule. Rats learn that schedule. Keeping bags in a closed shed or bin until collection morning cuts down a lot of easy food.
+Dieppe shares the regional three-bag system with Moncton and Riverview (blue for recycling, green for organics, clear for garbage), which means bags of food waste go out to the curb on a schedule. Rats learn that schedule. Keeping bags in a closed shed or bin until collection morning cuts down a lot of easy food.
 
 Inside, I find mice coming through garage door corners, gaps around the main water or gas line, unsealed sump pits and the space behind dryer vents. In new homes, the sill gasket under the wall framing sometimes doesn't fully seal over an uneven foundation, and that's a common hidden entry.
 

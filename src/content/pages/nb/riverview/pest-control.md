@@ -47,7 +47,7 @@ We treat the nest directly and work with you on the moisture source. Treating an
 
 When nights turn cold in October, mice start moving into garages, basements and wall cavities. Homes beside wooded lots get more of them because the cover runs right to the foundation.
 
-Riverview's waste and recycling follow the same regional wet-dry sorting system as Moncton and Dieppe, with the Town's collection by-law covering how waste is set out. Bags of food waste left out overnight feed rats and attract raccoons, so keeping them in a closed bin or shed until collection morning helps.
+Riverview's waste and recycling follow the same regional three-bag system as Moncton and Dieppe (blue for recycling, green for organics, clear for garbage), with the Town's collection by-law covering how waste is set out. Bags of food waste left out overnight feed rats and attract raccoons, so keeping them in a closed bin or shed until collection morning helps.
 
 We seal mouse entries with steel wool and sealant, hardware cloth and door sweeps, then use enclosed traps where activity is heaviest. If there's any sign of rats, like burrows along the foundation or larger droppings, we check the yard as well as the house.
 

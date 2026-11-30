@@ -75,7 +75,7 @@ Riverview's plazas, offices, schools and apartment buildings deal with the same 
 
 Most wildlife problems start with something easy: food, shelter or a way up. A few habits help a lot.
 
-Keep garbage and green wet-waste bags in a closed shed or a bin with a tight lid until collection day, because raccoons learn the schedule fast. Bring pet food in at night and clean up under bird feeders. Close off the space under decks, steps and sheds with mesh buried in an L shape, bent outward, so skunks and groundhogs can't dig under it. Trim branches back from the roof, especially on lots with tall trees at the back. And each spring, walk around the house with binoculars and look at the vents, the soffit corners and the chimney top. Spotting a chewed corner in April is much easier to deal with than finding kits in June.
+Keep garbage and green organics bags in a closed shed or a bin with a tight lid until collection day, because raccoons learn the schedule fast. Bring pet food in at night and clean up under bird feeders. Close off the space under decks, steps and sheds with mesh buried in an L shape, bent outward, so skunks and groundhogs can't dig under it. Trim branches back from the roof, especially on lots with tall trees at the back. And each spring, walk around the house with binoculars and look at the vents, the soffit corners and the chimney top. Spotting a chewed corner in April is much easier to deal with than finding kits in June.
 
 ## Frequently asked questions
 
