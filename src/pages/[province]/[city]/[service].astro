@@ -5,7 +5,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import DynamicHero from '@/components/DynamicHero.jsx';
-import heroImages from '@/data/heroImages.json';
+import { heroFor } from '@/lib/site';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
 import ArticleSections from '@/components/ArticleSections.astro';
 import {
@@ -37,7 +37,7 @@ const faqs = article ? extractFaqs(article.body) : [];
 const hub = parentHubOf(city);
 const path = `/${city.province}/${city.slug}/${service.slug}`;
 // Use the article's own hero if it has one, otherwise the city page's hero
-const heroImage = article?.data.hero_image ?? heroImages[`/${city.province}/${city.slug}`];
+const heroImage = article?.data.hero_image ?? heroFor(city);
 const otherServices = services.filter((s) => s.slug !== service.slug);
 // Side images for article sections (stock site photos, alt text tied to this page).
 const sectionImages = [
@@ -65,13 +65,14 @@ const schema = [
   ...(faqs.length ? [faqSchema(faqs)] : []),
 ];
 ---
-<Base title={pageTitle(coreTitle)} description={description} schema={schema} image={heroImage}>
+<Base title={pageTitle(coreTitle)} description={description} schema={schema} image={heroImage} imageAlt={h1}>
   <DynamicHero
     eyebrow={`${service.category || 'Core Service'} · ${city.name}, ${prov}`}
     eyebrowIcon="service"
     title={h1}
     description={description}
     imageSrc={heroImage}
+    imageAlt={h1}
   />
 
   {article ? (

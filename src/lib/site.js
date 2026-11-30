@@ -105,3 +105,18 @@ export function faqSchema(faqs) {
     })),
   };
 }
+
+// Hero image for a city or hub page. Falls back to the parent hub's image (a town inside the
+// Greater X Area), then for a hub to its main city's image, so no location page shows the stock hero.
+import HERO_IMAGES from '@/data/heroImages.json';
+export function heroFor(city) {
+  const own = HERO_IMAGES[`/${city.province}/${city.slug}`];
+  if (own) return own;
+  const hub = parentHubOf(city);
+  if (hub) return heroFor(hub);
+  if (city.isHub) {
+    const main = city.slug.replace(/^greater-/, '').replace(/-area$/, '');
+    if (HERO_IMAGES[`/${city.province}/${main}`]) return HERO_IMAGES[`/${city.province}/${main}`];
+  }
+  return undefined;
+}
