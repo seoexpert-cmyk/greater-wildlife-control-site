@@ -1,0 +1,162 @@
+{
+  "/on/toronto": [
+    ["Do you fix the roof after the animal is out?", "Yes. Greater Wildlife Control technicians in Toronto repair chewed soffits, roof vents and fascia, and fit steel guards so raccoons can't reopen the same spot."],
+    ["Can you clean up the attic too?", "Yes. Our Toronto team removes soiled insulation and droppings, sanitises the attic and tops the insulation back up once the animals are gone."]
+  ],
+  "/on/hamilton": [
+    ["Can you cap my chimney once the raccoons are gone?", "Yes. Greater Wildlife Control technicians in Hamilton install chimney caps and seal flashing gaps, a common fix on older lower-city homes."],
+    ["Do you repair vents and soffit corners on the Mountain?", "Yes. Our Hamilton technicians replace damaged roof vents and soffit corners with chew-resistant guards after the animals are out."]
+  ],
+  "/on/ottawa": [
+    ["Do you repair roof damage after an eviction?", "Yes. Greater Wildlife Control technicians in Ottawa repair vents, soffits and flashing animals have torn open, timed around snow and protected chimney swifts."],
+    ["Can you replace the insulation animals ruined?", "Yes. Our Ottawa team removes contaminated attic insulation, sanitises the space and installs fresh insulation."]
+  ],
+  "/qc/montreal": [
+    ["Do you also seal the hole the animal used?", "Yes. Greater Wildlife Control technicians in Montreal close entry points with steel mesh and repair the roof, vent or soffit so animals can't return."],
+    ["Do you work on plex and flat roofs?", "Yes. Our Montreal technicians handle the flat roofs and parapets common on plexes, sealing vents and roof edges after wildlife damage."]
+  ],
+  "/qc/quebec-city": [
+    ["Can you fix the roof once the animals are evicted?", "Yes. Greater Wildlife Control technicians in Quebec City repair damaged vents, soffits and flashing, built to hold up under heavy snow."],
+    ["Do you clean the attic after squirrels or raccoons?", "Yes. Our Quebec City team removes droppings and soiled insulation and sanitises the attic before new insulation goes in."]
+  ],
+  "/bc/vancouver": [
+    ["Do you repair the roof after removing the animals?", "Yes. Greater Wildlife Control technicians in Vancouver repair roof vents, soffits and fascia and add screening built for wet coastal weather."],
+    ["Can you work on older character homes?", "Yes. Our Vancouver technicians repair animal damage on older character roofs with materials matched to the house."]
+  ],
+  "/bc/victoria": [
+    ["Do you fix animal damage on older Victoria roofs?", "Yes. Greater Wildlife Control technicians in Victoria repair vents, soffits and roof edges on older homes once the animals are out."],
+    ["Can you handle downtown flat roofs?", "Yes. Our Victoria team seals vents and roof edges on flat commercial roofs after wildlife or bird damage."]
+  ],
+  "/ab/calgary": [
+    ["Do you also repair the roof?", "Yes. Greater Wildlife Control technicians in Calgary repair vents, soffits and shingles animals have damaged, using guards tough enough for Chinook swings and hail."],
+    ["Can you clean up an attic after squirrels?", "Yes. Our Calgary team removes nesting material and soiled insulation, sanitises the attic and replaces the insulation."]
+  ],
+  "/ab/edmonton": [
+    ["Can you repair the entry hole after removal?", "Yes. Greater Wildlife Control technicians in Edmonton repair roof vents, soffits and fascia and seal them against deep-cold expansion and contraction."],
+    ["Do you replace attic insulation?", "Yes. Our Edmonton team removes contaminated insulation and installs new insulation once the attic is sanitised."]
+  ],
+  "/mb/brandon": [
+    ["Do you repair wind- and animal-damaged roof spots?", "Yes. Greater Wildlife Control technicians in Brandon repair soffits, vents and flashing that animals have opened up along wind-worn edges."],
+    ["Do you work on older brick buildings and flat roofs?", "Yes. Our Brandon technicians seal vents and roof edges on older brick buildings and flat roofs after wildlife damage."]
+  ],
+  "/mb/winnipeg": [
+    ["Do you fix the roof once the animals are gone?", "Yes. Greater Wildlife Control technicians in Winnipeg repair vents, soffits and shingles and fit guards that hold up to hail, wind and ice."],
+    ["Can you clean and re-insulate the attic?", "Yes. Our Winnipeg team removes droppings and soiled insulation, sanitises the attic and installs fresh insulation."]
+  ],
+  "/sk/regina": [
+    ["Do you repair roof damage after removal?", "Yes. Greater Wildlife Control technicians in Regina repair vents, soffits and roof edges, often where elm branches gave animals a way up."],
+    ["Can you clean up the attic as well?", "Yes. Our Regina team removes nesting material and contaminated insulation and sanitises the attic."]
+  ],
+  "/sk/saskatoon": [
+    ["Do you also repair roofs and garages?", "Yes. Greater Wildlife Control technicians in Saskatoon repair house roofs, garage roofs and flat roofs that animals have damaged."],
+    ["Can you replace insulation after an infestation?", "Yes. Our Saskatoon team removes soiled insulation, sanitises the attic and puts new insulation back in."]
+  ],
+  "/ns/halifax": [
+    ["Do you repair the roof after taking out the animals?", "Yes. Greater Wildlife Control technicians in Halifax repair vents, soffits and flashing with materials picked for salt air and freeze-thaw."],
+    ["Can you deal with gulls on flat roofs?", "Yes. Our Halifax team installs bird deterrents and repairs flat-roof vents and edges, working around nesting rules for protected birds."]
+  ],
+  "/ns/sydney": [
+    ["Do you fix roof damage on older company houses?", "Yes. Greater Wildlife Control technicians in Sydney repair vents, soffits and roof edges on older homes once wildlife is removed."],
+    ["Can you clean the attic after raccoons?", "Yes. Our Sydney team removes droppings and contaminated insulation and sanitises the attic before re-insulating."]
+  ],
+  "/nb/moncton": [
+    ["Do you also repair the roof?", "Yes. Greater Wildlife Control technicians in Moncton repair vents, soffits and shingles damaged by animals, on older homes and newer builds alike."],
+    ["Can you remove insulation animals have soiled?", "Yes. Our Moncton team removes contaminated insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/nb/saint-john": [
+    ["Do you repair roofs after wildlife damage?", "Yes. Greater Wildlife Control technicians in Saint John repair vents, flashing and roof edges built for Fundy fog and wind."],
+    ["Do you work on Uptown flat roofs?", "Yes. Our Saint John team seals vents and roof edges on Uptown flat roofs after animal or bird damage."]
+  ],
+  "/nl/corner-brook": [
+    ["Do you repair the roof once the animals are out?", "Yes. Greater Wildlife Control technicians in Corner Brook repair vents, soffits and gables, including older steep roofs in the Townsite."],
+    ["Can you clean up the attic as well?", "Yes. Our Corner Brook team removes nesting material and soiled insulation and sanitises the attic."]
+  ],
+  "/nl/st-johns": [
+    ["Do you fix roof damage on row houses?", "Yes. Greater Wildlife Control technicians in St. John's repair vents, soffits and shared roof edges on row houses and newer homes."],
+    ["Can you replace insulation after animals?", "Yes. Our St. John's team removes contaminated insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/pe/charlottetown": [
+    ["Do you repair roofs after animal removal?", "Yes. Greater Wildlife Control technicians in Charlottetown repair vents, soffits and flashing, and work within heritage rules where they apply."],
+    ["Can you clean up the attic?", "Yes. Our Charlottetown team removes droppings and soiled insulation and sanitises the attic."]
+  ],
+  "/pe/summerside": [
+    ["Do you fix animal damage on older downtown roofs?", "Yes. Greater Wildlife Control technicians in Summerside repair vents, soffits and roof edges, using materials that stand up to salt wind off the bay."],
+    ["Can you clean and re-insulate the attic?", "Yes. Our Summerside team removes contaminated insulation, sanitises the attic and puts new insulation in."]
+  ],
+  "/on/brampton": [
+    ["Do you also repair the roof vents animals chewed?", "Yes. Greater Wildlife Control technicians in Brampton replace damaged roof vents and soffits and add steel guards so animals can't get back in."],
+    ["Can you clean the attic after raccoons?", "Yes. Our Brampton team removes droppings and soiled insulation, sanitises the attic and re-insulates."]
+  ],
+  "/qc/beauport": [
+    ["Do you repair the roof after the animals leave?", "Yes. Greater Wildlife Control technicians in Beauport repair vents, soffits and flashing on older and newer homes, built to handle heavy snow."],
+    ["Can you work with older roofing materials?", "Yes. Our Beauport team repairs animal damage on older roofs with materials matched to what's already there."]
+  ],
+  "/bc/burnaby": [
+    ["Do you fix roofs animals reached from the trees?", "Yes. Greater Wildlife Control technicians in Burnaby repair vents, soffits and roof edges and screen the spots where branches give animals access."],
+    ["Can you cap chimneys on older houses?", "Yes. Our Burnaby team installs chimney caps and seals flashing on older houses after wildlife is removed."]
+  ],
+  "/ab/airdrie": [
+    ["Do you also repair roof damage?", "Yes. Greater Wildlife Control technicians in Airdrie repair vents, soffits and shingles animals have damaged, with guards made to take prairie hail."],
+    ["Can you clean up after squirrels in the attic?", "Yes. Our Airdrie team removes nesting material and soiled insulation and sanitises the attic."]
+  ],
+  "/mb/headingley": [
+    ["Do you repair roofs on rural properties?", "Yes. Greater Wildlife Control technicians in Headingley repair vents, soffits and roof edges on homes and outbuildings after wildlife removal."],
+    ["Can you replace damaged insulation?", "Yes. Our Headingley team removes contaminated insulation, sanitises the attic and installs fresh insulation."]
+  ],
+  "/sk/martensville": [
+    ["Do you fix roof damage on newer homes?", "Yes. Greater Wildlife Control technicians in Martensville repair vents, soffits and rooflines on newer homes after animals get in."],
+    ["Can you clean the attic after an animal problem?", "Yes. Our Martensville team removes droppings and soiled insulation and sanitises the attic."]
+  ],
+  "/ns/bedford": [
+    ["Do you repair woodpecker and animal damage?", "Yes. Greater Wildlife Control technicians in Bedford repair siding, soffits and vents damaged by woodpeckers, squirrels and raccoons."],
+    ["Can you clean up the attic afterwards?", "Yes. Our Bedford team removes nesting material and contaminated insulation and sanitises the attic."]
+  ],
+  "/nb/dieppe": [
+    ["Do you also repair the roofline?", "Yes. Greater Wildlife Control technicians in Dieppe repair vents, soffits and the spots where garage and house roofs meet."],
+    ["Can you replace soiled insulation?", "Yes. Our Dieppe team removes contaminated insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/nl/massey-drive": [
+    ["Do you repair roofs and outbuildings?", "Yes. Greater Wildlife Control technicians in Massey Drive repair vents, chimneys and roof edges on homes and outbuildings after wildlife removal."],
+    ["Can you clean up the attic?", "Yes. Our Massey Drive team removes nesting material and soiled insulation and sanitises the attic."]
+  ],
+  "/pe/cornwall": [
+    ["Can you stop birds nesting in roof vents?", "Yes. Greater Wildlife Control technicians in Cornwall screen roof and dryer vents and repair the damage once nests are cleared at the right time."],
+    ["Do you repair the roof after animals?", "Yes. Our Cornwall team repairs vents, soffits and roof edges exposed to wind off the fields."]
+  ],
+  "/on/burlington": [
+    ["Do you repair the roof once the animals are out?", "Yes. Greater Wildlife Control technicians in Burlington repair vents, soffits and shingles and fit guards to keep the repair working."],
+    ["Can you clean the attic too?", "Yes. Our Burlington team removes droppings and soiled insulation, sanitises the attic and re-insulates."]
+  ],
+  "/qc/brossard": [
+    ["Do you seal the roof after an eviction?", "Yes. Greater Wildlife Control technicians in Brossard repair vents and soffits and finish the job with steel guards after the animals are out."],
+    ["Can you replace attic insulation?", "Yes. Our Brossard team removes contaminated insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/bc/esquimalt": [
+    ["Do you repair seaside roofs after animal damage?", "Yes. Greater Wildlife Control technicians in Esquimalt repair vents, soffits and roof edges with materials suited to salt air."],
+    ["Can you work on older homes along the Gorge?", "Yes. Our Esquimalt team repairs animal damage on older homes in Old Esquimalt and along the Gorge."]
+  ],
+  "/ab/cochrane": [
+    ["Do you fix foothills roofs after animals?", "Yes. Greater Wildlife Control technicians in Cochrane repair vents, soffits and shingles, with guards made for foothills wind and hail."],
+    ["Can you clean up the attic?", "Yes. Our Cochrane team removes nesting material and soiled insulation and sanitises the attic."]
+  ],
+  "/mb/shilo": [
+    ["Do you repair roofs in the Shilo area?", "Yes. Greater Wildlife Control technicians serving Shilo repair vents, soffits and flashing on private homes after wildlife removal."],
+    ["Can you replace insulation animals damaged?", "Yes. Our Shilo-area team removes contaminated insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/sk/pilot-butte": [
+    ["Do you repair roofs after animal damage?", "Yes. Greater Wildlife Control technicians in Pilot Butte repair vents, soffits and roof edges built to handle open-prairie wind."],
+    ["Can you clean the attic afterwards?", "Yes. Our Pilot Butte team removes droppings and soiled insulation and sanitises the attic."]
+  ],
+  "/ns/dartmouth": [
+    ["Do you repair roofs on older and newer homes?", "Yes. Greater Wildlife Control technicians in Dartmouth repair vents, soffits and flashing on older homes and newer subdivisions alike."],
+    ["Can you clean up the attic?", "Yes. Our Dartmouth team removes contaminated insulation and nesting material and sanitises the attic."]
+  ],
+  "/nb/quispamsis": [
+    ["Do you repair woodpecker and squirrel damage?", "Yes. Greater Wildlife Control technicians in Quispamsis repair siding, soffits and vents on wooded lots once the animals are dealt with."],
+    ["Can you replace attic insulation?", "Yes. Our Quispamsis team removes soiled insulation, sanitises the attic and installs new insulation."]
+  ],
+  "/nl/mount-pearl": [
+    ["Do you screen roof vents against birds and squirrels?", "Yes. Greater Wildlife Control technicians in Mount Pearl screen roof vents and repair soffits after birds or red squirrels get in."],
+    ["Do you work on commercial roofs too?", "Yes. Our Mount Pearl team repairs vents and roof edges on commercial buildings along the main roads."]
+  ]
+}

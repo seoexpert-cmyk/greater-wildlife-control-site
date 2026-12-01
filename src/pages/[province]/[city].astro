@@ -6,7 +6,8 @@ import DynamicHero from '@/components/DynamicHero.jsx';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
 import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema, citySlug, cityPath } from '@/lib/site.js';
 import { provinceLabel } from '@/lib/formatSlug';
-import { heroFor, serviceImage } from '@/lib/site';
+import { heroFor, serviceImage, faqSchema } from '@/lib/site';
+import BRAND_FAQ from '@/data/cityBrandFaq.json';
 import { hasFrench, frPath } from '@/lib/i18n';
 
 export function getStaticPaths() {
@@ -30,7 +31,9 @@ const heroImage = heroFor(city);
 const alternates = hasFrench(city)
   ? [{ hreflang: 'en-CA', href: path }, { hreflang: 'fr-CA', href: frPath(city) }, { hreflang: 'x-default', href: path }]
   : [];
+const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
 const schema = [
+  ...(brandFaqs.length ? [faqSchema(brandFaqs)] : []),
   breadcrumbSchema(site, [['Home', '/'], ...(hub ? [[hub.name, `/${hub.province}/${hub.slug}`]] : []), [city.name, path]]),
 ];
 ---
@@ -101,6 +104,20 @@ const schema = [
       </>
     )}
   </section>
+
+  {brandFaqs.length > 0 && (
+    <section class="mx-auto max-w-[72rem] px-6 pb-16">
+      <h2 class="text-2xl font-bold text-stone-900">Quick answers for {city.name}</h2>
+      <div class="mt-6 grid gap-4 md:grid-cols-2">
+        {brandFaqs.map((f) => (
+          <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-stone-900">{f.q}</h3>
+            <p class="mt-2 text-stone-600">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
 
   <LeadCaptureForm
     client:visible
