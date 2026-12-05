@@ -61,7 +61,7 @@ These are the three places opossums end up in Mississauga homes.
 
 **Crawl spaces and basements.** A loose or rusted foundation vent screen, a gap around a pipe or dryer vent, or a cracked window well.
 
-I had a call in Erindale where a family kept finding their recycling knocked over in the garage, and they blamed raccoons. When I got there and moved a few bins, there was an opossum curled up on a pile of folded moving boxes behind the freezer. It had been getting in under the side door, where the bottom of the door had swollen and the sweep had torn away, leaving a gap you could slide a hand through. We left the big door open a bit after dark and kept everyone out of the garage, and it walked out on its own that night. The next day we put on a new heavy sweep and a metal threshold strip. <!-- generic anecdote: confirm or replace with a real job -->
+Garages are a common opossum spot in Erindale and other older neighbourhoods. Knocked-over recycling usually gets blamed on raccoons, but an opossum curled up behind a freezer or on a pile of boxes is just as likely. The way in is often under a side door where the bottom has swollen and the sweep has torn off. Leaving the big door open a bit after dark, with people and pets kept out, usually lets it walk out on its own. Then a heavy sweep and a metal threshold strip close the gap.
 
 Garages are often the easy ones like that. Decks and crawl spaces take more work, because you've got to find every opening first.
 
@@ -73,7 +73,7 @@ Opossums mate in late winter, usually starting in January or February. The young
 
 That means from roughly March through the summer, any female you find might be carrying young. Exclude a mother whose babies are in the den, and you've got orphans inside your crawl space or under your deck. That's cruel, it's against how Ontario expects you to handle wildlife on your property, and the smell later on is awful.
 
-One spring evening near Riverwood, a homeowner sent us a phone video from her back step. An opossum was coming out from under her deck with what looked like five or six babies hanging off her fur. Those young were already out of the pouch, but they weren't ready to be on their own. So we didn't put a door on that night. We checked a couple of times over the next few weeks, and once the young had dispersed and the mother wasn't using the spot anymore, we screened the deck. The family got to watch the whole thing from the kitchen window. <!-- generic anecdote: confirm or replace with a real job -->
+Spring is when you might see an opossum coming out from under a deck with five or six babies clinging to her fur. Those young are out of the pouch but not ready to be on their own, so that's not the night to put a door on. We check back over the next few weeks, and once the young have dispersed and the mother has stopped using the spot, we screen the deck.
 
 Waiting a few weeks isn't always what people want to hear. But it's the right call, and she usually moves on sooner than you'd think.
 

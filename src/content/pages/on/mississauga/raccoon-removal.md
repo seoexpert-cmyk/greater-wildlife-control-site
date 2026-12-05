@@ -43,9 +43,7 @@ When I walk one of these houses I spend most of my time at the joints:
 - **Old wall penetrations.** Dryer vents, bathroom fans and kitchen exhausts that have been moved or abandoned over the years.
 - **Chimneys** without a proper cap.
 
-I was on a backsplit in Lorne Park where the owners kept hearing scratching inside the wall beside the fridge, and then later above the family room. Years earlier somebody had redone the kitchen and moved the range hood, and the old exhaust duct was just cut off inside the wall. Outside, the hole behind the siding was still there, covered by nothing but the vinyl. The raccoon had popped that panel loose, climbed into the old duct opening and worked its way up into the attic over the lower level. You couldn't see any of it until we pulled the siding back.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Old renovations leave hidden doorways. On backsplits in Lorne Park and similar older areas, a kitchen redo sometimes moved the range hood and left the old exhaust duct cut off inside the wall, with the outside hole covered by nothing but vinyl siding. A raccoon can pop that panel loose, climb into the old duct and work its way up into the attic over the lower level. If you hear scratching in a kitchen wall and then over the family room, that route is worth checking. You won't see it until the siding comes off.
 
 The newer townhouses north of the 403, in places like Churchill Meadows and Meadowvale, have their own weak spots. Vinyl soffit flexes, the ridge and box vents are plastic, and the units share long rooflines, so one opening can give a raccoon access over several homes.
 
@@ -81,9 +79,7 @@ Raccoons love the space under a deck or a shed. It's dry, dark and close to food
 
 Shared decks on townhouses make it trickier, because the space under the deck often runs across two units.
 
-We had a call from a Meadowvale townhouse where a raccoon and her kits were living under a deck that spanned two backyards. Each neighbour figured the noise was coming from the other side, so nobody called for weeks. When we got there, the kits were old enough to be peeking out from behind the lattice in the evening. We set the one-way tunnel on the opening they were using, waited until they'd all moved out, and then put mesh along both units' sides of the deck with both owners on board.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Shared decks between townhouses are their own problem, and they're common in Meadowvale. When a raccoon family lives under a deck that spans two backyards, each neighbour tends to assume the noise is on the other side, and weeks go by. By the time the kits are peeking out from behind the lattice in the evening, they're usually old enough to follow their mother out. We set the one-way tunnel on the opening they're using, wait until they've all moved out, and mesh both units' sides of the deck with both owners on board.
 
 If your deck is shared, it's worth talking to your neighbour before we come out. Sealing only half of it doesn't do much.
 

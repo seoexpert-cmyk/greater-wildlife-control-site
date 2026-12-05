@@ -46,9 +46,7 @@ Squirrel incisors grow their whole life, which is why they gnaw on everything. I
 
 The older split-levels and backsplits in the south end tend to have wood fascia and gable trim that's been painted and repainted for years. Underneath, it can be soft. Newer townhouses in Churchill Meadows have the opposite problem: the materials are light, so there's not much for a squirrel to chew through.
 
-We got a call from a house in Streetsville where the noise was only above the bedroom over the garage. From the ground, the roof looked fine. Once I was up the ladder, I could see the eavestrough at the garage corner had pulled away from the fascia by about a finger's width. The squirrel had squeezed in behind it, chewed the corner of the fascia, and walked straight into the garage attic, then over to the house side. Rehanging that gutter properly and putting steel behind it closed the whole thing off.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Gutters are an easy way in that's hard to see from the ground. On houses in Streetsville and elsewhere, an eavestrough that has pulled away from the fascia by a finger's width at a garage corner leaves just enough room for a squirrel to squeeze behind it, chew the fascia and get into the garage attic, then across to the house. If the noise is only above the room over the garage, check there. Rehanging the gutter properly with steel behind it closes it off.
 
 ## Check for babies before anything gets sealed
 
@@ -79,9 +77,7 @@ Here's the order we do things in:
 
 One thing I always mention: foam and caulk by themselves don't stop squirrels. They chew through foam like it isn't there. It has to be metal.
 
-The other job I want to tell you about was in Mineola. The owners kept finding little reddish slivers of wood on the patio below the side of the house. The gable end was finished in cedar shakes, and a couple near the top had dried out and split. A squirrel had chewed at the split, worked its way behind the shakes, and gotten into the attic beside the gable vent. We put steel mesh in behind the area, replaced the damaged shakes so it matched from the street, and screened the gable vent while we were up there.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Cedar shakes are another weak spot, common on gable ends in Mineola. When a couple of shakes near the top dry out and split, a squirrel can chew at the split and work its way behind them into the attic. Little reddish slivers of wood on the patio below are the clue. The repair is steel mesh behind the area, new shakes that match from the street, and a screen on the gable vent while the ladder is up.
 
 ## What about a cage trap from the hardware store?
 

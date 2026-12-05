@@ -45,7 +45,7 @@ And the menu is good. Grubs in irrigated lawns, compost under a lid that doesn't
 
 ## The retaining wall in Bronte
 
-Not every skunk den is under a deck. On a ravine-backed lot in Bronte, the owners kept smelling skunk near the bottom of the garden but couldn't find a hole anywhere near the house. The yard stepped down toward the valley with a couple of tiers of old landscape timbers, and the bottom row had started to rot and lean out. Behind the lowest timber, a skunk had dug a tunnel back into the soft fill and lined it with leaves. We fitted a one-way door over the gap, and once it had moved out we dug mesh in along the base of the wall and the owners lined up a landscaper to replace the rotten timbers. <!-- generic anecdote: confirm or replace with a real job -->
+Not every skunk den is under a deck. On ravine-backed lots in Bronte, yards often step down toward the valley in tiers of old landscape timbers, and when the bottom row rots and leans out, a skunk can tunnel back into the soft fill behind it. If you smell skunk near the bottom of the garden but can't find a hole near the house, check there. A one-way door goes over the gap, mesh goes in along the base of the wall once it has moved out, and the rotten timbers should be replaced.
 
 If you've got timber or stone walls holding back a slope, check the bottom course every spring. Skunks love that loose fill.
 
@@ -94,7 +94,7 @@ If there's a litter, we have two ways to go. If the kits can be reached safely, 
 
 Skunks are opportunists. Anything that sits on the ground with a hollow under it is fair game.
 
-In River Oaks, a family called because their kids kept finding little holes dug in the sandbox under the backyard play fort. The fort's lower deck sat on landscape timbers right on the dirt, and there was a gap at the back where the timbers didn't quite meet. A skunk was living under the deck boards, directly beneath the slide. We set a one-way door at that gap, waited out a few nights, then ran buried mesh around the whole footprint so the kids could get their sandbox back. <!-- generic anecdote: confirm or replace with a real job -->
+Play forts are a common one. When the lower deck of a fort sits on timbers on bare dirt with a gap at the back, a skunk can live right under the slide. Little holes dug in a sandbox nearby are a clue. A one-way door at the gap, a few nights of waiting, then buried mesh around the whole footprint gets the yard back.
 
 Other places worth a look with a flashlight:
 

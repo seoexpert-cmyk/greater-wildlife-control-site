@@ -46,7 +46,7 @@ Skunks can also do some damage of their own. Steady burrowing under a slab or a 
 
 ## A front-steps story
 
-I went out to a newer home in Patterson where the family kept getting a skunk smell in the front hall, mostly at night. There was no hole in the lawn and nothing under the back deck. But right at the corner of the precast front steps, tucked behind a shrub, was a neat oval opening going straight down into the space under them. Those precast steps sit on the ground like a big hollow box, and the soil under one side had sunk enough to leave a cave. We put a one-way door on that opening, waited for the skunk to move out, then dug down along the open sides and closed them in with mesh. <!-- generic anecdote: confirm or replace with a real job -->
+Precast front steps are a common skunk den on newer homes in Patterson and other Vaughan subdivisions. They sit on the ground like a hollow box, and when the soil under one side sinks, it leaves a cave. A skunk smell in the front hall at night, with no hole in the lawn or under the deck, is the clue. Look for a neat oval opening at a corner of the steps, often hidden behind a shrub. A one-way door goes on that opening, and once the skunk is out we dig down along the open sides and close them in with mesh.
 
 ## The kit calendar
 
@@ -89,7 +89,7 @@ Skunks under poured or precast steps, porches and garage slabs are a slightly di
 
 A skunk wandering across your yard at night isn't an emergency. A few things are.
 
-One I see every year is a skunk in a window well. On a house in Thornhill, a homeowner came down to the basement in the morning and found a skunk sitting on the gravel at the bottom of the well, staring at her through the glass. It had fallen in overnight and couldn't climb the smooth metal sides. We slid a rough board in at a gentle angle so it could walk itself out after dark, kept everyone inside, and it was gone by morning. The next week we fitted covers on all the wells. <!-- generic anecdote: confirm or replace with a real job -->
+Skunks in window wells are a yearly call across Vaughan and Thornhill. One falls in overnight and can't climb the smooth metal sides. Keep everyone inside and slide a rough board in at a gentle angle so it can walk itself out after dark. It's usually gone by morning. Then put covers on all the wells.
 
 Call us right away for:
 

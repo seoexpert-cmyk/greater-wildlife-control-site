@@ -28,9 +28,7 @@ Greater Wildlife Control handles removal, exclusion, cleanup and prevention for 
 
 **Opossums** shelter in garages, sheds and crawl spaces. **Groundhogs** dig burrows that can undermine decks, sheds and foundations. **Chipmunks** tunnel along foundations, walkways and garden walls.
 
-Mice are the ones people underestimate. A couple who owned a townhouse in Springdale kept hearing a light pattering in the basement ceiling every evening, and the traps they set kept catching mice without the noise ever stopping. Outside, I found the gap. The hole drilled through the brick for the gas line was a lot bigger than the pipe, and the mortar around it had crumbled away. We sealed it with steel wool and mortar, fitted steel weep vents into the open weep holes beside it, and the pattering stopped within about a week.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Mice are the ones people underestimate. In townhouses around Springdale, a common pattern is light pattering in the basement ceiling every evening that traps never quite stop. The gap is usually outside: a hole drilled through the brick for the gas line that's much bigger than the pipe, with the mortar crumbled around it, or open weep holes nearby. Sealing those with steel wool, mortar and steel weep vents usually ends the noise within a week or so.
 
 ## Homes, rentals and commercial buildings
 
@@ -81,9 +79,7 @@ Animals rarely leave by themselves, and every week they stay costs you something
 - Fire is the one people don't see coming. Squirrels, raccoons and rodents chew wiring in attics and walls, and a damaged wire can short out with nobody noticing.
 - And the bill. Catch it early and it's usually one hole and a small cleanup. Leave it for months and the insulation is ruined and the repairs spread.
 
-Groundhogs are a good example of a slow problem. A homeowner in Snelgrove noticed his backyard shed had started to lean toward the ravine, and the door wouldn't close anymore. Behind it was a mound of fresh dirt and a burrow running under the shed floor, with a second opening coming out by the fence. A groundhog had been digging under there all summer, and the soil holding up one corner had washed out. We let it move out through a one-way door over the main burrow, closed the other one, and buried an L-shaped mesh apron around the shed so the next one would hit wire.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Groundhogs are a slow problem. On ravine lots around Snelgrove, the first sign is often a shed that starts to lean or a door that won't close. Behind it you'll find a mound of fresh dirt and a burrow running under the floor, often with a second opening by the fence. Over a summer the digging washes out the soil under one corner. We let the groundhog move out through a one-way door on the main burrow, close the second hole, and bury an L-shaped mesh apron around the shed so the next one hits wire.
 
 ## What you can do around the yard
 

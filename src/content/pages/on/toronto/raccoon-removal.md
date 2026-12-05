@@ -18,9 +18,7 @@ When I walk a house, I start at the corners. Where the soffit meets the fascia a
 
 They don't need much. A gap about the size of your fist is enough for a female looking for a place to have her litter.
 
-I remember a call on a semi where the homeowner was sure they were coming in through the chimney. They'd already paid for a cap. When we got up there, it was a soft corner on the back side of the house that you couldn't see from the street or the yard. That's why we go up on the roof instead of guessing from the driveway.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+A lot of homeowners are sure raccoons are coming in through the chimney and pay for a cap, only to find the real entry is a soft corner on the back side of the house that you can't see from the street or the yard. That's why we go up on the roof instead of guessing from the driveway.
 
 And don't forget under the deck and the shed. If the attic's sealed tight, that's the next place they'll try.
 
@@ -32,9 +30,7 @@ So here's my rule of thumb. If there's a raccoon in your attic between spring an
 
 If you just block the hole or trap the adult, the kits are stuck inside with nobody coming back for them. They die in the insulation or down a wall cavity, and now you've got a smell, flies, and a much uglier cleanup. It also puts you on the wrong side of Ontario's wildlife rules, which don't take kindly to orphaning young animals.
 
-We had a call one spring from a homeowner who kept hearing a high, chattering chirp in the wall above the kitchen window. They figured a bird had nested in the exhaust vent. When I opened up the soffit, there were four kits tucked into the cavity with their eyes barely open. Mom had been heading out every evening after dark, which is why nobody had ever spotted her. We set the kits in a warmed box right beside the opening, and she came back that night and carried them off one at a time.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+A high, chattering chirp in the wall above a kitchen window in spring is easy to blame on a bird in the exhaust vent. Often it's raccoon kits tucked into the soffit cavity, with the mother heading out after dark so nobody sees her. Where the kits can be reached safely, we lift them into a warmed box beside the opening, and she comes back at night and carries them off one at a time.
 
 Fall is the second rush. From September through November, raccoons are shopping for a winter spot. The upside is that by then the kits are big enough to follow mom, so getting the whole family out is a lot simpler.
 

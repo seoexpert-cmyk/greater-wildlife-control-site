@@ -42,9 +42,7 @@ The houses around Peel Village and the brick homes near the Four Corners and Gag
 
 Newer homes don't have rotten wood, but they've got other problems. Plastic box vents held on by a few nails. Ridge vents with plastic baffles under the cap shingles. Vinyl soffit that flexes when you press it. And plenty to climb: a downspout on a garage corner, stone veneer at the front door, a fence that runs right up to the side wall. Once a raccoon is on the garage roof, it's standing next to the second-floor soffit.
 
-The spot people forget is the underside of a bump-out. One family in Fletcher's Meadow called because the noise wasn't coming from the ceiling at all. It was under the floor of their son's bedroom, which hung out a couple of feet past the wall below it. A raccoon had pushed up the vinyl soffit panel under that overhang and was sleeping in the floor joists, right on top of the insulation. We fitted a one-way door to the soffit, let her leave, then closed the whole underside with steel mesh before putting new panels back on.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+The spot people forget is the underside of a bump-out. In Fletcher's Meadow and other newer Brampton subdivisions, a lot of houses have a bedroom that hangs a couple of feet past the wall below it, finished underneath with vinyl soffit. A raccoon can push up one of those panels and sleep in the floor joists right on top of the insulation, so the noise comes from under the bedroom floor instead of the ceiling. The fix is a one-way door on the soffit, then steel mesh across the whole underside before new panels go back on.
 
 ### Under the deck and the shed
 
@@ -70,9 +68,7 @@ Fall is the other rush. From September on, raccoons are looking for a winter spo
 
 Before anything goes on your house, I check the roof, the attic if the hatch allows it, the chimney, every vent, the soffits and gable ends, the deck and shed, and the foundation. I want the opening the raccoon is using now, the backup openings it could use next, and any sign of a litter. I'll also point out what's drawing it to the yard. You get photos and a plan, and the estimate comes out of that plan.
 
-Not every job is a house. A shop owner near Main Street downtown called about a brown stain spreading across the ceiling tiles over the back counter. The building had a flat roof, and up there a raccoon had chewed and pulled at the old flashing around a rooftop unit until there was a gap big enough to squeeze into the ceiling space. There was a latrine right beside it on the roof. We put the one-way door on that opening, gave it a few quiet nights, then sealed the curb with sheet metal and mesh.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Commercial buildings get them too. On the flat-roofed shops around downtown Brampton, the weak spot is usually old flashing around a rooftop unit. A raccoon pulls at it until there's a gap into the ceiling space, and the first sign inside is often a brown stain spreading across the ceiling tiles. Look for a latrine on the roof nearby. We put a one-way door on the opening, give it a few quiet nights, then seal the curb with sheet metal and mesh.
 
 ### Letting them walk out
 

@@ -28,7 +28,7 @@ This is the one with the fire risk. Nesting material packed against a duct full 
 
 A lot of homes in Glen Abbey and River Oaks have the laundry on the second floor, and the dryer vents up through the roof instead of out a wall. Those are harder to spot, because you can't see the cap from the yard.
 
-I remember one of those in Glen Abbey. The owner kept hearing tapping and scratching in the ceiling over the laundry closet, mostly in the morning, and the dryer had gotten slow enough that she'd started hanging things to dry. Up on the roof, the flap on the dryer cap was propped open by a solid plug of grass and lint, and a pair of sparrows were going in and out under it. We waited out that brood, then cleared the whole run from the roof down to the back of the dryer. It came out in handfuls. The old cap got swapped for a metal one with a guard spaced wide enough for lint to blow through. <!-- generic anecdote: confirm or replace with a real job -->
+Dryer vents are a common nest in Glen Abbey and other subdivisions where the dryer vents through the roof. The signs are tapping or scratching in the ceiling over the laundry, mostly in the morning, and a dryer that takes longer and longer. Up top, the flap on the cap is propped open by a plug of grass and lint. We wait out the brood, clear the whole run from the roof to the back of the dryer, and replace the cap with a metal one that has a guard spaced wide enough for lint to pass.
 
 ### Bathroom fans and kitchen range hoods
 
@@ -36,7 +36,7 @@ Most of these have a light plastic flap that's supposed to swing shut when the f
 
 With a bathroom fan, the giveaway is a mirror that stays fogged long after a shower, and eventually mildew on the ceiling, because the moist air can't get out. With a range hood it's cooking smells that hang around, a fan that sounds strained, and sometimes bits of debris coming down the wrong way.
 
-That last one surprised a homeowner in Kerr Village. Her 1950s house had a range hood vented straight out through the brick, and she kept finding bits of dried grass and the odd small feather on the stovetop in the morning. She assumed something was blowing in through a window. The flap on the outside hood had snapped off completely, starlings had built about a foot back into the duct, and loose bits were working their way down to the hood whenever the wind gusted. We pulled the nest once the young had left, cleaned and disinfected the duct, and fitted a metal hood with a working damper and a guard. <!-- generic anecdote: confirm or replace with a real job -->
+Older range hoods are easy to miss. Some 1950s houses in Kerr Village have a hood vented straight out through the brick, and if the outside flap has snapped off, starlings can build a foot or more back into the duct. Bits of dried grass or small feathers on the stovetop in the morning are the giveaway. We pull the nest once the young have left, clean and disinfect the duct, and fit a metal hood with a working damper and a guard.
 
 ### Furnace and water heater pipes
 

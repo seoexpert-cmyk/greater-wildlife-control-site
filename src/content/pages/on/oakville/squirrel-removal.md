@@ -34,9 +34,7 @@ Red squirrels are smaller, chattier and fiercely territorial. I find them more o
 
 Then there are flying squirrels. They're out at night, they're small, and they get through gaps you'd never suspect, so people tend to blame mice or raccoons.
 
-I was called to a home in Glen Abbey that backs onto the Sixteen Mile Creek valley, where the owners kept hearing soft thumps and skittering around 11 at night. They'd set mouse traps for weeks and caught nothing. Up in the attic, the droppings were tiny and there were a few separate nests, not one. When we came back at dusk and watched the roof, flying squirrels were gliding in and slipping under the end of the ridge vent where the cap didn't quite close. We put a one-way exit on that gap, closed the rest of the ridge with finer mesh than greys need, and sealed the end once they'd all gone.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Flying squirrels are common on lots that back onto the Sixteen Mile Creek valley in Glen Abbey. The signs are soft thumps and skittering around 11 at night, mouse traps that never catch anything, and tiny droppings spread across several separate nests in the attic. Watching the roof at dusk usually shows them gliding in and slipping under the end of a ridge vent where the cap doesn't quite close. We put a one-way exit on that gap, close the rest of the ridge with finer mesh than grey squirrels need, and seal the end once they've all gone.
 
 ## Where Oakville houses let them in
 
@@ -51,9 +49,7 @@ A squirrel has to gnaw constantly to keep its incisors worn down, so anything so
 
 Townhouse rows in River Oaks and parts of College Park have their own wrinkle. The roof runs across several units, and a chewed vent on one is often the first of a few along the same line. If your neighbour's had squirrels, it's worth having yours looked at too.
 
-A woman working from home in River Oaks called us because the scratching was right above her desk, every morning around the time her first video call started. From the yard, the roof looked fine. The trouble was lower: at some point a cable line had been run through the soffit, and the hole drilled for it was a lot bigger than the wire. A squirrel had chewed it out the rest of the way and was slipping in right alongside the cable. We put a one-way door on it, and once the squirrel was out we sealed around the line with a steel plate and collar, then went over the rest of the soffit while the ladder was up.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Cable and satellite lines are a common way in. When a line is run through the soffit, the hole drilled for it is often much bigger than the wire, and a squirrel can chew out the rest and slip in alongside it. If the scratching is right above one room every morning and the roof looks fine from the yard, look lower, where wires enter the soffit. A one-way door goes on the gap, then a steel plate and collar seal around the line once the squirrel is out.
 
 ## Two nursery seasons a year
 

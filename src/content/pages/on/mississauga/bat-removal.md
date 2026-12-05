@@ -80,7 +80,7 @@ The spots I check on every visit:
 
 Location plays a part too. Homes near the lake, from Port Credit through Mineola and Lorne Park out toward Rattray Marsh in Clarkson, sit beside a lot of insect-rich air on summer nights. So do the streets along the Credit River valley and near Riverwood Conservancy. Bats feed over the water and the trees, then roost in whatever warm building is close by.
 
-I had a call down in Port Credit, a couple of blocks from the lake, where the owners could hear soft scratching in the living room wall every evening and figured it was mice. There were no droppings anywhere inside. Outside, there was a little dark smear on the brick right where the chimney met the roof, and the flashing there had pulled away just enough to slip a finger under it. The bats were crawling in under that flashing and down into the wall cavity beside the chimney. Once the colony was out, the fix was new flashing, properly counter-flashed into the mortar. <!-- generic anecdote: confirm or replace with a real job -->
+Chimneys near the lake in Port Credit are a common entry. If you hear soft scratching in a wall beside the chimney every evening and find no droppings indoors, check outside where the chimney meets the roof. A small dark smear on the brick and flashing that has lifted enough to slip a finger under usually means bats are crawling in under it and down into the wall cavity. Once the colony is out, the fix is new flashing, properly counter-flashed into the mortar.
 
 ## Storefronts and flat roofs
 
@@ -98,7 +98,7 @@ Those jobs take more coordinating with owners, managers and tenants, and sometim
 6. **We wait.** Usually a week or two, longer if a cold or rainy stretch keeps the bats in.
 7. **We take the devices off and seal those last openings.** Any repairs, like a new chimney cap, a gable screen or a soffit section, happen here.
 
-Step three is where a lot of the real work gets done. On a Clarkson house with a wooden louvre up in the attic gable, the owners were sure the bats were coming out of the soffit above their back door, because that's where the droppings landed. At dusk, every single bat dropped out from between the louvre slats two metres higher up. There was no screen behind the louvre at all, so the colony had the whole attic. We put the exclusion netting over the louvre, sealed everything else, and once they were out we added heavy mesh behind the slats. <!-- generic anecdote: confirm or replace with a real job -->
+Step three is where a lot of the real work gets done, because the droppings don't always land under the gap the bats are using. On older Clarkson houses with a wooden louvre in the attic gable, droppings on the back step can make it look like the bats are coming out of the soffit above the door, when they're actually dropping out between the louvre slats two metres higher. Many of those louvres have no screen behind them at all. Watching the house at dusk settles it. The exclusion netting goes over the louvre, everything else gets sealed, and heavy mesh goes in behind the slats once the bats are out.
 
 We stand behind the sealing we do, in writing, and the paperwork spells out which areas are covered.
 

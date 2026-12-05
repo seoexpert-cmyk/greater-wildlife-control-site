@@ -42,7 +42,7 @@ And there's the patching history. On an older Mississauga roof I'll often find t
 
 Valleys are where two roof slopes meet, and all the water from both sides runs down them. That makes them the worst spot to have a hole.
 
-I did a job on a bungalow in Malton where the owners noticed a brown ring on the hallway ceiling after a heavy rain. Up on the roof, a raccoon had peeled back about a metre of shingles right along the back valley, where it had been trying to get into the attic. It hadn't fully broken through, but it had torn the underlayment, and water had been running straight onto the wood for weeks. Once the old shingles were off, the sheathing in that section was soft enough to push a screwdriver into. We made sure the animal wasn't using the attic, cut out and replaced the soft section of roof deck, ran new ice-and-water membrane down the full length of the valley, and reshingled it. <!-- generic anecdote: confirm or replace with a real job -->
+Valleys are where raccoon damage on a roof turns into a leak. On bungalows in Malton and elsewhere, a raccoon trying to get into the attic will often peel back shingles along the back valley. Even if it never breaks through, the torn underlayment lets water run onto the wood, and the first sign inside is a brown ring on a ceiling after heavy rain. By then the sheathing can be soft enough to push a screwdriver into. We make sure the animal isn't in the attic, cut out and replace the soft roof deck, run new ice-and-water membrane down the valley, and reshingle it.
 
 Not every valley is that bad. But if a raccoon has been working at one, I want to see what's under the shingles before I say it's fine.
 

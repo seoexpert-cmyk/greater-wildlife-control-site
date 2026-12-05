@@ -33,9 +33,7 @@ That last one, I'd call about right away. Same goes if a raccoon has actually ma
 
 When people picture a raccoon climbing onto a house, they picture a big tree hanging over the roof. On the older streets in Woodbridge, sure, that happens. But plenty of newer lots in Vellore Village and Patterson don't have a single mature tree, and it doesn't slow raccoons down one bit. They'll go up a downspout, the corner of the brick, a fence post next to the garage, or the stone veneer around the front entry. Once they're on a lower roof, the rest is a stroll.
 
-I was at a house in Patterson where the owners were sure nothing could reach their roof. No trees, nothing touching the house, so they figured it had to be squirrels. Then we found a muddy smear on the downspout at the corner of the attached garage, prints across the garage shingles, and a gap behind the dormer where the flashing met the vinyl siding. That raccoon was climbing the downspout, walking up the garage roof and slipping in behind the dormer every night. You'd never have seen that route from the backyard.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+No trees near the roof doesn't mean no raccoons. On newer houses in Patterson and elsewhere in Vaughan, a common route is up the downspout at the corner of an attached garage, across the garage shingles, and in behind a dormer where the flashing meets the vinyl siding. A muddy smear on the downspout and prints on the garage roof give it away. You'd never see that route from the backyard.
 
 Once they're up there, these are the spots they test:
 
@@ -54,9 +52,7 @@ Raccoons mate in late winter. The kits arrive anywhere from about March into Jun
 
 That's why, between March and July, we go into every raccoon job expecting a litter. We don't put a door on anything until we've looked. If you seal a hole, or trap the adult, while kits are inside, they die up there. You get the smell, the flies, a much nastier cleanup, and you've broken Ontario's wildlife rules on top of it.
 
-A family in Vellore Village had a roofer screw a new plastic vent down where the old one had been pulled off. Two nights later the raccoon was back, this time tearing open the ridge vent about a metre higher up. When we got into the attic, there was a litter of kits tucked into the insulation right under the ridge. That's why she was so determined to get back in, and it's why patching the hole she was using wasn't going to solve anything.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Patching the hole a raccoon is using can make things worse. If a roofer screws a new plastic vent down where an old one was torn off and the raccoon tears open the ridge vent a metre higher within a couple of nights, there are almost certainly kits in the insulation. A mother will get back to her young however she has to. That's why we check for babies before any opening gets closed.
 
 By summer, the young ones are out and about, poking at vents and soffits on their own, so we see a fresh round of damage in June, July and August. Then September through November is house-hunting season. Raccoons are looking for somewhere to spend the winter, and an attic with a soft spot gets picked fast.
 

@@ -18,7 +18,7 @@ Bat droppings and mouse droppings look a lot alike at first glance. Both are sma
 
 Where they land matters too. Mice leave droppings along baseboards and in cupboards. Bat droppings pile up under the spot where bats come and go, so you'll find them on a ledge, a deck board, the top of an air conditioner or a patch of mulch right below a gap in the roofline.
 
-Here's a job that shows how that works. A homeowner in Woodbridge kept finding a small heap of droppings on the outside ledge of an upstairs window, and wiping it off every few days. She'd assumed birds were sitting on the gable above it. When we looked up, the screen on the gable vent had a torn bottom corner, and the wood around it was stained dark and shiny. That night we watched bats crawl out of that corner one after another and drop straight down past her window before they flew off. <!-- generic anecdote: confirm or replace with a real job -->
+Droppings on a window ledge are a common first clue in Woodbridge. If you keep wiping a small heap off the outside ledge of an upstairs window, look up at the gable vent above it. A screen with a torn bottom corner and dark, shiny staining on the wood around it means bats. At dusk you can often watch them crawl out of that corner one after another and drop past the window before they fly off.
 
 Other things that point to a colony instead of a passing bat:
 
@@ -72,7 +72,7 @@ Think about a typical home in Maple or the newer parts of Kleinburg. Several gab
 
 A bat doesn't chew its way in like a squirrel. It just needs a gap of about a centimetre. If you can slide a carpenter's pencil into a gap on edge, a bat can probably get through it.
 
-I remember a house in Maple where the owners had a bat inside twice in one July and were sure it was coming down the chimney. There was no chimney. When I went up the ladder, a long run of aluminum fascia along the back of the house had bowed out from the wood behind it, leaving a slot you couldn't see from the yard. You could hear them chattering behind it, and the bottom edge had that greasy shine to it. Because it was July, we sealed the attic side and came back in late August to put the doors on. <!-- generic anecdote: confirm or replace with a real job -->
+Bats don't always come in where people expect. A bat inside twice in one July often gets blamed on the chimney, but on many Maple houses the gap is a long run of aluminum fascia that has bowed out from the wood behind it, leaving a slot you can't see from the yard. Chattering behind it and a greasy shine on the bottom edge confirm it. In July the pups can't fly yet, so we seal the attic side to protect the living space and come back in late August for the one-way doors.
 
 Older homes have their own weak spots. A lot of 1960s and 70s houses in Woodbridge have long, low rooflines, wood soffits that have warped, and mortar joints and chimney crowns that have seen fifty winters. Different house, same idea.
 

@@ -59,7 +59,7 @@ Why does it matter? Because if you block a hole in May, there's a good chance yo
 
 This is how a lot of skunk calls start, .
 
-I went to a house in Bloor West Village where the owner had let the dog out the back door right before bed. The dog shot straight under the deck, there was a yelp, and then the smell came in through the screen door and filled the whole kitchen. By the time I got there the next day, the dog had been washed twice and was still banished to the garage. When I got down on my stomach with a flashlight, there was a fresh burrow under the deck stairs and a well-used path along the fence to the laneway. <!-- generic anecdote: confirm or replace with a real job -->
+A dog that runs under the deck at bedtime and comes back sprayed is the classic Toronto skunk call. The smell usually comes in through the screen door and fills the kitchen. Look under the deck stairs with a flashlight for a fresh burrow, and along the fence for a worn path to the laneway. That tells you the skunk lives there, and it will happen again until the den is closed.
 
 If it happens to you:
 
@@ -104,7 +104,7 @@ For a straightforward deck or shed, the whole job usually takes one to three day
 
 People always ask how we know the skunk is really gone. Mostly, we look.
 
-On a job in Leaside, I'd put a one-way door on the burrow under a backyard shed in the afternoon and smoothed the dirt in front of it with my hand. The next morning the flap was hanging open about an inch where something had shoved it from inside, and there was a clear set of tracks going out and away toward the fence. Nothing going back in. We gave it one more night to be sure, then trenched and meshed the whole shed base the following day. <!-- generic anecdote: confirm or replace with a real job -->
+Reading tracks is how we know a skunk has left. When the one-way door goes on a burrow under a shed, we smooth the dirt in front of it by hand. By the next morning there's usually a flap pushed open from inside and a set of tracks going out toward the fence, with nothing coming back. We give it another night to be sure, then trench and mesh the shed base.
 
 ### If there are kits under there
 

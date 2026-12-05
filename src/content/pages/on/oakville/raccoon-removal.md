@@ -47,9 +47,7 @@ In Palermo, Joshua Creek, Iroquois Ridge and the newer pockets around them, the 
 
 Somewhere in between are Clearview, Falgarwood and the other 1970s and 80s streets. You get a bit of both there: original aluminum vents gone brittle, wood fascia hiding under aluminum capping, and trees that have finally grown tall enough to reach the roof.
 
-Not every raccoon comes in through the roof, though. One October I was at a house in Iroquois Ridge where the owners were sure there was one living up in the shingles. The roof was perfect. What we found was a garage door that stayed open most evenings, metal storage shelves against the back wall, and a ceiling hatch above them pushed off its frame. The raccoon had been wandering in, climbing the shelves and bedding down in the space over the garage. With no kits that late in the year, we waited until a camera showed it leaving at dusk, screwed the hatch shut and asked them to keep the door down after dark.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Not every raccoon comes in through the roof. In fall, check the garage first. A door left open in the evenings, metal shelves against the back wall and a ceiling hatch above them is all a raccoon needs to climb up and bed down over the garage. Late in the year there are no kits, so once a camera shows it leaving at dusk, the hatch can be screwed shut and the door kept down after dark.
 
 ## The month you call changes the job
 
@@ -61,9 +59,7 @@ Summer gets noisy. The kits start clambering around, and by June and July there'
 
 Winter doesn't mean empty. Raccoons don't hibernate. In a hard cold snap they go into a slowed-down, sleepy state called torpor and stay put, then head out again on milder nights. An attic that's quiet in January can still be filling up with droppings. We'll talk about timing with you, because I don't like evicting an animal into the worst of February unless something can't wait, like a chewed cable or one finding its way into the house.
 
-A family in Bronte called us one spring because they could hear chirping coming out of the living room fireplace. They hadn't lit it in years, the damper was shut, and they figured a bird had dropped down the flue. When I shone a light down from the roof, there was a mother raccoon curled on the smoke shelf with her kits tucked in behind her. We left the damper closed, kept the fireplace off and gave her a couple of nights to carry them out to another den, which she did. Then a stainless steel cap went on the chimney.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Chirping from an unused fireplace in spring is often a raccoon, not a bird. A mother will den on the smoke shelf above a closed damper with her kits tucked in behind her. Keep the damper closed and the fireplace off. Given a couple of quiet nights, she will usually carry the kits out to another den. Then a stainless steel cap goes on the chimney.
 
 ## Raccoon removal in Oakville, from the first visit to the last
 

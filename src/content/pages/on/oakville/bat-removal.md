@@ -45,7 +45,7 @@ People find bats in July and want them gone by the weekend. I understand. But th
 
 What we can do in midsummer is protect you while you wait. We close the paths from the attic into your rooms, like a loose hatch, the gaps around pot lights and open chases around plumbing, so a bat can't end up in the bedroom. Then we return in late August for the real job.
 
-That timing caught one owner in Old Oakville off guard. He had a contractor booked for July to turn the loft over his detached garage into an office, and when he went up to measure, the underside of the roof boards was lined with bats and the floor was crusted with droppings. The colony had clearly been there for years. We sealed off everything we could without touching the roost, put the renovation back to the end of August, and ran the exclusion as soon as the young were flying. The contractor started a couple of weeks later in a clean, empty loft. <!-- generic anecdote: confirm or replace with a real job -->
+That timing catches a lot of people off guard, especially before a summer renovation. If you're planning to convert a garage loft or redo an attic in July, and you find bats on the roof boards and droppings on the floor, the work has to wait until the young can fly. We can seal everything the bats aren't using right away, then run the exclusion as soon as the pups are flying in late August. The renovation can usually start a couple of weeks after that, in a clean, empty space.
 
 ## A bat inside the house: who to call first
 
@@ -75,7 +75,7 @@ What I'm checking on every Oakville roof:
 - Chimney tops and the mortar around them
 - Where brick, stone and siding meet each other
 
-Roof vents fool a lot of people. We had a call from a 1950s bungalow in Bronte, a few streets up from Bronte Harbour, where the owners found droppings in the attic but couldn't find any gap in the soffit. The house had one of those old spinning turbine vents on the roof, and its base flashing had bent up on the downhill side, probably from ice. The bats were crawling under that lip and dropping straight onto the insulation, and you could see a neat ring of guano right below the vent. Once the colony was out, the old turbine came off and a new metal vent went on with proper flashing. <!-- generic anecdote: confirm or replace with a real job -->
+Roof vents fool a lot of people. Older bungalows in Bronte sometimes still have spinning turbine vents, and the base flashing can bend up on the downhill side, often from ice. Bats crawl under that lip and drop straight onto the insulation. If you find droppings in the attic but no gap in the soffit, look for a ring of guano right under a roof vent. Once the colony is out, the old turbine comes off and a new metal vent goes on with proper flashing.
 
 ## Bat removal in Oakville: what happens on your roof, and when
 

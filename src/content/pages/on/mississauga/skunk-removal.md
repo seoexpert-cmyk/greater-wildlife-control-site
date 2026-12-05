@@ -43,7 +43,7 @@ Then there's the food. Grubs in the lawn, a compost bin with a loose lid, bird s
 
 Here's one that surprises people. Skunks don't truly hibernate, so in late fall they go looking for the warmest dry spot they can find to sleep through the cold stretches. Sometimes that spot comes with a heater.
 
-A family in Streetsville called us in November because they smelled skunk every time they lifted the hot tub cover. The tub sat on a raised wooden platform at the back of the yard, and the skirting had a gap at one corner where the boards had warped. Underneath, right below the pump and heater, there was a flattened nest of leaves and a well-worn path to that corner. Heat coming off the equipment made it about the coziest den on the street. We put a one-way door on the gap, gave it a few nights, then trenched and meshed around the whole platform before the ground froze. <!-- generic anecdote: confirm or replace with a real job -->
+Hot tubs are a favourite in late fall. A tub on a raised wooden platform, with skirting that has warped at one corner, gives a skunk a dry space right under the pump and heater, which is about the warmest den on the street. The tell is a skunk smell every time you lift the cover. We put a one-way door on the gap, give it a few nights, then trench and mesh around the whole platform before the ground freezes.
 
 Anything raised off the ground with a warm spot underneath is worth a look in the fall: hot tub platforms, sheds with a freezer inside, the space under a porch next to a dryer vent.
 
@@ -97,7 +97,7 @@ A simple job is a handful of visits over about a week. Kits, frozen ground or a 
 
 Sheds deserve their own mention, because on the bigger, older lots in Clarkson they're often the den, not the deck.
 
-One I remember was a wooden shed in Clarkson that had been sitting on bare ground at the back of the yard for years. The owner stepped inside to grab the mower and put a foot right through a floorboard. Under it was a skunk's nest of dry leaves and grass, and the rot had gone far enough that two of the floor joists were basically mush. The skunk had been coming and going through a gap at the back corner where the bottom plate had crumbled. We let it out with a one-way door, then the owner had the floor framing replaced, and we went back and skirted the whole base with buried mesh before the new floor went on. <!-- generic anecdote: confirm or replace with a real job -->
+Old sheds on bare ground are a common skunk den in Clarkson and other established neighbourhoods. Over years, damp soil rots the floor framing, and a skunk moves in under the boards through a gap at a crumbled corner. Sometimes the first anyone knows of it is a foot going through a soft floorboard. The order matters: let the skunk out with a one-way door, have the floor framing repaired, then skirt the base with buried mesh before the new floor goes on.
 
 If your shed sits low on the ground and the floor feels spongy, it's worth looking underneath before a skunk decides for you.
 

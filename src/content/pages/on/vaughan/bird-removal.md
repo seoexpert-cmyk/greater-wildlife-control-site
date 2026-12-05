@@ -50,7 +50,7 @@ Here's something that's pretty specific to newer Vaughan homes. A lot of houses 
 
 To a sparrow, that's a perfect little shelf with a roof over it.
 
-I had a call out to Kleinburg where the owner kept hearing chirping inside the wall of the front bedroom every morning and thought it might be mice. From the lawn you could just see a few strands of straw hanging down from the top edge of the stone header over that window. When I got up on the ladder, sparrows had stuffed the whole space behind the precast with nesting material, back into the wall cavity. We waited for that brood to fledge, pulled out the nest, cleaned it out and closed the gap with a backer and sealant that matched the stone. <!-- generic anecdote: confirm or replace with a real job -->
+Stone headers over windows are a sparrow favourite in Kleinburg. If you hear chirping inside a bedroom wall every morning and can see a few strands of straw hanging from the top edge of the precast over the window, the birds have stuffed the space behind it with nesting material, sometimes back into the wall cavity. We wait for the brood to fledge, pull and clean out the nest, and close the gap with a backer and sealant that matches the stone.
 
 Other spots I look at on a new build:
 
@@ -79,7 +79,7 @@ Our fix is to confirm the bird and whether there are young, clear the full lengt
 
 Solar panels have become one of my regular pigeon calls. The gap between the panel and the shingles is shaded, dry, protected from wind, and pigeons can walk right in from the edge.
 
-A homeowner in Vellore Village called because the sound of cooing seemed to be coming from inside the roof, and there were droppings sliding down the shingles below the panels every time it rained. When we got up there, a few pairs of pigeons were nesting under the array, with a thick mat of droppings and twigs underneath. Once the nests were empty, we cleared and cleaned under the panels and installed a mesh skirt clipped around the full edge of the array, so there's airflow but no way in. Nothing gets drilled into the panels. <!-- generic anecdote: confirm or replace with a real job -->
+Solar panels are a newer problem in Vellore Village and other Vaughan subdivisions. Pigeons nest in the sheltered space under an array, and the signs are cooing that seems to come from inside the roof and droppings washing down the shingles below the panels when it rains. Once the nests are empty, we clear and clean under the panels and clip a mesh skirt around the full edge of the array. It keeps airflow but closes the way in, and nothing gets drilled into the panels.
 
 The condos around the Vaughan Metropolitan Centre have the more familiar version: pigeons nesting in balcony corners, behind planters and under stored furniture. What works there:
 

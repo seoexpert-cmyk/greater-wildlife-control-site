@@ -48,7 +48,7 @@ Vents are a perfect nest site from a bird's point of view. They're a dry, shelte
 
 That's more than an annoyance. A dryer vent packed with nesting material on top of lint is a fire risk. A blocked bathroom fan can't move moisture out of the room, so you start getting mildew on the ceiling. And when the chicks hatch, the noise is right there in the wall.
 
-I remember a bathroom fan in a split-level out in Etobicoke where the owner said it sounded like the fan was full of crickets. From outside you could see the vent hood flap was jammed half open with grass. When I pulled the hood, the nest went back about an arm's length into the duct, with a couple of starling chicks calling for food. We waited until they'd left the nest, pulled the whole thing out with a vent brush and a lot of patience, then put a proper guard over the outlet. <!-- generic anecdote: confirm or replace with a real job -->
+Bathroom fans are a common starling nest, especially in split-levels in Etobicoke and other older areas. If the fan sounds like it's full of crickets and the vent flap outside is jammed half open with grass, there are probably chicks inside. The nest can go back an arm's length into the duct. We wait until the young have left, pull the whole thing out with a vent brush, and fit a proper guard over the outlet.
 
 For vents, the fix is usually:
 
@@ -64,7 +64,7 @@ The cheap plastic covers from the hardware store tend to crack in the cold or cl
 
 If you live in a condo downtown, around Liberty Village or near the lake, you probably already know the pigeon routine. One shows up, then two, then you find twigs behind the planter, and a week later there's a nest in the corner behind the patio chairs and droppings on everything.
 
-We had a call from a high floor in a Liberty Village tower where the owner had stored a folded patio table against the glass for the winter. By spring, a pair of pigeons had built a nest in the triangle behind it and laid eggs. The owner had tried a plastic owl and some reflective tape, and the pigeons were standing next to the owl. We cleared the nest once it was empty, cleaned and disinfected the whole balcony, and installed netting across the opening so the birds couldn't land at all. <!-- generic anecdote: confirm or replace with a real job -->
+On condo balconies, pigeons nest behind anything stored against the glass over winter. A folded patio table leaning on the window leaves a sheltered triangle that's perfect for them, and by spring there can be eggs. Plastic owls and reflective tape don't move them for long. Once the nest is empty, we clean and disinfect the balcony and install netting so the birds can't land at all.
 
 What usually works on a balcony:
 

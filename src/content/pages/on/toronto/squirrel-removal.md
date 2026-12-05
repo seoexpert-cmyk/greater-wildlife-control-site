@@ -16,9 +16,7 @@ I'm going to go over how to tell it's squirrels and not something else, where th
 
 The timing is the biggest giveaway. Grey squirrels are active during the day, mostly at dawn and in the late afternoon. Raccoons are heavier and they're up at night. Mice are lighter, the sound is more constant, and it's usually inside the walls rather than across the attic floor.
 
-A lot of people only hear squirrels for a few minutes a day, which is why they put off calling. I had a homeowner in Leaside who'd been hearing quick scratching above the bedroom for weeks, but only between about 6:30 and 7 in the morning. Their partner was always in the shower by then and never heard a thing, so the working theory in the house was mice. When I got up on the roof, there was a chewed-out gap at the soffit return on the gable end, packed with leaves on the inside. The squirrel was leaving every morning to forage and coming home in the afternoon while everyone was at work.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+A lot of people only hear squirrels for a few minutes a day, which is why they put off calling. In Leaside and other older neighbourhoods, a common pattern is quick scratching above a bedroom between about 6:30 and 7 in the morning, then nothing. The squirrel leaves to forage early and comes home in the afternoon while everyone's out, so the household assumes it's mice. On the roof, the usual culprit is a chewed-out gap at a soffit return on the gable end, packed with leaves inside.
 
 Other things to watch and listen for:
 
@@ -59,9 +57,7 @@ It helps to know the names of the parts they go after, so you can follow along w
 
 The housing stock matters here. A lot of the 1950s to 1980s bungalows out in Etobicoke and the century semis closer to downtown share the same weak spots. Then the weather does the rest. Freeze and thaw, ice dams and heavy snow open cracks a little more each winter, and after a few years a hairline gap is wide enough for a squirrel. That's why I look at the openings that are active now and the ones that are probably one winter away.
 
-One I still think about: a homeowner called because a squirrel had chewed a clean hole straight through the side of a brand-new plastic roof vent, maybe a month after the roof was redone. The roofer had used the cheap vents, and the squirrel went right through it while the old soffit, the spot everyone expected trouble from, was still solid. We swapped in a steel vent cover and checked the rest of the roof while we were up there.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+New roofs aren't immune. Squirrels can chew a clean hole through the side of a cheap plastic roof vent within weeks of a re-roof, while the old soffit everyone was worried about stays solid. It's one reason we fit steel vent covers rather than relying on plastic, and why we check the whole roof while we're up there.
 
 ## Why you don't want to wait it out
 

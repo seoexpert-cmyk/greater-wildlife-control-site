@@ -29,7 +29,7 @@ The best test costs nothing. About fifteen minutes before sunset, go outside, pi
 
 This gets its own section because it's the call that scares people the most, and it's the one where the order you do things in really matters.
 
-I got a call once a little after midnight from a couple in a semi off the Danforth. They'd woken up to something swooping over the bed, shut the bedroom door behind them, and were waiting in the hallway when I got there. The bat had tucked itself into a fold in the curtain. I got it into a container, and before anything else I asked whether anyone had been asleep in that room. They had, so the bat went to Toronto Public Health for testing instead of out the window. <!-- generic anecdote: confirm or replace with a real job -->
+Waking up to a bat in the bedroom is one of the most common late-night calls in Toronto, especially in older semis. Shut the door with the bat inside, keep everyone out, and don't let it go if anyone was asleep in that room. Bats often tuck into a curtain fold or behind a picture frame. Once it's caught in a container, a bat from a room where someone was sleeping goes to Toronto Public Health for testing instead of out the window.
 
 That question is the whole reason I tell people not to just shoo the bat outside. If it happens to you:
 
@@ -81,7 +81,7 @@ You won't find most of these gaps from the ground. Some you won't find from the 
 
 That's what the dusk watch is for. Before we put anything on the house, one or two of us will stand outside at sunset and watch the bats leave. It tells us which gaps are the real exits and which are just weathered trim.
 
-On one house in East York, the owner had been sweeping droppings off the back deck all summer and was sure the bats were coming out right above it. We put one person in the back yard and one on the sidewalk out front. The bats were actually crawling out from behind the gutter at the front corner, then swinging around the side of the house, so from the deck it looked like they were coming out overhead. If we'd sealed the soffit above the deck and called it done, nothing would have changed. <!-- generic anecdote: confirm or replace with a real job -->
+Watching from more than one side matters. On a lot of Toronto houses, droppings on the back deck make it look like bats are coming out right above it, when they're actually crawling out from behind a gutter at a front corner and swinging around the side of the house. Sealing the soffit above the deck would change nothing. We put one person in the back yard and one out front at dusk so the exit points are confirmed before anything gets sealed.
 
 ## What the job looks like, start to finish
 

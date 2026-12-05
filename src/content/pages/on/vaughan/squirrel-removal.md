@@ -47,9 +47,7 @@ What I find on newer builds:
 - **Fireplace chimney chases.** The boxed-in chimney on homes with a gas or wood fireplace. The metal cap on top doesn't always meet the siding tightly.
 - **Unscreened wall vents.** Dryer and bathroom exhausts with no metal guard.
 
-One that sticks with me was a 2000s two-storey in Thornhill. The builder had left a gap where the little roof over the bay window met the vinyl soffit, maybe two fingers wide, hidden in the shadow of the overhang. Squirrels were going in there, running along inside the soffit and coming out into the main attic. The owners had already had someone patch a vent on the other side of the house and couldn't figure out why the noise kept going.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+On 2000s two-storeys in Thornhill, a common hidden gap is where the little roof over a bay window meets the vinyl soffit. It's maybe two fingers wide and sits in the shadow of the overhang. Squirrels go in there, run along inside the soffit and come out into the main attic. If a vent on the other side of the house has already been patched and the noise hasn't stopped, that's one of the first places we look.
 
 ## Older homes have their own soft spots
 
@@ -77,9 +75,7 @@ Here's the sequence, start to finish.
 4. **Sealing the rest.** While the door does its work, we close every other gap: steel mesh (16 gauge or heavier) on vents, metal flashing at soffit corners and roof-to-wall joints, steel vent covers in place of plastic ones, chimney caps, and mesh around utility penetrations. Rotten fascia or soffit gets replaced.
 5. **Follow-up.** Most squirrels are out within 3 to 7 days. When there's no fresh activity, the door comes off and the last hole is sealed for good.
 
-Chimney jobs are a little different. Here's one I've seen a version of more than once. A homeowner in Maple heard frantic scratching behind the gas fireplace in the family room, on and off all day. A squirrel had squeezed in under the chase cover, dropped down inside the boxed chimney, and couldn't climb back up the smooth metal liner. We lowered a rough board down the chase so it had something to grip, put a one-way door at the top, and it was out by the next afternoon. Then the chase cover got sealed to the siding properly.
-
-<!-- generic anecdote: confirm or replace with a real job -->
+Chimney chases are a little different. On houses in Maple with a boxed chimney for a gas fireplace, a squirrel can squeeze under the chase cover, drop down inside, and then can't climb back up the smooth metal liner. The sign is frantic scratching behind the fireplace on and off all day. Lowering a rough board down the chase gives it something to grip, a one-way door goes at the top, and it's usually out within a day. Then the chase cover gets sealed to the siding properly.
 
 ## How long it takes, from first call to last visit
 
