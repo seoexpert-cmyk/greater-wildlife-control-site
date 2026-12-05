@@ -7,6 +7,7 @@ import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
 import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema, cityPath } from '@/lib/site.js';
 import { hasFrench, frPath, enPath, frCityName, FR_SERVICE_NAMES, FR_CATEGORIES } from '@/lib/i18n';
 import { heroFor, serviceImage } from '@/lib/site';
+import CITY_INTROS_FR from '@/data/cityIntrosFr.json';
 
 export function getStaticPaths() {
   return cities.filter(hasFrench).map((city) => ({ params: { province: city.province, city: city.slug }, props: { city } }));
@@ -32,6 +33,7 @@ const description = isHub
   : `Techniciens locaux expérimentés en retrait d'animaux sauvages et en contrôle des parasites à ${name}, QC. Service le jour même offert.`;
 const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = frPath(city);
+const cityIntro = CITY_INTROS_FR[`/${city.province}/${city.slug}`];
 const heroImage = heroFor(city);
 const alternates = [
   { hreflang: 'en-CA', href: cityPath(city) },
@@ -84,6 +86,7 @@ const schema = [
       </>
     ) : (
       <>
+        {cityIntro && <p class="mb-10 max-w-3xl text-lg leading-relaxed text-stone-700">{cityIntro}</p>}
         <h2 class="text-2xl font-bold text-stone-900">Services offerts à {name}</h2>
         <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
