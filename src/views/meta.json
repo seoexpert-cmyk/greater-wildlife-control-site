@@ -37,7 +37,7 @@
  "WildlifeControlPage": {
   "route": "services/wildlife-control",
   "title": "Wildlife Control Services | Greater Wildlife Control",
-  "description": "Greater Wildlife Control offers professional wildlife removal and pest control services across Canada. Browse all animal removal services."
+  "description": "Greater Wildlife Control handles wildlife removal and pest control across Canada. Browse every animal we remove."
  },
  "NotFoundPage": {
   "route": "404",

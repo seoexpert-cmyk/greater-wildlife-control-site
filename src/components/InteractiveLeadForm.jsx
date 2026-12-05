@@ -288,7 +288,7 @@ const InteractiveLeadForm = ({ className = '' }) => {
 
               <p className="mt-4 flex items-center gap-2 text-xs text-stone-500">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" /> Your info goes straight to a
-                trained local operator — no spam, ever.
+                trained local operator. No spam.
               </p>
             </motion.div>
           )}

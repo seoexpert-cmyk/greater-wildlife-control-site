@@ -44,7 +44,7 @@ const CommercialPage = () => {
                     className="bg-white"
                     imageSrc="https://images.hostinger.com/dda1325a-2bbf-4555-a40c-561cc44b04cb.png"
                     imageAlt="Wildlife technician conducting a building exterior inspection"
-                    description="From a single storefront to a multi-building industrial complex, our local franchise network scales to match the job — with the same rigorous standards, response times, and guaranteed results for every account."
+                    description="From a single storefront to a multi-building industrial complex, our local franchise network scales to the job, with the same standards, response times and guarantee on every account."
                 />
 
                 <section className="border-t border-stone-200 bg-stone-50 px-6 py-16">

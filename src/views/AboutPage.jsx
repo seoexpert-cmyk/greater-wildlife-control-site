@@ -18,7 +18,7 @@ const AboutPage = () => {
                         </h1>
                         <p className="mt-5 max-w-xl text-stone-300">
                             Greater Wildlife Control started with a simple idea: every home and business
-                            deserves a permanent, humane solution to wildlife conflicts — delivered by trained
+                            deserves a permanent, humane solution to wildlife problems, from trained
                             technicians who actually live in the communities they serve.
                         </p>
                     </div>
@@ -29,7 +29,7 @@ const AboutPage = () => {
                     title="Animals removed safely. Homes protected permanently."
                     imageSrc="https://images.hostinger.com/b65dd632-731b-40da-abcd-c8e06b3b1625.png"
                     imageAlt="Wildlife control technicians beside a service van"
-                    description="We follow humane, evidence-based removal methods for every species we handle — no poison, no unnecessary harm. Once an animal is safely relocated, our technicians repair and seal the entry point so the problem doesn't return."
+                    description="We follow humane, evidence-based removal methods for every species we handle, and we never use poison. Once an animal is out, our technicians repair and seal the entry point so the problem doesn't return."
                 />
 
                 <ContentSection
@@ -39,7 +39,7 @@ const AboutPage = () => {
                     className="bg-white"
                     imageSrc="https://images.hostinger.com/dda1325a-2bbf-4555-a40c-561cc44b04cb.png"
                     imageAlt="Technician inspecting a residential roofline"
-                    description="Every Greater Wildlife Control franchise is independently owned and operated by an experienced local technician — so you get a real person who knows your neighbourhood, backed by the training, tools, and standards of a national brand."
+                    description="Every Greater Wildlife Control franchise is independently owned and operated by an experienced local technician. You get a real person who knows your neighbourhood, backed by the training, tools, and standards of a national brand."
                 />
 
                 <section className="border-t border-stone-200 bg-stone-50 px-6 py-16">

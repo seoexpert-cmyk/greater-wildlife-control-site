@@ -70,7 +70,7 @@ export const UI = {
     name: 'Name',
     phoneShort: 'Phone',
     general: 'General inquiry',
-    privacy: 'Your info goes straight to a trained local operator — no spam, ever.',
+    privacy: 'Your info goes straight to a trained local operator. No spam.',
     sending: 'Sending...',
     submit: 'Get my free quote',
     submitError: 'Something went wrong. Please try again or call us directly.',

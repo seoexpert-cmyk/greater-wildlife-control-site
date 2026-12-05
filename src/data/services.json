@@ -3,7 +3,7 @@
     "slug": "wildlife-control",
     "name": "Wildlife Control",
     "category": "Wildlife Removal",
-    "baseContent": "<p>Comprehensive wildlife control for homes and businesses \u2014 humane trapping, exclusion, and full entry-point repair for any nuisance animal on your property.</p>"
+    "baseContent": "<p>Wildlife control for homes and businesses: we find out which animal is getting in, move it out humanely, and repair the entry point so the next one can't use it.</p>"
   },
   {
     "slug": "raccoon-removal",
@@ -27,19 +27,19 @@
     "slug": "bird-removal",
     "name": "Bird Removal",
     "category": "Wildlife Removal",
-    "baseContent": "<p>Nuisance birds \u2014 pigeons, gulls, starlings, and sparrows \u2014 damage roofs, foul signage, and nest in vents and soffits. Our technicians remove nests, install humane deterrents like netting and spikes, and seal entry points to keep birds off your property without harming them.</p>"
+    "baseContent": "<p>Pigeons, gulls, starlings and sparrows nest in vents, soffits and signs, and their droppings damage roofs. We clear nests when the law allows, fit netting, spikes or vent guards, and seal the gaps without harming the birds.</p>"
   },
   {
     "slug": "bat-removal",
     "name": "Bat Removal",
     "category": "Wildlife Removal",
-    "baseContent": "<p>Safe, code-compliant bat exclusion from attics and soffits, timed to avoid maternity season, with full entry-point sealing afterward.</p>"
+    "baseContent": "<p>Bat exclusion from attics, walls and soffits, timed around the summer maternity season so no pups are trapped inside, with every entry point sealed afterward.</p>"
   },
   {
     "slug": "opossum-removal",
     "name": "Opossum Removal",
     "category": "Wildlife Removal",
-    "baseContent": "<p>Opossums nesting in sheds, crawlspaces, or garages are humanely trapped and relocated, with exclusion work to prevent future entry.</p>"
+    "baseContent": "<p>Opossums denning in sheds, crawlspaces or garages are moved out with one-way doors or humane traps, following provincial release rules, and the gap is sealed behind them.</p>"
   },
   {
     "slug": "groundhog-removal",
@@ -51,7 +51,7 @@
     "slug": "pest-control",
     "name": "Pest Control",
     "category": "Pest Control",
-    "baseContent": "<p>General pest control covering ants, spiders, rodents, and more \u2014 routine treatment plans that keep infestations from coming back.</p>"
+    "baseContent": "<p>General pest control covering ants, spiders, rodents and more, with follow-up visits so infestations don't come back.</p>"
   },
   {
     "slug": "restoration",

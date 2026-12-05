@@ -7,7 +7,7 @@ const ALL_SERVICES = [
   { slug: 'skunk-removal', label: 'Skunk Removal', desc: 'Humane skunk trapping and odour remediation by trained technicians.' },
   { slug: 'bat-removal', label: 'Bat Removal', desc: 'Bat exclusion services that comply with wildlife protection regulations.' },
   { slug: 'bird-removal', label: 'Bird Removal', desc: 'Deterrent installation and removal for pigeons, starlings, and more.' },
-  { slug: 'mouse-control', label: 'Mouse Control', desc: 'Comprehensive mouse proofing, trapping, and sanitation services.' },
+  { slug: 'mouse-control', label: 'Mouse Control', desc: 'Mouse proofing, trapping and cleanup.' },
   { slug: 'rat-control', label: 'Rat Control', desc: 'Targeted rat eradication and entry-point sealing for lasting results.' },
   { slug: 'wasp-removal', label: 'Wasp Removal', desc: 'Fast, safe removal of wasp and hornet nests from your property.' },
   { slug: 'opossum-removal', label: 'Opossum Removal', desc: 'Humane opossum trapping and exclusion for homes and businesses.' },
@@ -28,7 +28,7 @@ const WildlifeControlPage = ({ children }) => (
           All Wildlife &amp; Pest Removal Services
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-300">
-          From raccoons and squirrels to wasps and groundhogs — our trained technicians handle every species humanely and effectively. Same-day appointments available across Canada.
+          From raccoons and squirrels to wasps and groundhogs, our trained technicians handle each species humanely. Same-day appointments available across Canada.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a

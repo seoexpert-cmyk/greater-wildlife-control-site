@@ -18,8 +18,8 @@ const ResidentialPage = () => {
                         </h1>
                         <p className="mt-5 max-w-xl text-stone-300">
                             From attics and crawlspaces to rooflines and chimneys, our local technicians find
-                            every entry point, remove the animal humanely, and repair the damage — so it stays
-                            gone for good.
+                            every entry point, remove the animal humanely, and repair the damage so it
+                            doesn't come back.
                         </p>
                     </div>
                 </section>
@@ -44,7 +44,7 @@ const ResidentialPage = () => {
                     className="bg-white"
                     imageSrc="https://images.hostinger.com/b65dd632-731b-40da-abcd-c8e06b3b1625.png"
                     imageAlt="Wildlife control technicians beside a service van outside a home"
-                    description="Wildlife damage rarely stops at the entry hole. We repair roof vents, fascia boards, and siding, and back every job with our results guarantee — if it comes back, so do we, at no extra cost."
+                    description="Wildlife damage rarely stops at the entry hole. We repair roof vents, fascia boards, and siding, and back every job with our results guarantee. If the animal comes back, so do we, at no extra cost."
                 />
 
                 <section className="border-t border-stone-200 bg-stone-50 px-6 py-16">

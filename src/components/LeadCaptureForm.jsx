@@ -10,7 +10,7 @@ import LeadForm from '@/components/LeadForm';
 const LeadCaptureForm = ({
   eyebrow = 'Get a free quote',
   title = 'Tell us what you need',
-  description = "Share a few details and a local, experienced technician will call you back — usually the same day.",
+  description = "Share a few details and a local, experienced technician will call you back, usually the same day.",
   serviceSlug = '',
   serviceRequested = '',
   serviceName = '',

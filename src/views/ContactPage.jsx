@@ -16,7 +16,7 @@ const ContactPage = () => {
                             Talk to a local technician today
                         </h1>
                         <p className="mt-5 max-w-xl text-stone-300">
-                            Call us, email us, or send your details below — a technician in your area will
+                            Call us, email us, or send your details below. A technician in your area will
                             follow up quickly, usually the same day.
                         </p>
                     </div>

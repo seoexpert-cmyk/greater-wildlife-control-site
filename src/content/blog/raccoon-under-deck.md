@@ -7,30 +7,43 @@ date: "2026-07-19"
 author: "Greater Wildlife Control"
 ---
 
-Protect your outdoor living space from rapid structural damage and serious health risks with our specialized deck exclusion services.
+A deck that sits a foot or two off the ground is dry, dark and close to food. To a raccoon, especially a mother in spring, that's a good den. Getting her out takes patience, and keeping the next one out takes a barrier in the ground.
 
-![Raccoon damage under deck showing structural vulnerabilities](https://images.unsplash.com/photo-1691874135454-c063836f70dd)
+## Make sure it's a raccoon
 
-### **The Problem: Why Raccoons and Raccoon Babies Love Your Deck**
+A few things point to a raccoon rather than a skunk or groundhog:
 
-Have you been hearing strange noises late at night? It’s nesting season and mother raccoons are all around. Think of your deck as a raccoon's summer home, a safe place where they seek shelter because the space is dark and quiet, offering them and their young protection from predators and easy access to food sources. In residential areas, raccoons may also use decks, sheds, crawl spaces, and attics to create dens. Once nested, they cause rapid and severe **raccoon damage under deck** spaces.
+- A gap 10 cm or wider at the edge of the deck, often where lattice has been pushed in or pulled away
+- Muddy handprints on the deck boards or the house siding nearby. Raccoon front prints look like small human hands.
+- Droppings in one spot, often on the deck itself or on a nearby roof. Raccoons use a shared toilet area called a latrine.
+- Noise after dark, and sometimes chattering or crying from under the boards in spring
 
-Homeowners often face significant **deck structural damage** to vital joists, support beams, and torn insulation. The accumulation of feces and urine damage also introduces severe health risks; signs of a raccoon problem can include droppings around the yard, and raccoon feces can attract other animals to the property while spreading roundworm, rabies, leptospirosis, and hazardous parasites. Raccoons themselves can carry diseases as well. If you suspect family group den sites might be on your property, inspect and look for signs of digging around your yard where you might have raccoons living underneath, ie, a deck, porch, or shed. 
+If you see shallow holes in the lawn and smell musk, it may be a skunk. A big dirt mound beside a wide hole is usually a groundhog.
 
-Attempting DIY **raccoon removal** is not only highly dangerous but largely ineffective against protective mothers or established, stubborn dens. Also, don’t bother with loud music or talk radio as this doesn’t scare them enough to leave.
+## Check for babies first
 
-[Schedule Free Inspection](/contact)
+Raccoon kits are born in spring, usually April or May, and stay in the den for the first couple of months. A mother will tear through almost anything to get back to them. If you block the hole while she's out, she'll rip up the deck boards or the lattice to reach them. If she can't, the kits die under the deck.
 
-![Professional deck exclusion and perfectly sealed deck base](https://images.unsplash.com/photo-1552071712-74365b53ea29)
+In spring and early summer, assume there are young until you know otherwise. Listen at dusk for high chirping or crying from under the boards.
 
-Raccoons are nocturnal wild animals and can become aggressive when threatened, putting humans and pets in danger with their sharp claws.
+## What doesn't work
 
-### **Our Solution: Humane Raccoon Removal for Decks**
+- **Blocking the hole.** See above. Even outside baby season, a raccoon will usually dig or tear a new way in.
+- **Ammonia, mothballs, radios and lights.** They might bother her for a night or two. A mother with young won't leave because of them.
+- **Live-trapping and driving it away.** In Ontario, a live-caught raccoon has to be released within 1 km of where it was caught. It will be back, and if she had kits, they're still under the deck.
 
-We begin with a comprehensive structural inspection to determine the exact access point and check the whole structure and surrounding property for openings, noting that raccoons can squeeze through holes about 4 inches wide. Most people underestimate how hard it is to rid a property of raccoons living under a deck without professional help. Our **professional deck raccoon removal** includes humane raccoon removal and raccoon removal services that evict animals safely and humanely without ever trapping them inside. 
+## How we do it
 
-We implement robust **deck exclusion** strategies—such as digging a 12-inch-deep trench around the deck and securing ¼-inch wire mesh at least 8 inches into the ground as a barrier, installing custom one-way doors, and securing vulnerabilities so wildlife simply cannot dig back under. The same barrier can also help prevent raccoons under sheds and protect the structure from future intrusion. Humane deterrent techniques at the den entrance, like a bright light from an outdoor spotlight or mechanic's light and a radio tuned to a talk station, use human voices and noise to make the safe place less appealing at night. A fire-safe light is best. Ammonia-soaked rags or another strong smell may help rid the den area temporarily, but professional techniques are safer for occupied nests. Removing pet food, garbage access, and other food sources from the yard helps prevent raccoons and makes the property less attractive in the future.
+1. **Inspect.** We look at the whole deck, steps and any hot tub or shed nearby to find every opening.
+2. **Get the raccoon out.** Outside baby season, a one-way door goes on the main opening and the raccoon leaves on her own to feed. With kits, we either wait until they're old enough to follow her out, or remove the kits by hand and place them in a warm box by the deck so the mother can move them herself.
+3. **Screen the deck.** Once it's empty, we dig a trench around the open sides, usually about 30 cm down, and attach heavy galvanized mesh to the frame. The bottom is bent outward in an L so anything digging at the edge hits wire.
+4. **Clean up.** Raccoon droppings can carry roundworm eggs, so the latrine area gets removed and treated.
 
-Young raccoons are usually independent by late summer, which helps determine the safest timing for full exclusion.
+## Keeping them away
 
-[Get Professional Help Today](/contact)
+- Store garbage and green bins in the garage, or use locking lids
+- Feed pets indoors
+- Pick up fallen fruit and birdseed
+- Screen a new deck while it's being built. It's far cheaper than adding it later.
+
+If you have a raccoon under your deck now, [contact us](/contact) or see our [raccoon removal service](/services/raccoon-removal). In Toronto, our [Toronto raccoon removal](/on/toronto/raccoon-removal) page covers the local rules and timing.
