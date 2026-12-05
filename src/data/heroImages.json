@@ -36,11 +36,16 @@
   "/nl/greater-st-johns-area": "/images/locations/greater-st-johns-area-wildlife-control.webp",
   "/nl/massey-drive": "/images/locations/massey-drive-wildlife-removal.webp",
   "/nl/mount-pearl": "/images/locations/mount-pearl-wildlife-removal.webp",
+  "/nl/paradise": "/images/locations/paradise-wildlife-removal.webp",
+  "/nl/st-johns": "/images/locations/st-johns-wildlife-removal.webp",
   "/ns/bedford": "/images/locations/bedford-wildlife-removal.webp",
   "/ns/dartmouth": "/images/locations/dartmouth-wildlife-removal.webp",
+  "/ns/glace-bay": "/images/locations/glace-bay-wildlife-removal.webp",
   "/ns/greater-halifax-area": "/images/locations/greater-halifax-area-wildlife-control.webp",
   "/ns/greater-sydney-area": "/images/locations/greater-sydney-area-wildlife-control.webp",
   "/ns/halifax": "/images/locations/halifax-wildlife-removal.webp",
+  "/ns/north-sydney": "/images/locations/north-sydney-wildlife-removal.webp",
+  "/ns/sackville": "/images/locations/sackville-wildlife-removal.webp",
   "/ns/sydney": "/images/locations/sydney-wildlife-removal.webp",
   "/on/brampton": "/images/locations/brampton-wildlife-removal.webp",
   "/on/burlington": "/images/locations/burlington-wildlife-removal.webp",
@@ -77,6 +82,10 @@
   "/qc/quebec-city": "/images/locations/quebec-city-wildlife-removal.webp",
   "/sk/greater-regina-area": "/images/locations/greater-regina-area-wildlife-control.webp",
   "/sk/greater-saskatoon-area": "/images/locations/greater-saskatoon-area-wildlife-control.webp",
+  "/sk/martensville": "/images/locations/martensville-wildlife-removal.webp",
+  "/sk/pilot-butte": "/images/locations/pilot-butte-wildlife-removal.webp",
   "/sk/regina": "/images/locations/regina-wildlife-removal.webp",
-  "/sk/saskatoon": "/images/locations/saskatoon-wildlife-removal.webp"
+  "/sk/saskatoon": "/images/locations/saskatoon-wildlife-removal.webp",
+  "/sk/warman": "/images/locations/warman-wildlife-removal.webp",
+  "/sk/white-city": "/images/locations/white-city-wildlife-removal.webp"
 }
