@@ -8,6 +8,7 @@ import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema
 import { provinceLabel } from '@/lib/formatSlug';
 import { heroFor, serviceImage, faqSchema } from '@/lib/site';
 import BRAND_FAQ from '@/data/cityBrandFaq.json';
+import AREA_NOTES from '@/data/cityAreaNotes.json';
 import { hasFrench, frPath } from '@/lib/i18n';
 
 export function getStaticPaths() {
@@ -31,6 +32,7 @@ const heroImage = heroFor(city);
 const alternates = hasFrench(city)
   ? [{ hreflang: 'en-CA', href: path }, { hreflang: 'fr-CA', href: frPath(city) }, { hreflang: 'x-default', href: path }]
   : [];
+const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
 const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
 const schema = [
   ...(brandFaqs.length ? [faqSchema(brandFaqs)] : []),
@@ -104,6 +106,15 @@ const schema = [
       </>
     )}
   </section>
+
+  {areaNote && (
+    <section class="mx-auto max-w-[72rem] px-6 pb-16">
+      <h2 class="text-2xl font-bold text-stone-900">{areaNote.heading}</h2>
+      <div class="mt-4 max-w-3xl space-y-4 text-stone-600 [&_a]:font-semibold [&_a]:text-emerald-700 hover:[&_a]:underline">
+        {areaNote.paragraphs.map((para) => <p set:html={para} />)}
+      </div>
+    </section>
+  )}
 
   {brandFaqs.length > 0 && (
     <section class="mx-auto max-w-[72rem] px-6 pb-16">
