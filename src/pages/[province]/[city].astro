@@ -10,6 +10,7 @@ import { heroFor, serviceImage, faqSchema } from '@/lib/site';
 import BRAND_FAQ from '@/data/cityBrandFaq.json';
 import AREA_NOTES from '@/data/cityAreaNotes.json';
 import CITY_INTROS from '@/data/cityIntros.json';
+import PAGE_META from '@/data/pageMeta.json';
 import { hasFrench, frPath } from '@/lib/i18n';
 
 export function getStaticPaths() {
@@ -23,9 +24,9 @@ const isHub = city.isHub;
 const children = isHub ? childCities(city) : [];
 const hub = parentHubOf(city);
 const coreTitle = isHub ? `${city.name} Wildlife Control | Cities We Serve` : `${city.name} Wildlife Removal`;
-const description = isHub
+const description = PAGE_META[`/${city.province}/${city.slug}`]?.description ?? (isHub
   ? `Wildlife and pest control across the ${city.name}. Explore the cities we serve and book a local, experienced technician.`
-  : `${city.name} wildlife removal by local, experienced technicians. Humane animal removal and pest control in ${city.name}, ${prov}, with same-day service available.`;
+  : `${city.name} wildlife removal by local, experienced technicians. Humane animal removal and pest control in ${city.name}, ${prov}, with same-day service available.`);
 const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = cityPath(city);
 const heroTitle = isHub ? `Wildlife Services Across the ${city.name}` : `${city.name} Wildlife Removal`;

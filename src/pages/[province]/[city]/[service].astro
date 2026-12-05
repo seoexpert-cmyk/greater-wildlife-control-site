@@ -6,6 +6,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import DynamicHero from '@/components/DynamicHero.jsx';
 import { heroFor } from '@/lib/site';
+import PAGE_IMAGES from '@/data/pageImages.json';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
 import ArticleSections from '@/components/ArticleSections.astro';
 import {
@@ -40,7 +41,9 @@ const path = `/${city.province}/${city.slug}/${service.slug}`;
 const heroImage = article?.data.hero_image ?? heroFor(city);
 const otherServices = services.filter((s) => s.slug !== service.slug);
 // Side images for article sections (stock site photos, alt text tied to this page).
+const pageImage = PAGE_IMAGES[path];
 const sectionImages = [
+  ...(pageImage ? [pageImage] : []),
   { src: '/images/home/humane-wildlife-removal-process-toronto.webp', alt: `Technician inspecting a roofline entry point during ${service.name.toLowerCase()} in ${city.name}` },
   ...(service.slug === 'raccoon-removal' ? [{ src: '/images/home/humane-raccoon-trapping-toronto.webp', alt: `Humane raccoon removal in ${city.name}` }] : []),
   { src: '/images/home/wildlife-prevention-roof-vent-screening-toronto.webp', alt: `Steel vent screening installed to keep wildlife out of a ${city.name} home` },
@@ -65,7 +68,7 @@ const schema = [
   ...(faqs.length ? [faqSchema(faqs)] : []),
 ];
 ---
-<Base title={pageTitle(coreTitle)} description={description} schema={schema} image={heroImage} imageAlt={h1}>
+<Base title={pageTitle(coreTitle)} description={description} schema={schema} image={pageImage?.src ?? heroImage} imageAlt={pageImage?.alt ?? h1}>
   <DynamicHero
     eyebrow={`${service.category || 'Core Service'} · ${city.name}, ${prov}`}
     eyebrowIcon="service"
