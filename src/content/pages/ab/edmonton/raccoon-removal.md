@@ -45,7 +45,7 @@ Because so few are here, I always want proof before I treat a call as a raccoon.
 
 ## Health and the law in Alberta
 
-**Rabies.** Edmonton's raccoon risk is different from Ontario's. Alberta's surveillance program has found rabies only in bats in recent years. Raccoons were tested in 2023, 2024 and 2025, and none were positive. That said, any cornered animal will bite. If a raccoon is acting strangely or someone is bitten or scratched, call Health Link at 811 and the Alberta Rabies Line at 1-844-427-6847.
+**Rabies.** Edmonton's raccoon risk is different from Ontario's. Alberta's surveillance program has found rabies only in bats in recent years. Raccoons were tested in 2023, 2024 and 2025, and none were positive. Any cornered animal will bite. If a raccoon is acting strangely or someone is bitten or scratched, call Health Link at 811 and the Alberta Rabies Line at 1-844-427-6847.
 
 **Roundworm.** St. Clair has pointed out that raccoon roundworm is a bigger worry than rabies. The parasite lives in raccoon droppings, and it can seriously harm people and dogs. Don't sweep up a latrine. It needs gloves, a mask and careful bagging.
 
@@ -86,4 +86,4 @@ Droppings, nesting and soiled insulation come out, the area is treated, and insu
 
 ## Book an Edmonton raccoon inspection
 
-Whether you're in MacEwan, near the top of Whitemud Ravine, or anywhere else across the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you plainly what's getting in before anything else happens. If it is a raccoon, our [raccoon removal service](/services/raccoon-removal) covers the full exclusion. For the other animals we handle around the city, see our [Edmonton wildlife removal](/ab/edmonton-wildlife-removal) page.
+If you're in MacEwan, near the top of Whitemud Ravine, or anywhere else across the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you plainly what's getting in before anything else happens. If it is a raccoon, our [raccoon removal service](/services/raccoon-removal) covers the full exclusion. For the other animals we handle around the city, see our [Edmonton wildlife removal](/ab/edmonton-wildlife-removal) page.

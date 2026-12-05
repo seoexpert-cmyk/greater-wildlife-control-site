@@ -10,8 +10,6 @@ Before I do anything about a squirrel in a Surrey attic, I want to know which sq
 
 One is the eastern grey squirrel, the big grey or black one you see running along fences in Newton and Guildford. It isn't from here. The other is the Douglas squirrel, a smaller native squirrel that the City lists among the common sightings in Green Timbers Urban Forest. Most attic calls are greys, but not all of them, and the plan changes depending on which one is in your roof.
 
-Here's how to tell them apart, what each one does to Surrey houses, and how we get them out for good.
-
 ## Two squirrels, two sets of rules
 
 **Eastern grey squirrel.** The province describes the grey squirrel as an invasive species, established in the Vancouver area, the Fraser Valley, the Okanagan and southern Vancouver Island. Surrey sits right in the middle of that range. The BC SPCA says grey squirrels are the most common squirrel in BC's urban areas. They're about twice the size of the native squirrels, with a big bushy tail and no ring around the eye. Some are fully black.
@@ -90,4 +88,4 @@ Once the attic is empty, the entry and the weak spots get closed with steel mesh
 
 ## Book a squirrel inspection
 
-Whether you're in a Clayton townhouse, a Newton family home or a South Surrey house under the firs, Greater Wildlife Control will tell you which squirrel you have, get it out humanely and seal your roofline. We work across the [Greater Vancouver Area](/bc/greater-vancouver-area). If you'd like to see how squirrel jobs play out in a city where the grey squirrel is native, our [Toronto squirrel team's page](/on/toronto/squirrel-removal) is a good comparison.
+If you're in a Clayton townhouse, a Newton family home or a South Surrey house under the firs, Greater Wildlife Control will tell you which squirrel you have, get it out humanely and seal your roofline. We work across the [Greater Vancouver Area](/bc/greater-vancouver-area). If you'd like to see how squirrel jobs play out in a city where the grey squirrel is native, our [Toronto squirrel team's page](/on/toronto/squirrel-removal) is a good comparison.

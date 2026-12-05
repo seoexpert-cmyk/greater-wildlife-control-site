@@ -10,7 +10,7 @@ Stoney Creek is a great place to watch birds. Fifty Point Conservation Area, out
 
 None of those birds are why people call me. The birds that cause problems at home are a short list of tough, adaptable species that move into the gaps in our buildings: starlings, house sparrows and pigeons, plus the odd native bird that picks a bad spot to nest.
 
-Bird removal is different from every other animal job, because federal law decides which birds you can touch and when. Here's how I sort that out in Stoney Creek, and how we close a building up so the nesting stops.
+Bird removal is different from every other animal job, because federal law decides which birds you can touch and when.
 
 ## Which birds cause trouble in Stoney Creek
 
@@ -58,7 +58,6 @@ If the noise is in the attic instead and it's heavier, with running and rolling,
 ## How we handle a bird problem
 
 One thing we never do is simply screen over a vent with a nest still inside. Any eggs or nestlings left behind die in the duct, the smell works its way into the house, and if the bird is a protected species, sealing in an active nest breaks the federal rules above. So every job starts with looking before closing.
-
 
 There's more about how we work on our [bird control service](/services/bird-removal) page.
 

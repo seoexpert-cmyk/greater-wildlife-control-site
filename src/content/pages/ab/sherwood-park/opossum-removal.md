@@ -6,7 +6,7 @@ path: "/ab/sherwood-park/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: you don't have an opossum. Nobody in Sherwood Park does, at least not a wild one. The Virginia opossum is the only opossum in Canada, and its range here reaches into southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. Nothing we found places it anywhere in Alberta.
+You don't have an opossum. Nobody in Sherwood Park does, at least not a wild one. The Virginia opossum is the only opossum in Canada, and its range here reaches into southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. Nothing we found places it anywhere in Alberta.
 
 People still search for opossum removal here, and I understand why. You catch a glimpse of a grey, slow-moving animal near the shed after dark, it's about the size of a cat, and the internet suggests an opossum. In Strathcona County, that animal is almost always something else, and the right plan depends on what it actually is.
 

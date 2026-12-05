@@ -10,8 +10,6 @@ On the Prairies, the raccoon has always been a valley animal. Naturalists writin
 
 So when someone in Regina calls me about a raccoon, I don't assume it's a skunk they've misidentified, and I don't assume it's a raccoon either. I go and look. Once it's confirmed, the job is the same as anywhere: find the way in, make sure no kits are left behind, get the animal out without trapping and dumping it, and close the house up with material it can't chew through.
 
-Here's how that plays out on Regina houses, what Saskatchewan's rules mean for you, and what to change in the yard afterwards.
-
 ## How raccoons use Regina
 
 Raccoons want water, shelter and a reliable meal. In a prairie city, all three tend to line up along the green space.
@@ -90,4 +88,4 @@ Don't block the hole and don't go into the attic. Keep kids and pets back, note 
 
 ## Book a Regina inspection
 
-Whether you're in Lakeview, close to the creek or in a newer part of the city, Greater Wildlife Control will confirm what's there, keep any kits with their mother, and seal and clean so the raccoon stays out. We also cover the towns around the capital through our [Greater Regina Area](/sk/greater-regina-area) team, and our [Regina wildlife removal](/sk/regina-wildlife-removal) page lists the other animals we handle here. If you've just moved from Ontario, our [Toronto raccoon crew](/on/toronto/raccoon-removal) sees far more of these animals, but the fix is the same: steel, patience and no kits left behind.
+If you're in Lakeview, close to the creek or in a newer part of the city, Greater Wildlife Control will confirm what's there, keep any kits with their mother, and seal and clean so the raccoon stays out. We also cover the towns around the capital through our [Greater Regina Area](/sk/greater-regina-area) team, and our [Regina wildlife removal](/sk/regina-wildlife-removal) page lists the other animals we handle here. If you've just moved from Ontario, our [Toronto raccoon crew](/on/toronto/raccoon-removal) sees far more of these animals, but the fix is the same: steel, patience and no kits left behind.

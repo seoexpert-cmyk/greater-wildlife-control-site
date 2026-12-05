@@ -10,7 +10,7 @@ Vancouver is a bird city. The Park Board counts up to 230 species in Stanley Par
 
 The calls I get in Vancouver fall into three groups. Starlings and sparrows nesting inside dryer, bathroom and kitchen vents on houses across the east and west sides. Pigeons settling on balconies and ledges in the high-rise neighbourhoods around False Creek and downtown. And gulls nesting on flat roofs near the water every summer.
 
-Each group has its own rules. Some of these birds have no legal protection at all, and some are protected by federal law the moment there's an egg in the nest. Getting that wrong can cost you, so here's how it breaks down.
+Each group has its own rules. Some of these birds have no legal protection at all, and some are protected by federal law the moment there's an egg in the nest. Getting that wrong can cost you.
 
 ## Which birds are protected and which aren't
 

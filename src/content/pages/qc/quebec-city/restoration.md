@@ -10,7 +10,7 @@ In a city that averages about 316 cm of snow a year, the attic does a lot of wor
 
 I see it every winter in Quebec City. A squirrel nest that pushed the insulation away from the soffit vents. A raccoon latrine that soaked through the vapour barrier. A run of bat guano along the ridge of an old house. Then come the ice dams, the frost in the attic, the stains on the ceiling in March.
 
-Restoration means removing the mess safely and putting the attic back so it can do its job through another winter. Here's how that works across the city's very different houses.
+Restoration means removing the mess safely and putting the attic back so it can do its job through another winter.
 
 ## Three kinds of attic, three kinds of problem
 

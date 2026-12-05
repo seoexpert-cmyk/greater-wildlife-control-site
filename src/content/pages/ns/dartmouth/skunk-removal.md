@@ -10,8 +10,6 @@ Dartmouth's newer subdivisions were practically designed for skunks. Wide lawns,
 
 Most skunk calls I take in Dartmouth come from people who've noticed one of three things: a smell under the deck, holes all over the lawn, or a dog that came back from the yard reeking. Each one tells me something different about where the skunk is living and what it's after.
 
-Here's how skunks use Dartmouth yards, what Nova Scotia allows, and how we get one out without a spraying.
-
 ## Why Dartmouth yards attract skunks
 
 The province's nuisance skunk page says skunks rest by day in burrows, often ones dug by groundhogs, and also enlarge holes under rock piles, stumps and buildings. They feed at night on rodents, insects, grubs, fruit, vegetables, carrion, and the eggs and chicks of ground-nesting birds.

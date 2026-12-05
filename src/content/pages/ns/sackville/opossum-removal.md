@@ -6,7 +6,7 @@ path: "/ns/sackville/opossum-removal"
 source: "Claude draft"
 ---
 
-Here's the short answer: there are no opossums in Sackville. The Canadian Encyclopedia describes the Virginia opossum's range in Canada as southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. Nova Scotia isn't part of it, and nothing we've found suggests that has changed.
+There are no opossums in Sackville. The Canadian Encyclopedia describes the Virginia opossum's range in Canada as southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. Nova Scotia isn't part of it, and nothing we've found suggests that has changed.
 
 The longer answer is more useful. People in Sackville search for opossum removal because they've seen something they can't place. Maybe it was a pale face on a doorbell camera at 3 a.m., or a scruffy grey animal crossing the yard toward the Sackville River, or a long bare tail slipping under the shed. Something is there. We just need to work out what.
 

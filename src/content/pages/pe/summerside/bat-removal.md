@@ -10,8 +10,6 @@ Bat calls in Summerside come with a backstory most homeowners don't know. Since 
 
 That puts a colony in a Summerside attic in a different light. The bats overhead could be a good share of what's left in this part of Prince County. You still don't have to keep them. But the work has to be gentle, and the calendar decides when it can happen.
 
-Here's how I approach bats in Summerside's older houses and downtown buildings, what the law expects, and how we move a colony out without losing a single animal.
-
 ## Which bats end up in Summerside buildings
 
 Six species have been documented on the Island by UPEI researchers. Two are myotis bats, the little brown and the northern. The others are the big brown bat, the silver-haired bat, the hoary bat and the eastern red bat. That last one wasn't confirmed on PEI until 2020, in the national park.

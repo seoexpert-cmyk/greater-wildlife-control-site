@@ -32,7 +32,7 @@ The yards they like best are the older, leafier ones. Around Lorne Park and the 
 
 ## Is it actually an opossum?
 
-Since they don't dig and they're quiet, opossums can be hard to pin down. Here's what tips me off:
+Since they don't dig and they're quiet, opossums can be hard to pin down. The giveaways:
 
 - **Tracks that look like little hands.** The back foot has a thumb that sticks out sideways, which nothing else around here has.
 - **Droppings** about the size of a cat's, often dropped near the den or along a fence line.
@@ -67,7 +67,7 @@ Garages are often the easy ones like that. Decks and crawl spaces take more work
 
 ## Pouch first, then piggyback
 
-The baby schedule is what decides how and when we do the work, so here's how it goes.
+The baby schedule decides how and when we do the work.
 
 Opossums mate in late winter, usually starting in January or February. The young are born after only about two weeks, and they're tiny, roughly the size of a bee. They crawl straight into the mother's pouch and stay there for about two months. After that they come out and ride around on her back, or stay in the den while she forages, until they're around three to four months old and can manage by themselves.
 
@@ -75,11 +75,11 @@ That means from roughly March through the summer, any female you find might be c
 
 One spring evening near Riverwood, a homeowner sent us a phone video from her back step. An opossum was coming out from under her deck with what looked like five or six babies hanging off her fur. Those young were already out of the pouch, but they weren't ready to be on their own. So we didn't put a door on that night. We checked a couple of times over the next few weeks, and once the young had dispersed and the mother wasn't using the spot anymore, we screened the deck. The family got to watch the whole thing from the kitchen window. <!-- generic anecdote: confirm or replace with a real job -->
 
-Waiting a few weeks isn't always what people want to hear. But it's the right call, and honestly, she usually moves on sooner than you'd think.
+Waiting a few weeks isn't always what people want to hear. But it's the right call, and she usually moves on sooner than you'd think.
 
 ## Opossum removal in Mississauga, the way we do it
 
-Here's how it goes:
+The usual order:
 
 1. **Walk the property.** Garage, deck, shed, foundation, vents, crawl space, roofline. I'm looking for every gap an opossum could use, including the ones you haven't spotted.
 2. **Check for young.** The time of year, what the animal looks like and what's in the den tell me most of what I need.
@@ -125,7 +125,7 @@ What changes it:
 - How much cleanup the den area needs
 - Whether we're working in a tight crawl space
 
-You'll see all of it in writing before anything starts. Our sealing work is backed by a warranty, and we'll walk you through exactly what it covers when you get the quote.
+You'll see all of it in writing before anything starts. Our sealing work is backed by a warranty, and we'll go over exactly what it covers when you get the quote.
 
 ## Making your place less appealing
 

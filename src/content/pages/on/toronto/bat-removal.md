@@ -10,13 +10,11 @@ If you've ever stood in the backyard around sunset and watched something small a
 
 We do a lot of bat removal in Toronto, and nearly every job starts the same way. Somebody notices dark specks on a windowsill or the deck railing, or hears a faint scratching and squeaking behind the bedroom wall just after dark. People expect a bat job to be about catching bats. Mostly it isn't. It's about the calendar, finding every gap on the house, and letting the bats leave on their own so they can't get back in.
 
-Here's how I'd lay it out if we were standing in your driveway: how I tell a colony from a lost bat, why the time of year matters more with bats than with any other animal we deal with, what the law allows, and what the cleanup looks like if they've been up there for a few summers.
-
 ## Is it a colony or one lost bat?
 
-One bat in the house in late summer can honestly be a stray. Young bats are clumsy in August. They follow a draft through a torn screen or an open patio door and end up doing laps around your living room.
+One bat in the house in late summer can be a stray. Young bats are clumsy in August. They follow a draft through a torn screen or an open patio door and end up doing laps around your living room.
 
-A colony leaves evidence. Here's what I look for:
+A colony leaves evidence. What I look for:
 
 - **Droppings in one spot.** They pile up under the eaves, on a sill, on the deck boards below a gap, or on top of the attic insulation. Bat droppings look a lot like mouse droppings, but if you crush one with a stick (a stick, not your fingers) it crumbles into shiny little flecks. That's insect wings and shells.
 - **Greasy smudges around a gap.** Bats squeeze through the same opening night after night, and the oil on their fur leaves a dark stain on the soffit, the flashing or the brick.
@@ -33,7 +31,7 @@ This gets its own section because it's the call that scares people the most, and
 
 I got a call once a little after midnight from a couple in a semi off the Danforth. They'd woken up to something swooping over the bed, shut the bedroom door behind them, and were waiting in the hallway when I got there. The bat had tucked itself into a fold in the curtain. I got it into a container, and before anything else I asked whether anyone had been asleep in that room. They had, so the bat went to Toronto Public Health for testing instead of out the window. <!-- generic anecdote: confirm or replace with a real job -->
 
-That question is the whole reason I tell people not to just shoo the bat outside. Here's what to do if it happens to you:
+That question is the whole reason I tell people not to just shoo the bat outside. If it happens to you:
 
 1. **Close the door to that room** and keep kids and pets out.
 2. **Don't grab it with bare hands.** If you have to contain it yourself, wear thick leather gloves, put a container over it when it lands, and slide a piece of cardboard underneath.
@@ -87,7 +85,7 @@ On one house in East York, the owner had been sweeping droppings off the back de
 
 ## What the job looks like, start to finish
 
-Here's how a typical exclusion goes with us:
+A typical exclusion with us:
 
 1. **The phone call.** We ask what you've seen and heard, when, and whether anyone has had contact with a bat. If there's been possible contact, public health comes first.
 2. **Inspection.** Ladders, a walk on the roof where it's safe, and a look in the attic to see where the droppings are and how big the colony might be. Then the dusk watch.
@@ -120,7 +118,7 @@ It isn't glamorous work, but it's the part that gets the smell out of the upstai
 
 Some of it, yes. You can do the dusk watch. You can keep the attic hatch closed and seal gaps around pot lights from inside. If you know for sure nothing is roosting, you can cap a chimney or screen a gable vent.
 
-Here's what I'd tell you not to do:
+Things not to do:
 
 - **Don't caulk the hole you saw them using.** In summer you'll trap pups. Any time of year you might trap adults, and they'll either die in the wall or find a new way out, sometimes into your kitchen.
 - **Don't waste money on ultrasonic gadgets or mothballs.** I've never seen either move a colony.

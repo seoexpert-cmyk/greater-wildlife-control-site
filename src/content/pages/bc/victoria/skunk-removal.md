@@ -10,8 +10,6 @@ I'll start with the honest part: there are no skunks living wild in Victoria. Wi
 
 So why does this page exist? Because people in Victoria still call us about "a skunk." Usually there's a strong smell coming from under a deck, a boathouse or a crawl space, or a dark animal running low across the yard at night. Something is living there. It just isn't a skunk.
 
-Here's what it usually turns out to be, how to tell, and what we do about it.
-
 ## What Victorians mistake for a skunk
 
 **River otters.** Victoria is a waterfront city, from the Inner Harbour and the Gorge Waterway to Dallas Road and the shore along the Oak Bay border. River otters live along all of it, and they come ashore to rest and den. The BC SPCA notes that river otters can den in sheds and boathouses. A house near the water with an open crawl space or a gap under a deck can end up with otters underneath. Otters are long, dark, low to the ground and quick, which is why a glimpse at night gets reported as a skunk.
@@ -37,7 +35,7 @@ Here's what it usually turns out to be, how to tell, and what we do about it.
 
 River otters and mink are listed as fur-bearing animals under BC's Wildlife Act, and the BC SPCA notes both are furbearers. That means you can't just trap or kill them without the right authority, and municipal rules can add more limits.
 
-There's an Island-specific rule worth knowing about any animal that gets trapped here. The province's Designation and Exemption Regulation says that on Vancouver Island, in management units 1-1 to 1-13, releasing certain trapped wildlife more than one kilometre from where it was caught needs an officer's approval. It also says you can't release trapped wildlife on a different island from the one where it was caught without approval. In other words, moving animals between islands, or onto the Island from the mainland, isn't something anyone can do on their own.
+There's an Island-specific rule worth knowing about any animal that gets trapped here. The province's Designation and Exemption Regulation says that on Vancouver Island, in management units 1-1 to 1-13, releasing certain trapped wildlife more than one kilometre from where it was caught needs an officer's approval. It also says you can't release trapped wildlife on a different island from the one where it was caught without approval. Moving animals between islands, or onto the Island from the mainland, isn't something anyone can do on their own.
 
 ## Rabies and other health risks
 

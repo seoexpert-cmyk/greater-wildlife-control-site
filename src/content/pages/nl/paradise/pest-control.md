@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Paradise is building fast. The Town calls itself one of the fastest-growing municipalities in Atlantic Canada, and that means fields and woods turning into streets every year. Every time a lot is cleared, the mice, rats and insects living there go looking for a new home. The nearest new home is often yours.
 
-That's the big driver behind pest calls in Paradise. Add the Town's damp ground, including peat in poorly drained areas, and a history as farmland, and you get a predictable list: mice, rats, carpenter ants, wasps and cluster flies. Here's how they get in and how we deal with them.
+That's the big driver behind pest calls in Paradise. Add the Town's damp ground, including peat in poorly drained areas, and a history as farmland, and you get a predictable list: mice, rats, carpenter ants, wasps and cluster flies.
 
 ## Construction and rodents
 

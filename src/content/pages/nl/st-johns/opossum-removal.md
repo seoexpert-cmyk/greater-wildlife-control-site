@@ -6,7 +6,7 @@ path: "/nl/st-johns/opossum-removal"
 source: "Claude draft"
 ---
 
-Let me be straight with you: if you live in St. John's, you don't have an opossum. The Virginia opossum lives in southern Ontario, southern Quebec and parts of British Columbia, and it isn't found anywhere in Atlantic Canada. On the island of Newfoundland, it isn't even close.
+If you live in St. John's, you don't have an opossum. The Virginia opossum lives in southern Ontario, southern Quebec and parts of British Columbia, and it isn't found anywhere in Atlantic Canada. On the island of Newfoundland, it isn't even close.
 
 People still call about them, and I understand why. A grey, pointy-faced animal with a long, naked tail is a memorable thing to see in the headlights, and opossums are everywhere online. But when I go and look, the animal is always something else.
 

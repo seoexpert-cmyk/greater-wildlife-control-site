@@ -8,7 +8,7 @@ source: "rewritten from Surfer 16687793 (rewritten from another brand)"
 
 Hearing scratching above the ceiling at dawn, finding a torn soffit, or catching a skunk smell under the deck all point to the same thing: an animal has decided your property is a good place to live. Greater Wildlife Control is a Canadian wildlife removal network that helps homeowners and businesses solve these conflicts humanely. Our trained technicians find out how animals are getting in, move them out without harm, seal the building so they can't return, and clean up what they left behind.
 
-We serve communities across Canada, including Toronto and the Greater Toronto Area, and we handle both residential and commercial properties. This page explains which animals cause the most trouble, how to recognise the warning signs, what our process looks like from start to finish, and what Ontario law says about dealing with wildlife on private property.
+We serve communities across Canada, including Toronto and the Greater Toronto Area, and we handle both residential and commercial properties.
 
 ## Why Wildlife Ends Up in Homes and Buildings
 

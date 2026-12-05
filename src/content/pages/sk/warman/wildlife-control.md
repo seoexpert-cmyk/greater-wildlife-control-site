@@ -10,7 +10,7 @@ Warman started at a railway crossing. In 1904, the Canadian Northern line betwee
 
 The growth since has been remarkable. Warman had about 3,500 people in 2001 and more than 12,400 by 2021. It sits on Highway 11, about 20 kilometres north of Saskatoon and 5 kilometres northeast of Martensville, surrounded by the farmland of the RM of Corman Park.
 
-A city that has grown that fast has a little of everything: an older core around the original townsite, block after block of new homes, and open fields right at the edge. Wildlife calls here follow that pattern. Here's what I see, and how I handle it.
+A city that has grown that fast has a little of everything: an older core around the original townsite, block after block of new homes, and open fields right at the edge. Wildlife calls here follow that pattern.
 
 ## The animals behind Warman calls
 

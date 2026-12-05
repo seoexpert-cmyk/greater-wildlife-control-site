@@ -10,7 +10,7 @@ Restoration is the part of a wildlife job that happens after the animal is gone 
 
 There are the low, wide attics over Aldershot's postwar bungalows and raised ranches. There are the 1980s truss attics in Headon Forest and Millcroft, often split by a front gable and joined to a second, separate space over the attached garage. And there are the cramped, steep attics and half-storeys in Roseland's 1920s houses and the Victorian houses downtown.
 
-Each one fails in its own way once a raccoon, squirrel colony or bat colony has been living in it. Here's what restoration looks like in each, and why it's worth doing properly.
+Each one fails in its own way once a raccoon, squirrel colony or bat colony has been living in it.
 
 ## Three Burlington attics, three kinds of damage
 

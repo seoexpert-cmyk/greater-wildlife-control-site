@@ -101,4 +101,4 @@ Our [roofing service](/services/roofing) page explains our general approach, and
 
 ## Book a roof inspection
 
-Seen a missing vent, a chewed ridge or nesting at an exhaust hood? Get an inspection booked, and we'll walk you through the photos and the fix.
+Seen a missing vent, a chewed ridge or nesting at an exhaust hood? Get an inspection booked, and we'll go over the photos and the fix.

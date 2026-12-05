@@ -10,15 +10,13 @@ Markham takes birds seriously. City council endorsed Bird Friendly Guidelines in
 
 That's most of what bird removal in Markham comes down to: a bird that's chosen the wrong spot on a house or balcony. Before anything gets moved, though, the first question is always what species it is, because the answer decides what the law allows.
 
-Here's how I sort that out, where birds get into Markham homes, and how we clear and bird-proof an opening without breaking federal rules.
-
 ## Which bird is it, and does the law protect it?
 
 The Migratory Birds Convention Act protects most native birds in Canada. Under the Migratory Birds Regulations, 2022, it's illegal to damage, destroy, disturb or remove a protected bird's nest when it contains a live bird or a viable egg. For 18 species on Schedule 1, nests stay protected year-round until they can be considered abandoned, which means a waiting period after notice is filed with Environment and Climate Change Canada.
 
 Some of the most common nuisance birds aren't covered at all. The federal list of protected birds excludes the starling family and the weaver finch family, which includes the house sparrow, along with crows, jays, ravens and cormorants. Rock pigeons, the feral pigeons you see on balconies, aren't covered either.
 
-Here's how that plays out on a Markham house:
+On a Markham house it usually looks like this:
 
 - **European starlings:** not protected. They're one of the most common birds we pull out of bathroom fans, dryer vents and soffit gaps.
 - **House sparrows:** not protected. They pack vents, light fixtures and gaps behind signs with dry grass.
@@ -31,7 +29,7 @@ If I'm not certain of the species, I treat the nest as protected until I am.
 
 ## Signs birds are nesting on your home
 
-Bird problems are usually loud before they're visible. Spring mornings are when most people notice them. Here's what points to a nest rather than a passing visitor:
+Bird problems are usually loud before they're visible. Spring mornings are when most people notice them. Signs of a nest rather than a passing visitor:
 
 - **Chirping inside a wall or ceiling:** steady cheeping from a bathroom fan, range hood or dryer vent, often getting louder over a couple of weeks as the young grow.
 - **Grass and twigs at an opening:** dry nesting material poking out of a vent hood, soffit gap or the space behind a light fixture.

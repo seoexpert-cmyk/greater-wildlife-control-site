@@ -6,7 +6,7 @@ path: "/nl/massey-drive/wildlife-control"
 source: "Claude draft"
 ---
 
-Massey Drive is a small town with an unusual shape. It separated from Corner Brook and incorporated in 1971, and today it's an enclave: about 2.45 square kilometres, entirely surrounded by the City of Corner Brook, home to around 1,600 people. The Town describes itself as nestled among the hills overlooking the Bay of Islands, with hiking and snowmobile trails and Tippings Pond close by.
+Massey Drive is a small town with an unusual shape. It separated from Corner Brook and incorporated in 1971, and today it's an enclave: about 2.45 square kilometres, entirely surrounded by the City of Corner Brook, home to around 1,600 people. The Town describes itself as sitting in the hills overlooking the Bay of Islands, with hiking and snowmobile trails and Tippings Pond close by.
 
 For wildlife, that means a mostly residential town with woods, trails and water right at its edges. The animals here are the ones you'd expect in western Newfoundland: red squirrels, bats, red foxes, mink, nesting birds and rodents, and now and then a black bear on the outskirts. There are no raccoons, skunks or groundhogs anywhere on the island.
 

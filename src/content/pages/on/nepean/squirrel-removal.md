@@ -10,8 +10,6 @@ If you live in a Barrhaven townhouse and hear scratching in the ceiling, there's
 
 That's the main thing that makes squirrel work in Nepean different from a lot of places. Barrhaven has grown from a 1960s subdivision into a community of over 100,000 people, and most of its streets are lined with townhouses. Centrepointe, built from the mid-1980s, is mostly townhomes and terrace homes too, beside about a thousand detached houses. Then there are the older, leafier streets in Bells Corners, Craig Henry and Old Barrhaven, where big trees hang over 50-year-old roofs.
 
-Here's how I handle squirrels in each of those settings.
-
 ## Two kinds of squirrel problem in Nepean
 
 **The attached-home problem.** On a townhouse row, the attic space may be divided by firewalls, or the gaps between units may let animals move along the length of the building. The soffit runs continuously along the front. Squirrels chew in at a corner, a gable vent or where a lower roof meets a wall, and then they've got the whole block to explore. Sealing one unit and ignoring the rest of the row only sends them next door, and often back again.
@@ -80,4 +78,4 @@ The City of Ottawa doesn't remove healthy wildlife from homes. That's the proper
 
 ## Book a squirrel inspection
 
-Whether you're in a Barrhaven townhouse, a Centrepointe terrace home or a 1960s bungalow in Bells Corners, we'll find where they're getting in, keep any babies safe and seal your home properly. We cover all of Nepean and the wider [Ottawa region](/on/greater-ottawa-area).
+If you're in a Barrhaven townhouse, a Centrepointe terrace home or a 1960s bungalow in Bells Corners, we'll find where they're getting in, keep any babies safe and seal your home properly. We cover all of Nepean and the wider [Ottawa region](/on/greater-ottawa-area).

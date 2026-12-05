@@ -10,8 +10,6 @@ If you live in Toronto or Montreal, "squirrel in the attic" usually means a big 
 
 They're a different kind of problem. Red squirrels are out in daylight, they chatter and scold, and they'll fill a wall cavity with spruce cone scales. Flying squirrels come out at night, are rarely seen, and are often mistaken for mice or even a bat. Getting the identification right decides what we do next, because Nova Scotia's Wildlife Act treats the two species very differently.
 
-Here's how squirrels get into peninsula houses, what the province's rules say, and how we get them out for good.
-
 ## Two squirrels, two sets of rules
 
 The province's squirrel page lists the red squirrel under furbearers and other harvestable wildlife, with a trapping and hunting season from November 1 to February 28. It also says red squirrels that are damaging someone's property can be taken at any time of year, but stresses that this should only be a last resort after every attempt has been made to discourage them.

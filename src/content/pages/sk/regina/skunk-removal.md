@@ -10,7 +10,7 @@ Regina has a bylaw written just for skunks. The City's Skunk Control Bylaw, No. 
 
 It isn't an overreaction. The Saskatchewan government says rabies in this province is most often found in skunks and, to a lesser extent, bats. In Ontario, the rabies conversation is usually about raccoons. On the Prairies, it's about the striped skunk.
 
-Most skunk calls I get in Regina are about the same three places: under a deck, under a shed, or under a front step or porch. Here's how to tell what's going on, what the rules are, and how we move a skunk out without anyone getting sprayed or bitten.
+Most skunk calls I get in Regina are about the same three places: under a deck, under a shed, or under a front step or porch.
 
 ## Why skunks settle under Regina houses
 

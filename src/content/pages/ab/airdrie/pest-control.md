@@ -10,7 +10,7 @@ Drive a few minutes out of Airdrie in any direction and you're in Rocky View Cou
 
 The other big Airdrie pests are wasps, which love the open, sunny yards and the abandoned ground squirrel burrows here, and cluster flies, which breed in lawns and spend the winter inside walls.
 
-The good news is that newer homes are usually easy to seal properly. Most of my pest work in Airdrie is finding the handful of gaps a builder left and closing them for good.
+Newer homes are usually easy to seal properly. Most of my pest work in Airdrie is finding the handful of gaps a builder left and closing them for good.
 
 ## The pests behind most Airdrie calls
 

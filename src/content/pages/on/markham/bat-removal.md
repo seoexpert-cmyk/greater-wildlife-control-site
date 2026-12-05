@@ -10,8 +10,6 @@ Markham sits right beside one of the best places for bats in the whole GTA. Roug
 
 That's the part most people don't expect. Bat removal in Markham is mostly about timing and sealing, not catching anything. Done at the wrong time of year, an exclusion can leave baby bats stuck inside to die, and it can break the law if the colony is one of the protected species.
 
-Here's how I read a bat problem in this city, what the province expects, and how we get a house closed up for good.
-
 ## Why Markham houses get bats
 
 Bats need two things from a neighbourhood: insects to eat and somewhere warm and tight to roost. Markham gives them both.

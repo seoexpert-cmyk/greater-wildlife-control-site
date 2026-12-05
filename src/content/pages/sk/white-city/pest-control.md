@@ -10,7 +10,7 @@ White City's compost bins get picked up every Tuesday from April to October, the
 
 The other big factor in White City is the land around it. The town grew out of a pasture, and it's still ringed by open fields and ditches. Every fall, when it gets cold, mice from that open land start looking for a warm place, and houses on the edge of town are first in line.
 
-I work by inspecting, sealing and then treating only what's left. Here's how that plays out here.
+I work by inspecting, sealing and then treating only what's left.
 
 ## Pests I deal with around White City
 

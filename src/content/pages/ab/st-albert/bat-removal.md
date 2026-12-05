@@ -10,8 +10,6 @@ Of the animals people call us about in St. Albert, bats are the most protected a
 
 There's a reason bats like St. Albert. Big Lake, on the city's western edge in Lois Hole Centennial Provincial Park, is a shallow wetland full of cattails and bulrushes, and the Sturgeon River flows from it through the middle of town. Wetlands and slow rivers mean insects, and insects mean bats. A warm attic a short flight away is the obvious place to spend the day.
 
-Below, I'll go through which bats are likely to be in your house, what the law requires, and how we get a colony out safely.
-
 ## Which bats live around St. Albert
 
 The guide for Lois Hole Centennial Provincial Park lists five bat species, and they don't all behave the same way.

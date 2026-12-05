@@ -10,8 +10,6 @@ Groundhogs are diggers, and a groundhog problem almost always starts with a hole
 
 Dundas gives groundhogs a good life. The town is wrapped in green: meadows in the Dundas Valley, the grassy banks of the old rail line, open slopes along the foot of the escarpment. Groundhogs live along those edges and wander into backyards to feed on lawns and vegetable beds.
 
-Here's what groundhog activity looks like in Dundas, when it's safe to move one, and how we keep it from tunnelling back in.
-
 ## Groundhog country around Dundas
 
 **The valley meadows.** Groundhogs like open fields and forest edges. The Dundas Valley Conservation Area has both. Its longest loop, the Headwaters Trail, winds through rolling hills, forest and meadow. Yards that back onto that kind of edge see groundhogs more than most.

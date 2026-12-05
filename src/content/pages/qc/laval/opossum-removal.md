@@ -6,7 +6,7 @@ path: "/qc/laval/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you about opossums in Laval: they're rare here, and I couldn't find a single published record of one on Île Jésus. That doesn't mean they're absent. It means Laval sits right in the middle of an area where the Virginia opossum is slowly moving in, and nobody has put a number on it yet.
+That doesn't mean they're absent. It means Laval sits right in the middle of an area where the Virginia opossum is slowly moving in, and nobody has put a number on it yet.
 
 What is documented is that opossums are showing up all around us. They're now often seen on Montreal's South Shore, across the St. Lawrence. They've been seen on the island of Montreal, from LaSalle to the northeast end. And a report out of Boisbriand, just across the Rivière des Mille Îles from Laval, dates back to 2020. With populations on both sides of the island, it would be surprising if none ever crossed.
 

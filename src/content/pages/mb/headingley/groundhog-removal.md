@@ -8,7 +8,7 @@ source: "Claude draft"
 
 When a Headingley homeowner calls about a groundhog, I usually start by asking how many holes there are. One big hole with a mound of dirt under the shed is a very different story from a dozen small holes spread across the lawn and into the pasture. On open land west of Winnipeg, the second picture is much more common, and it points to Richardson's ground squirrels, not woodchucks.
 
-Woodchucks, the other name for groundhogs, do range across Canada, and that range includes Manitoba. But the Canadian Wildlife Federation notes that they're spotty at the edges of their range, and I haven't found a reliable source on whether they live in Headingley or how many there might be. I'd rather tell you that than pretend otherwise.
+Woodchucks, the other name for groundhogs, do range across Canada, and that range includes Manitoba. But the Canadian Wildlife Federation notes that they're spotty at the edges of their range, and I haven't found a reliable source on whether they live in Headingley or how many there might be.
 
 What I can do is help you tell the diggers apart, explain the rules and deal with whichever animal is actually there.
 
@@ -26,7 +26,7 @@ That mix tells me where to look. A burrowing animal that wants dry soil will pic
 
 Large mowed lawns next to fields are also exactly the kind of short-grass ground that ground squirrels move into. The colony starts in the field edge, then works its way toward the house as the grass gets shorter and the view of predators gets better.
 
-The good news is that protecting the buildings themselves is usually enough. You don't have to clear every hole from a big lot to keep a shed slab from sinking.
+Protecting the buildings themselves is usually enough. You don't have to clear every hole from a big lot to keep a shed slab from sinking.
 
 ## The diggers you're more likely to see
 
@@ -83,6 +83,5 @@ Once the burrow is empty, I bury galvanized steel mesh with an L-shaped footing 
 ## Book a burrow inspection in Headingley
 
 If you can, count the holes and note whether you've seen an animal standing at one. That alone often tells me which digger it is.
-
 
 If something is digging under your shed or across your yard in Headingley or anywhere in the [Greater Winnipeg Area](/mb/greater-winnipeg-area), I'll tell you what it is and deal with it properly. For the full list of animals we handle locally, see our [Headingley wildlife removal](/mb/headingley-wildlife-removal) page.

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 When Cole Harbour residents reported a run of rats in their yards, the explanation from people who deal with them was simple: a mild winter and a lot of construction. Rats had bred earlier than usual, and digging had pushed them out of the ground and into neighbours' yards. Dartmouth has both of those things most years. New subdivisions keep going up on its edges, and winters near the coast are often milder than inland.
 
-Add a lake or a greenway behind half the houses, and you have a city where pests have water, cover and easy routes. Here's what I see most in Dartmouth and how we deal with it.
+Add a lake or a greenway behind half the houses, and you have a city where pests have water, cover and easy routes.
 
 ## Rats and mice near water and new construction
 

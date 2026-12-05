@@ -10,8 +10,6 @@ Bat guano is the cleanup I'm asked about most in Markham. That makes sense. The 
 
 Raccoons and squirrels leave their own mess, especially in the older homes in Markham's heritage villages. Either way, the job after the animal is gone is the same in principle. Remove what's contaminated, clean and disinfect, deal with the odour, repair what's damaged, and put the insulation and ventilation back so the attic works.
 
-Here's how we do that in Markham houses.
-
 ## Markham attics we work in
 
 **One-and-a-half-storey homes.** Vinegar Hill, in the Markham Village heritage district, is mostly one- and one-and-a-half-storey houses from about 1940 to 1970 with pitched gable roofs. Many have finished upper floors with sloped ceilings and knee walls, so the attic is split into narrow side pockets and a small space at the peak. Bats and squirrels get into those pockets, and cleanup often needs an access panel in the knee wall.

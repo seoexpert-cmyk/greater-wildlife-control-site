@@ -10,8 +10,6 @@ A lot of Edmonton's housing is old by western Canadian standards. In Glenora, on
 
 Older attics change how restoration works. Insulation may have been added several times over the decades. There may be little or no ventilation. And in some older homes, there's vermiculite under the newer layers, which has to be dealt with before anyone starts shovelling out animal mess.
 
-Here's how we restore an Edmonton attic after an animal problem, and why the order of the work matters.
-
 ## Check for vermiculite before anything else
 
 Vermiculite is a lightweight, pebbly mineral that was once poured into attics as insulation. It usually looks like small grey-brown or gold granules. Health Canada says some vermiculite insulation may contain tremolite asbestos. The risk comes from disturbing it, during renovation or cleanup, because the fibres can be breathed in. Health Canada says there's no evidence of risk if it's sealed off and left undisturbed.

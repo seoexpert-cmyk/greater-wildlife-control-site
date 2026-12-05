@@ -10,8 +10,6 @@ Riverview sits on the south bank of the Petitcodiac, across the river from downt
 
 What makes Riverview raccoon calls distinct, in my experience, is the shape of the houses. Many streets are lined with bungalows, split-levels and side-splits. Those roofs are low. A raccoon that can climb a fence post, a downspout or a deck railing can be on the roof in seconds, and once it's up there, it has plenty of time to find a weak vent or soffit corner.
 
-Here's what to watch for in Riverview, how the law works in New Brunswick, and how we get raccoons out without trapping them.
-
 The bridges and causeway between Moncton and Riverview don't stop raccoons from moving along the river either. The banks on both sides are part of the same corridor.
 
 ## How raccoons use Riverview

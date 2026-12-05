@@ -10,8 +10,6 @@ Most raccoon calls I take in Quebec City start the same way: a tenant on the top
 
 The other half of the story is food. Behind those buildings runs a network of laneways, and in every laneway there's a row of garbage containers. Since the City started collecting food scraps in purple bags in November 2022, those bags go into the same outdoor bin as the regular garbage. A raccoon that learns to open one lid has a buffet on every block.
 
-Here's how I read a raccoon problem in this city, what Quebec's rules say about moving them, and what it takes to keep one from coming back after a long winter.
-
 ## Why Limoilou's plexes suit a raccoon
 
 The City's own heritage guide describes the plex as the classic early-20th-century house in Montcalm and Limoilou: two to four stacked units, each with its own door, reached by outdoor or indoor stairs, under a flat roof with a sheet-metal or wooden cornice. Every one of those features matters to me when I'm up there.

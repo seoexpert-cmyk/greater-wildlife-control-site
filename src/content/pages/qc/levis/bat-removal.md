@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Some of the oldest houses in Lévis are the ones bats like best. The house at 6 rue du Mont-Marie, where Alphonse and Dorimène Desjardins lived and where the first caisse populaire was run from 1900 to 1906, was the family home for more than half a century. Streets in Vieux-Lévis and Lauzon are full of houses from that era and older: wood-framed attics, plank sheathing, cornices and decades of repairs. Every one of those layers can leave a gap the width of a pencil, and a bat colony needs nothing more.
 
-Lévis also sits at the mouth of two rivers, the Etchemin and the Chaudière, and the 35-metre Chaudière falls draw bats feeding over the water on summer evenings. Here's how bat removal works in Lévis, why the timing matters so much, and what you're allowed to do.
+Lévis also sits at the mouth of two rivers, the Etchemin and the Chaudière, and the 35-metre Chaudière falls draw bats feeding over the water on summer evenings.
 
 ## Why bats choose Lévis homes
 
@@ -58,8 +58,6 @@ Quebec's guidance is to exclude bats only between October and May, ideally in fa
 Big brown bats can also hibernate inside homes, because they handle colder and drier conditions than other species. If you find a bat in midwinter, it's almost certainly a big brown bat, and we'll plan the work so it isn't forced out into the cold.
 
 ## How we exclude bats in Lévis
-
-Here's how our [bat removal service](/services/bat-removal) handles a typical Lévis home.
 
 ### 1. Inspect inside and out
 

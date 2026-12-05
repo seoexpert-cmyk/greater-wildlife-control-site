@@ -10,8 +10,6 @@ If you moved to Charlottetown from Ontario or the eastern U.S., you might be exp
 
 That difference changes how I approach the job. Red squirrels are small, loud and quick to chew, and they'll fit through gaps a grey squirrel couldn't. Flying squirrels are quieter, they come out after dark, and they often share one den in winter.
 
-Here's what lives in Charlottetown's trees, how they get into houses, and what we do about it.
-
 ## Which squirrels live in Charlottetown
 
 **Red squirrels.** Parks Canada lists the red squirrel among the mammals of PEI National Park, and it's the squirrel you'll see and hear in Charlottetown's parks and yards. A study of PEI's historical mammal records identifies three squirrel species that occur on the Island today, and the eastern grey squirrel isn't one of them. The same study notes the grey squirrel's "total absence" from the Island's historical records. The Province's trapping guide also lists the red squirrel as a furbearer and doesn't mention the grey.

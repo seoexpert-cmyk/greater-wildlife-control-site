@@ -12,7 +12,7 @@ The City actually measured this. Its 2026 State of the Urban Forest report puts 
 
 That map matches what I see on roofs. Thick canopy means more squirrels with an easy way onto the shingles. Thin canopy doesn't mean none. It just means the one maple beside the garage, or the hydro line to the house, does all the work.
 
-The animal on this page is the eastern grey squirrel, which in Hamilton shows up in both grey and black coats. Here's how I track down where it got in, how we get it out without stranding a litter, and what to fix so it can't come back.
+The animal on this page is the eastern grey squirrel, which in Hamilton shows up in both grey and black coats.
 
 ## How Hamilton's trees lead squirrels to your roof
 

@@ -10,7 +10,7 @@ Corner Brook sits at the head of the Humber Arm, where the Bay of Islands narrow
 
 Most bird calls I get here fall into two groups. One is small birds, mostly European starlings and house sparrows, nesting inside dryer vents, bathroom fans and gaps in the soffit. The other is gulls, which tear into garbage and sometimes nest on flat roofs near the water.
 
-The species matters more than anything else on a bird job, because federal law protects most native birds and their active nests. Here's how we sort it out.
+The species matters more than anything else on a bird job, because federal law protects most native birds and their active nests.
 
 ## The birds that cause trouble in Corner Brook
 

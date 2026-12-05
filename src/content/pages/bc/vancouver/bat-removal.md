@@ -10,7 +10,7 @@ On a warm summer evening in Vancouver, stand near Lost Lagoon, Trout Lake or the
 
 Bat removal in Vancouver isn't really removal. In BC, you can't kill bats and you can't physically take them out of a building. What we do is exclusion: we let the bats leave on their own, at the right time of year, and make sure they can't get back in.
 
-Timing is everything. Get it wrong and you seal a nursery of flightless pups inside your walls. Here's how to tell if you have bats, what BC's rules say, and how we do it right.
+Timing is everything. Get it wrong and you seal a nursery of flightless pups inside your walls.
 
 ## BC's bats are protected, and some are endangered
 

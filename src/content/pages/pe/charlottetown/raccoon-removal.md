@@ -51,7 +51,7 @@ The sound is the giveaway. Raccoons are heavy, so you'll hear thudding and dragg
 
 ## How we get raccoons out
 
-There's more detail on our [raccoon removal service](/services/raccoon-removal) page. Here's how a Charlottetown job usually goes.
+There's more detail on our [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Walk the whole house
 

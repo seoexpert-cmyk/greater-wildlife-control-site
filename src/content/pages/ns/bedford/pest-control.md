@@ -8,7 +8,7 @@ source: "Claude draft"
 
 If you live in Bedford and you've found a pile of fine sawdust on a window sill or under the deck, you're not alone. Carpenter ants are the pest I spend the most time on here. Bedford's newer neighbourhoods were cut into wooded hillsides, and a lot of homes still back onto forest, stumps and rock. That's carpenter ant country.
 
-Mice, the odd rat, wasps and cluster flies round out the list. Here's why Bedford gets the pests it does, and how we deal with them without spraying the house top to bottom.
+Mice, the odd rat, wasps and cluster flies round out the list.
 
 ## Why carpenter ants love Bedford
 

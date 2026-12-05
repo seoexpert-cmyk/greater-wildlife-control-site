@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Groundhogs are the one animal on my list that people in Longueuil usually see in broad daylight. It sits up on its back legs beside the vegetable garden, watches you for a second, and then drops into a hole under the shed. By the time most people call, that hole has been there all summer and the shed floor has started to tilt.
 
-The marmotte commune, as it's known in Quebec, isn't dangerous the way a raccoon or skunk can be. The damage is structural: soil hollowed out under sheds, decks, steps and the edges of slabs. Here's how groundhogs use Longueuil properties, what Quebec law expects of you, and how we move one along without a trap.
+The marmotte commune, as it's known in Quebec, isn't dangerous the way a raccoon or skunk can be. The damage is structural: soil hollowed out under sheds, decks, steps and the edges of slabs.
 
 ## How groundhogs live
 

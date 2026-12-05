@@ -10,7 +10,7 @@ Let me save you some time: groundhogs don't live wild in Burnaby. If you've sear
 
 Groundhogs, or woodchucks, do live in BC, just not here. WildSafeBC says the woodchuck is found across much of mainland BC but is generally absent from the coast. The BC SPCA describes its range as most of the Interior plus the Columbia and southern Rocky Mountains. Burnaby, on the wet coast between Burrard Inlet and the Fraser River, is outside it.
 
-That said, Burnaby does have a strange little history with groundhog cousins. And there are several real animals here that dig, burrow and get called groundhogs every year. This page covers both, and how we deal with each.
+Burnaby does have a strange little history with groundhog cousins. And there are several real animals here that dig, burrow and get called groundhogs every year. This page covers both, and how we deal with each.
 
 ## Burnaby's stowaway marmots
 

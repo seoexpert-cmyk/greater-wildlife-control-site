@@ -63,7 +63,7 @@ That's one reason I avoid anything that could harm those predators. A poisoned g
 
 ## How we handle ground squirrels in Warman
 
-Our general method is on the [groundhog removal service](/services/groundhog-removal) page. For gophers, here's what we do.
+Our general method is on the [groundhog removal service](/services/groundhog-removal) page. For gophers, we do this.
 
 ### 1. Identify the digger
 

@@ -10,8 +10,6 @@ Bat work in Quebec City runs on a calendar. You can't just show up in July and s
 
 So the first thing I ask on a bat call is the date. The second is whether anyone has touched a bat. Public health for the Capitale-Nationale treats the risk of rabies from bats as high across the whole province, this region included, so any direct contact gets taken seriously.
 
-Here's how bats live in Quebec City homes, which species are protected, when we can and can't exclude them, and what to do if one turns up in your bedroom.
-
 ## Which bats end up in houses here
 
 Two kinds of bat cause most problems in buildings in Quebec.

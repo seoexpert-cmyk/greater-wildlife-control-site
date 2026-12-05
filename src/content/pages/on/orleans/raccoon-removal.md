@@ -57,7 +57,7 @@ The other health risk is raccoon roundworm. Its eggs sit in latrine droppings an
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page covers the method in general. Here's how it plays out on an Orléans job.
+Our [raccoon removal service](/services/raccoon-removal) page covers the method in general.
 
 ### 1. Find every opening
 
@@ -96,4 +96,4 @@ So driving a raccoon from Convent Glen out past Navan isn't legal. It also tends
 
 ## Book an Orléans inspection
 
-From the river streets in Convent Glen to the newer crescents south of Innes Road, and anywhere else in the [Greater Ottawa Area](/on/greater-ottawa-area), Greater Wildlife Control will find out how raccoons are getting in, keep any kits with their mother, and seal and clean the house so they stay out. Book an inspection and we'll walk you through the photos. If you're comparing notes with family elsewhere, our [Toronto raccoon team](/on/toronto/raccoon-removal) uses the same kit-first approach.
+From the river streets in Convent Glen to the newer crescents south of Innes Road, and anywhere else in the [Greater Ottawa Area](/on/greater-ottawa-area), Greater Wildlife Control will find out how raccoons are getting in, keep any kits with their mother, and seal and clean the house so they stay out. Book an inspection and we'll go over the photos. If you're comparing notes with family elsewhere, our [Toronto raccoon team](/on/toronto/raccoon-removal) uses the same kit-first approach.

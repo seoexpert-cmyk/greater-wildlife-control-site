@@ -10,7 +10,7 @@ If you live near the Assiniboine in Brandon, you've probably watched bats over t
 
 Most of the time those bats are welcome neighbours. They eat huge numbers of insects, and the species that use buildings in Manitoba are in serious trouble. But a bat colony inside your home is a different matter. It brings droppings, smell, the occasional bat in the bedroom and a real rabies concern.
 
-The answer is exclusion: let the bats leave on their own and close the way back in. Done at the wrong time, though, it can kill an entire colony and break both provincial and federal law. Here's what you need to know.
+The answer is exclusion: let the bats leave on their own and close the way back in. Done at the wrong time, though, it can kill an entire colony and break both provincial and federal law.
 
 ## Brandon's bats
 
@@ -83,6 +83,5 @@ If you're hearing heavier sounds during the day, it's more likely squirrels. Our
 ## Book a bat inspection in Brandon
 
 It helps if you can tell me where you've seen bats leaving, roughly when you first noticed them, and whether anyone has had a bat in the living space.
-
 
 If bats are roosting in your home anywhere in Brandon or the [Greater Brandon Area](/mb/greater-brandon-area), I'll confirm it, plan around the law and seal your home at the right time. For other animals we handle, see our [Brandon wildlife removal](/mb/brandon-wildlife-removal) page.

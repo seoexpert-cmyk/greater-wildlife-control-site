@@ -76,4 +76,4 @@ Guano and soiled insulation come out with protective gear and a HEPA vacuum. The
 
 ## Book an Edmonton bat inspection
 
-Whether you're near the river in Glenora or anywhere else in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find where your bats are getting in and plan an exclusion for the right weeks. See how our [bat removal service](/services/bat-removal) works. If what you're hearing is a daytime scramble rather than an evening squeak, it may be squirrels, so compare the signs on our [Toronto squirrel page](/on/toronto/squirrel-removal).
+If you're near the river in Glenora or anywhere else in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find where your bats are getting in and plan an exclusion for the right weeks. See how our [bat removal service](/services/bat-removal) works. If what you're hearing is a daytime scramble rather than an evening squeak, it may be squirrels, so compare the signs on our [Toronto squirrel page](/on/toronto/squirrel-removal).

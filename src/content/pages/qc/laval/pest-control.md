@@ -10,8 +10,6 @@ Laval has one of the more detailed pesticide by-laws in the region, and it shape
 
 So in Laval, the work that matters most happens before any product comes out: finding how pests get in and closing it. That suits the housing here well. A lot of Laval is postwar bungalows and split-levels on raised foundations, and those houses have a handful of classic entry points that, once sealed, solve most mouse and insect problems for good.
 
-Here's what I see most in Laval homes, what the by-law allows, and how we handle it.
-
 ## Common pests in Laval homes
 
 **Mice.** Fall is mouse season. As the fields, woods and riverbanks cool off, mice move toward foundations. A raised bungalow has a long stretch of exposed foundation wall, with dryer vents, pipe penetrations and a sill plate that's often seen 60 winters.

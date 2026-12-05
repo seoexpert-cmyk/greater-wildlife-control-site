@@ -10,8 +10,6 @@ Esquimalt is small, close-packed and almost surrounded by salt water. There's th
 
 That somewhere is often a house. Esquimalt has a long building history, from early homes near Old Esquimalt Road and the Gorge to the single-family streets and apartment blocks that went up after the war. Old roofs, low additions and crowded lots give raccoons plenty of ways in, so raccoon removal in Esquimalt is a steady, year-round job.
 
-Here's what I look for in the Township, what the rules allow on Vancouver Island, and how we get raccoon families out without splitting them up.
-
 ## Why Esquimalt suits raccoons
 
 **The shoreline.** Esquimalt has water on three sides. The rocky shore from Saxe Point to Macaulay Point, the beach at West Bay and the banks of the Gorge give raccoons food on every tide and cover in the brush and driftwood above the high-water line.
@@ -49,7 +47,7 @@ Rabies is less of a worry here than in eastern Canada. The BC Centre for Disease
 
 ## How we get raccoons out of an Esquimalt building
 
-You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page. Here's how it works on an Esquimalt job.
+You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Inspect roof, walls and crawl space
 

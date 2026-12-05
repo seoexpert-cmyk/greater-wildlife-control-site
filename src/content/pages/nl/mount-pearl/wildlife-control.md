@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Mount Pearl sits between St. John's and Paradise, and the Waterford River runs right through it. The river drains about 72 square kilometres across all three communities, and in Mount Pearl it's lined with green space and the Waterford Valley Linear Trail between Park Avenue and Topsail Road. For wildlife, that valley is a travel corridor through the middle of a busy suburb.
 
-The animals that use it are a Newfoundland mix. You won't find raccoons, skunks or groundhogs here, because they don't live on the island. What you will find are red squirrels, bats, foxes, mink, muskrats and plenty of birds, plus the rats and mice that live alongside people everywhere. Here's how each one ends up in or around Mount Pearl homes.
+The animals that use it are a Newfoundland mix. You won't find raccoons, skunks or groundhogs here, because they don't live on the island. What you will find are red squirrels, bats, foxes, mink, muskrats and plenty of birds, plus the rats and mice that live alongside people everywhere.
 
 ## Animals that cause calls in Mount Pearl
 

@@ -10,8 +10,6 @@ Of all the animals we're called about in Sherwood Park, skunks are the ones nobo
 
 A skunk under the deck isn't dangerous if it's left alone. It's mostly a problem of smell, a dog that won't stop investigating, and a lawn dug full of little holes. The fix is the same every time: confirm where it's living, make sure there are no kits, let it leave, and close the space so the next one can't move in.
 
-Here's how skunks live in Sherwood Park through the year, what the law says, and how we handle a den.
-
 ## A skunk's year in Strathcona County
 
 Skunks keep a schedule, and knowing it tells you when to act and when to wait.

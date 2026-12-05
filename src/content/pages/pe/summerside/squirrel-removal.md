@@ -10,8 +10,6 @@ People who move to Summerside from Ontario sometimes ask whether the noise in th
 
 Those two animals behave very differently from greys. A red squirrel is small and fast, it chews constantly, and it needs a much smaller gap to get in. A flying squirrel is quiet, nocturnal and sociable, and a few of them may share one nest through the winter.
 
-Here's what I look for in Summerside homes, why the city's mix of old and new houses matters, and how we get squirrels out for good.
-
 ## The squirrels you'll actually meet in Summerside
 
 **Red squirrels.** The Island's everyday squirrel, on both Parks Canada's PEI mammal list and the provincial furbearer list. A study of the Island's historical mammal records counts three squirrel species living on PEI today and notes the grey squirrel's complete absence from those records.

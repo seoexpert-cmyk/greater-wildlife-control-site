@@ -6,7 +6,7 @@ path: "/mb/headingley/opossum-removal"
 source: "Claude draft"
 ---
 
-Every so often someone in Headingley tells me they've seen an opossum. Usually it's a quick look in the headlights or a shape slipping under the barn at night, with a long tail trailing behind. I take every call seriously, but I'll be straight with you from the start: Virginia opossums don't live in Manitoba.
+Every so often someone in Headingley tells me they've seen an opossum. Usually it's a quick look in the headlights or a shape slipping under the barn at night, with a long tail trailing behind. I take every call seriously, but Virginia opossums don't live in Manitoba.
 
 The only parts of Canada with opossums are southern Ontario, southern Quebec and BC's lower Fraser Valley. It's been creeping north over time, but it hasn't reached the Prairies. Opossums have bare ears and tails, and at the northern edge of their range they often lose bits of both to frostbite. A Manitoba winter is far colder than anything they handle well.
 
@@ -80,7 +80,6 @@ I close gaps with steel mesh and sheet metal, clean up droppings safely and remo
 ## Preventing the real culprits
 
 Whatever the animal turns out to be, the same basics help on an acreage: take away easy food, close the gaps under buildings and keep an eye on the riverbank.
-
 
 - **Store feed in metal:** keep grain, poultry feed and pet food in metal bins with tight lids.
 - **Close gaps under buildings:** screen the bottom of sheds, coops and granaries with buried mesh.

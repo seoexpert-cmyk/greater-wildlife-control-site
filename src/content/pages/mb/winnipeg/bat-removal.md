@@ -8,9 +8,7 @@ source: "Claude draft"
 
 Bats are the animal I'm most careful with in Winnipeg, for two reasons. The bats most likely to use a house are in serious trouble across Manitoba, and they're also one of the animals that carry rabies here. Both facts point to the same answer: get them out of the living space, but do it the right way and at the right time.
 
-The good news is that bat exclusion works. Bats don't chew their way in the way squirrels do. They use gaps that are already there. Once you know where they come and go, you can let them leave on their own and close the door behind them.
-
-Here's what you should know about Winnipeg's bats, the law that protects them, the health side, and how we get them out without breaking it.
+Bat exclusion works. Bats don't chew their way in the way squirrels do. They use gaps that are already there. Once you know where they come and go, you can let them leave on their own and close the door behind them.
 
 ## Which bats live around Winnipeg
 

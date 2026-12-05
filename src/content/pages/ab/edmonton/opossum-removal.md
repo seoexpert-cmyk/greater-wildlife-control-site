@@ -6,7 +6,7 @@ path: "/ab/edmonton/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: Edmonton doesn't have opossums. There's no wild population anywhere in Alberta, and the nearest one is a very long way off. If you've searched this page because something grey and slow-moving was under your deck last night, the animal is real. It just isn't an opossum.
+Edmonton doesn't have opossums. There's no wild population anywhere in Alberta, and the nearest one is a very long way off. If you've searched this page because something grey and slow-moving was under your deck last night, the animal is real. It just isn't an opossum.
 
 The Virginia opossum is the only opossum in Canada. The Canadian Encyclopedia puts its northern range in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. It's slowly spreading north, but that's a long way from the North Saskatchewan River.
 

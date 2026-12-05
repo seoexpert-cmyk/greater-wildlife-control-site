@@ -10,8 +10,6 @@ Markham's green bin page says something you don't often see a city put in writin
 
 I like that the City is plain about it, because the same idea runs through every pest job I do in Markham. Pests come for food, water and shelter. If you take those away and close the gaps into the house, most problems get small fast. If you skip that and only set traps, they come back.
 
-Here's what pest control looks like across Markham, from the old village streets to Cornell's rear lanes and the new subdivisions in the north.
-
 ## Pests that turn up in Markham homes
 
 **Rats.** Mostly Norway rats, burrowing near foundations, under sheds and along fences, and feeding from compost, garbage, bird feeders and gardens.

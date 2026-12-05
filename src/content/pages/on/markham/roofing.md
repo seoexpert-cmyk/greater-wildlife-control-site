@@ -10,8 +10,6 @@ A Queen Anne house on Markham's Main Street and a Cornell townhouse built a few 
 
 We repair the damage animals do to roofs: torn soffit and fascia, chewed or ripped vents, lifted shingles, gaps at flashing, open chimneys and soft roof deck. Then we wildlife-proof those spots so they stay closed. We aren't a general re-roofing contractor.
 
-Here's how that works in Markham.
-
 ## Heritage districts and your roof
 
 Markham has four heritage conservation districts: Thornhill, Markham Village, Buttonville and Unionville. The City says exterior alterations in these districts need approval, although heritage staff can approve work that follows the district plan and guidelines.

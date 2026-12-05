@@ -10,7 +10,7 @@ Bird problems in Brossard split pretty cleanly along the city's two building typ
 
 Those are different jobs with different fixes. But they start the same way: figuring out exactly which bird it is, because federal law treats a pigeon and a swallow very differently.
 
-Brossard also sits right beside a federal bird sanctuary in the river, which is a good reminder of how seriously Canada takes native birds. Here's how I sort it out.
+Brossard also sits right beside a federal bird sanctuary in the river, which is a good reminder of how seriously Canada takes native birds.
 
 ## Know which bird you have
 

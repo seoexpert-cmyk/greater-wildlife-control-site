@@ -10,7 +10,7 @@ Around Kensington, a lot of bat calls start in a barn. Somebody notices dropping
 
 Treat them kindly. White-nose syndrome, the fungus that kills bats in hibernation, turned up on Prince Edward Island in 2013. Since then, local researchers have described a collapse among the myotis bats, and one estimate holds that roughly 90 per cent of PEI's bats have died.
 
-So a colony on your property is worth keeping alive, even if it can't stay where it is. The good news is that moving bats out without harm is very doable, as long as the timing is right. Below is how we handle bats in Kensington homes and farm buildings.
+So a colony on your property is worth keeping alive, even if it can't stay where it is. Moving bats out without harm is very doable, as long as the timing is right. Below is how we handle bats in Kensington homes and farm buildings.
 
 ## Bats in this part of the Island
 
@@ -57,7 +57,7 @@ So in a barn we start by asking what really needs protecting. Often it's a feed 
 
 ## Getting bats out of a Kensington house or barn
 
-You can read more about our method on our [bat removal service](/services/bat-removal) page. Here's how it plays out here.
+You can read more about our method on our [bat removal service](/services/bat-removal) page.
 
 ### 1. Watch at sunset
 

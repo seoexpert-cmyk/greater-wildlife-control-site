@@ -10,8 +10,6 @@ Riverview is a town of backyards, and a lot of those backyards have vegetable ga
 
 Groundhogs are common across New Brunswick. In Riverview, they tend to settle where open lawn or garden meets cover: the edge of a wooded lot, a bank sloping down toward a creek or the river, or the space under a backyard shed. Homes along the slopes toward the Petitcodiac and near the green spaces along Mill Creek see their share.
 
-Here's how to recognize a groundhog problem, what the law says, and how we get one out and keep it out.
-
 ## Why groundhogs choose Riverview yards
 
 **Gardens.** Groundhogs eat leafy greens, beans, peas, squash, clover and many flowers. A backyard garden is a reliable food source.

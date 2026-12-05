@@ -6,11 +6,9 @@ path: "/ab/calgary/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's start with the honest answer: there are no wild opossums in Calgary. The Virginia opossum is the only one in Canada, and its range here reaches only southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It's slowly spreading north, but it's nowhere near the Prairies, and a Calgary winter would be hard on an animal with a bare tail and thin ears.
+There are no wild opossums in Calgary. The Virginia opossum is the only one in Canada, and its range here reaches only southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It's slowly spreading north, but it's nowhere near the Prairies, and a Calgary winter would be hard on an animal with a bare tail and thin ears.
 
 We still get calls about opossums. Usually someone saw a grey, shuffling animal under the deck at night, searched online, and landed on an opossum. That's a reasonable guess for someone who grew up in Ontario or the U.S., but in Calgary the answer is almost always something else.
-
-Here's what people tend to mistake for an opossum here, how to tell them apart, and how we handle each one.
 
 ## Opossums aren't found in Alberta
 
@@ -76,4 +74,4 @@ If a porcupine has been chewing on a tree, we can wrap the trunk with a smooth m
 
 ## Book a Calgary wildlife inspection
 
-If something's living under your deck in Calgary or anywhere in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you honestly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains our approach where opossums do live. For the animals we usually find here, see our [skunk removal in Calgary](/ab/calgary/skunk-removal) page, or [our Toronto raccoon work](/on/toronto/raccoon-removal) for a city where raccoons are everywhere.
+If something's living under your deck in Calgary or anywhere in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you plainly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains our approach where opossums do live. For the animals we usually find here, see our [skunk removal in Calgary](/ab/calgary/skunk-removal) page, or [our Toronto raccoon work](/on/toronto/raccoon-removal) for a city where raccoons are everywhere.

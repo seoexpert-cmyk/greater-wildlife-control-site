@@ -6,11 +6,9 @@ path: "/on/oakville/skunk-removal"
 source: "Surfer 16760200"
 ---
 
-A lot of Oakville skunk calls start with somebody else noticing first. The lawn crew shows up on a Tuesday and finds a strip of turf flipped over by the side gate. The dog walker mentions a smell near the garage. Or your own dog plants itself at the back door after dark and refuses to go out, which honestly is a pretty reliable alarm.
+A lot of Oakville skunk calls start with somebody else noticing first. The lawn crew shows up on a Tuesday and finds a strip of turf flipped over by the side gate. The dog walker mentions a smell near the garage. Or your own dog plants itself at the back door after dark and refuses to go out, which is a pretty reliable alarm.
 
-If that sounds like your place, you're in the right spot. Skunk removal in Oakville keeps us out in back yards from about March until the ground freezes, and most of those jobs follow the same pattern. A skunk finds a dry hollow under something you built, it has food within a short walk, and it settles in. It won't pack up and go just because you'd like it to. What does work is letting it leave on its own one night and then taking that hollow away for good.
-
-Here's how I approach it: reading the signs, picking the right time of year, the actual steps we take, what the rules are in Halton, and what you can do so the next skunk keeps walking.
+Skunk removal in Oakville keeps us out in back yards from about March until the ground freezes, and most of those jobs follow the same pattern. A skunk finds a dry hollow under something you built, it has food within a short walk, and it settles in. It won't pack up and go just because you'd like it to. What does work is letting it leave on its own one night and then taking that hollow away for good.
 
 ## Skunk, or the raccoon from two doors down?
 
@@ -90,7 +88,7 @@ A straightforward deck or shed is usually wrapped up in one to three weeks from 
 
 I don't seal anything until I know whether a nursing mother is under there. At dusk I'll sit quietly by the opening and listen for thin, high squeaking, look for tiny prints next to the big ones, and line all of that up with the calendar.
 
-If there's a litter, we have two ways to go. If the kits can be reached safely, we can lift them out, settle them in a warmed box right beside the entrance and put the door on, and the mother collects them and moves them herself. If they can't be reached, we wait until they're old enough to follow her out, then close it up once the whole family is gone. Baby season can add several weeks to a job. I'd rather tell you that up front than seal a litter in.
+If there's a litter, we have two ways to go. If the kits can be reached safely, we can lift them out, settle them in a warmed box right beside the entrance and put the door on, and the mother collects them and moves them herself. If they can't be reached, we wait until they're old enough to follow her out, then close it up once the whole family is gone. Baby season can add several weeks to a job.
 
 ## Playsets, stoops and other spots people don't check
 
@@ -132,7 +130,7 @@ And if the dog got sprayed in your own yard, the skunk almost certainly lives th
 
 ## Home remedies I'd skip
 
-Most people try a couple of these before they call. Here's how they usually go:
+Most people try a couple of these before they call.
 
 - **Mothballs or an ammonia rag.** Skunks tolerate both, and mothballs are made for closets, not flower beds.
 - **Shovelling the hole full.** In spring you could be burying kits alive. Any other time the skunk tunnels out a new entrance, often right up against your foundation.

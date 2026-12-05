@@ -10,8 +10,6 @@ In Quispamsis, a raccoon problem usually has two halves: a cart and a roof. The 
 
 The Town of Quispamsis is clear that dealing with raccoons, skunks and rats on private property is the homeowner's responsibility. That's where we come in. We get the animal out, close the way in, and help you take away what drew it there.
 
-Here's what I see on Quispamsis properties, what the rules are in New Brunswick, and how we work.
-
 ## Why raccoons like the Kennebecasis Valley
 
 Quispamsis runs along the lower Kennebecasis River, with the Hammond River along its northeastern edge. Between the two rivers there's a lot of woods, wetland and stream, and plenty of it runs right up behind people's back lots.
@@ -53,7 +51,7 @@ The big tell is weight. A raccoon is heavy and you'll hear it. If what you're he
 
 ## How we get raccoons out
 
-There's a general overview on our [raccoon removal service page](/services/raccoon-removal). Here's how we do it in Quispamsis.
+There's a general overview on our [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Inspect the roof, garage and deck
 

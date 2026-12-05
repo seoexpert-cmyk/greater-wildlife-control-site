@@ -53,7 +53,7 @@ Then there's the town itself. Warman calls itself Saskatchewan's fastest-growing
 
 ## How we remove raccoons in Warman
 
-Our [raccoon removal service](/services/raccoon-removal) page explains our method in general. Here's what it looks like on a Warman property.
+Our [raccoon removal service](/services/raccoon-removal) page explains our method in general.
 
 ### 1. Inspect inside and out
 

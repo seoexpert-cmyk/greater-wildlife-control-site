@@ -98,4 +98,4 @@ Once we're sure the space is empty, the exits are closed for good. We remove gua
 
 ## Book an Ottawa bat inspection
 
-Whether you're in New Edinburgh, Sandy Hill, Westboro or anywhere else in the [Greater Ottawa Area](/on/greater-ottawa-area), we'll find how bats are getting in and move them out at the right time of year. You can also see every animal we handle on our [Ottawa wildlife removal](/on/ottawa-wildlife-removal) page.
+If you're in New Edinburgh, Sandy Hill, Westboro or anywhere else in the [Greater Ottawa Area](/on/greater-ottawa-area), we'll find how bats are getting in and move them out at the right time of year. You can also see every animal we handle on our [Ottawa wildlife removal](/on/ottawa-wildlife-removal) page.

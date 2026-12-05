@@ -16,7 +16,7 @@ Below I'll go through where raccoons get into Saint John houses, what New Brunsw
 
 The Great Fire of June 20, 1877 burned more than 80 hectares and over 1,600 structures, roughly two-fifths of the city. Rebuilding started almost at once, and the business district came back in brick and stone. The Trinity Royal area is the best-known result, now a heritage conservation district.
 
-Those buildings are well over a century old now, and they've been patched and added onto many times. Here's what that means for raccoons:
+Those buildings are well over a century old now, and they've been patched and added onto many times. For raccoons, that means:
 
 **Flat and low-slope roofs at the back.** Many rows have a flat or low roof over a rear addition. The joint where that low roof meets the brick wall is where the flashing lets go first. Water gets behind it, the wood rots, and a raccoon pulls the soft section open.
 
@@ -55,7 +55,7 @@ So the risk here is low, but it isn't zero, and it's the reason no one should be
 
 ## How we get raccoons out of Saint John homes
 
-The general process is on our [raccoon removal service page](/services/raccoon-removal). Here's how it plays out on this city's housing.
+The general process is on our [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Walk the row, not just the house
 

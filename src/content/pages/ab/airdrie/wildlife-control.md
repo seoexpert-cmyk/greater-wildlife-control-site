@@ -10,8 +10,6 @@ Airdrie started as a railway stop beside Nose Creek, where locomotives took on w
 
 That shapes wildlife control here. Most Airdrie homes are newer, so I'm rarely dealing with rotten wood or crumbling chimneys. Instead I'm dealing with animals that were already on the land before the houses went up, and with the small gaps that new construction leaves behind.
 
-Here's what causes calls in Airdrie, how the City and the province split the job, and how we handle it.
-
 ## What actually lives alongside Airdrie homes
 
 **Richardson's ground squirrels** are the animal most people call gophers. They live in colonies in open grassland, and Airdrie was built on exactly that. The City manages them in parks, sports fields and the cemetery under its Integrated Pest Management Program, but your yard is your responsibility.

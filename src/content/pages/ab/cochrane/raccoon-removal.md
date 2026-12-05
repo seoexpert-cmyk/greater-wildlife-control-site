@@ -10,8 +10,6 @@ For a long time, nobody in Cochrane worried about raccoons. That's changing. In 
 
 Four animals together often means a mother and her young from that year, which suggests raccoons may be raising families nearby rather than just passing through. It's still early days, and they aren't common here. But if you've heard something heavy on your roof at night, a raccoon is now a real possibility.
 
-Here's what draws raccoons into Cochrane, how to tell one from the other night visitors here, what Alberta law allows, and how we handle it.
-
 ## How raccoons are reaching Cochrane
 
 Raccoons travel along water, and Cochrane is built in the Bow River valley. The river links the town to Calgary, where raccoons have become more common in the river-valley parks over the last decade. Between the two, Glenbow Ranch Provincial Park stretches along the north bank of the Bow, from the edge of Calgary to the edge of Cochrane. That's a long, quiet green corridor with water the whole way.
@@ -84,4 +82,4 @@ Raccoons are drawn to exactly the same things. Every habit that keeps a bear out
 
 ## Book a Cochrane wildlife inspection
 
-If you think raccoons have found your home, whether you're in Sunset Ridge, along the Bow or anywhere else in town, we'll confirm what's there and handle it safely. Visit [our Cochrane page](/ab/cochrane-wildlife-removal) for everything else we do in town, or the [Greater Calgary Area](/ab/greater-calgary-area) page for nearby communities.
+If you think raccoons have found your home in Sunset Ridge, along the Bow or anywhere else in town, we'll confirm what's there and handle it safely. Visit [our Cochrane page](/ab/cochrane-wildlife-removal) for everything else we do in town, or the [Greater Calgary Area](/ab/greater-calgary-area) page for nearby communities.

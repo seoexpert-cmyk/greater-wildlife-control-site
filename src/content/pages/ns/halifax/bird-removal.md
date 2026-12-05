@@ -10,8 +10,6 @@ Halifax is a harbour city, and its bird problems look like it. Downtown and alon
 
 The bird matters more than the nest. Some birds are protected by federal law, some aren't, and at least two species that use Nova Scotia buildings are listed as endangered in the province. Before we touch a nest in Halifax, we find out exactly whose it is.
 
-Here's what lives on Halifax roofs, what the law says, and how we get birds out and keep them out.
-
 ## The birds we deal with on the peninsula
 
 **Gulls.** Gull trouble along the Halifax waterfront is well known. A falconry company flies a trained Harris's hawk along the waterfront to keep gulls moving, as The Weather Network reported in 2025, and rooftop-nesting gulls there dive-bomb the hawk to defend their young. Gulls nest on flat roofs, rooftop decks and ledges, and they defend the nest hard. Native gulls are protected under federal law, so their nests can't simply be removed while in use.
@@ -55,7 +53,7 @@ This is the part that decides everything else.
 
 ## How we remove birds
 
-Our [bird removal service](/services/bird-removal) page covers our general approach. In Halifax, here's how a job runs.
+Our [bird removal service](/services/bird-removal) page covers our general approach.
 
 ### 1. Identify the bird
 

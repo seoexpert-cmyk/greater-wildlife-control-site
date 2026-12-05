@@ -10,7 +10,7 @@ Oakville is a town of creeks. Drive across town from west to east and you cross 
 
 The houses that sit right at that meeting point are the ones that call me. A groundhog rarely bothers with the middle of a subdivision. It digs in where the valley edge meets somebody's backyard, and very often that means under the things people build to hold a slope in place: retaining walls, stairs down to the ravine, pool decks and terraced gardens.
 
-Groundhog removal in Oakville has one wrinkle that doesn't come up much elsewhere. Many of these lots sit inside Conservation Halton's regulated area, so the repair, not just the eviction, needs some thought. Here's how I'd walk you through it.
+Groundhog removal in Oakville has one wrinkle that doesn't come up much elsewhere. Many of these lots sit inside Conservation Halton's regulated area, so the repair, not just the eviction, needs some thought.
 
 ## How to tell it's a groundhog
 
@@ -21,7 +21,7 @@ Groundhogs are the only common backyard digger in Oakville that works in dayligh
 - **Holes that don't line up:** One or more smaller openings without a mound nearby. Those are escape holes, and they're part of the same burrow.
 - **Stone or timber moving:** Armour stone shifting, a timber wall bowing, or pavers around the pool sinking at one corner.
 
-Raccoons and skunks den under decks too, but neither moves this much earth, and both are out at night. If the noise is coming from your roof, not your yard, that's a different animal, and our page on [raccoon problems in Toronto](/on/toronto/raccoon-removal) explains what to look for. Keep in mind that an empty groundhog tunnel is exactly the kind of ready-made den a raccoon or skunk will take over next, which is a big reason not to leave one open.
+Raccoons and skunks den under decks too, but neither moves this much earth, and both are out at night. If the noise is coming from your roof, not your yard, that's a different animal, and our page on [raccoon problems in Toronto](/on/toronto/raccoon-removal) explains what to look for. An empty groundhog tunnel is exactly the kind of ready-made den a raccoon or skunk will take over next, which is a big reason not to leave one open.
 
 ## Why slopes and retaining walls get hit
 

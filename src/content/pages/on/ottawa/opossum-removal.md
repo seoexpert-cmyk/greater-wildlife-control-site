@@ -6,7 +6,7 @@ path: "/on/ottawa/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's start with the honest part. Ottawa isn't really opossum country. The Virginia opossum is a southern animal that has been spreading north into Canada, and the Canadian Encyclopedia puts the northern edge of its range in southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in B.C. Ottawa sits right around that edge. We couldn't find any reliable count of how many opossums live in the city, so we're not going to guess.
+Ottawa isn't really opossum country. The Virginia opossum is a southern animal that has been spreading north into Canada, and the Canadian Encyclopedia puts the northern edge of its range in southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in B.C. Ottawa sits right around that edge. We couldn't find any reliable count of how many opossums live in the city, so we're not going to guess.
 
 What we can say is that the species is moving. Opossums have been seen in Toronto for decades. Around Montreal, which was once thought too cold for them, they're now living on the island itself and are often reported on the South Shore. That makes a sighting along the Ottawa River or in a central Ottawa backyard possible, but it's still unusual. A pale-faced animal caught in a porch light can easily be mistaken for one, so the first job is always confirming what's actually there. If it does turn out to be an opossum, the plan below is simple and humane.
 
@@ -14,7 +14,7 @@ This page explains how to tell for sure, what an opossum is likely doing in your
 
 ## Is it really an opossum?
 
-At night, in a flashlight beam, plenty of animals look strange. Here's what sets an opossum apart.
+At night, in a flashlight beam, plenty of animals look strange.
 
 - **A bare, scaly tail:** Long, pink-grey and hairless, like a rat's tail but much thicker. A raccoon's tail is bushy and ringed.
 - **A white, pointed face:** Long snout, pale face, black eyes and thin, almost hairless ears.
@@ -80,4 +80,4 @@ Once it's gone, we close the opening with galvanized steel mesh, trenched into t
 
 ## Book an Ottawa inspection
 
-If you've seen something odd in the yard and want to know what it is, send us a photo or book an inspection. We work across central Ottawa and the [Greater Ottawa Area](/on/greater-ottawa-area), and we'll tell you honestly what we find.
+If you've seen something odd in the yard and want to know what it is, send us a photo or book an inspection. We work across central Ottawa and the [Greater Ottawa Area](/on/greater-ottawa-area), and we'll tell you plainly what we find.

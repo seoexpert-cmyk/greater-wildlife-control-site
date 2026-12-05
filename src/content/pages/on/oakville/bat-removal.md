@@ -10,8 +10,6 @@ The dog usually figures it out first. Around dusk it plants itself in the upstai
 
 That's how a lot of bat removal in Oakville gets started. This town is close to perfect for bats. You've got the lake, the Sixteen Mile Creek and Bronte Creek valleys cutting right through, and big old trees on the streets south of the QEW. On a warm night all of that throws off clouds of moths, beetles and mosquitoes. Bats feed on them until close to dawn, then sleep the day away in the nearest warm, dark space. Plenty of the time, that's an attic.
 
-So here's what I'd tell you if we were sitting at your kitchen table: how to read what you're hearing and finding, why the month on the calendar runs the whole job, what Ontario law allows, how the work actually goes, and what's waiting in the attic once the colony has moved on.
-
 ## Bats, or something else in the ceiling?
 
 Squirrels are busy in the morning and heavy on their feet. Raccoons sound like somebody's moving furniture. Bats are lighter than both, and their timing gives them away. The noise bunches up right around sunset, when they're waking up and crawling toward the exit, and again in the last hour before sunrise when they come home.

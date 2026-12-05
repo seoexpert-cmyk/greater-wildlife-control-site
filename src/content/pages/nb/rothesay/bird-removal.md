@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Most bird calls I get from Rothesay start the same way. Someone is standing in the laundry room in May, the dryer is running, and they can hear chirping coming out of the wall. Birds are small, so people figure it's a small problem. Sometimes it is. But a nest in the wrong vent can block a dryer, and the bird in your chimney might be one the federal government lists as threatened.
 
-So bird removal in Rothesay, like anywhere in the [Greater Saint John Area](/nb/greater-saint-john-area), is really two jobs. First, work out which bird it is, because that decides what's legal and when. Then get it out and close the opening so the next one can't move in. Here's how I go about both.
+So bird removal in Rothesay, like anywhere in the [Greater Saint John Area](/nb/greater-saint-john-area), is really two jobs. First, work out which bird it is, because that decides what's legal and when. Then get it out and close the opening so the next one can't move in.
 
 ## How you know birds have moved in
 

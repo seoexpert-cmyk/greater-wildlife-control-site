@@ -10,7 +10,7 @@ Saanich has more kinds of birds than most homeowners realize, and that's exactly
 
 Some of those birds can be removed any time. Some are protected by federal law, and their nests can't be touched while they're in use. Get it wrong and you can be breaking the law and leaving chicks to die in your wall.
 
-In a municipality with a nature sanctuary in the middle of it, getting the species right isn't optional. Here's how we sort it out on a Saanich property.
+In a municipality with a nature sanctuary in the middle of it, getting the species right isn't optional.
 
 ## Which birds cause trouble in Saanich
 

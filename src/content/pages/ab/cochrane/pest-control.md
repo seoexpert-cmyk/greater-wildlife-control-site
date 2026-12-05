@@ -10,8 +10,6 @@ Cochrane's pests come from the same place as its scenery. The town sits between 
 
 In Alberta, that word matters. The province has kept out a resident rat population since 1950, so any real rat sighting gets reported. But here in the foothills, the animal in the garage is usually a native packrat.
 
-Here's how to tell what you've got, what the rules are, and how we deal with it.
-
 ## Packrat or rat? Getting the ID right
 
 The bushy-tailed woodrat, or packrat, is native to the Rocky Mountains and southern Alberta. It has a furry, squirrel-like tail, large ears and soft fur. It builds bulky nests of sticks, grass and whatever it can carry, and it's famous for collecting shiny objects. Its nests smell strongly.

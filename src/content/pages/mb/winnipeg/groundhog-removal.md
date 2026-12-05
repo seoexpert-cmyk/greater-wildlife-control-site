@@ -47,7 +47,7 @@ A woodchuck burrow is also more than a hole. There's a main entrance, one or mor
 
 ## How we deal with a woodchuck
 
-There's more on our general approach on the [groundhog removal service](/services/groundhog-removal) page. Here's how it works on a Winnipeg property.
+There's more on our general approach on the [groundhog removal service](/services/groundhog-removal) page.
 
 ### 1. Confirm the animal
 

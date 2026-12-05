@@ -6,7 +6,7 @@ path: "/ns/glace-bay/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's start with the facts: there are no opossums in Glace Bay. The Canadian Encyclopedia places the Virginia opossum's Canadian range in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. Nova Scotia isn't included, and Cape Breton is even further out of reach.
+There are no opossums in Glace Bay. The Canadian Encyclopedia places the Virginia opossum's Canadian range in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. Nova Scotia isn't included, and Cape Breton is even further out of reach.
 
 So what's under the back step? In Glace Bay, the list of candidates is short. Cape Breton has fewer land mammals than the mainland, and some animals that cause confusion on the mainland are rare or missing here. That makes it easier to narrow down.
 

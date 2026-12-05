@@ -10,8 +10,6 @@ In Brandon, a skunk problem often announces itself through the back lane. A garb
 
 They're also the animal I'm most cautious about in Manitoba. Of the 10 rabid animals confirmed in the province in 2025, five were striped skunks, more than any other species. That doesn't mean every skunk is sick, but it does mean nobody should be reaching under the deck to check.
 
-Here's how skunks use Brandon yards, how to confirm one is living with you, what the City and the province say, and how I move skunks out and keep them out.
-
 ## Why skunks settle in Brandon yards
 
 Skunks are opportunists. In summer they eat mostly insects, and the grubs under a Brandon lawn are a big part of that. They'll also take eggs, fallen fruit, garden vegetables, pet food and anything they can reach in a garbage bag. The river corridor along the Assiniboine gives them natural cover, but they're just as happy in the middle of a residential block.
@@ -43,7 +41,7 @@ Back lanes are part of the picture. A lane gives a skunk a quiet route between y
 
 ## How I remove skunks in Brandon
 
-Our [skunk removal service](/services/skunk-removal) page has the general method. Here's how it works in Brandon.
+Our [skunk removal service](/services/skunk-removal) page has the general method.
 
 ### 1. Confirm the den
 

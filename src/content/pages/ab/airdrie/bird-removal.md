@@ -10,8 +10,6 @@ Bird calls in Airdrie come from a pretty short list of places on the house: the 
 
 The tricky part isn't getting a bird out. It's knowing which bird it is, because that decides what you're allowed to do. Some birds are protected by federal law and their active nests can't be touched. Others, like starlings and house sparrows, aren't protected at all.
 
-Here's how that plays out on an Airdrie house, and how we handle it.
-
 ## Which birds cause trouble on Airdrie homes
 
 **European starlings.** Glossy black birds with speckles in winter and a yellow beak in spring. They aren't native, they nest in cavities, and a loose vent flap is perfect for them. A starling nest in a dryer vent is a classic spring problem.

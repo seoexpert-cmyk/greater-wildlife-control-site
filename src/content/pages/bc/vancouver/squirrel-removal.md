@@ -10,7 +10,7 @@ Almost every squirrel I pull out of a Vancouver attic is an eastern grey squirre
 
 The squirrel that actually belongs on this coast is the Douglas squirrel. It's small, reddish brown and noisy, and it mostly sticks to conifers. It's not the one chewing through your soffit. When you hear a squirrel running across your ceiling in Kitsilano or Hastings-Sunrise, it's almost always a grey.
 
-That difference matters, because BC treats the two squirrels very differently under the law. Here's how to tell them apart, how they get in, and how we get them out.
+That difference matters, because BC treats the two squirrels very differently under the law.
 
 ## Grey or Douglas: knowing which squirrel you have
 

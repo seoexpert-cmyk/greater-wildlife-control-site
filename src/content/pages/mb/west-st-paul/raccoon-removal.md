@@ -53,7 +53,7 @@ Then there are the buildings away from the house. Detached garages, workshops, b
 
 ## My raccoon removal process
 
-You'll find an overview of our approach on the [raccoon removal service](/services/raccoon-removal) page. Here's how it works on a West St. Paul property.
+You'll find an overview of our approach on the [raccoon removal service](/services/raccoon-removal) page. Paul property.
 
 ### 1. Inspect the whole lot
 

@@ -59,7 +59,7 @@ If you're curious about what lives along the river, the Riverbank Discovery Cent
 
 ## How I handle it
 
-Our [opossum removal service](/services/opossum-removal) page describes how we work with opossums where they do live. In Brandon, here's what I do.
+Our [opossum removal service](/services/opossum-removal) page describes how we work with opossums where they do live.
 
 ### 1. Identify the animal
 

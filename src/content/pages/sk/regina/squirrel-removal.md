@@ -10,7 +10,7 @@ Regina's tree squirrels are newer arrivals than most people think. A 1984 articl
 
 Four decades later they're a fixture. Back in 2013, Global News talked to a couple in the Crescents who'd found holes up to a foot or two across in their cedar roof, and a pest company that was getting about two calls a day about squirrel damage. In 2025, CBC reported squirrels carrying walnuts along the power lines in Broders Annex and burying them all over people's yards.
 
-So if you're hearing scratching in the ceiling, you're in good company. Here's what squirrels do to Regina houses, how we get them out, and how to keep them from coming back.
+So if you're hearing scratching in the ceiling, you're in good company.
 
 ## How fox squirrels got here and where they live
 

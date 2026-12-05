@@ -10,8 +10,6 @@ Skunks don't climb into attics. They go under things. In Nepean that means the s
 
 Bells Corners is a good example of why skunks are so common here. The whole community sits inside the western Greenbelt, ringed by farmland and the forest and wetlands of the Stony Swamp Conservation Area. Skunks feed along field edges and lawns at night, then look for a quiet, dry spot to den close by. A yard at the edge of that green space has everything a skunk wants.
 
-Here's what a skunk problem looks like, how we handle it without anyone getting sprayed, and how to keep the next one out.
-
 ## Where Nepean skunks set up house
 
 The type of structure matters more than the neighbourhood. These are the spots I check first:
@@ -69,7 +67,7 @@ If there's been spraying under a deck or near a foundation, we treat the area wi
 
 ## Rabies and the law
 
-Skunks are one of Ontario's main rabies carriers, along with bats, raccoons and foxes. The good news is that the province found no rabies in skunks at all in 2024 or 2025. The last raccoon-strain cases in skunks were six in 2023, all in the Niagara Region. That can change, though, as rabies moves with wildlife. A skunk that's out in daylight acting confused or unafraid should be left alone and reported to 311. Every animal bite or scratch should be washed, seen by a doctor, and reported to Ottawa Public Health.
+Skunks are one of Ontario's main rabies carriers, along with bats, raccoons and foxes. The province found no rabies in skunks at all in 2024 or 2025. The last raccoon-strain cases in skunks were six in 2023, all in the Niagara Region. That can change, though, as rabies moves with wildlife. A skunk that's out in daylight acting confused or unafraid should be left alone and reported to 311. Every animal bite or scratch should be washed, seen by a doctor, and reported to Ottawa Public Health.
 
 Under Ontario's [Fish and Wildlife Conservation Act](https://www.ontario.ca/laws/statute/97f41), a property owner can capture a wild animal that's damaging their property. Live-caught animals must be released within 24 hours and within 1 kilometre of where they were caught. Moving a skunk across Nepean or out past the Jock River isn't an option. Wildlife removal businesses can capture and release, but can't kill animals. In practice, exclusion is easier on everyone, including the skunk, and far less likely to end in a spraying.
 

@@ -6,11 +6,9 @@ path: "/pe/charlottetown/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: there are no wild opossums in Charlottetown, or anywhere else on Prince Edward Island. The Virginia opossum is Canada's only marsupial, and its Canadian range is limited to southern Ontario, southern Quebec and the southwest corner of British Columbia. It doesn't live in Atlantic Canada, and it hasn't crossed the Northumberland Strait.
+There are no wild opossums in Charlottetown, or anywhere else on Prince Edward Island. The Virginia opossum is Canada's only marsupial, and its Canadian range is limited to southern Ontario, southern Quebec and the southwest corner of British Columbia. It doesn't live in Atlantic Canada, and it hasn't crossed the Northumberland Strait.
 
 We still get the odd call about one. Usually someone sees a grey, low-slung animal by the green cart at night and remembers opossums from a trip south or from living in Ontario. It's a fair guess, but on PEI the answer is something else.
-
-Here's what people in Charlottetown usually mistake for an opossum, how to tell which one you've got, and how we deal with it.
 
 ## Why there are no opossums on the Island
 
@@ -22,7 +20,7 @@ If you're sure you saw a real opossum, with a long, naked, rat-like tail, a poin
 
 ## If it really is an opossum
 
-In the very unlikely case that you've got a real opossum, here's what to know. Opossums aren't aggressive. When threatened, they hiss, show a mouth full of teeth, or go limp and "play dead." They don't climb into attics as often as raccoons do, but they'll shelter under decks and sheds. We'd treat it carefully, report it to the Province, and follow their direction, since an animal that isn't supposed to be on the Island is the Province's concern before it's ours.
+In the very unlikely case that you've got a real opossum: Opossums aren't aggressive. When threatened, they hiss, show a mouth full of teeth, or go limp and "play dead." They don't climb into attics as often as raccoons do, but they'll shelter under decks and sheds. We'd treat it carefully, report it to the Province, and follow their direction, since an animal that isn't supposed to be on the Island is the Province's concern before it's ours.
 
 ## What it probably is
 
@@ -84,4 +82,4 @@ We remove droppings, nesting material and contaminated insulation with protectiv
 
 ## Book an inspection in Charlottetown
 
-If something is living under your deck or getting into your bins, we'll tell you honestly what it is and handle it properly. We work across the [Greater Charlottetown Area](/pe/greater-charlottetown-area). Our [opossum removal service](/services/opossum-removal) page explains how we handle opossums where they do live. For the animal you most likely have, see our [raccoon removal page for Charlottetown](/pe/charlottetown/raccoon-removal).
+If something is living under your deck or getting into your bins, we'll tell you plainly what it is and handle it properly. We work across the [Greater Charlottetown Area](/pe/greater-charlottetown-area). Our [opossum removal service](/services/opossum-removal) page explains how we handle opossums where they do live. For the animal you most likely have, see our [raccoon removal page for Charlottetown](/pe/charlottetown/raccoon-removal).

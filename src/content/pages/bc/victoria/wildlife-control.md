@@ -10,7 +10,7 @@ Wildlife control in Victoria isn't the same job as it is across the water in Van
 
 Some familiar mainland animals simply aren't here. WildSafeBC says striped skunks live through most of BC except Vancouver Island, Haida Gwaii and many coastal islands. A local columnist summed up the south Island as having squirrels, mice, shrews, mink, raccoons and otters, but no skunks that have managed to take hold, and no coyotes or foxes in the suburbs. The province's opossum range doesn't include southern Vancouver Island either.
 
-What Victoria does have is plenty of raccoons, an introduced grey squirrel population, rats, gulls that have moved downtown, river otters and mink along the shoreline, and ten bat species in the region. Here's how we handle them.
+What Victoria does have is plenty of raccoons, an introduced grey squirrel population, rats, gulls that have moved downtown, river otters and mink along the shoreline, and ten bat species in the region.
 
 ## Who we deal with in Victoria
 
@@ -39,7 +39,7 @@ What Victoria does have is plenty of raccoons, an introduced grey squirrel popul
 
 BC's Designation and Exemption Regulation lists raccoons on Schedule B and grey squirrels on Schedule C. Normally, an owner can live-trap those animals on their own land, hold them no more than 24 hours and move them no more than 10 km before releasing them on Crown land or their own private land.
 
-On Vancouver Island there's a tighter rule. Section 3(2) of the regulation says that exemption doesn't apply, without an officer's prior approval, to releasing an animal more than 1 km from where it was caught in the Island's management units, or to releasing it on a different island. In short, you can't take a Victoria raccoon for a drive.
+On Vancouver Island there's a tighter rule. Section 3(2) of the regulation says that exemption doesn't apply, without an officer's prior approval, to releasing an animal more than 1 km from where it was caught in the Island's management units, or to releasing it on a different island. You can't take a Victoria raccoon for a drive.
 
 River otters and mink are furbearers under the Wildlife Act, and the BC SPCA doesn't recommend trap-and-relocate for them. Bats are protected under the Wildlife Act, and the little brown myotis is listed as endangered under the federal Species at Risk Act. Most native birds are protected by the Migratory Birds Convention Act, including gulls. Starlings, house sparrows and rock pigeons aren't.
 

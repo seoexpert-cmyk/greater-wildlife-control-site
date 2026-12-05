@@ -6,11 +6,11 @@ path: "/bc/richmond/groundhog-removal"
 source: "Claude draft"
 ---
 
-I'll give you the short answer first. Groundhogs don't live wild in Richmond. If something is digging under your shed or garden path, it's almost certainly another animal.
+Groundhogs don't live wild in Richmond. If something is digging under your shed or garden path, it's almost certainly another animal.
 
 Groundhogs, also called woodchucks, are found across much of mainland BC. But WildSafeBC says the woodchuck is generally absent from the coast. Lulu Island and Sea Island are about as coastal as it gets: flat delta land at the mouth of the Fraser, about a metre above sea level, ringed with dykes. That's not groundhog country.
 
-People still call us about groundhogs here, often after moving from Ontario or the Prairies where they're common. They see a burrow and a brown animal and use the name they know. In Richmond, that animal is usually a feral rabbit, sometimes a rat, and once in a while something with a much bigger set of teeth. Here's how to tell them apart and what we do about each.
+People still call us about groundhogs here, often after moving from Ontario or the Prairies where they're common. They see a burrow and a brown animal and use the name they know. In Richmond, that animal is usually a feral rabbit, sometimes a rat, and once in a while something with a much bigger set of teeth.
 
 ## Feral rabbits: Richmond's real burrowers
 

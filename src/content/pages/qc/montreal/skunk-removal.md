@@ -41,7 +41,7 @@ Before calling, it's worth ruling out a groundhog or a raccoon. Skunks are night
 
 Skunks are one of the species Quebec watches for raccoon rabies, along with raccoons and foxes. The raccoon strain came back to Quebec in late 2024, and by October 2026 the province had counted 313 cases for the year, mostly in Montérégie. As of the province's October 2026 update the outbreak hadn't been confirmed on the island of Montreal, but vaccine baits went down in nine Montreal parks in September as a precaution.
 
-Here's what that means around a skunk den:
+Around a skunk den, that means:
 
 - **Keep your distance,** and keep pets on a leash in the yard until the skunk is gone.
 - **Report a skunk acting strangely.** Wandering in daylight, stumbling, seeming tame or aggressive can be signs of illness. Quebec's line for sick wildlife is 1-877-346-6763.

@@ -10,8 +10,6 @@ Brandon grew up on the south side of the Assiniboine River valley, and the river
 
 The other half of the story is the age of the buildings. Brandon was surveyed in a grid in 1881, when the railway came through, and the area around downtown filled in quickly in the decades that followed. The oldest houses around downtown have stood through more than a century of weather, repairs and additions, and established neighbourhoods like the East End have their own decades of wear. That kind of history leaves soft spots in rooflines and soffits, and raccoons are very good at finding them.
 
-Here's how raccoons use Brandon properties, how to recognize the signs, what the City and the province say, and how I get raccoons out and keep them out.
-
 ## The river corridor and the raccoon
 
 The City of Brandon recently added five city-owned lands and parks along the Assiniboine to Manitoba's network of protected and conserved areas. The City describes that river corridor as wetlands, grasslands and native plants, and lists wildlife ranging from birds and turtles to deer. The Riverbank Discovery Centre, run by the non-profit Brandon Riverbank Inc., sits at the heart of the trail system along the same stretch of river.
@@ -54,7 +52,7 @@ Detached garages off back lanes are another favourite. They're quiet, they often
 
 ## How I remove raccoons in Brandon
 
-Our [raccoon removal service](/services/raccoon-removal) page explains the general method. Here's how it works on a Brandon home.
+Our [raccoon removal service](/services/raccoon-removal) page explains the general method.
 
 ### 1. Inspect top to bottom
 

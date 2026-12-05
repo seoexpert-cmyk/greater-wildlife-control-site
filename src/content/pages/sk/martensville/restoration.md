@@ -10,8 +10,6 @@ Martensville became Saskatchewan's 15th city in 2009, and a lot of my work here 
 
 In a city surrounded by farmland, the most common culprits are mice, followed by birds in vents and bats behind gable ends and soffit. None of them do the dramatic damage a raccoon can. What they do instead is spread droppings and urine through insulation you can't easily see, in spaces you can't easily get into.
 
-Here's how I restore those spaces in Martensville once the animals are out.
-
 ## Where the mess ends up in newer homes
 
 **Garage attics.** The garage ceiling is often less airtight than the house, and the attic above it connects to the main roof. Mice come in through the garage door seal, climb the walls and nest in the ceiling insulation. From there they can work their way over the house.

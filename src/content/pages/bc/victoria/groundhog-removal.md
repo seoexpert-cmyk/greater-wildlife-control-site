@@ -10,7 +10,7 @@ If you've moved to Victoria from Ontario or the Prairies, a burrow under the she
 
 WildSafeBC says the woodchuck, which is the same animal as the groundhog, lives across much of mainland BC but is generally absent from the coast. Southern Vancouver Island has no wild population. The only marmot on the Island is the Vancouver Island marmot, an endangered species that lives in high mountain meadows in the centre of the Island, nowhere near a city backyard.
 
-So when someone in Victoria finds holes in the lawn or a tunnel under the deck, something else dug it. Here's what it usually is, and how we handle it.
+So when someone in Victoria finds holes in the lawn or a tunnel under the deck, something else dug it.
 
 ## What's really digging in Victoria yards
 

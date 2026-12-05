@@ -10,8 +10,6 @@ When the scratching starts at first light and stops by mid-morning, you're almos
 
 North Sydney has plenty of those roofs. The town was incorporated in 1885 and grew on shipping, shipbuilding, fishing and the ferry to Newfoundland, and many of its houses date from those busy decades. Wood trim, add-on porches, older chimneys and the occasional company-house duplex all give squirrels opportunities. Northern flying squirrels live here too, though they're out only at night and rarely seen.
 
-Here's how to tell which squirrel is in your attic, what Nova Scotia's rules allow, and how we seal them out for good.
-
 ## Meet the two squirrels
 
 Nova Scotia's nuisance squirrel guidance identifies the red squirrel and the northern flying squirrel as the species that move into buildings.

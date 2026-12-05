@@ -6,7 +6,7 @@ path: "/nb/saint-john/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: there's almost certainly no opossum under your porch in Saint John. In Canada, the Virginia opossum is limited to southern Ontario, southern Quebec and BC's lower Fraser Valley. Its range is creeping north, but it isn't established anywhere in New Brunswick.
+There's almost certainly no opossum under your porch in Saint John. In Canada, the Virginia opossum is limited to southern Ontario, southern Quebec and BC's lower Fraser Valley. Its range is creeping north, but it isn't established anywhere in New Brunswick.
 
 That doesn't mean you imagined it. Something with a long tail and a pointed face is living around your house, and it's worth finding out what. In this city, the usual answer is a Norway rat, a young raccoon or a porcupine.
 

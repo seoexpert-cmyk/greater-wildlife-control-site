@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Corner Brook climbs the hills at the head of the Humber Arm, with woods, streams and ponds threaded right through the city. The Corner Brook Stream Trail runs about seven kilometres through the middle of town, past Glynmill Inn Pond and up toward the gorge. Wildlife doesn't have to come far to reach a backyard here.
 
-The animal list is a western Newfoundland one. There are no raccoons, skunks or groundhogs on the island. What Corner Brook homeowners deal with are red squirrels, bats, red foxes, mink, nesting birds and rodents, with the occasional black bear on the edges of town. Here's what each one means for your house, and how we handle it.
+The animal list is a western Newfoundland one. There are no raccoons, skunks or groundhogs on the island. What Corner Brook homeowners deal with are red squirrels, bats, red foxes, mink, nesting birds and rodents, with the occasional black bear on the edges of town.
 
 ## The animals that cause calls in Corner Brook
 

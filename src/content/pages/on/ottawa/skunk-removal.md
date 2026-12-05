@@ -41,7 +41,7 @@ In November or December, skunks settle into a deeper winter den. They aren't tru
 
 ## Rabies and spray: the health side
 
-Skunks are one of the main rabies carriers in Ontario, along with raccoons, bats and foxes. The good news is that the province's case list for 2021 to 2025 doesn't show any skunk rabies in the City of Ottawa. Every positive animal in the city in those years was a bat. But raccoon-strain rabies has returned to southern Quebec, and the province tests skunks for rabies and vaccinates them by hand as part of its control work. That's not a reason to panic. It is a reason not to handle a skunk yourself.
+Skunks are one of the main rabies carriers in Ontario, along with raccoons, bats and foxes. The province's case list for 2021 to 2025 doesn't show any skunk rabies in the City of Ottawa. Every positive animal in the city in those years was a bat. But raccoon-strain rabies has returned to southern Quebec, and the province tests skunks for rabies and vaccinates them by hand as part of its control work. That's not a reason to panic. It is a reason not to handle a skunk yourself.
 
 If a skunk is out in daylight, staggering, unusually bold or acting strangely, keep people and pets away and call the City at 3-1-1. If anyone is bitten or scratched, wash the wound with soap and warm water for 15 minutes, see a doctor, and report it to Ottawa Public Health at 613-580-6744 on weekdays or through 3-1-1 after hours.
 

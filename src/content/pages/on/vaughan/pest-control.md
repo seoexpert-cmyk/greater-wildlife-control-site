@@ -10,7 +10,7 @@ York Region's public health advice on rats has a detail I find useful: a rat is 
 
 Mice work differently. They come from wherever they were living before, and in Vaughan, that's often a field. The north and west of the city still have farmland and open land, and every fall, and every time a new phase of a subdivision is graded, mice move toward the nearest warm building.
 
-Pest control in Vaughan comes down to those two ideas: take away what's attracting pests, and close the gaps they use to get inside. Here's how we do it.
+Pest control in Vaughan comes down to those two ideas: take away what's attracting pests, and close the gaps they use to get inside.
 
 ## Common pests in Vaughan homes
 

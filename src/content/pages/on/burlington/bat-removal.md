@@ -10,7 +10,7 @@ When a Burlington homeowner calls about a bat, the first question is often about
 
 Those cases don't mean every bat is sick. Most aren't. But they're a good reminder of why you should never pick up a bat with bare hands, and why getting a colony out of your house needs to be done properly.
 
-Bat removal isn't about catching bats. It's about timing, finding very small gaps, and sealing them so the bats leave on their own and can't come back. Here's how that works in Burlington.
+Bat removal isn't about catching bats. It's about timing, finding very small gaps, and sealing them so the bats leave on their own and can't come back.
 
 ## Why bats live near Burlington homes
 

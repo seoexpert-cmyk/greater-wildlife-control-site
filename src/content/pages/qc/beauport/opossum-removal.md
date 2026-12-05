@@ -20,7 +20,7 @@ Beauport is farther downriver than Trois-Rivières and sits at the foot of the L
 
 ## What Beauport residents usually see instead
 
-When a caller describes a grey animal with a long bare tail or a pointed face, here's what it usually turns out to be:
+When a caller describes a grey animal with a long bare tail or a pointed face, it usually turns out to be one of these:
 
 - **Norway rat:** A big rat can look surprisingly large at night, and the long, scaly tail is the detail people link with opossums. Quebec City notes that holes around foundations can be a sign of rats.
 - **Young raccoon:** In late summer, raccoon young that have just started moving around can look small and grey in poor light. The ringed tail and black mask give it away.

@@ -10,7 +10,7 @@ When the noise in the ceiling sounds heavy, people tend to say "raccoon." I unde
 
 They aren't on the list of mammals found on the island, either native or brought in by people. So the job in Mount Pearl is never raccoon removal in the usual sense. It's working out which animal is actually responsible and dealing with that one properly.
 
-The good news is that the real culprits are smaller, easier to exclude and, in most cases, less destructive than a raccoon would be. Here's what I find in Mount Pearl and how we handle it.
+The real culprits are smaller, easier to exclude and, in most cases, less destructive than a raccoon would be.
 
 ## Why there are no raccoons here
 

@@ -10,8 +10,6 @@ Skunk calls are the ones I take most seriously in this part of Saskatchewan, and
 
 Most skunk problems in town start the same way. A skunk finds a dry, dark space under a deck, a set of back steps, a shed or a porch, and digs in. If it's a female in late winter or spring, she may be planning to raise a litter there. The first you know of it is often the smell, or a dog that comes back from the yard at night a lot less pleased with itself.
 
-Here's how skunks use Pilot Butte properties, what the province says about rabies, and how we get them out and keep them out without anyone getting sprayed.
-
 ## Why skunks settle in Pilot Butte yards
 
 Skunks are diggers and opportunists. They eat insects, grubs, eggs, mice, plants, spilled birdseed and pet food, and they want a den close to all of that.

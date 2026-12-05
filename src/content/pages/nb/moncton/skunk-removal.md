@@ -10,8 +10,6 @@ Skunks don't climb into attics the way raccoons and squirrels do. In Moncton the
 
 Most Moncton skunk calls come in two waves. In late winter, people smell skunk at night when males are wandering in search of a mate. In early summer, a mother has young under a deck and the whole family starts showing up on the lawn at dusk.
 
-Here's how to tell a skunk is living on your property, what the law and health rules say in New Brunswick, and how we move one out without anybody getting sprayed.
-
 ## Why skunks settle in Moncton yards
 
 Striped skunks are common across New Brunswick, and Moncton gives them plenty of what they need.
@@ -48,7 +46,7 @@ Skunks and raccoons are both rabies carriers in eastern North America. In New Br
 
 ## How we get a skunk out from under your deck
 
-You can read the general steps on our [skunk removal service page](/services/skunk-removal). Here's how we do it in Moncton.
+You can read the general steps on our [skunk removal service page](/services/skunk-removal).
 
 ### 1. Find the den and any other openings
 

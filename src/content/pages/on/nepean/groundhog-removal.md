@@ -10,8 +10,6 @@ Groundhogs are farm animals, in a sense. They like open fields, field edges and 
 
 The numbers tell the story. In the Jock River-Barrhaven catchment, the Rideau Valley Conservation Authority found that between 2008 and 2014, about 250 hectares of crop and pasture disappeared while settlement grew by 160 hectares. Even after that, a fifth of the catchment was still crop and pasture. Groundhogs that lived in those fields didn't vanish. Many simply moved their burrows to the nearest deck, shed or patio.
 
-Here's how groundhog problems show up in Nepean, and how we deal with them.
-
 ## Where groundhogs dig in Nepean
 
 **The growing edge of Barrhaven.** Barrhaven is bordered by the Greenbelt to the north, the Rideau River to the east, Highway 416 to the west and farmland to the south, around Half Moon Bay and Cambrian Road. Homes on the outer edges, and on lots near the Jock River, are closest to groundhog country. A new backyard with fresh sod, a vegetable garden and a deck on footings is about as good as it gets for a groundhog.

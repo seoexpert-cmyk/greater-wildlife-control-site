@@ -54,8 +54,6 @@ That's why we use exclusion. The squirrel leaves on its own and the opening is c
 
 ## How we remove squirrels
 
-Here's how our [squirrel removal service](/services/squirrel-removal) handles a typical Montreal job.
-
 ### 1. Inspect the whole roofline
 
 I check the cornice, parapet, flashing, vents, chimney and soffits, and look along the neighbouring roofs in a row. You get photos of every hole and soft spot.
@@ -81,4 +79,4 @@ Once the space is empty, the door comes off and the opening is sealed with galva
 
 ## Book a Montreal squirrel inspection
 
-Whether you're in a Plateau triplex, a Villeray duplex or a West Island bungalow, or anywhere else in the [Greater Montreal Area](/qc/greater-montreal-area), Greater Wildlife Control will find the way in, make sure no young are left behind, and seal it so the squirrels stay outside. Until then, don't block the hole yourself. A trapped squirrel will chew its way into the living space.
+If you're in a Plateau triplex, a Villeray duplex or a West Island bungalow, or anywhere else in the [Greater Montreal Area](/qc/greater-montreal-area), Greater Wildlife Control will find the way in, make sure no young are left behind, and seal it so the squirrels stay outside. Until then, don't block the hole yourself. A trapped squirrel will chew its way into the living space.

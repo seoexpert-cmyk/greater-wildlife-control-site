@@ -10,13 +10,11 @@ A groundhog doesn't sneak around your house. It digs a big hole, piles the dirt 
 
 The animal itself is easy to spot. What takes more thought is where it's digging. A burrow under a shed is a nuisance. A burrow in a slope above a creek or beside a foundation is something you want dealt with properly.
 
-Here's how I look at a groundhog problem in Orléans, when it's legal and sensible to move one out, and how to stop the next one from moving in.
-
 ## Ravines, clay and why burrow location matters
 
 Bilberry Creek cuts north through Orléans from Innes Road to the Ottawa River, through a wooded ravine in an area that's largely built up. The soil in much of the Ottawa Valley is clay, and when it gets saturated it can let go. In May 2017, after a wet spring, a slope behind homes on Turnberry Road along Bilberry Creek began sliding. The City ordered three households out while crews did urgent repairs. The Rideau Valley Conservation Authority and the City have since been studying slope stability and erosion along the creek.
 
-Let me be clear: groundhogs didn't cause that slide, and I've seen nothing that says they cause slides at all. But it shows that slopes in this part of Orléans can be sensitive. A groundhog burrow is a set of tunnels with several openings, and on a ravine lot I'd rather not see one dug into the top of a slope, under a retaining wall or beside the downspout that's already carrying water toward the bank. If you're on a ravine lot and a burrow shows up near any of those, get it looked at sooner rather than later.
+Groundhogs didn't cause that slide, and I've seen nothing that says they cause slides at all. But it shows that slopes in this part of Orléans can be sensitive. A groundhog burrow is a set of tunnels with several openings, and on a ravine lot I'd rather not see one dug into the top of a slope, under a retaining wall or beside the downspout that's already carrying water toward the bank. If you're on a ravine lot and a burrow shows up near any of those, get it looked at sooner rather than later.
 
 ## Groundhogs elsewhere in Orléans
 

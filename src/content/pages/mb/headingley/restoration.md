@@ -10,8 +10,6 @@ In a Winnipeg neighbourhood, restoration after an animal problem usually means o
 
 Headingley is a rural municipality on Winnipeg's west edge, with the Assiniboine River running through it and plenty of open land. That makes outbuildings a big part of restoration work here. An insulated shop ceiling that has hosted mice for three winters can be as contaminated as any attic, and a garage loft used by a raccoon can hold a latrine that's every bit as hazardous.
 
-Here's how I restore buildings in Headingley once the animals are out and the entry points are sealed.
-
 ## What animals leave behind
 
 **Mice.** Deer mice are common in rural and semi-rural Manitoba, according to Manitoba Health. In insulated shops, garages and attics, they spread droppings and urine through batts and loose fill and nest in stored items.

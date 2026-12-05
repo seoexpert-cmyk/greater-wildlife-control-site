@@ -10,7 +10,7 @@ Mississauga's own page on rats lists the places they set up home: burrows, crawl
 
 The City's advice is practical: find and seal entry points around foundations, roofs, siding and windows, cover vents with heavy wire mesh, remove food sources, and use enclosed bait stations if you're baiting. Snap traps, it says, belong indoors and only where someone is checking them.
 
-That's integrated pest management in a few lines, and it's how we work. Here's what it looks like in Mississauga's creek valleys, lakeshore neighbourhoods and suburban streets.
+That's integrated pest management in a few lines, and it's how we work.
 
 ## The pests we see most in Mississauga
 

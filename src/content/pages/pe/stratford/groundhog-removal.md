@@ -10,7 +10,7 @@ Stratford grew out of farming communities like Bunbury and Cross Roads, and plen
 
 They're not in the historical records of PEI's native mammals. They're not on the Province's list of furbearers. Parks Canada doesn't list them among the mammals of PEI National Park. If a groundhog ever does turn up in Stratford, it'll be a rare event, and I'd want to see it before planning around it.
 
-So who is digging under your deck or shed? On the Island, there are a few usual suspects. Here's how to tell them apart and what we do about each one.
+So who is digging under your deck or shed? On the Island, there are a few usual suspects.
 
 ## Why PEI doesn't have groundhogs
 

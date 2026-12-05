@@ -10,7 +10,7 @@ The City of Saskatoon's raccoon guide gives some advice that most homeowners nev
 
 The homes where I do most of this work are the older ones near the river. Nutana, Varsity View, City Park and Caswell Hill have mature trees, back lanes and houses with attics that have seen several generations of insulation. Raccoons, squirrels and bats move up from the Meewasin Valley into those streets, and when they leave, they leave a mess behind.
 
-Restoration is what happens after the animal is out and the entry points are sealed. Here's how I approach it in Saskatoon.
+Restoration is what happens after the animal is out and the entry points are sealed.
 
 ## What animals leave behind in Saskatoon attics
 

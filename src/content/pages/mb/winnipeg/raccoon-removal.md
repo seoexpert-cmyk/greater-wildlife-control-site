@@ -55,7 +55,7 @@ Raccoon problems come with real health questions, and Manitoba has its own rules
 
 ## How we get raccoons out
 
-The method is the same on every house, and you can read the overview on our [raccoon removal service](/services/raccoon-removal) page. Here's how it plays out in Winnipeg.
+The method is the same on every house, and you can read the overview on our [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Walk the roof and the trees
 

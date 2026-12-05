@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Cornwall has changed fast. What was mostly farmland along the West and North rivers is now a town of new streets and subdivisions, with the population up almost 23 per cent in the five years before the 2021 census. But the woodlots and tree lines haven't gone anywhere, and neither have the red squirrels living in them.
 
-When a red squirrel finds a new house at the edge of its patch of woods, it doesn't see a home. It sees a warm, dry place to store food and raise young. Here's how that plays out in Cornwall, and how we deal with it.
+When a red squirrel finds a new house at the edge of its patch of woods, it doesn't see a home. It sees a warm, dry place to store food and raise young.
 
 One thing to clear up first: there are no grey squirrels on Prince Edward Island. If you're hearing a squirrel in your attic in Cornwall, it's a red squirrel or a northern flying squirrel.
 

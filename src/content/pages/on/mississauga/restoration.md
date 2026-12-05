@@ -10,7 +10,7 @@ Most Mississauga attics I go into look about the same at first glance. Wood trus
 
 An animal breaks that system in a few weeks. A raccoon compresses a path from the soffit to its den and makes a latrine in a corner. Squirrels stuff nesting into the eaves and block the soffit vents. Bats leave guano piled along a ridge. Soon the attic isn't venting, the insulation isn't insulating, and the bedroom ceiling below has a smell.
 
-Restoration fixes the whole system, not just the mess. Here's how that works in a Mississauga house.
+Restoration fixes the whole system, not just the mess.
 
 ## Why the attic type matters
 

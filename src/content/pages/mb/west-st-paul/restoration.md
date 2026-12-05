@@ -10,7 +10,7 @@ In the Red River valley, moisture is always part of the story. West St. Paul's o
 
 That matters for restoration after an animal problem. When a raccoon or squirrel tears up an attic, or a skunk or mice move into a crawlspace, the damage doesn't just leave a mess. It opens the building to moisture. Torn vapour barrier lets warm, wet air into the attic. Soiled insulation in a crawlspace holds damp. Fixing both the animal damage and the moisture path is what makes a restoration last.
 
-Here's how I restore West St. Paul homes once the animals are out and the entry points are sealed.
+Paul homes once the animals are out and the entry points are sealed.
 
 ## What animals leave behind
 

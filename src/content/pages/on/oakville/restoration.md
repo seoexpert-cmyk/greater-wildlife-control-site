@@ -10,7 +10,7 @@ Plenty of Oakville houses have grown over the years. An older home in Old Oakvil
 
 Restoration is everything that comes after the animal is out. Removing soiled insulation and nesting, cleaning out droppings, sanitising and deodorising, repairing vapour barrier and drywall, and putting the space back together so it insulates and ventilates properly.
 
-In Oakville, that often means more than one space. Here's how we approach it.
+In Oakville, that often means more than one space.
 
 ## The spaces animals damage in Oakville homes
 

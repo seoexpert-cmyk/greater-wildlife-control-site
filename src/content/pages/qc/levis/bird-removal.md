@@ -58,8 +58,6 @@ Across the river, Quebec City prohibits feeding pigeons and gulls. I couldn't co
 
 ## How we take care of it
 
-Here's how our [bird removal service](/services/bird-removal) works on a Lévis property.
-
 ### 1. Identify the species
 
 We look at the bird, the nest and the entry point. Pigeons, starlings and sparrows can be dealt with right away. Protected species need a different approach and timing.

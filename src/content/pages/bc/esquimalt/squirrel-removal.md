@@ -10,8 +10,6 @@ Esquimalt's grey squirrels are newcomers. The eastern grey squirrel isn't native
 
 In a township this tightly built, a squirrel never has to touch the ground for long. Trees, fences, carports, hydro lines and roofs all connect. That's why a squirrel removal call in Esquimalt so often starts with the same sound: scratching and scampering in the ceiling first thing in the morning.
 
-Here's what draws them in, how to tell what you've got, and how we get them out and keep them out.
-
 ## Why grey squirrels move into Esquimalt homes
 
 **Older roofs.** Much of Esquimalt's housing has been around a long time. The Township's history describes homes along the Gorge and near Old Esquimalt Road from the early 1900s, and a wave of single-family houses and apartment complexes from the 1950s to the 1970s. Older soffits, wooden fascia, gable vents and cedar trim are all easy chewing for a squirrel.

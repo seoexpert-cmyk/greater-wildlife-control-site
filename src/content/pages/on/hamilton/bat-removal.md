@@ -10,8 +10,6 @@ Almost every year, the City of Hamilton puts out a news release with the same he
 
 Those releases are the reason bat calls in Hamilton get handled differently from a squirrel or a skunk. Most bats are healthy. But the bats that end up inside Hamilton homes are the same species that keep testing positive here, and a bat in the house is the most common way people end up in contact with one.
 
-Here's what the local numbers show, which bats you're likely to have, and how we get them out without breaking the rules that protect them.
-
 ## What Hamilton's rabies numbers actually show
 
 Ontario publishes its rabies results by municipality. For the City of Hamilton, every positive bat from 2021 through 2025 was a big brown bat. The count went from 1 in 2021 to 6 in 2022, 8 in 2023, 5 in 2024 and 10 in 2025.
@@ -87,4 +85,4 @@ You can read more about the equipment and process on our [bat removal service](/
 
 ## Bats in your Hamilton home?
 
-Whether you're in an older house in the lower city, a bungalow on the Mountain or anywhere else in the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control will find where your bats are getting in, plan around the pup season and seal your house once they've gone. Reach out any time of year. Even in pup season, we can do the dusk watch now and have a plan ready for when exclusion is allowed.
+If you're in an older house in the lower city, a bungalow on the Mountain or anywhere else in the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control will find where your bats are getting in, plan around the pup season and seal your house once they've gone. Reach out any time of year. Even in pup season, we can do the dusk watch now and have a plan ready for when exclusion is allowed.

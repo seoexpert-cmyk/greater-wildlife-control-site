@@ -108,7 +108,7 @@ We look for young before anything gets sealed. Kits too small to leave on their 
 
 ### How much does wildlife removal in Brampton cost?
 
-It depends on the animal, the number of openings, whether young are involved and how much cleanup is needed. After the inspection, I'll walk you through the options and give you an estimate before anything starts.
+It depends on the animal, the number of openings, whether young are involved and how much cleanup is needed. After the inspection, I'll go over the options and give you an estimate before anything starts.
 
 ### What should I do about a dead animal?
 

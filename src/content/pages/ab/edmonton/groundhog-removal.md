@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Unlike Calgary, Edmonton is inside groundhog country. The woodchuck, which most people call a groundhog, has a range in Alberta that covers the central and northern parts of the province. The Alberta Parks animal guide written for Lois Hole Centennial Provincial Park, at Big Lake on the city's northwest edge, includes the woodchuck and describes that same central and northern range.
 
-That said, a groundhog in an Edmonton backyard is not an everyday call. Plenty of the "groundhogs" people report here turn out to be Richardson's ground squirrels, the animal most Albertans call a gopher. The two need very different handling, so the first thing I do on any digging call is figure out which one I'm dealing with.
+A groundhog in an Edmonton backyard is not an everyday call. Plenty of the "groundhogs" people report here turn out to be Richardson's ground squirrels, the animal most Albertans call a gopher. The two need very different handling, so the first thing I do on any digging call is figure out which one I'm dealing with.
 
 This page covers both: where woodchucks turn up around Edmonton, how to tell them from gophers, what the rules say, and how I get either one out of a yard.
 
@@ -24,7 +24,7 @@ Yards that back onto the valley or a ravine are where a woodchuck is most likely
 
 The Lois Hole Centennial wildlife guide says Richardson's ground squirrels are native to the short-grass prairie in central and southern Alberta, and that their range grew as forest was cleared for farms. It also notes they live in urban areas with berms or vacant lots. That covers stormwater pond edges, grassy noise berms along major roads and empty lots in growing neighbourhoods across the city's edge.
 
-The City of Edmonton lists both gophers and ground squirrels among the pest animals residents may trap on their own land. Here's how to tell the two apart:
+The City of Edmonton lists both gophers and ground squirrels among the pest animals residents may trap on their own land. Telling the two apart:
 
 - **Size:** a woodchuck is a large, heavy rodent, many times the weight of a gopher. A gopher is not much bigger than a red squirrel and has a short, thin tail.
 - **Holes:** a woodchuck burrow has a big mound of dirt at the entrance, and Alberta puts the hole at about 25 to 30 cm across. Gopher holes are small, round and often have little or no mound.
@@ -78,4 +78,4 @@ Once it's empty, I cover the entrances and skirt the deck, shed or foundation wi
 
 ## Book an Edmonton groundhog inspection
 
-Whether you're on a ravine lot near the river valley or next to a berm on the edge of the city, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you whether it's a woodchuck or a gopher colony and plan the right fix. See how our [groundhog removal service](/services/groundhog-removal) works. Gophers are ground squirrels, but they behave nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).
+If you're on a ravine lot near the river valley or next to a berm on the edge of the city, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you whether it's a woodchuck or a gopher colony and plan the right fix. See how our [groundhog removal service](/services/groundhog-removal) works. Gophers are ground squirrels, but they behave nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).

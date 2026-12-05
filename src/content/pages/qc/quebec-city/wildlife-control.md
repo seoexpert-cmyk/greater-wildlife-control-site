@@ -10,7 +10,7 @@ Winter sets the rhythm of wildlife work in Quebec City. The city gets an average
 
 So my calls here have a strong seasonal pattern. Fall is when animals test the roofline and the foundation. Winter is when you hear them, because the house has gone quiet and they've settled in. Spring brings young, which changes what we can safely do.
 
-The city's housing gives animals plenty of options: early 20th-century plexes in Limoilou and Montcalm, the old stone houses of Vieux-Québec, and the postwar bungalow rings of Sainte-Foy, Charlesbourg and beyond. Here's how we handle wildlife across all of it.
+The city's housing gives animals plenty of options: early 20th-century plexes in Limoilou and Montcalm, the old stone houses of Vieux-Québec, and the postwar bungalow rings of Sainte-Foy, Charlesbourg and beyond.
 
 ## The animals Quebec City lists
 

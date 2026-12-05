@@ -10,8 +10,6 @@ Striped skunks are a normal part of life in Calgary. Unlike raccoons, which are 
 
 Here's the part that surprises people: the City won't come and take one away. Calgary's wildlife page tells residents to call a pest control company about skunks on their property. Alberta Fish and Wildlife officers mainly handle bears, cougars, moose and other dangerous animals. When a skunk moves under your deck, it's up to the homeowner to deal with it.
 
-Here's how to handle a skunk safely, what Alberta allows, and how we move one out so it doesn't come back.
-
 ## Where skunks are a problem in Calgary
 
 Skunks like soft ground to dig in, cover to hide under, and insects to eat. Most Calgary yards have all three. Residents in Taradale in the northeast once started a petition asking the City to pay for skunk removal. They also named Greenview, Forest Lawn and Abbeydale as trouble spots. A Calgary pest control manager told CBC that his company set about three times as many skunk traps as it had five years earlier. He suspected mild winters were letting more young skunks survive.

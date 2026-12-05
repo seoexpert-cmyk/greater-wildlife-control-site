@@ -57,7 +57,7 @@ Bats return to the same roost each year, so a gap that let in a few bats one sum
 
 ## How we remove bats in Warman
 
-You can read about our general approach on the [bat removal service](/services/bat-removal) page. Here's how a Warman job runs.
+You can read about our general approach on the [bat removal service](/services/bat-removal) page.
 
 ### 1. Survey the building
 

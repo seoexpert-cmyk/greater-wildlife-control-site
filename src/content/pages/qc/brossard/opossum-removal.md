@@ -8,13 +8,11 @@ source: "Claude draft"
 
 Not long ago, opossums weren't on anyone's list of South Shore wildlife. The Virginia opossum is a southern animal, and Quebec winters were long thought to be too cold for it. That's changing. Opossums have been turning up on Montreal's South Shore for about a decade now, and when one shows up under a deck or in a garage, plenty of people have never seen one before.
 
-I'll be straight with you: I haven't found a published count of opossums in Brossard itself, and they're still far less common here than raccoons or skunks. But they've been reported right next door, in Saint-Lambert and in the Saint-Hubert sector of Longueuil, and an animal that crosses those city lines can cross into Brossard just as easily.
-
-Here's how to tell whether it's really an opossum, why they're showing up, and how we deal with one.
+I haven't found a published count of opossums in Brossard itself, and they're still far less common here than raccoons or skunks. But they've been reported right next door, in Saint-Lambert and in the Saint-Hubert sector of Longueuil, and an animal that crosses those city lines can cross into Brossard just as easily.
 
 ## Is it really an opossum?
 
-When people tell me they've seen "a giant rat" in the garage or under the steps at night, there's a fair chance it was an opossum. Here's how to tell:
+When people tell me they've seen "a giant rat" in the garage or under the steps at night, there's a fair chance it was an opossum. To tell:
 
 **The face.** Long, pointed and white, with dark eyes and thin, almost hairless ears.
 

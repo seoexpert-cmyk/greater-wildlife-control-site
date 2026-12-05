@@ -10,8 +10,6 @@ Kensington is a small town with a lot of country around it. Fewer than two thous
 
 Raccoons weren't on Prince Edward Island at first. They came to the Island in the early twentieth century as ranch animals for the fur trade, and were set free once that trade stopped paying. The provincial wildlife biologist has since described the Island's population as being in the thousands, and noted that raccoons can damage farm crops as well as get into homes.
 
-Here's how raccoon problems tend to look in and around Kensington, what the Province's rules mean for you, and how we deal with them.
-
 ## Why Kensington suits raccoons
 
 **The Confederation Trail.** The old Prince Edward Island Railway line curved through Kensington, and that's why the town grew where it did. When Canadian National abandoned the line in 1989, it became the Confederation Trail. The section from Kensington's stone station to Summerside runs roughly ten kilometres through farmland and woodlots. A long, sheltered corridor like that is an easy route for a raccoon moving between the countryside and town.

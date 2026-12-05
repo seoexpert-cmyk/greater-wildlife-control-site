@@ -6,7 +6,7 @@ path: "/on/orleans/opossum-removal"
 source: "Claude draft"
 ---
 
-Let me be straight with you up front. If you live in Orléans and think an opossum is living under your deck, it's worth double-checking. The Virginia opossum is a southern animal, and Ottawa sits at the northern edge of where it lives in Canada. It can turn up, but it isn't an animal you should assume, the way you might in parts of southern Ontario.
+If you live in Orléans and think an opossum is living under your deck, it's worth double-checking. The Virginia opossum is a southern animal, and Ottawa sits at the northern edge of where it lives in Canada. It can turn up, but it isn't an animal you should assume, the way you might in parts of southern Ontario.
 
 I couldn't find anyone who counts opossums in Orléans or the City of Ottawa, so I won't pretend to know how common they are here. What I can tell you is how to confirm what you saw, why an opossum this far north has a hard time, and how we handle one when it really is an opossum.
 

@@ -47,7 +47,7 @@ This is the section I'd ask you to read even if you skip the rest.
 
 ## Our eviction process in Markham
 
-More detail on our approach is on the [raccoon removal service page](/services/raccoon-removal). Here's how it runs on a Markham house.
+More detail on our approach is on the [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Inspect the roof and attic
 
@@ -84,4 +84,4 @@ Raccoons don't truly hibernate. They sleep through cold spells and live off fat 
 
 ## Book an inspection in Markham
 
-Whether you're in Unionville, Markham Village, Thornhill, Cornell, Berczy Village or anywhere else in the city, Greater Wildlife Control will find out how the raccoons are getting in, keep any kits with their mother, and seal the house so they stay out. We work across the [Greater Toronto Area](/on/greater-toronto-area), and the same steps that keep a [Toronto raccoon family](/on/toronto/raccoon-removal) out of an attic work here. Book an inspection and I'll walk you through what I find.
+If you're in Unionville, Markham Village, Thornhill, Cornell, Berczy Village or anywhere else in the city, Greater Wildlife Control will find out how the raccoons are getting in, keep any kits with their mother, and seal the house so they stay out. We work across the [Greater Toronto Area](/on/greater-toronto-area), and the same steps that keep a [Toronto raccoon family](/on/toronto/raccoon-removal) out of an attic work here. Book an inspection and I'll go over what I find.

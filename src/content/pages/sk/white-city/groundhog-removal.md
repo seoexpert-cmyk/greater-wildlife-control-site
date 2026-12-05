@@ -16,7 +16,7 @@ This page explains how to tell what's digging in your yard, what the gopher year
 
 Probably not. A Saskatchewan naturalist writing in the Blue Jay journal described the woodchuck as originally "an inhabitant of the forest edge and glades," and noted a woodchuck photographed at Craven in the Qu'Appelle Valley northwest of Regina, asking whether the species might be moving into prairie farmland. I haven't found any record of groundhogs in or around White City.
 
-Here's how to tell the likely suspects apart:
+Telling the likely suspects apart:
 
 **Groundhog:** about the size of a big house cat, dark and heavy, with a burrow wide enough for a football and a large mound of dirt at the entrance. Usually alone.
 

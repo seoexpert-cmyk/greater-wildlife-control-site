@@ -35,7 +35,7 @@ If you only have a smell and a hole under the shed, it's just as likely to be a 
 
 ## Health risks and Alberta's raccoon rules
 
-Rabies is the first thing people from back east ask about. The good news is that Alberta's rabies program found no positive raccoons in 2023, 2024 or 2025. In those years every positive animal in the province was a bat. Strathcona County also notes that rabies has never been found in Alberta's raccoons, though it does exist in eastern Canadian populations, so keep your pets' shots current anyway.
+Rabies is the first thing people from back east ask about. Alberta's rabies program found no positive raccoons in 2023, 2024 or 2025. In those years every positive animal in the province was a bat. Strathcona County also notes that rabies has never been found in Alberta's raccoons, though it does exist in eastern Canadian populations, so keep your pets' shots current anyway.
 
 The bigger risks here are the ones the County lists: canine distemper, leptospirosis and raccoon roundworm. Roundworm eggs are shed in droppings and last a long time, which is why a raccoon latrine in an attic gets cleaned with a mask, gloves and bagged waste, never a broom.
 

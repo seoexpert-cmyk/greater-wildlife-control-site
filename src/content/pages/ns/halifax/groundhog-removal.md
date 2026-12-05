@@ -10,8 +10,6 @@ Groundhogs are real Nova Scotians. The Shubenacadie Wildlife Park, run by the pr
 
 On the dense middle of the peninsula, groundhog calls are less common than raccoon or squirrel calls. The open, grassy country they prefer is mostly found at the edges: larger lots, yards near bigger green spaces, and the parts of Halifax off the peninsula where the houses spread out and back onto woods. When a groundhog does settle in a city yard, though, it tends to pick the worst possible spot, right under a shed floor, a deck or the corner of a foundation.
 
-Here's how groundhogs live, why their burrows cause trouble, and how we move one along without harming it.
-
 ## How a Halifax groundhog spends its year
 
 The wildlife park's account gives a clear calendar, and it shapes when we can do the work.

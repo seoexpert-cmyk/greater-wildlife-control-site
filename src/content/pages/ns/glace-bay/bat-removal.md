@@ -10,7 +10,7 @@ Glace Bay knows a thing or two about life underground. Coal was mined here from 
 
 In summer, though, the bats that end up in Glace Bay homes are looking for warmth, not darkness. Mothers gather in attics and wall spaces to raise their pups, and the town's marshes, bogs and coastline produce plenty of insects for them on summer nights.
 
-These bats are endangered, and the rules around them are strict. Here's what to know about bats in Glace Bay houses, the law and the rabies question, and how we get them out safely.
+These bats are endangered, and the rules around them are strict.
 
 ## What white-nose syndrome did
 
@@ -51,7 +51,7 @@ It also means timing. We don't exclude bats while pups are too young to fly. A m
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion. On a Glace Bay home, here's how it works.
+Our [bat removal service](/services/bat-removal) uses one-way exclusion.
 
 ### 1. Inspect and observe
 

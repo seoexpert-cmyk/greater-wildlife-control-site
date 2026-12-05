@@ -10,7 +10,7 @@ On a warm summer evening at Swan Lake or along the shore of Elk and Beaver Lake,
 
 That's good news for gardens and bad news for some roofs. Most bat removal calls in Saanich come in summer, when a homeowner sees bats streaming out of a gable vent at dusk or finds droppings piled under the eaves. Others come in late summer, when a young bat turns up in a bedroom or a basement.
 
-Bats can't simply be removed. They're protected, several local species are at risk, and timing decides everything. Here's what that means for a Saanich property.
+Bats can't simply be removed. They're protected, several local species are at risk, and timing decides everything.
 
 ## Which bats live in Saanich
 
@@ -45,7 +45,7 @@ Guano is the other concern. Droppings build up in an attic over years and can ha
 
 ## How we handle bats in a Saanich home
 
-Our general approach is on the [bat removal service](/services/bat-removal) page. Here's how it plays out here.
+Our general approach is on the [bat removal service](/services/bat-removal) page.
 
 ### 1. Watch the exit at dusk
 

@@ -10,7 +10,7 @@ In August 2024, Peel Region reported two bats that tested positive for rabies. O
 
 Restoration is the work that comes after the animal is gone. Contaminated insulation comes out, droppings and nesting are removed, the space is sanitised and deodorised, and damaged vapour barrier, drywall and ducts are fixed. Then new insulation goes in and the attic is ventilated properly again.
 
-Brampton's houses range from 1960s Bramalea bungalows to homes built in the last few years, and each era has its own attic. Here's what we find and how we put it right.
+Brampton's houses range from 1960s Bramalea bungalows to homes built in the last few years, and each era has its own attic.
 
 ## Brampton attics by era
 

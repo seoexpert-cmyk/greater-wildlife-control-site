@@ -49,7 +49,7 @@ If you find an injured or orphaned wild bird, don't try to raise it. The Ottawa 
 
 ## How we handle bird removal
 
-Our [bird removal service](/services/bird-removal) page has more detail. Here's how a typical downtown job goes.
+Our [bird removal service](/services/bird-removal) page has more detail.
 
 ### 1. Identify the bird and the nest stage
 

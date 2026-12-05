@@ -45,7 +45,7 @@ People are often surprised that a newer house can have a raccoon problem. They a
 
 ## Our raccoon removal process in Dieppe
 
-There's an overview on our [raccoon removal service page](/services/raccoon-removal). Here's how it works on a Dieppe house.
+There's an overview on our [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Inspect the roof and garage
 

@@ -10,8 +10,6 @@ Groundhogs like open ground with cover nearby: a lawn or field to graze, and a r
 
 When a groundhog moves onto a Bedford lot, the first sign is usually a mound of fresh dirt beside a shed or under the deck, or a vegetable bed eaten down to stubs. The burrow itself can go deep and branch out, and that's where the real damage starts.
 
-Here's how groundhogs live in Bedford, how to tell their holes from others, and how we move them out.
-
 ## A groundhog's year in Bedford
 
 The Shubenacadie Wildlife Park, run by the province, calls the groundhog one of only two true hibernators in Nova Scotia. Groundhogs go underground from late September until spring. During hibernation their body temperature drops to about 3 degrees Celsius and their heart rate falls from around 80 beats a minute to about five.
@@ -20,7 +18,7 @@ When they wake up, they eat bark and twigs until green plants come in. They mate
 
 That means a groundhog on your lot in May or June may be a mother with young below ground. Seal the hole then and you trap them.
 
-The wildlife park also notes that groundhogs are herbivores and that their burrows have separate chambers for sleeping, nesting and raising young, with peep-holes and escape tunnels. In other words, one hole is rarely the whole story.
+The wildlife park also notes that groundhogs are herbivores and that their burrows have separate chambers for sleeping, nesting and raising young, with peep-holes and escape tunnels. One hole is rarely the whole story.
 
 The wildlife park describes groundhogs as common in fields, fence rows and rock piles. In Bedford, that translates into a few predictable spots. Lots at the edge of the newer subdivisions, where lawn gives way to a band of rock and brush, are classic territory. So are the larger, older yards with vegetable gardens and long hedges. The open, grassy edges along roads and utility corridors give groundhogs a route between those yards.
 

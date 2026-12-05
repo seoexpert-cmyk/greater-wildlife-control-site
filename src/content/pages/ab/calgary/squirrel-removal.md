@@ -10,8 +10,6 @@ The squirrel scratching in your Calgary attic probably isn't a local. Most of th
 
 That matters for your roof. Greys are big and determined, and they can raise two litters a year. They also like the same spots people do: mature trees, parks and quiet older streets. A grey that finds a soft corner of your soffit will chew its way in and stay as long as the hole is open.
 
-Here's how to tell what you're dealing with, how the species fits into Calgary, what Alberta's rules allow, and how we get squirrels out without trapping a litter inside.
-
 ## Which squirrels live in Calgary
 
 The City lists three tree squirrels in Calgary, and the eastern grey dominates. It's a large animal, and its coat can be grey, black or brown, so a black squirrel on your fence is usually just a dark grey. Hinterland Who's Who notes that greys were released into parks in Calgary. Nature Alberta's squirrel guide says that around Calgary is mainly where the species lives in this province.
@@ -88,4 +86,4 @@ We remove nesting material and soiled insulation, check for chewed wires, and co
 
 ## Book a Calgary squirrel inspection
 
-Whether you're under the big trees of an older street or in a newer cul-de-sac, we'll find the hole, get the squirrels out with the young kept safe, and seal it with steel. Learn more about our [squirrel removal service](/services/squirrel-removal), or see the rest of the [Greater Calgary Area](/ab/greater-calgary-area) we cover.
+If you're under the big trees of an older street or in a newer cul-de-sac, we'll find the hole, get the squirrels out with the young kept safe, and seal it with steel. Learn more about our [squirrel removal service](/services/squirrel-removal), or see the rest of the [Greater Calgary Area](/ab/greater-calgary-area) we cover.

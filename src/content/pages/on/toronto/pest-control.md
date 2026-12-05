@@ -10,8 +10,6 @@ Rats became a city hall issue in Toronto. In 2025 a City committee unanimously b
 
 That's the right starting point for pest control in Toronto anyway. Mice and rats don't care how often you set traps. They care whether there's food, a warm cavity and a gap to get in. Close those and the problem shrinks. Leave them and you're feeding the next generation.
 
-Here's how pests behave in Toronto's older houses, what Ontario's rules mean for what goes on your lawn, and how we use inspection and sealing as the main tools.
-
 ## Why Toronto houses are easy for rodents
 
 Most of the pest work I do here comes back to the housing. A lot of the city is brick semis and row houses more than a century old, joined by a shared wall. Mice don't stop at the property line. If the house next door has a problem, the gap where the floor joists sit in the party wall is a hallway into yours.

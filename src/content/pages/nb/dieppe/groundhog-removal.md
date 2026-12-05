@@ -10,7 +10,7 @@ Groundhogs are field animals. They feed on grasses and clover in open country an
 
 That's why groundhog calls in Dieppe tend to come from the edges of town. A house backs onto a field or a strip of brush, a groundhog digs in under the new shed or deck, and suddenly there's a mound of soil where the lawn was.
 
-Groundhogs, also called woodchucks, are found throughout New Brunswick. Here's how to spot one, what the rules are, and how we move one out without trapping.
+Groundhogs, also called woodchucks, are found throughout New Brunswick.
 
 ## Why groundhogs settle in new Dieppe neighbourhoods
 
@@ -47,7 +47,7 @@ Groundhogs are generally shy and will run for their burrow when they see you. Th
 
 ## How we move a groundhog out
 
-Our [groundhog removal service page](/services/groundhog-removal) gives the general process. Here's how we do it in Dieppe.
+Our [groundhog removal service page](/services/groundhog-removal) gives the general process.
 
 ### 1. Map the burrow
 

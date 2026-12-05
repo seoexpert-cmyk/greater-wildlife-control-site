@@ -10,8 +10,6 @@ North Sydney has been a port town for a long time. It sits on the north side of 
 
 Raccoons are a much more recent arrival. Parks Canada says they moved onto Cape Breton on their own after the Canso Causeway was built in 1956, and the province now says they're found throughout the island. In North Sydney, they've found older wood roofs, sheds and harbour-edge food sources very much to their liking.
 
-Here's how raccoons use North Sydney, where they break into older homes, what Nova Scotia's rules say, and how we get them out.
-
 ## Raccoons in a harbour town
 
 Nova Scotia's raccoon guidance describes raccoons resting by day in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, in mature trees, attics, sheds and storm sewers. A harbour town like North Sydney checks most of those boxes.

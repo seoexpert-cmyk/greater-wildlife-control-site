@@ -10,8 +10,6 @@ Glace Bay grew up around coal. The Dominion Coal Company, formed in 1893, at one
 
 Raccoons found their way into that picture fairly recently. Parks Canada lists the raccoon among the mammals that moved onto Cape Breton on their own after the Canso Causeway was built in 1956, and today the province says raccoons are found throughout the island. In Glace Bay, they've learned what every other raccoon knows: an old roof is easier than a hollow tree.
 
-Here's how raccoons use Glace Bay, which houses they target, what Nova Scotia's rules say, and how we get them out.
-
 ## Why Glace Bay suits raccoons
 
 The province's raccoon guidance describes daytime dens in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, attics, sheds and storm sewers. Glace Bay has all of those, plus a few features of its own.

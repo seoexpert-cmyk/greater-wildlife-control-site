@@ -10,7 +10,7 @@ Richmond has a particular reason to be careful with pest control: its owls. In J
 
 That matters for anyone with mice or rats, because Richmond is a city where farmland, ditches and houses sit side by side. Rodents move between the fields and the subdivisions, and so do the birds that hunt them. Poison in one backyard can end up in an owl over the next field.
 
-So our pest control in Richmond starts with sealing and trapping, not bait. Here's what we see and how we handle it.
+So our pest control in Richmond starts with sealing and trapping, not bait.
 
 ## Why rodents do well in Richmond
 

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Wildlife control in St. John's works from a shorter list than almost anywhere else in Canada. The island of Newfoundland has no raccoons, no skunks, no groundhogs and no grey squirrels. None of them appear on the island's mammal list. Most of the animals that end up in Ontario or Nova Scotia attics simply aren't here.
 
-That doesn't mean St. John's homes are left alone. Red squirrels, brought to the island in the 1960s, are now the most common attic invader. Little brown bats roost in older houses. Starlings, pigeons and gulls nest on roofs and in vents across the city. Red foxes, mink and Norway rats round out the calls. Here's what to expect, and how we deal with each.
+That doesn't mean St. John's homes are left alone. Red squirrels, brought to the island in the 1960s, are now the most common attic invader. Little brown bats roost in older houses. Starlings, pigeons and gulls nest on roofs and in vents across the city. Red foxes, mink and Norway rats round out the calls.
 
 ## The animals that actually cause calls in St. John's
 

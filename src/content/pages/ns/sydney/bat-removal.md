@@ -10,8 +10,6 @@ Bats have been sharing Sydney's older houses for a long time. Wood-frame homes w
 
 What has changed is how few bats are left. White-nose syndrome has devastated Nova Scotia's bats, and the species most likely to live in a house are now endangered. That doesn't mean you have to keep a colony in your attic. It does mean the job needs to be done the right way, at the right time.
 
-Here's what to know about bats in Sydney homes, the law and the rabies question, and how we get them out safely.
-
 ## Nova Scotia's bats after white-nose syndrome
 
 White-nose syndrome is a fungal disease that strikes bats during hibernation. CBC reported in 2025 that it was first noticed in New York in 2006 and has been linked to declines in Nova Scotia and New Brunswick since 2011. Little brown and northern long-eared bats in Nova Scotia have dropped by more than 90 percent. A researcher quoted in that story said the decline may have levelled off, but recovery could take decades because each female has just one pup a year.

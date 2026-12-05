@@ -55,7 +55,7 @@ There's a good reason to keep starlings out beyond the mess. Starlings compete w
 
 ## How I handle birds on private property
 
-Our [bird removal service](/services/bird-removal) page has more on the method. On a private home near Shilo, here's what happens.
+Our [bird removal service](/services/bird-removal) page has more on the method.
 
 ### 1. Identify the species
 
@@ -89,6 +89,5 @@ If what you hear overhead is scampering rather than chirping, have a look at our
 ## Book a bird inspection near Shilo
 
 Before you call, note which vent or gap the birds are using, roughly when nesting started and whether you can hear young. If it's a starling or sparrow, the work can often go ahead right away. If it's a protected native bird, we'll plan around the nest and set up deterrents for next season, so the problem doesn't repeat every spring.
-
 
 If birds are nesting in a vent or roosting on a private home near Shilo or anywhere in the [Greater Brandon Area](/mb/greater-brandon-area), I'll identify them, follow the federal rules and bird-proof the building. See our [Shilo wildlife removal](/mb/shilo-wildlife-removal) page for other animals we handle.

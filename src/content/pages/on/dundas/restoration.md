@@ -10,8 +10,6 @@ An attic in a 120-year-old Dundas house isn't one room. It's a puzzle of small s
 
 That's what makes restoration in Dundas different. The City's Melville Street heritage study found most buildings in its study area were built between 1870 and 1930, many of them Queen Anne houses with irregular roofs and front-facing gables, plus a good number of small cottages. Those rooflines create attic spaces that are hard to reach, easy to forget, and perfect for an animal that wants to be left alone.
 
-Here's what restoring those spaces involves after a wildlife problem, and how we keep the work in step with an old house.
-
 ## What animals leave behind in a Dundas attic
 
 **Bat guano.** The Hamilton Conservation Authority lists big brown and little brown bats in the Dundas Valley, and both use buildings. Big brown bats are the only Ontario species that regularly hibernates in buildings, so a colony can be there year-round. Guano builds up in heaps under the ridge or along a wall top.

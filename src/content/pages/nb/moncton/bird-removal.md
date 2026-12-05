@@ -10,8 +10,6 @@ Bird calls in Moncton usually start with a sound in the wrong place: chirping in
 
 The first thing I do on any bird job is find out exactly which bird it is. In Canada that decides almost everything, because some birds are protected by federal law and some aren't. A starling in a vent and a chimney swift in a flue look like the same problem to a homeowner, but they're handled very differently.
 
-Here's what I see most often in Moncton, what the law allows, and how we keep birds out of the parts of your house where they don't belong.
-
 ## The birds behind most Moncton calls
 
 **European starlings.** Starlings are the main reason people call me about vents. They nest in cavities, and a dryer, bathroom or kitchen vent with a missing or broken flap is a perfect fit. They pack it with grass and twigs, and the nest can block airflow. In older North End houses with vents through wood siding, they'll also use gaps behind loose trim.
@@ -20,7 +18,7 @@ Here's what I see most often in Moncton, what the law allows, and how we keep bi
 
 **Rock pigeons.** Pigeons roost and nest on ledges, beams and flat surfaces, especially on commercial buildings and older brick or block structures near downtown and along the main roads. Their droppings build up quickly and are hard on stone, metal and roofing.
 
-**Gulls.** Moncton is close enough to the coast and the river that gulls are a regular sight. They sometimes nest on large flat commercial roofs. Gulls are native and protected, which matters a great deal when it comes to dealing with a nest.
+**Gulls.** Moncton is close enough to the coast and the river that gulls are a regular sight. They sometimes nest on large flat commercial roofs. Gulls are native and protected, which changes how a nest can be handled.
 
 **Chimney swifts.** These small, fast birds build their nests on the inside wall of a chimney flue. If you hear chittering from a chimney in early summer, it might be swifts, and they need special care.
 

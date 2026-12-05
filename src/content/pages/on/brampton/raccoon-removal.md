@@ -10,8 +10,6 @@ Bramalea is laid out in lettered sections, and every street in a section starts 
 
 It's not the only place, of course. Etobicoke Creek winds down through Heart Lake, downtown and Bramalea, the Credit River valley follows the west edge, and long strips of trees surround Chinguacousy Park, Professor's Lake and the trails in between. Raccoons sleep in that cover during the day and walk into the backyards once it gets dark. Up in Fletcher's Meadow and Mount Pleasant the houses are young, but they're wrapped in vinyl and topped with plastic vents, and a raccoon can work those loose in one night.
 
-Here's how I'd explain it if you had me over to look: how to tell it's a raccoon, where they get into Brampton houses, why spring changes the plan, and what it takes to clear them out and close the house so they stay gone.
-
 ## Is that really a raccoon up there?
 
 Listen to the clock first. A raccoon leaves the attic soon after sunset and comes home somewhere between 2 and 5 in the morning, so that's when the ceiling gets loud. A grown one outweighs most house cats, and you hear it: a slow, deliberate walk, a thud as it drops off a rafter, a scraping sound while it rearranges the insulation into a bed. Squirrels make their noise in daylight and move in quick bursts.
@@ -78,7 +76,7 @@ Not every job is a house. A shop owner near Main Street downtown called about a 
 
 ### Letting them walk out
 
-Once no kits depend on her, the main hole gets a steel one-way door. It swings outward only. She leaves at dusk to eat, and when she comes back the way is shut. Ahead of that, we close the other weak spots on the roof, since a raccoon shut out of one hole goes looking for the next. The door stays until we've had several quiet nights, then we pull it and close that final hole permanently. Nobody has to handle the animal, which is the gentlest way to do this and, honestly, the one that works best.
+Once no kits depend on her, the main hole gets a steel one-way door. It swings outward only. She leaves at dusk to eat, and when she comes back the way is shut. Ahead of that, we close the other weak spots on the roof, since a raccoon shut out of one hole goes looking for the next. The door stays until we've had several quiet nights, then we pull it and close that final hole permanently. Nobody has to handle the animal, which is the gentlest way to do this and, the one that works best.
 
 Decks and sheds get the same idea: a one-way door on the hole they're using, then galvanized mesh buried along the base so the next raccoon or skunk hits metal when it starts to dig.
 

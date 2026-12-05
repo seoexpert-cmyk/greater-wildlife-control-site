@@ -10,8 +10,6 @@ Saanich is a big municipality with a lot of edges, and raccoons live along all o
 
 That mix means raccoon removal in Saanich isn't one kind of job. In a Gordon Head bungalow it's usually a torn soffit and a family in the attic. Out near the farmland it's just as often a feed room, a barn loft or the crawl space under an old farmhouse.
 
-Here's what I look for in Saanich, what the rules on Vancouver Island actually allow, and how we get a raccoon family out without leaving kits behind.
-
 ## Where Saanich raccoons live and travel
 
 Raccoons are native to Vancouver Island, and they're one of the few mid-sized mammals that do well here. The Island has no skunks and no foxes or coyotes in the suburbs, so raccoons have the night shift in a lot of Saanich backyards more or less to themselves.
@@ -37,7 +35,7 @@ Saanich gets rats in sheds and under houses, and grey squirrels in attics. A rac
 
 ## How we get raccoons out of a Saanich house
 
-You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page. Here's how it works on a Saanich job.
+You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Inspect the whole property
 
@@ -92,4 +90,4 @@ If you're not sure whether the noise is a raccoon or a squirrel, our [Toronto ra
 
 ## Book a raccoon inspection
 
-Whether you're in Gordon Head, Cordova Bay, near Swan Lake, out by Elk Lake or on a farm in the Blenkinsop Valley, Greater Wildlife Control serves all of Saanich and the [Greater Victoria Area](/bc/greater-victoria-area). We'll track down the entry, look for young, keep the family together on the way out and close the house up. In the meantime, leave the hole open and stay out of the attic, so a mother isn't shut away from her kits.
+From Gordon Head and Cordova Bay to Swan Lake, Elk Lake and the farms of the Blenkinsop Valley, Greater Wildlife Control serves all of Saanich and the [Greater Victoria Area](/bc/greater-victoria-area). We'll track down the entry, look for young, keep the family together on the way out and close the house up. In the meantime, leave the hole open and stay out of the attic, so a mother isn't shut away from her kits.

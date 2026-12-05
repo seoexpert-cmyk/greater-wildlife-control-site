@@ -6,11 +6,9 @@ path: "/bc/vancouver/roofing"
 source: "Claude draft"
 ---
 
-Let me be clear about what this is. We're not a re-roofing company. When we talk about roofing in Vancouver, we mean the repairs that follow an animal: the soffit a raccoon peeled back, the vent a squirrel chewed through, the gap at the rafter tails where roof rats came and went, and the guards that stop the next one.
+We're not a re-roofing company. When we talk about roofing in Vancouver, we mean the repairs that follow an animal: the soffit a raccoon peeled back, the vent a squirrel chewed through, the gap at the rafter tails where roof rats came and went, and the guards that stop the next one.
 
 In Vancouver that work is shaped by the houses themselves. A lot of the city's roofs are old, a lot are complicated, and some sit in areas where the City cares how they look. All of them spend months soaking in rain.
-
-Here's what we see on Vancouver roofs and how we repair them so they stay shut.
 
 ## Why Vancouver roofs are easy to get into
 

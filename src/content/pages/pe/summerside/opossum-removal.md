@@ -10,8 +10,6 @@ Let's clear this up first: Summerside doesn't have opossums. Neither does the re
 
 So why does this page exist? Because every so often someone sees a pale, long-tailed animal crossing a driveway at night and thinks "opossum." Maybe they lived in Ontario, or they've seen one on a trip south. On the Island, that animal is something else, and figuring out what it is matters, because each one is handled differently.
 
-Here's what I'd expect it to be in Summerside, how to tell, and what we do next.
-
 ## Checking the Island's mammal lists
 
 Nobody writing about PEI's wildlife between 1720 and about 1900 recorded an opossum, according to a published review of those historical accounts. The Province's current furbearer list has nine animals on it, and the opossum isn't one. Parks Canada's list of mammals in PEI National Park doesn't include one either.

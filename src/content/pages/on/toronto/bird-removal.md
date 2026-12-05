@@ -14,7 +14,7 @@ Below is what I'd tell you on a site visit: which birds cause the trouble, what 
 
 ## Which birds are we usually dealing with?
 
-**Pigeons.** These are feral rock pigeons, and they're the main problem on buildings downtown and in midtown. They nest on balconies, window ledges, parking garages, under signs and behind rooftop equipment. They'll raise several broods a year in a sheltered spot, and once they pick a place they come back to it with a stubbornness that's honestly impressive.
+**Pigeons.** These are feral rock pigeons, and they're the main problem on buildings downtown and in midtown. They nest on balconies, window ledges, parking garages, under signs and behind rooftop equipment. They'll raise several broods a year in a sheltered spot, and once they pick a place they come back to it with a stubbornness that's impressive.
 
 **Starlings and house sparrows.** Both are introduced species, both are small and bold, and both love a hole in the side of a house. Dryer vents, bathroom and kitchen exhaust vents, gaps in soffits, the hollow letters on a storefront sign. If you've got birds in a vent, it's almost always one of these two.
 
@@ -92,7 +92,7 @@ Nesting material also carries mites, fleas and lice, and those don't stay put on
 
 ## How we get birds out and keep them out
 
-The main idea is simple. Chasing birds off doesn't last. Taking away the spot they want does. Here's how we approach it.
+The main idea is simple. Chasing birds off doesn't last. Taking away the spot they want does.
 
 ### Look first
 
@@ -124,7 +124,7 @@ For ledges, signs, parapets and rooflines:
 
 ### What I'd skip
 
-Plastic owls, scare balloons, reflective tape and sound boxes. Honestly, city pigeons figure them out in a week or two. They can help as part of a bigger plan, but on their own they're money down the drain.
+Plastic owls, scare balloons, reflective tape and sound boxes. City pigeons figure them out in a week or two. They can help as part of a bigger plan, but on their own they're money down the drain.
 
 ## Gulls on flat roofs and geese on lawns
 

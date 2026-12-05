@@ -10,8 +10,6 @@ When I pull a squirrel nest out of an Oakville attic, it's usually half oak leav
 
 I see it most in Glen Abbey, River Oaks, College Park and Joshua Creek, and on the older streets down by the lake. A lot of the houses in those areas went up between the 1970s and the 2000s. That makes the roofs old enough for soffit joints to start opening and vents to go brittle, and the trees planted with them have now grown right up to the eaves.
 
-Below, I'll cover how to tell it's squirrels, which kind you've likely got, where they get in, why we plan around their babies, how a job runs, and what they leave behind.
-
 ## Clues that point to a squirrel
 
 Start with the clock. Squirrels work daylight hours, busiest early in the morning and again late in the afternoon. The typical call is somebody hearing quick scrabbling over the bedroom while they're making coffee and nothing at all once the house goes to bed. Slow, heavy movement at night is far more likely a raccoon. A faint, constant scratch inside a wall usually means mice.

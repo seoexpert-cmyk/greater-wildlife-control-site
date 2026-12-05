@@ -47,7 +47,7 @@ People assume a new home is sealed tight. It usually isn't, at least not against
 
 The Saskatchewan government says rabies in this province turns up most often in skunks and, to a lesser extent, in bats, and that any strain can spread to other mammals. A raccoon is a mammal that often shares deck space with skunks, so I never treat one as risk-free.
 
-Here's what the province asks people to do. If anyone is bitten or scratched, wash the wound with soap and water right away, call HealthLine at 811 and see a doctor. Don't touch sick or dead wild animals with bare hands. Report a wild animal that you think is rabid to a conservation officer at 1-800-667-7561. Keep cats and dogs vaccinated, and call your vet if a pet tangles with something.
+If anyone is bitten or scratched, wash the wound with soap and water right away, call HealthLine at 811 and see a doctor. Don't touch sick or dead wild animals with bare hands. Report a wild animal that you think is rabid to a conservation officer at 1-800-667-7561. Keep cats and dogs vaccinated, and call your vet if a pet tangles with something.
 
 Raccoon droppings are their own hazard. They can hold the eggs of raccoon roundworm, which the City of Saskatoon's raccoon guide flags as harmful to people and pets. The eggs survive for a long time, so we clean latrines in respirators and protective gear and bag everything.
 
@@ -55,7 +55,7 @@ On the legal side, raccoons in Saskatchewan fall under The Wildlife Act, 1998, a
 
 ## How we get raccoons out of a Pilot Butte home
 
-The full approach is on our [raccoon removal service](/services/raccoon-removal) page. Here's what it looks like on a job in town.
+The full approach is on our [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Walk the roof and the yard
 

@@ -10,7 +10,7 @@ In a lot of Stratford backyards, the first sign of a skunk isn't the animal. It'
 
 Skunks are common in Stratford, and the town suits them well. New subdivisions mean plenty of fresh decks, sheds and lawns full of grubs. Older homes along the Hillsborough River shoreline have porches and crawl spaces that have been around long enough to have gaps. And the woods and marsh of Fullerton's Creek Conservation Park are close to many neighbourhoods.
 
-The Town of Stratford doesn't remove nuisance animals, so if a skunk moves in, you'll need to arrange help yourself. Here's what that looks like when we do it.
+The Town of Stratford doesn't remove nuisance animals, so if a skunk moves in, you'll need to arrange help yourself.
 
 ## How skunks came to the Island
 

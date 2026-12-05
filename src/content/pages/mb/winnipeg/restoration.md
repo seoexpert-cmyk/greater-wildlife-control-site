@@ -10,7 +10,7 @@ Manitoba's raccoon guidance has a line that changes how I clean attics in Winnip
 
 That's important in a city where the province says raccoons are abundant, especially near the Red and Assiniboine rivers. And Winnipeg's older housing makes it harder. Neighbourhoods like Wolseley, built mostly between 1905 and 1930, have big attics with board sheathing, layered insulation and sometimes vermiculite. When a raccoon family has spent a spring up there, the cleanup is a real job.
 
-Restoration happens after the animals are out and the entry points are sealed. Here's how I approach it in Winnipeg.
+Restoration happens after the animals are out and the entry points are sealed.
 
 ## What animals leave behind in Winnipeg attics
 

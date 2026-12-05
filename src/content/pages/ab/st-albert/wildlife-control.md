@@ -10,7 +10,7 @@ St. Albert grew up along the Sturgeon River, and the river still ties the city t
 
 For wildlife, that's a highway with rest stops. And in the last few years, one new traveller has been using it more and more: the raccoon. The City says raccoons have been sighted often since 2018. In 2022, they turned up on a doorbell camera in Erin Ridge, on a backyard camera in Kingswood near Riverlot 56, and crossing a road near Big Lake. A live raccoon was even pulled out of a roof vent.
 
-Raccoons are only part of the picture. Here's what causes wildlife calls in St. Albert, what the City and province will and won't do, and how we handle it.
+Raccoons are only part of the picture. Albert, what the City and province will and won't do, and how we handle it.
 
 ## The animals behind St. Albert calls
 

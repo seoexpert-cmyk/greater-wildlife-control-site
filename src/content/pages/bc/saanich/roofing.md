@@ -10,7 +10,7 @@ If something is chewing on a Saanich roof, my first guess is a grey squirrel. Th
 
 Neighbourhoods around Mount Tolmie, Mount Doug, Christmas Hill and Elk Lake mix houses with Garry oaks, Douglas-firs and big garden trees. A squirrel can go from oak to roof without touching the ground.
 
-We repair animal damage to Saanich roofs and fit guards so it doesn't happen again. We aren't a roofing contractor and don't replace whole roofs. Here's what we fix and how.
+We repair animal damage to Saanich roofs and fit guards so it doesn't happen again. We aren't a roofing contractor and don't replace whole roofs.
 
 ## Why squirrels and Saanich roofs collide
 

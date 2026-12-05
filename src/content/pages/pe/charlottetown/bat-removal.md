@@ -10,8 +10,6 @@ Bat work on Prince Edward Island isn't like bat work in most places. White-nose 
 
 So when a family in Charlottetown finds bats in the attic, they may be sheltering some of the last of a local colony. That doesn't mean you have to live with them. It means the job has to be done the right way, at the right time of year, without harming a single bat.
 
-Here's what I look for, what the rules are, and how we get bats out of an older Charlottetown house safely.
-
 ## Which bats live around Charlottetown
 
 Researchers at UPEI have recorded six bat species on the Island: the little brown myotis, northern myotis, big brown bat, hoary bat, silver-haired bat and eastern red bat. The red bat was first confirmed in PEI National Park in 2020.
@@ -57,7 +55,7 @@ If the bat lands and doesn't leave, and nobody has touched it or slept in the ro
 
 ## How we get bats out
 
-More detail is on our [bat removal service](/services/bat-removal) page. Here's how we do it in Charlottetown.
+More detail is on our [bat removal service](/services/bat-removal) page.
 
 ### 1. Find the roost and the exits
 

@@ -20,7 +20,7 @@ Squirrels are different. They're daytime animals and they're light, so it's quic
 
 In spring, listen for a high twittering sound coming from one spot near the edge of the roof. People often think it's a bird. It's usually raccoon kits talking to their mother, and it means you've got a family up there, which changes how we do the job.
 
-Outside, here's what tends to show up:
+Outside, look for:
 
 - A roof vent bent up or missing, or a soffit panel pushed in at a corner
 - Shingles lifted along the edge of a lower roof

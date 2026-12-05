@@ -10,8 +10,6 @@ Nova Scotia's bats have had a terrible fifteen years. White-nose syndrome, a fun
 
 So when a Halifax homeowner finds bats in the attic, the bats are often the rarest animals in the building. That's why bat removal in Halifax is mostly about timing and careful sealing, not removal in the usual sense. The bats leave on their own, and we make sure they can't come back in.
 
-Here's what you need to know if you share an old peninsula house with a colony, or if a single bat turns up in the living room.
-
 ## Bats and old Halifax houses
 
 Older wood-frame homes on the peninsula give bats what they look for in summer: a warm, dark, quiet space with a small gap to slip through. In the South End and the North End, many houses have been re-roofed and re-sided over the decades, and every layer leaves small gaps where the trim, siding and roof don't quite meet.

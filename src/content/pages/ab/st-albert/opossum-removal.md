@@ -6,7 +6,7 @@ path: "/ab/st-albert/opossum-removal"
 source: "Claude draft"
 ---
 
-If you saw something grey and slow-moving in your St. Albert yard and wondered whether it was an opossum, here's the short answer: it wasn't. The Virginia opossum, Canada's only opossum, reaches no farther north and west than southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. Alberta isn't part of its range.
+If you saw something grey and slow-moving in your St. Albert yard and wondered whether it was an opossum, it wasn't. The Virginia opossum, Canada's only opossum, reaches no farther north and west than southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. Alberta isn't part of its range.
 
 That doesn't mean you imagined it. Something was there, and around St. Albert there are a few good candidates. Each one is handled differently, so the useful question is what the animal really was.
 

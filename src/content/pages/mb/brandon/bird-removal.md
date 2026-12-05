@@ -45,7 +45,7 @@ Before anything is removed, the bird needs to be identified. Federal law decides
 
 ## How I handle birds in Brandon
 
-There's more about our approach on the [bird removal service](/services/bird-removal) page. Here's how a typical job goes.
+There's more about our approach on the [bird removal service](/services/bird-removal) page.
 
 ### 1. Identify the bird
 
@@ -91,6 +91,5 @@ If what you hear in the attic sounds more like running than chirping, have a loo
 ## Book a bird inspection in Brandon
 
 If you can, note which vent or ledge the birds are using and whether you've heard young calling. It helps me plan the visit.
-
 
 If birds are nesting in your vents or roosting on your building anywhere in Brandon or the [Greater Brandon Area](/mb/greater-brandon-area), I'll identify them, follow the federal rules and bird-proof the building properly. For other animals we handle locally, see our [Brandon wildlife removal](/mb/brandon-wildlife-removal) page.

@@ -10,8 +10,6 @@ A lot of Calgarians grew up hearing that we don't have raccoons here. That stopp
 
 When I get a raccoon call in Calgary, the first job is confirming that's actually what it is. Skunks, porcupines and big tom cats get blamed for a lot of raccoon-looking damage. Once we know it's a raccoon, the work is the same as anywhere: find the way in, make sure no kits get left behind, get the animal out, and close the hole for good.
 
-Here's what's known about raccoons in this city, where they're turning up, what Alberta's rules say, and how we handle one.
-
 ## Are there really raccoons in Calgary?
 
 Yes, but not many yet. In a 2023 University of Calgary interview, urban wildlife researcher Dr. Shelley Alexander described a "nascent raccoon population" that's set to grow. She told CBC that raccoons have been in the city for roughly a decade in low numbers and are now showing up in more parts of town.

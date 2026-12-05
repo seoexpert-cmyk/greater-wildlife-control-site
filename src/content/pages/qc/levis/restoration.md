@@ -10,8 +10,6 @@ Most restoration jobs I do in Lévis start in one of two places. The first is a 
 
 There's a third place people forget about: the attached garage. On lots that back onto farmland, mice often spend months in the garage before they ever reach the house, and they leave a lot behind on shelves, in stored boxes and in the insulation over the garage ceiling.
 
-Here's what restoration involves in Lévis, what health authorities in Quebec and Chaudière-Appalaches say, and how we restore the space.
-
 ## What we find in Lévis homes
 
 **Newer attics.** Roof trusses, loose-fill insulation and a long run of soffit vents along the eaves. Squirrels and mice tunnel through the insulation, and nests near the eaves block the vents.

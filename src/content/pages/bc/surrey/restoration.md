@@ -10,8 +10,6 @@ In a lot of Surrey homes, the first sign of an animal problem isn't noise in the
 
 A lot of Surrey's housing is fairly new, with large subdivisions in Fleetwood, Clayton, Grandview and South Surrey. Newer homes bring their own restoration problems: truss attics with little headroom, blown-in insulation that animals tunnel through, and long runs of flexible duct to bathroom and dryer vents that birds can nest in.
 
-Here's what we clean up after animals in Surrey homes, and how.
-
 ## What we restore most in Surrey
 
 **Bird nests in vents and ducts.** The City's rodent advice includes replacing broken dryer vents, and broken or flapless vents are exactly how starlings and house sparrows get in. They pack ducts with grass and feathers, and droppings and mites follow.

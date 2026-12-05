@@ -10,7 +10,7 @@ Winnipeg grew up where the Red and Assiniboine rivers meet, and the rivers still
 
 The Manitoba government says raccoons are abundant in southern Manitoba. It also notes reports of canine distemper from high-population areas such as the Winnipeg region near the Red and Assiniboine rivers. That tells you where raccoon numbers are highest.
 
-I handle the whole job here: inspection, humane eviction, repair of entry points and cleanup. Here's how it works in Winnipeg.
+I handle the whole job here: inspection, humane eviction, repair of entry points and cleanup.
 
 ## The animals behind Winnipeg calls
 

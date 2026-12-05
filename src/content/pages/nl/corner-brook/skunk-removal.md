@@ -53,7 +53,7 @@ Snow plays its part as well. When drifts pile against a deck skirt or shed all w
 
 ## How we handle a den or a smell
 
-You'll find our general approach on the [skunk removal service](/services/skunk-removal) page. Here's how it goes in Corner Brook.
+You'll find our general approach on the [skunk removal service](/services/skunk-removal) page.
 
 ### 1. Identify the animal
 

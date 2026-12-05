@@ -10,8 +10,6 @@ Oakville is a town of big trees, shaded lots and creek valleys. That's a lot of 
 
 The Town's own advice on wildlife already points the right way for pests. It asks residents to remove long grass, dead brush and woodpiles, store any firewood in an enclosed area, keep the property free of junk and debris, and keep garbage in sealed containers. Those steps keep raccoons away, and they keep rats and mice away too.
 
-Here's how we deal with pests in Oakville homes, from the lakeshore to the newer streets in the north.
-
 ## Pests we see in Oakville
 
 **Carpenter ants.** The most common insect call in shaded, older neighbourhoods. They nest in moist or decaying wood.

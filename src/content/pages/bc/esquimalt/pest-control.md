@@ -10,8 +10,6 @@ Esquimalt allows backyard hens, and that's a good thing. But every coop comes wi
 
 The other half of pest work in Esquimalt is wood and water. This is a small township almost surrounded by the sea, with homes and decks close to the shoreline, and wood that stays damp invites carpenter ants and dampwood termites.
 
-Here's what we see in Esquimalt, the rules that apply, and how we handle it.
-
 ## Rats, hens and compost
 
 The province's coastal species tables list both Norway rats and roof rats as common in the lowlands of southeastern Vancouver Island. Norway rats burrow under coops, sheds and compost bins. Roof rats climb fences and hedges and move into attics.

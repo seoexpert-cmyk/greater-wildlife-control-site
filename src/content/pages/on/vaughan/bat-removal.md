@@ -8,9 +8,9 @@ source: "Surfer 16876515"
 
 Most people never see the bats. What they see is a little scatter of dark crumbs on the back step or the lid of the barbecue, and they figure it's dirt from the eavestrough or something a mouse left behind. They sweep it up. A week later it's back, in the same spot. That's usually when I get the call.
 
-A lot of the bat removal in Vaughan we do starts exactly like that, with a small mess and a hunch. And honestly, the hunch is often right. Vaughan has a lot going for a bat: the Humber River valley running through Woodbridge and up past Kleinburg, ponds and wet woods around the Kortright Centre, and street after street of warm attics. Bats feed over the water and the trees at night and come home to your roof during the day.
+A lot of the bat removal in Vaughan we do starts exactly like that, with a small mess and a hunch. And the hunch is often right. Vaughan has a lot going for a bat: the Humber River valley running through Woodbridge and up past Kleinburg, ponds and wet woods around the Kortright Centre, and street after street of warm attics. Bats feed over the water and the trees at night and come home to your roof during the day.
 
-So I'll walk you through what I'd tell you on a first visit. How to read the clues, why the calendar decides what we can do and when, how we get a colony out without hurting anybody, and what to do about the attic once they're gone.
+So I'll go over what I'd tell you on a first visit. How to read the clues, why the calendar decides what we can do and when, how we get a colony out without hurting anybody, and what to do about the attic once they're gone.
 
 ## What the droppings are telling you
 
@@ -87,8 +87,6 @@ Places I check on almost every Vaughan job:
 - Gaps around plumbing stacks, electrical masts and furnace vents
 
 ## From the ladder to the last seal
-
-Here's how a bat job goes with us, start to finish.
 
 1. **The first conversation.** What you've seen, where, and when. Whether anyone's had contact with a bat. Roughly how old the house is and what it's clad in.
 2. **The inspection.** Ladders, the roof where it's safe to walk, and the attic. We're looking at droppings, staining and the condition of the insulation, and building a list of every possible entry point, used or not.

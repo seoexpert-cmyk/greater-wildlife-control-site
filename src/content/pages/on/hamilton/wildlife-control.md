@@ -39,7 +39,7 @@ Most people call when they hear something. These are the things I'd rather you n
 
 Hamilton is where Ontario's raccoon rabies outbreak began in December 2015. Between then and 2024, 330 raccoons and skunks tested positive in Hamilton, 200 of them in 2016 alone. The province dropped vaccine baits by hand, helicopter and plane, and kept the outbreak within about 65 kilometres of the first case.
 
-The good news is that Ontario reported no raccoon-strain cases at all in 2024 or 2025. The City of Hamilton still keeps an alert up saying the strain has circulated in local raccoons and skunks, and the province still schedules bait drops over Hamilton in late summer.
+Ontario reported no raccoon-strain cases at all in 2024 or 2025. The City of Hamilton still keeps an alert up saying the strain has circulated in local raccoons and skunks, and the province still schedules bait drops over Hamilton in late summer.
 
 Bats are the steady concern now. The province's rabies data shows rabid big brown bats in the City of Hamilton every year from 2021 to 2025, with 10 in 2025. Hamilton Public Health confirmed the first rabid bat of 2025 in early March, and a resident needed treatment after being exposed.
 

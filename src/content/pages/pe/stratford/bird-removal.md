@@ -10,7 +10,7 @@ When a bird gets into a house in Stratford, it's almost never through a hole it 
 
 Stratford sits on the east side of the Hillsborough River, with water on several sides, open fields, woodlots and the marsh at Fullerton's Creek Conservation Park. That mix brings in a wide range of birds. Most are a pleasure to have around. A few become a problem when they move into the house.
 
-The tricky part is that some birds are protected by law and some aren't. Here's how we sort that out, and how we get them out and keep them out.
+The tricky part is that some birds are protected by law and some aren't.
 
 ## The birds behind most calls
 

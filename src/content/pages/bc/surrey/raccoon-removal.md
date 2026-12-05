@@ -66,7 +66,7 @@ Rabies is a different story here than in Ontario. The BC Centre for Disease Cont
 
 ## How we remove raccoons from Surrey homes
 
-Our [raccoon removal service](/services/raccoon-removal) page covers the method in general. Here's how it goes on a typical Surrey job.
+Our [raccoon removal service](/services/raccoon-removal) page covers the method in general.
 
 ### 1. Find the creek, then the hole
 

@@ -10,7 +10,7 @@ Stratford has grown fast. The town was formed in 1995 when Bunbury, Cross Roads,
 
 Raccoons have kept pace. A few years back, the CBC ran a story about a Stratford man who opened his green cart to find raccoons inside. Another CBC piece on Island wildlife opened with a raccoon problem in Stratford. That fits what I see: these are clever animals living in a town with lots of new houses, lots of compost carts, and plenty of woods and shoreline close by.
 
-The Town of Stratford doesn't provide nuisance animal removal, so it falls to homeowners. Here's how I approach a raccoon problem in Stratford and how we keep it from coming back.
+The Town of Stratford doesn't provide nuisance animal removal, so it falls to homeowners.
 
 ## How raccoons ended up in Stratford
 

@@ -10,8 +10,6 @@ When someone in Airdrie says "squirrel," I always ask a follow-up question: is i
 
 This page is about tree squirrels, the ones that climb a downspout, chew into a soffit and start nesting above your bedroom. They're less common in Airdrie than in an older city with big trees, but when one gets in, it can do a lot of damage in a short time.
 
-Here's what kinds of squirrels you might be dealing with, why newer homes still get them, what Alberta law allows, and how we get them out.
-
 ## Which squirrel is in your Airdrie home?
 
 Alberta has a few kinds of tree squirrel, and each has its own habits.

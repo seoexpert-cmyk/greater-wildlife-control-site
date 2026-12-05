@@ -10,8 +10,6 @@ If you've heard a squirrel in your Moncton attic, it was almost certainly a red 
 
 Red squirrels are loud, territorial and busy in daylight. They chatter from the trees along the trails in Centennial Park and Mapleton Park and scold anyone who walks past. Flying squirrels are the opposite. Most people never see one, because they come out only after dark. They're the ones that sound like a small party in the ceiling at two in the morning.
 
-Here's how to tell which one you have, what draws them into Moncton houses, and how we get them out for good.
-
 ## Why Moncton attics attract squirrels
 
 Moncton has a lot of mature trees close to houses, especially in the older parts of the city. Conifers and big maples overhang roofs in the North End, around the West End near Centennial Park and on the streets that border Mapleton Park. A squirrel can go from a branch to a roof without ever touching the ground.
@@ -45,7 +43,7 @@ Squirrels aren't usually a major disease risk to people, but they cause real dam
 
 ## How we remove squirrels from Moncton homes
 
-The general steps are on our [squirrel removal service page](/services/squirrel-removal). Here's how they play out on a typical Moncton house.
+The general steps are on our [squirrel removal service page](/services/squirrel-removal).
 
 ### 1. Find every way in
 

@@ -10,8 +10,6 @@ A skunk under a backyard shed is a nuisance. A skunk under a room of your house 
 
 Many Riverview homes have had additions over the years: a sunroom on the back, a family room, an enclosed porch. Plenty of those sit on posts or a shallow crawlspace rather than a full foundation. If the skirting around the base is loose or missing, a skunk will move into that dry space, right under the floor. When it gets nervous, or when another skunk visits in mating season, the smell comes straight up into the house.
 
-Here's how to tell you have a skunk, what the law says, and how we get it out and keep it out.
-
 ## Where skunks den in Riverview
 
 **Under additions and sunrooms.** These are some of the most common den sites I find. They're dry, quiet and often have gaps around the base.

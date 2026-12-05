@@ -10,8 +10,6 @@ A lot of the homes I work in around Dieppe are less than twenty years old. The C
 
 Restoration is everything that happens after the animal is gone and the entry is sealed: removing what it contaminated, fixing what it broke, getting rid of the smell and putting the space back so it works. In Dieppe that usually means one of two places. Up in the attic, or down under the deck.
 
-Here's how we handle both, and what the health guidance in New Brunswick says about it.
-
 ## Blown-in insulation and why it spreads contamination
 
 Loose blown-in insulation is efficient and cheap to install, but animals love it. Squirrels and mice tunnel through it. Raccoons flatten wide trails through it. And because it's loose, droppings and urine work their way down into it rather than sitting on top.

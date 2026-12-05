@@ -88,5 +88,4 @@ Sandy ground attracts other diggers too. Richardson's ground squirrels make colo
 
 If you've already seen the skunk, tell me when and where. A note of the time of day, the spot it disappeared and whether you've seen young helps me plan the first visit.
 
-
 If a skunk is living under a deck, step or shed at a private home near Shilo or anywhere in the [Greater Brandon Area](/mb/greater-brandon-area), I'll confirm it, handle any kits properly and screen the ground so it stays out. See our [Shilo wildlife removal](/mb/shilo-wildlife-removal) page for the other animals we handle.

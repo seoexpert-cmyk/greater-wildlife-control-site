@@ -8,8 +8,6 @@ source: "Claude draft"
 
 Hamilton is really two cities stacked on top of each other, and raccoons use both. Down in the lower city you've got tight streets of older brick houses squeezed between the harbour and the escarpment. Up on the Mountain the lots are bigger, the houses are newer, and a park or ravine edge is never far away. Raccoons move between the two along the escarpment's wooded slope, so I get raccoon removal calls in Hamilton from both levels all year.
 
-Here's what I check, why rabies changes things here, what Ontario law allows, and how to keep the next one out.
-
 ## Why raccoons do so well in Hamilton
 
 Raccoons want a way to get around, food, and a dry den. Hamilton hands them all three.
@@ -103,4 +101,4 @@ Don't block the hole, and don't go into the attic. Keep kids and pets away, note
 
 ## Book a Hamilton inspection
 
-Whether you're in Westdale, Crown Point, up on the Mountain, or out in Dundas, Ancaster, Stoney Creek or anywhere else in the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control will find how raccoons are getting in, get them out humanely, keep any kits with their mother, and seal and clean up so they stay out. Book an inspection and we'll show you what we find.
+If you're in Westdale, Crown Point, up on the Mountain, or out in Dundas, Ancaster, Stoney Creek or anywhere else in the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control will find how raccoons are getting in, get them out humanely, keep any kits with their mother, and seal and clean up so they stay out. Book an inspection and we'll show you what we find.

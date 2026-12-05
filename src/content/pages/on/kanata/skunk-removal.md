@@ -10,8 +10,6 @@ A skunk under the deck is the most common skunk call I get in Kanata, and it's n
 
 Skunks don't climb much, and they don't want your attic. What they want is a dry, dark space at ground level with one way in. Kanata's suburban yards are full of them: low decks, garden sheds on blocks, front porches on open footings and the gap under a concrete step.
 
-Here's how to tell you have a skunk and not something else, how we get them out without anyone getting sprayed, and how to make the space under your deck useless to the next one.
-
 ## Why the south end gets so many skunk calls
 
 Bridlewood sits east of Eagleson Road, south and west of the Greenbelt and north of Hope Side Road. Glen Cairn, next door, is where the upper Carp River begins as a creek, running southwest from Appaloosa Park, under Eagleson Road and through the neighbourhood. Creek edges, the Greenbelt and the open land south of the city give skunks cover and food, and the yards in between give them dens.
@@ -59,7 +57,7 @@ Once the skunk is gone, we install galvanized steel mesh around the deck, shed o
 
 ## Rabies, spray and Ontario's rules
 
-Skunks are one of the animals that carry rabies in Ontario. The good news is the province's testing found no raccoon-variant rabies in Ontario in 2024 or 2025, and no skunk cases in eastern Ontario in either year. That's not a guarantee. Rabies is still around in bats, and the province keeps watching skunks and raccoons. Treat any skunk that's out in daylight and acting strangely, staggering or unafraid as possibly sick. Keep children and pets back, and call 3-1-1.
+Skunks are one of the animals that carry rabies in Ontario. The province's testing found no raccoon-variant rabies in Ontario in 2024 or 2025, and no skunk cases in eastern Ontario in either year. That's not a guarantee. Rabies is still around in bats, and the province keeps watching skunks and raccoons. Treat any skunk that's out in daylight and acting strangely, staggering or unafraid as possibly sick. Keep children and pets back, and call 3-1-1.
 
 If a person is bitten or scratched, wash the wound with soap and water and get medical care. If your dog gets into a fight with a skunk, call your vet, even if the dog's rabies shots are current.
 

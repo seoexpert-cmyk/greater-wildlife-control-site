@@ -10,8 +10,6 @@ Orléans sits on one of the busiest bird routes in eastern Ontario. The Ottawa R
 
 The first thing I do on any bird call is figure out which bird it is. That isn't trivia. In Canada, the species decides what can legally be done about the nest, and when.
 
-Here's how I tell them apart, what the rules are, and how we clear a vent or soffit and keep it clear.
-
 ## Two kinds of birds, two sets of rules
 
 Most birds in Canada are protected under the federal Migratory Birds Convention Act. That covers robins, swallows, woodpeckers, wrens, gulls, herons and the long list of songbirds you'd see at Petrie Island. Their nests are protected while they're in use, which in practice means a nest with eggs or chicks generally has to be left until the young have fledged.

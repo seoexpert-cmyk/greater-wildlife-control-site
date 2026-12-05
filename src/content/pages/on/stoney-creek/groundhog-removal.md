@@ -10,7 +10,7 @@ Groundhogs are farm animals at heart. They like open fields, meadows and the edg
 
 What's changed is where the houses are. New neighbourhoods keep pushing into former farmland, and the City's Fruitland-Winona Secondary Plan guides growth in one of the last big pieces of the old fruit belt. When a subdivision goes in beside a hayfield or an old orchard, the groundhogs that lived there don't leave. They just start digging under the new sheds and decks.
 
-So most of my groundhog calls here come from the edges, where a backyard meets a field, a hedgerow or a ravine. Here's what to look for, when it's safe to act, and how we get a groundhog out without harming it or its young.
+So most of my groundhog calls here come from the edges, where a backyard meets a field, a hedgerow or a ravine.
 
 ## Why groundhogs pick Stoney Creek backyards
 

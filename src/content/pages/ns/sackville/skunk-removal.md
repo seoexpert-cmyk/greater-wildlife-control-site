@@ -10,8 +10,6 @@ In Sackville, a skunk problem usually shows up as one of three things: a lawn do
 
 Skunks have been on the Nova Scotia mainland a long time, though not without interruption. The province says they disappeared from most of Nova Scotia in the 1920s and 1930s, probably because of distemper, and have since repopulated much of the mainland. Sackville, with its lawns, woods and river valley, is very much skunk country now.
 
-Here's how skunks live in Sackville, how to tell they've moved in, what Nova Scotia law says, and how we move them out.
-
 ## Why Sackville yards suit skunks
 
 **Lawns with grubs.** Skunks eat insects, grubs, rodents, eggs, fruit and carrion, according to the province's skunk guidance. A big suburban lawn with grubs under the turf is a nightly buffet. The cone-shaped holes you find in the morning are from a skunk digging for them.

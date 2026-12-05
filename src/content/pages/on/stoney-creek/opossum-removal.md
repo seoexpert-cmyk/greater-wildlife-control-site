@@ -6,7 +6,7 @@ path: "/on/stoney-creek/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: opossums aren't one of the common calls in Stoney Creek. Raccoons, squirrels and skunks keep us much busier here. When a homeowner tells me there's a "big rat with a white face" under the deck, though, it's worth taking seriously, because the Virginia opossum is slowly becoming part of the picture in southern Ontario.
+Opossums aren't one of the common calls in Stoney Creek. Raccoons, squirrels and skunks keep us much busier here. When a homeowner tells me there's a "big rat with a white face" under the deck, though, it's worth taking seriously, because the Virginia opossum is slowly becoming part of the picture in southern Ontario.
 
 Opossums aren't originally from this part of the country. They're North America's only marsupial, native to the southern United States, and they've been working their way north for decades. The Canadian Encyclopedia says their range now reaches southern Ontario and is still slowly expanding, probably helped by a warming climate and by how well they do around farms and towns.
 

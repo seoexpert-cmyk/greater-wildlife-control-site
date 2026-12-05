@@ -8,7 +8,7 @@ source: "Claude draft"
 
 The City of Mount Pearl puts it plainly in its pest control advisory: mice, rats, shrews and insects on private property are the owner's or occupant's responsibility. The City handles pests on its own parks, waterways and rights-of-way, and it requires developers to have a pest control plan, but it doesn't provide a service for private homes.
 
-So the job is yours, and the City's advice is a good starting point: keep your property free of garbage, maintain bird feeders and compost bins so they don't attract rodents, and remove animal feces promptly. Here's how I build on that for Mount Pearl homes.
+So the job is yours, and the City's advice is a good starting point: keep your property free of garbage, maintain bird feeders and compost bins so they don't attract rodents, and remove animal feces promptly.
 
 ## The pests the City names
 

@@ -73,7 +73,7 @@ For raccoons and other wildlife, we use one-way doors, and we check for young fi
 
 ### 4. Seal and clean
 
-Openings are closed with steel mesh, flashing or hardware cloth, the mess is cleaned up, and we walk you through what was attracting them.
+Openings are closed with steel mesh, flashing or hardware cloth, the mess is cleaned up, and we go over what was attracting them.
 
 ## Keeping rats and raccoons out of Saanich barns and homes
 

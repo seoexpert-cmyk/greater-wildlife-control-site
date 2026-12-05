@@ -10,7 +10,7 @@ Raccoons are relative newcomers to Cape Breton. Parks Canada lists the raccoon a
 
 They've settled in well. In a CBC story, the Cape Breton Regional Municipality's bylaws manager described raccoon numbers as growing and the animals as persistent, and said he dealt with them in his own garbage almost nightly. A provincial biologist quoted in the same piece pointed out that baby season raises a mother's need for food, which is when bins and pet dishes get hit hardest.
 
-Raccoons in Sydney don't stop at the garbage. They get into roofs, chimneys and sheds, especially on the older wood-frame houses that make up so much of the city. Here's what we see, what the rules are and how we handle it.
+Raccoons in Sydney don't stop at the garbage. They get into roofs, chimneys and sheds, especially on the older wood-frame houses that make up so much of the city.
 
 ## How raccoons use Sydney
 

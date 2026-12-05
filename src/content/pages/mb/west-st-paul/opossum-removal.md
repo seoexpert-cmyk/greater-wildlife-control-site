@@ -51,7 +51,7 @@ Muskrat damage tends to show up as a slumping section of bank, a soft spot in th
 
 ## How I handle it
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with real opossums elsewhere in Canada. Here's what I do in West St. Paul.
+Our [opossum removal service](/services/opossum-removal) page explains how we deal with real opossums elsewhere in Canada. Paul.
 
 ### 1. Identify the animal
 
@@ -85,6 +85,5 @@ For a raccoon in an attic or garage, our [West St. Paul raccoon removal](/mb/wes
 ## Book an inspection in West St. Paul
 
 A photo of the animal, its tracks or the damage, even a blurry one, often narrows it down before I arrive.
-
 
 If something with a long tail is causing problems on your property in West St. Paul or anywhere in the [Greater Winnipeg Area](/mb/greater-winnipeg-area), I'll identify it and deal with it properly. See our [West St. Paul wildlife removal](/mb/west-st-paul-wildlife-removal) page for everything else we handle.

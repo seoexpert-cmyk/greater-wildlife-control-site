@@ -10,8 +10,6 @@ Cape Breton has fewer kinds of land mammals than the mainland. Parks Canada says
 
 Red squirrels are small, loud and very determined. They live in the spruce and fir around the edges of the city and in the big trees of older neighbourhoods, and when they want a warm nest, a gap in the eaves of a wood-frame house will do nicely. Northern flying squirrels also live on Cape Breton, and they occasionally turn up in attics too.
 
-Here's how to tell which squirrel you have, what Nova Scotia's rules say, and how we get them out of Sydney homes.
-
 ## Red squirrels, flying squirrels and the rules
 
 Nova Scotia's nuisance squirrel guidance names both species as the ones that get into buildings.
@@ -63,7 +61,7 @@ Because Cape Breton winters are long and wet, a warm attic is especially appeali
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses one-way exclusion. Here's how it works on a Sydney house.
+Our [squirrel removal service](/services/squirrel-removal) uses one-way exclusion.
 
 ### 1. Inspect the whole roofline
 

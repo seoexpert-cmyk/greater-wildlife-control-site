@@ -10,8 +10,6 @@ Most wildlife calls I take in Vancouver start the same way: "Something's in the 
 
 That mix is why wildlife control here starts with identification, not traps. Each of those animals sits under a different set of BC rules, breeds at a different time and gets in a different way. Get the animal wrong and you seal in a litter, break the Wildlife Act, or fix the wrong hole.
 
-Here's how we work through a Vancouver house or building, from the first look to the last screw.
-
 ## The usual suspects in Vancouver
 
 These are the animals behind most of our calls in the city, roughly in the order we hear about them.

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 If you live in one half of a Glace Bay company house, your pest problem is partly your neighbour's. These duplexes were built for coal miners between about 1850 and 1920, with two homes under one roof and a shared wall down the middle. Mice don't care about property lines. If they're nesting in the shared wall, sealing one side only moves them over a few feet.
 
-That's the biggest thing that sets Glace Bay apart for pest control. The town is full of older, connected homes, close to the ocean and a working fishing industry, and rats and mice have had a long time to learn how to get in. Here's what I see most, and how we handle it.
+That's the biggest thing that sets Glace Bay apart for pest control. The town is full of older, connected homes, close to the ocean and a working fishing industry, and rats and mice have had a long time to learn how to get in.
 
 ## Rats in Glace Bay
 
@@ -31,7 +31,7 @@ CBRM's green cart guidance warns that rodents are attracted to food, and tells r
 
 National Trust Canada describes the company houses as small duplexes, often Gothic Revival in style, and says more than 1,500 units remain across Cape Breton. Many in Glace Bay have been added onto, re-sided and re-roofed several times. The original foundations were often simple, and the joint between the house and later additions is frequently loose.
 
-For pests, the shared wall and the shared basement or crawlspace are the key. Mice can travel through the wall cavity, along the top of the foundation and through gaps around pipes that pass from one half to the other. A full job means sealing the outside of the whole building and the openings between the two halves inside. When both owners are on board, the results last. When only one side is done, I'll tell you honestly that you may see mice again.
+For pests, the shared wall and the shared basement or crawlspace are the key. Mice can travel through the wall cavity, along the top of the foundation and through gaps around pipes that pass from one half to the other. A full job means sealing the outside of the whole building and the openings between the two halves inside. When both owners are on board, the results last. When only one side is done, I'll tell you plainly that you may see mice again.
 
 ## Carpenter ants, wasps and cluster flies
 

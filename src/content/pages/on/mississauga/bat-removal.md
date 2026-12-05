@@ -10,13 +10,13 @@ Some of the oddest bat calls I get come in the dead of winter. Somebody heads do
 
 The answer is it never left. Big brown bats will spend the whole winter tucked inside a wall or an attic, and on a mild day, or when the furnace warms up the wrong corner of the house, one wakes up confused and wanders toward the heat. That's the bat you see. The rest of them are usually still in the wall.
 
-A lot of the bat removal in Mississauga we do starts with a moment like that, or a summer version of it: a rustle behind the drywall at dusk, a few dark pellets on the patio. So here's how I'd walk you through it on a first visit.
+A lot of the bat removal in Mississauga we do starts with a moment like that, or a summer version of it: a rustle behind the drywall at dusk, a few dark pellets on the patio.
 
 ## How do you know it's more than one bat?
 
-One bat in August can honestly be a youngster that took a wrong turn through an open screen door. A colony is different, and it leaves a trail.
+One bat in August can be a youngster that took a wrong turn through an open screen door. A colony is different, and it leaves a trail.
 
-Here's what tips me off:
+What tips me off:
 
 - **Little piles of droppings that keep coming back.** They collect on a window ledge, the top of the AC unit, the patio, or on the attic insulation right under where the bats hang. Roll one between two popsicle sticks and it breaks into a dry, sparkly powder. That sparkle is bits of beetle and moth.
 - **Dark, oily rub marks.** Bats use the same gap every night, and their fur leaves a brownish smear on the brick or the aluminum around it.

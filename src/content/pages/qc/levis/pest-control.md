@@ -10,8 +10,6 @@ On the edge of a Lévis subdivision, the fall mouse migration is something you c
 
 Lévis is unusual that way. It's a city of about 150,000, but by one estimate nearly half its land is farmland and about a third is forest. So the pests I deal with here are often country pests in town houses: mice from the fields, carpenter ants from the woodlots, wasps from the hedgerows. In the older sectors on the heights of Vieux-Lévis and Lauzon, older houses add their own gaps and damp wood.
 
-Here's what I see, what Quebec's rules say about pesticides, and how we keep pests out.
-
 ## The pests Lévis homes get
 
 **Mice.** The number one fall call, especially in the western and southern sectors where houses back onto fields. Garages are the usual first stop. From there, mice follow pipes and wires into the house.

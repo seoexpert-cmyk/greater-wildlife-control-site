@@ -10,8 +10,6 @@ Victoria has more heritage roofs than most Canadian cities, and wildlife doesn't
 
 Our roofing work is repair and prevention for animal damage. We fix the soffits, fascia, vents, flashing and roofing that animals have opened, and we fit guards to keep them out. We don't replace whole roofs. On older and heritage houses, we make those repairs in a way that fits the building.
 
-Here's how that works in Victoria.
-
 ## What animals do to Victoria roofs
 
 **Grey squirrels.** The province's Vancouver Island squirrel guidance lists the damage: wiring, shingles and shakes, eaves, attics and chimneys. BC's invasive species council says the same, adding that they nest in roofs, attics and chimneys. Victoria's mature trees give them easy access to roofs.

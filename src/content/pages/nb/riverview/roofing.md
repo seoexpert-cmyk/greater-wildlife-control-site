@@ -10,8 +10,6 @@ Two things show up again and again when I'm on Riverview roofs: chimneys and tre
 
 We do one kind of roofing: fixing what wildlife has damaged on a roof or roofline, and making those spots tougher so the animal can't get back in. We're not a re-roofing company, and if your roof needs replacing, I'll tell you.
 
-Here's what that work looks like in Riverview, from the older homes in the original village areas to the newer streets up the hill.
-
 ## Why chimneys are such a problem
 
 An open chimney is a dry, sheltered, vertical den, and raccoons treat it that way. A mother raccoon will climb down a flue and have her kits on the smoke shelf above the damper in spring. Birds nest in them. Squirrels fall into them and can't climb out.

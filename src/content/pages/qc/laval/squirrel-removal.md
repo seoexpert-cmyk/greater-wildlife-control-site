@@ -10,8 +10,6 @@ If you've lived in Laval for a while, you've seen both colours. The eastern grey
 
 Laval gives them a lot to work with. Bois Papineau alone covers more than 100 hectares of maple stands, marsh and an old beech grove. Bois de l'Équerre has almost 13 kilometres of trails through what the city calls one of its last large urban forests. Between those woods, every postwar street on Île Jésus has decades-old trees whose branches hang over the roof.
 
-Here's what tells you it's squirrels, why spring and late summer are both busy, and how we get them out of a Laval house for good.
-
 ## Where squirrels get into Laval homes
 
 Squirrels don't need a big opening. They make their own by chewing. What they look for is a soft edge they can grip with their teeth, close to a branch or a wire they can travel along.

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Most skunk calls I get in Longueuil start the same way. Somebody's dog went out for the last pee of the night, came back reeking, and now there's a hole under the back step that wasn't there in the spring. In Saint-Hubert, where so many houses sit low to the ground on wide lots with sheds out back, that story repeats every year.
 
-In 2026 a skunk under the porch also carries a bigger worry. Striped skunks are one of the species caught up in Montérégie's raccoon rabies outbreak, and Quebec has made it illegal to move them out of Longueuil. Here's how that shapes the job, and how to get a skunk out from under your house without a trap or a long drive.
+In 2026 a skunk under the porch also carries a bigger worry. Striped skunks are one of the species caught up in Montérégie's raccoon rabies outbreak, and Quebec has made it illegal to move them out of Longueuil.
 
 ## What draws skunks to Saint-Hubert yards
 

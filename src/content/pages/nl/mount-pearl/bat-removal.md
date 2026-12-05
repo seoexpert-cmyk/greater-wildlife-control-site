@@ -57,7 +57,7 @@ Additions and garages create some of the best roost spots. Where a garage roof o
 
 ## How we exclude bats from Mount Pearl homes
 
-Our [bat removal service](/services/bat-removal) page covers the general method. Here's how it plays out in Mount Pearl.
+Our [bat removal service](/services/bat-removal) page covers the general method.
 
 ### 1. Inspect and watch the exit
 
@@ -86,7 +86,7 @@ We remove guano and soiled insulation with respirators and protective gear and d
 - **Offer a bat house:** the province suggests a bat house on a pole, tree or outbuilding as an alternative roost.
 - **Never seal in June or July:** blocking a colony during pup season traps young inside and breaks provincial guidance.
 
-Keep in mind that bats returning in April will look for the same gaps they used before. Any seal-up done over the winter should be checked once in spring to make sure nothing has shifted.
+Bats returning in April will look for the same gaps they used before. Any seal-up done over the winter should be checked once in spring to make sure nothing has shifted.
 
 ## Book an inspection
 

@@ -10,7 +10,7 @@ People who move to Regina from Alberta are often surprised by one thing: Saskatc
 
 That's the backdrop for pest control in this city. Add a long, hard winter that pushes mice indoors every fall, late-summer wasps that ruin a deck supper, cluster flies that wake up on sunny February windows, and a lawn full of gophers, and you have a pest list that's distinctly Prairie.
 
-I work by inspection first, sealing second and treatment last. Here's what that looks like in Regina.
+I work by inspection first, sealing second and treatment last.
 
 ## Rats in Regina and the rest of Saskatchewan
 

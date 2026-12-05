@@ -49,7 +49,7 @@ On the law: Saskatchewan's wildlife is managed under The Wildlife Act, 1998. The
 
 ## How we remove squirrels from a Pilot Butte home
 
-More detail is on our [squirrel removal service](/services/squirrel-removal) page. Here's how a typical job goes.
+More detail is on our [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Inspect inside and out
 

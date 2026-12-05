@@ -64,7 +64,7 @@ Sheds and garages are another target. A red squirrel will often fill a corner of
 
 ## How I remove squirrels on private property
 
-Our [squirrel removal service](/services/squirrel-removal) page has the general approach. On a private home near Shilo, here's how it works.
+Our [squirrel removal service](/services/squirrel-removal) page has the general approach.
 
 ### 1. Inspect
 
@@ -96,6 +96,5 @@ Nesting material and droppings are removed, and I look for chewed wiring so it c
 ## Book a squirrel inspection near Shilo
 
 If you're in base housing, start with the housing office. If you're in a private home, a quick description of the noise and where you've seen the squirrel going in is all I need to get started.
-
 
 If squirrels are getting into a private home anywhere in the Shilo area or the [Greater Brandon Area](/mb/greater-brandon-area), I'll find the entry, deal with any young and seal it for good. For more on squirrel sounds and damage in a city setting, see our [Toronto squirrel removal](/on/toronto/squirrel-removal) guide, and for everything we handle locally, visit our [Shilo wildlife removal](/mb/shilo-wildlife-removal) page.

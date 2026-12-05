@@ -8,7 +8,7 @@ source: "Surfer 16716016"
 
 A skunk living under your deck usually lets you know in one of two ways. Either there's a musky, burnt-rubber smell in the basement that wasn't there last week, or you walk out one morning and the lawn is covered in little cone-shaped divots, like someone went over it with an apple corer. That's a skunk digging for grubs.
 
-Skunk removal in Toronto is a big part of what we do from early spring through fall. The good news is that skunks are pretty predictable. They want a dark, dry hole near food, and they'll leave if you give them a way out and take the hole away. The bad news is they won't leave on their own, and most of the tricks people try first, like mothballs, ammonia or a shovel full of dirt in the hole, either don't work or make things worse.
+Skunk removal in Toronto is a big part of what we do from early spring through fall. Skunks are pretty predictable. They want a dark, dry hole near food, and they'll leave if you give them a way out and take the hole away. The bad news is they won't leave on their own, and most of the tricks people try first, like mothballs, ammonia or a shovel full of dirt in the hole, either don't work or make things worse.
 
 I'll go through it the way I would in your back yard: how to tell it's really a skunk, why spring jobs look different from fall ones, what to do when the dog gets sprayed, and how we get them out and keep them out.
 
@@ -57,11 +57,11 @@ Why does it matter? Because if you block a hole in May, there's a good chance yo
 
 ## When the dog gets sprayed
 
-This is how a lot of skunk calls start, honestly.
+This is how a lot of skunk calls start, .
 
 I went to a house in Bloor West Village where the owner had let the dog out the back door right before bed. The dog shot straight under the deck, there was a yelp, and then the smell came in through the screen door and filled the whole kitchen. By the time I got there the next day, the dog had been washed twice and was still banished to the garage. When I got down on my stomach with a flashlight, there was a fresh burrow under the deck stairs and a well-used path along the fence to the laneway. <!-- generic anecdote: confirm or replace with a real job -->
 
-If it happens to you, here's what to do:
+If it happens to you:
 
 1. **Rinse the eyes first** with plain, clean water. Spray in the eyes stings and can cause temporary redness and squinting.
 2. **Wash with the peroxide mix:** about one litre of 3% hydrogen peroxide, a quarter cup of baking soda and a teaspoon of dish soap. Work it into the coat (keep it out of the eyes), let it sit five minutes, rinse well. Mix it fresh and never store it in a closed bottle, because it can build up pressure.
@@ -83,8 +83,6 @@ A skunk passing through your yard at night isn't an emergency. That's just Toron
 Skunks carry other things as well: leptospirosis in their urine, distemper and parvovirus that can pass to dogs, plus ticks, fleas and mites. Most of the time none of that becomes a problem, but it's a good reason not to have a den right where your kids play.
 
 ## How skunk removal in Toronto actually works with us
-
-Here's what happens when you book us.
 
 **1. Inspection.** I walk the whole property, including the parts nowhere near the hole you found. Foundation line, deck perimeter, shed base, porch steps, air conditioner pad, window wells. I'm looking for the main entrance and any back doors, because skunks often dig a second escape tunnel. Fresh soil, tracks, hair and smell tell me which holes are active.
 
@@ -130,11 +128,11 @@ Ontario lets you deal with a wild animal that's damaging your property, but with
 
 The City won't come and remove a healthy skunk from under your deck. That's left to the property owner. The [City's wildlife pages](https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/) cover when to call 311 about a sick, injured or dead animal.
 
-Honestly, those relocation rules are the reason trapping makes so little sense. You'd catch the skunk, risk getting sprayed, then let it go a few blocks away, and it'd be back under the same open deck within days. Exclusion skips all of that.
+Those relocation rules are the reason trapping makes so little sense. You'd catch the skunk, risk getting sprayed, then let it go a few blocks away, and it'd be back under the same open deck within days. Exclusion skips all of that.
 
 ## Why the DIY tricks usually go sideways
 
-I get it. You want it gone tonight. Here's what I see go wrong:
+I get it. You want it gone tonight. What I see go wrong:
 
 - **Mothballs and ammonia.** Skunks put up with a lot of smell. Mothballs aren't made for outdoor use, and they end up in the soil near your vegetables and pets.
 - **Lights and radios.** They might bother a skunk for a night or two. Then it gets used to them.

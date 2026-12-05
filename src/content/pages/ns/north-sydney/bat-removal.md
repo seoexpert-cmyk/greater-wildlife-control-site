@@ -10,8 +10,6 @@ A bat flitting over Sydney Harbour on a summer evening is a good sign. Nova Scot
 
 You don't have to share your house with them. But the bats most likely to roost in a home are endangered in Nova Scotia and across Canada, and that sets firm rules about how and when they can be moved out.
 
-Here's what to know about bats in North Sydney homes, the law and the rabies question, and how we get them out without harming them.
-
 ## Why every colony matters now
 
 White-nose syndrome is a fungal disease that attacks bats during hibernation. CBC reported in 2025 that the disease was first noticed in New York in 2006 and has been linked to declines in Nova Scotia and New Brunswick since 2011. In Nova Scotia, little brown and northern long-eared bats have dropped by more than 90 percent. A researcher in the story said populations may have levelled off, but recovery could take decades because each female raises only one pup a year.
@@ -57,7 +55,7 @@ That also sets the calendar. Exclusion never happens while pups are still flight
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion. On a North Sydney home, here's how it works.
+Our [bat removal service](/services/bat-removal) uses one-way exclusion.
 
 ### 1. Inspect and watch the exits
 

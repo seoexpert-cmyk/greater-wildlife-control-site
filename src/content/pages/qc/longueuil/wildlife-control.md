@@ -8,9 +8,7 @@ source: "Claude draft"
 
 Wildlife control in Longueuil changed in 2026. The city sits in Montérégie, the region at the centre of Quebec's raccoon rabies outbreak, and Longueuil is on the province's list of municipalities where moving live raccoons, skunks, foxes and coyotes is banned. That rule affects every raccoon and skunk call I take here.
 
-The good news is that the right way to handle wildlife in a house was never to trap and drive it away. It's to get the animal out on its own, keep it out and fix the way it got in. That's exactly what the rules now push everyone toward.
-
-This page covers which animals cause trouble across Longueuil's boroughs, what the 2026 rules mean for you, and how we handle a call from start to finish.
+The right way to handle wildlife in a house was never to trap and drive it away. It's to get the animal out on its own, keep it out and fix the way it got in. That's exactly what the rules now push everyone toward.
 
 ## Three boroughs, three kinds of house
 
@@ -37,7 +35,7 @@ Green space ties it together. Parc Michel-Chartrand covers 185 hectares with mar
 
 Raccoon rabies returned to Quebec in late 2024. By mid-November 2026, the province's map showed 409 confirmed raccoon rabies cases that year, most of them in Montérégie. Santé Montérégie describes the wildlife rabies risk in the region as very high.
 
-Here's what that means for a Longueuil home:
+For a Longueuil home, that means:
 
 - **No relocation.** Longueuil is on the list of municipalities where moving live raccoons, striped skunks, foxes and coyotes is banned. The order was in place until December 6, 2026, and the province said it could be extended. Check the province's rabies page for the current status.
 - **On-site release only.** Quebec allows a nuisance raccoon or skunk that can't be deterred to be released on site, outside the building. Killing is a last resort. That makes exclusion, not trapping, the real solution.

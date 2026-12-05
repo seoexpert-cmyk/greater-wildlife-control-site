@@ -10,7 +10,7 @@ St. Albert actually has two kinds of squirrel trouble, and they work different s
 
 Both are native to the aspen and spruce country around the city. The provincial park guide for Lois Hole Centennial Provincial Park, at Big Lake on St. Albert's western edge, lists both species, and Alberta Parks names the red squirrel among the park's mammals. They don't need to come far to reach a house.
 
-Here's how to tell which one you've got, why they move indoors, and how we get them out of a St. Albert home without leaving young behind.
+Albert home without leaving young behind.
 
 ## Red squirrels: the daytime chewers
 

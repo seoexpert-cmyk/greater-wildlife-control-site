@@ -10,8 +10,6 @@ Regina likes its birds. Since 2022 it has held Nature Canada's Bird Friendly Cit
 
 So bird removal here starts with a question most people don't expect: which bird is it? A starling packing a dryer vent with grass is one thing. A Canada goose sitting on eggs on a flat roof is another, and the law treats them very differently.
 
-Here's how we sort that out, what the rules are, and how we keep birds out of the places they don't belong without harming the ones Regina works hard to protect.
-
 ## Regina's birds and where they cause trouble
 
 The Royal Saskatchewan Museum's urban wildlife project recorded 143 bird species at 28 monitoring stations around Regina, with Canada geese among the most common animals it detected. Most of those birds never bother a house. The ones I get called about fall into a few groups.

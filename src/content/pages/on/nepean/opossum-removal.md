@@ -6,9 +6,9 @@ path: "/on/nepean/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's start with the honest part. The Virginia opossum is not a common animal in Nepean. It's North America's only marsupial, and its range only reaches as far north as southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in B.C. Ottawa sits near that northern edge. I haven't found any published count of opossums in Ottawa, and I'm not going to pretend they're everywhere here, the way they've been in Toronto for decades.
+The Virginia opossum is not a common animal in Nepean. It's North America's only marsupial, and its range only reaches as far north as southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in B.C. Ottawa sits near that northern edge. I haven't found any published count of opossums in Ottawa, and I'm not going to pretend they're everywhere here, the way they've been in Toronto for decades.
 
-That said, the edge is moving. The range has been creeping north, likely helped by milder winters and by how well opossums adapt to towns and farms. In Quebec, the Montreal area, long thought too cold for them, has been getting a growing number of reports over the past decade, especially from the South Shore. So it's possible to have one turn up under a Nepean deck, and if you do, it's worth handling properly.
+The edge is moving. The range has been creeping north, likely helped by milder winters and by how well opossums adapt to towns and farms. In Quebec, the Montreal area, long thought too cold for them, has been getting a growing number of reports over the past decade, especially from the South Shore. So it's possible to have one turn up under a Nepean deck, and if you do, it's worth handling properly.
 
 This page covers how to tell whether it's really an opossum, why winter is so hard on them here, and what we do if one has moved in.
 

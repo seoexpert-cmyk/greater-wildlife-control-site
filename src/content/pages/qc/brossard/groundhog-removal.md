@@ -10,8 +10,6 @@ Brossard is a suburb, but it never lost its country edge. The city started as a 
 
 That's when I get the call. Usually it's a pile of fresh dirt beside a shed or deck, a hole near the foundation, or a patio slab that's started to tilt. Groundhogs aren't dangerous, but they dig a lot, and their tunnels can undermine whatever is sitting on top of them.
 
-Here's what to look for, when to be careful about young, and how we move a groundhog out and keep it out.
-
 ## Why groundhogs settle in Brossard yards
 
 Quebec's government notes that groundhogs have done well from human activity, because clearing land created the open habitat they like. They dig their burrows into slopes or well-drained flat ground. Brossard has a lot of both.

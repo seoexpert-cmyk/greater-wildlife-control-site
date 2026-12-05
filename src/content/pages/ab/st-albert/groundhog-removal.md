@@ -10,8 +10,6 @@ Woodchucks, the animal most people back east call a groundhog, are part of St. A
 
 So a groundhog in a St. Albert yard isn't impossible, the way it would be in Calgary. But woodchucks aren't the only diggers in town, and before we plan anything, we make sure which one we're dealing with. The City's own pest plan names northern pocket gophers and Richardson's ground squirrels among the animals it manages, and it lends gopher traps to residents.
 
-Here's how to tell them apart, what Alberta's rules say about woodchucks, and how we get one out from under a shed or deck.
-
 ## The woodchuck around St. Albert
 
 The woodchuck is a big, heavy ground squirrel with grizzled brown fur and a short, bushy tail. Naturalist Myrna Pearman, writing about Alberta's woodchucks in the Red Deer Advocate, says their range covers the central and northern parts of the province. She also notes they may be locally common, but that she's seen far fewer than there used to be.

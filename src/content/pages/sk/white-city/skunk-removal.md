@@ -10,8 +10,6 @@ In Saskatchewan, a skunk under the deck isn't just a smell problem. The provinci
 
 White City gives skunks a lot to work with. It grew out of pasture land in the RM of Edenwold, and there's still open ground on its edges and around Emerald Park next door. Inside town, older lots have sheds, detached garages and woodpiles, while newer streets have fresh decks on open posts and back steps set in loose fill. A skunk looking for a den has plenty of choice.
 
-Here's how skunks end up living on White City properties, what the province says about rabies and the rules, and how we move them out without anyone getting sprayed.
-
 ## Where skunks den in White City
 
 Skunks are short-legged diggers. They look for a dry, dark space close to food and dig in underneath.
@@ -49,7 +47,7 @@ Skunks are mostly active from dusk to dawn. The City of Saskatoon notes they may
 
 ## How we get a skunk out
 
-There's more detail on our [skunk removal service](/services/skunk-removal) page. Here's what we do on a White City property.
+There's more detail on our [skunk removal service](/services/skunk-removal) page.
 
 ### 1. Map the den
 

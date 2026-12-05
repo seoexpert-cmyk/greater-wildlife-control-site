@@ -8,7 +8,7 @@ source: "Claude draft"
 
 North Sydney has been the Nova Scotia end of the Newfoundland ferry since 1898. People sometimes ask me whether animals ride across. Here's an odd fact: raccoons are common in North Sydney, but on the island of Newfoundland, at the other end of that ferry route, there are none. Cape Breton only got raccoons itself after the Canso Causeway opened in 1956, when they walked across on their own.
 
-That's a reminder that wildlife control depends on exactly where you are. North Sydney has raccoons, red squirrels, flying squirrels, bats and plenty of birds. It doesn't have skunks or groundhogs, which aren't found on Cape Breton Island at all. Here's what to expect in a town built on a hillside above Sydney Harbour.
+That's a reminder that wildlife control depends on exactly where you are. North Sydney has raccoons, red squirrels, flying squirrels, bats and plenty of birds. It doesn't have skunks or groundhogs, which aren't found on Cape Breton Island at all.
 
 ## Animals that cause calls in North Sydney
 

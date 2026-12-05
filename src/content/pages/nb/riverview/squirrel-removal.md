@@ -10,8 +10,6 @@ When a Riverview homeowner tells me they hear scampering in the ceiling at two i
 
 Most people in Riverview have never seen a flying squirrel. They're active only at night, and they glide from tree to tree on a fold of skin between their front and back legs. They often live in groups in winter, so an attic can hold several of them at once. Red squirrels are here too, of course, and they cause plenty of daytime noise and damage.
 
-Here's how to tell which squirrel you have, how they get into Riverview homes, and how we get them out for good.
-
 ## Red squirrels or flying squirrels?
 
 **Red squirrels** are the small, rusty-red squirrels that chatter loudly from trees and fences. They're active during the day and cache food, especially spruce cones. In an attic, you'll hear them in the early morning and late afternoon.

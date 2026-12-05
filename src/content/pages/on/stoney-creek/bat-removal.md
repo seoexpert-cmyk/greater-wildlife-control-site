@@ -10,7 +10,7 @@ Bats and old buildings go together, and Stoney Creek has more old buildings than
 
 That doesn't mean only old houses get bats. A newer house on the Mountain can have a colony behind a loose piece of flashing. But on farm and country properties out toward Winona and Fruitland, where an older house often comes with a barn, there are simply more places for a colony to settle.
 
-Bat work is all about timing and the law. Some Ontario bats are endangered, and young bats can't fly for part of the summer. Get either one wrong and you can kill a colony. Here's how I handle it in Stoney Creek.
+Bat work is all about timing and the law. Some Ontario bats are endangered, and young bats can't fly for part of the summer. Get either one wrong and you can kill a colony.
 
 ## Which bats move into buildings
 

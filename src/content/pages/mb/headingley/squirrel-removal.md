@@ -90,5 +90,4 @@ Not every noise in the attic is a squirrel. Raccoons are heavier and mostly acti
 
 Tell me which building the noise is in and what time of day you hear it, and I'll know where to start.
 
-
 If squirrels are in your attic, soffit or shop anywhere in Headingley or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), I'll find how they're getting in and close it for good. For the other animals we handle locally, see our [Headingley wildlife control](/mb/headingley-wildlife-removal) page.

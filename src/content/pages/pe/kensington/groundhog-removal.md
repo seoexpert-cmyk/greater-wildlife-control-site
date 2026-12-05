@@ -10,8 +10,6 @@ Put Kensington's surroundings almost anywhere else in eastern Canada and you'd e
 
 On Prince Edward Island, though, we haven't found a single record of a wild groundhog. So when a burrow appears beside your shed or a hole opens up at the end of the garden, the digger is a different animal. Each candidate is handled differently, and some aren't ours to move at all.
 
-Here's how we work out what's digging on a Kensington property and what happens next.
-
 ## No groundhogs on the official lists
 
 The groundhog, also called the woodchuck, is missing from every PEI list we checked. The Province's furbearer list names beaver, mink, muskrat, weasel, raccoon, red fox, coyote, red squirrel and skunk, and nothing else. Parks Canada's mammal list for PEI National Park skips it. A study of PEI's historical mammal records, which runs from 1720 to around 1900, doesn't record one either.

@@ -10,7 +10,7 @@ Saanich has been moving away from poison for a while. In July 2020, Council vote
 
 Saanich's Pesticide Bylaw has been in place since 2010 and was updated in 2020 to allow more low-risk products. The District also has an invasive pest that most residents haven't heard of: the European fire ant.
 
-So pest control here starts with inspection, sealing and trapping. Here's what we see in Saanich and how we handle it.
+So pest control here starts with inspection, sealing and trapping.
 
 ## Why pests do well in Saanich
 

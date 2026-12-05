@@ -10,7 +10,7 @@ Richmond sits in the Fraser River estuary, and that puts it on one of the busies
 
 Most of those birds never touch a building. The ones that do are a short list, and they cause most of the calls I get for bird removal in Richmond: starlings and house sparrows in vents, gulls on flat roofs near the water, pigeons on ledges, and crows defending a nest over a sidewalk.
 
-The rules are different for each, so the first job is always working out which bird you have. Here's how that goes.
+The rules are different for each, so the first job is always working out which bird you have.
 
 ## Which birds are protected, and which aren't
 

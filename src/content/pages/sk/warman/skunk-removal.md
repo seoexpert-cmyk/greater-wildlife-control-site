@@ -51,7 +51,7 @@ One more thing about timing: skunk activity changes with the season. In late win
 
 ## How we remove skunks in Warman
 
-The [skunk removal service](/services/skunk-removal) page covers our general approach. Here's how it plays out here.
+The [skunk removal service](/services/skunk-removal) page covers our general approach.
 
 ### 1. Find the den and every exit
 

@@ -10,7 +10,7 @@ Here's something most people don't expect. The City of Toronto's own guide to th
 
 You probably didn't. Groundhogs that are left in the city are packed into the kind of land they still like: open, grassy ground with cover close by. Think of the flat tableland at the top of a ravine, a hydro right-of-way, a rail embankment, or the mown edge of a big park. Toronto's ravine system runs for more than 300 kilometres, and the Humber and Don valleys are named in that same City guide as wildlife corridors. A groundhog doesn't wander far from its burrow, so the yards that get one are almost always the yards whose back fence meets one of those strips.
 
-Groundhog removal in Toronto is a ground-level job: soil, slabs and timing. Here's how to tell a groundhog from the other diggers, how hibernation and the spring litter set the schedule, what the ravine by-law means for slope lots, and how we close a burrow for good.
+Groundhog removal in Toronto is a ground-level job: soil, slabs and timing.
 
 ## Groundhog, raccoon or skunk under there?
 

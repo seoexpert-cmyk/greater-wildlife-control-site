@@ -10,8 +10,6 @@ An opossum is a southern animal trying to make a living in a Canadian winter. It
 
 That's why a lot of opossum removal calls here come in late fall and winter, when people notice tracks in the snow leading under the back step. The Virginia opossum is now found across southern Ontario, and Oakville's creek valleys give it easy routes into almost every neighbourhood. The Town lists sixteen creeks, from Morrison, McCraney and Munn's to Fourteen Mile, whose wooded valley north of the QEW is recognised as an Environmentally Sensitive Area.
 
-Here's how we handle an opossum that's settled in, with the weather and any young in mind.
-
 ## Why Oakville homes appeal to opossums
 
 **Creek corridors.** An opossum travels along cover. Ravines and creek valleys let it move from one neighbourhood to the next without crossing much open ground. Homes that back onto one of Oakville's creeks see more traffic.

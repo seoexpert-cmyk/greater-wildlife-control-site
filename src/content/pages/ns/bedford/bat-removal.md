@@ -10,8 +10,6 @@ Bats don't get much attention until one turns up in a Bedford bedroom at two in 
 
 The situation for bats in Nova Scotia is serious. White-nose syndrome has wiped out most of the province's cave-hibernating bats, and the species that most often move into houses are now listed as endangered. That doesn't mean you have to share your attic, but it does mean bat removal has to be done carefully and at the right time.
 
-Here's what you need to know about bats in Bedford homes, the law that protects them, and how we get them out without harming them.
-
 ## What happened to Nova Scotia's bats
 
 White-nose syndrome is a fungal disease that attacks bats during hibernation. It was first noticed in New York in 2006 and reached Nova Scotia and New Brunswick around 2011. CBC reported in 2025 that little brown and northern long-eared bats in Nova Scotia have dropped by more than 90 percent. A researcher quoted there said populations may have levelled off, but recovery could take decades because a female has only one pup a year.

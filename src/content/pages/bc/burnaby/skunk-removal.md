@@ -10,8 +10,6 @@ If your Burnaby lawn looks like someone went over it with a garden fork overnigh
 
 Burnaby has a particular reason for this. The City says the European chafer beetle arrived in New Westminster more than 20 years ago and has since spread through Burnaby. Its grubs live in lawns, and skunks love them. A neighbourhood full of grubby turf is a neighbourhood full of skunk food.
 
-Here's how I read the signs, what the rabies news this fall means for Burnaby, what BC law allows, and how we get skunks out from under a house for good.
-
 ## Why Burnaby yards feed skunks
 
 The City's chafer beetle page describes the cycle. Adult beetles swarm on warm evenings in June and July. Eggs hatch from June into early August, and the grubs feed on grass roots, leaving slow-growing, yellowing patches. Then the diggers arrive. The City names skunks, birds and raccoons as the animals that pull lawns back to get at the grubs.

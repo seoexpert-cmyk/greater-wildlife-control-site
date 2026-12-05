@@ -10,8 +10,6 @@ Glace Bay sits right on the Atlantic, and the weather here is hard on a house. S
 
 The squirrels come from the spruce and mixed woods that ring the town. Around Big Glace Bay Lake, southeast of town, the coastal woods include red spruce, red maple, white birch and beech, and there are more patches of forest and swamp between the neighbourhoods. Red squirrels live on conifer seeds, so the spruce edges keep them well fed. Northern flying squirrels are here too, though most people never see one.
 
-Here's how to tell what's in your attic, what Nova Scotia's rules say, and how we seal it out.
-
 ## Two squirrels and two sets of rules
 
 Nova Scotia's nuisance squirrel guidance identifies two species that move into houses: the red squirrel and the northern flying squirrel.

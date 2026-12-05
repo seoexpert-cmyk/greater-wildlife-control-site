@@ -39,7 +39,7 @@ So we build repairs to last: steel instead of plastic, corrosion-resistant faste
 
 Streets backing onto woods, ponds or undeveloped land see the most squirrel activity. Red squirrels, introduced to Newfoundland in 1963, live in those trees and reach roofs by jumping from branches. On new lots, the trees left standing at the back are sometimes close to the house.
 
-Trimming branches back from the roof is the cheapest prevention there is. It won't stop every squirrel, but it removes the easiest route. Keep in mind that young trees planted close to a new house grow fast, and in ten years they can be touching the eaves.
+Trimming branches back from the roof is the cheapest prevention there is. It won't stop every squirrel, but it removes the easiest route. Young trees planted close to a new house grow fast, and in ten years they can be touching the eaves.
 
 ## Older roofs in the older parts of town
 

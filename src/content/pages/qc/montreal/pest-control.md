@@ -10,8 +10,6 @@ Pest problems in Montreal rarely stay in one unit. A triplex in Villeray or a ro
 
 That's why most of my pest work here starts with a building, not a room. I look for how the pests are travelling, close those routes, and only then talk about traps or treatments. Montreal also has some of the strictest pesticide rules in Canada, so the sealing part isn't optional. It's most of the job.
 
-Here's what I see most often on the island, what the city's rules say, and how we handle it.
-
 ## The pests that keep Montreal busy
 
 **House mice.** The steady year-round call. Old plaster walls, stone foundations and gaps around pipes give mice a highway between units. Fall is the peak, when they come in from yards and alleys.

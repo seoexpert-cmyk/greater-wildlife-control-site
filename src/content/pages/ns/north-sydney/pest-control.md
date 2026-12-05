@@ -8,7 +8,7 @@ source: "Claude draft"
 
 When CTV reported on Cape Breton's rat problem in 2022, North Sydney was the community it named. A local pest control owner said rats were showing up in every town in CBRM and that calls had climbed sharply over the previous couple of years. A councillor said he got calls about rodents in his district at least once a week.
 
-North Sydney has a lot of what rats like: a working waterfront with a long history of fish plants and shipping, older buildings with stone foundations, and homes on sloped lots with plenty of places to burrow. Mice, carpenter ants, spiders, wasps and cluster flies fill out the list. Here's how pest control works in a harbour town on a hill.
+North Sydney has a lot of what rats like: a working waterfront with a long history of fish plants and shipping, older buildings with stone foundations, and homes on sloped lots with plenty of places to burrow. Mice, carpenter ants, spiders, wasps and cluster flies fill out the list.
 
 ## Rats and the waterfront
 

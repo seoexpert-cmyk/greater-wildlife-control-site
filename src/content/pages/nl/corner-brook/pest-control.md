@@ -10,8 +10,6 @@ Pest control in Corner Brook has one wrinkle you won't find in St. John's: deer 
 
 Rodents in general have been on the City's radar too. In October 2024, Deputy Mayor Linda Chaisson told Bay FM she was hearing from residents about more rodents, and that the City would assess and treat City property in affected areas. Residents were asked to report infestations by calling 637-1666.
 
-Here's how pest control works in Corner Brook, from mice and rats to carpenter ants and wasps.
-
 ## Mice, deer mice and rats
 
 **House mice** live in and around buildings everywhere on the island. They come in during fall through gaps around foundations, garage doors, pipes and wires. A gap about the width of a pencil is enough.

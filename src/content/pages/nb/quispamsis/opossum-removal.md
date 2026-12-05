@@ -6,9 +6,9 @@ path: "/nb/quispamsis/opossum-removal"
 source: "Claude draft"
 ---
 
-If you're reading this because you think an opossum moved in under your deck in Quispamsis, here's the short answer: it's very unlikely. Opossums haven't made it to New Brunswick. In Canada, their range covers parts of southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia, and nothing in the Atlantic provinces.
+If you're reading this because you think an opossum moved in under your deck in Quispamsis, it's very unlikely. Opossums haven't made it to New Brunswick. In Canada, their range covers parts of southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia, and nothing in the Atlantic provinces.
 
-But something did move in, and you want it gone. The good news is that the animals people mistake for opossums in the Kennebecasis Valley are all well known, and we deal with every one of them.
+But something did move in, and you want it gone. The animals people mistake for opossums in the Kennebecasis Valley are all well known, and we deal with every one of them.
 
 What follows is a short line-up of the real suspects in a wooded suburb, the details that separate them, and our plan for each.
 

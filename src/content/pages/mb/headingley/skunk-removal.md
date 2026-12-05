@@ -10,8 +10,6 @@ On a Headingley acreage, a skunk has its pick of places to sleep. There's the de
 
 Skunks are also the animal I take most seriously in Manitoba from a health point of view. In 2025, the province confirmed 10 rabid animals, and five of them were striped skunks. That doesn't mean the skunk under your shed is sick. It does mean nobody should be reaching under there to find out.
 
-Here's how skunks use Headingley properties, how to confirm one is living with you, what the law says and how I move it out for good.
-
 ## How skunks use a country property
 
 Striped skunks eat mostly insects in summer, and a large lawn or pasture full of grubs and beetles is a buffet. They'll also eat eggs, fallen fruit, pet food and garbage. A property along the Assiniboine with a mix of lawn, bush and outbuildings gives them food and cover in one place.

@@ -22,7 +22,7 @@ This page covers why red squirrels end up in Sherwood Park homes, what the signs
 
 ## Signs of a red squirrel in the house
 
-Red squirrels are busy in daylight, so the timing of the noise is the first clue. Here's what else to watch for:
+Red squirrels are busy in daylight, so the timing of the noise is the first clue. Other things to watch for:
 
 - **Morning scurrying:** quick, light running in the ceiling just after sunrise and again later in the day. Heavier thumps at night point to something else.
 - **Chewed soffit corners:** red squirrels gnaw neat, rounded holes at the joints where soffit meets fascia or a roof vent.
@@ -76,4 +76,4 @@ We remove nesting material, cone caches and droppings, and replace insulation th
 
 ## Book a squirrel inspection
 
-Whether you're in the original streets around Sherwood Heights or a newer neighbourhood out toward Highway 21, we'll find the gap, get the squirrels out humanely and close it so they stay out. Learn more about our [squirrel removal service](/services/squirrel-removal), or see what else we handle across the [Greater Edmonton Area](/ab/greater-edmonton-area). If you've moved here from Ontario and wonder why your new squirrels are so much smaller and louder, our [Toronto squirrel page](/on/toronto/squirrel-removal) covers the grey squirrels you left behind.
+If you're in the original streets around Sherwood Heights or a newer neighbourhood out toward Highway 21, we'll find the gap, get the squirrels out humanely and close it so they stay out. Learn more about our [squirrel removal service](/services/squirrel-removal), or see what else we handle across the [Greater Edmonton Area](/ab/greater-edmonton-area). If you've moved here from Ontario and wonder why your new squirrels are so much smaller and louder, our [Toronto squirrel page](/on/toronto/squirrel-removal) covers the grey squirrels you left behind.

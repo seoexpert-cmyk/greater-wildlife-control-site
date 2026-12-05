@@ -10,8 +10,6 @@ Kensington is a farm town at heart. It grew around a railway, and today it serve
 
 Most birds around Kensington don't cause any trouble. The ones that do are usually starlings in a dryer vent, house sparrows packed into a soffit, pigeons in a barn loft, or swallows plastering mud nests above a doorway. The law treats those birds very differently, which is why we always start by naming the species.
 
-Here's what we see in Kensington, what the law allows, and how we deal with it.
-
 ## Who's nesting in Kensington buildings
 
 **European starlings.** Starlings nest in cavities. A dryer vent with a broken flap, a bathroom fan vent or a gap behind fascia will do. Once they've found a spot, they come back every year.

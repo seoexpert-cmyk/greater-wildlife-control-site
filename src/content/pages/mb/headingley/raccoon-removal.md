@@ -45,7 +45,7 @@ Food is the other draw. Pet food left in a garage, bird seed, a compost pile, sw
 
 ## How I remove raccoons from a Headingley property
 
-You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page. Here's how it looks on an acreage.
+You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Walk every building
 

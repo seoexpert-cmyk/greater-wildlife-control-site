@@ -10,8 +10,6 @@ If you live in Saskatoon long enough, you'll smell a skunk on a summer night wit
 
 Skunks are a different conversation in Saskatchewan than in most of Canada, because this is still skunk rabies country. That shapes how I handle every skunk call here, from a mother with kits under a Lakeview deck to a lone male in a window well in Mayfair.
 
-Here's what to look for, what the province and the City say, and how I get a skunk out without anyone getting sprayed or bitten.
-
 ## Why skunks matter more here
 
 The Government of Saskatchewan says rabies in this province is found most often in skunks, and less often in bats. Next door, Alberta's own rabies page says outbreaks of the skunk rabies variant there were controlled and eradicated, but that the variant remains present in Saskatchewan and Montana. So the same black-and-white animal that's a smelly nuisance in Calgary or Edmonton carries a real disease risk on this side of the border.

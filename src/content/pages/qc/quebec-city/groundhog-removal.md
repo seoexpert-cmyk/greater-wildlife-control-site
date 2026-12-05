@@ -10,8 +10,6 @@ Quebec City's growing season is short, and a groundhog knows it. It comes out of
 
 Groundhogs, or marmots as most people here call them, are on the City of Quebec's own list of small wildlife found in town. They settle where there's room to dig and something to eat: neighbourhoods with bigger yards, sheds and gardens, like the older parts of Lairet and Maizerets, and slopes and banks where the soil drains well.
 
-Here's what makes a yard attractive to a groundhog in this city, how to find all of its burrow, and how we move it out without leaving a hole under your shed.
-
 ## Why groundhogs pick the yards they do
 
 **Bigger lots in the older suburbs.** The City's heritage service describes how parts of Lairet and Maizerets were developed in the first half of the 20th century with houses on larger lots: single-family homes and duplexes in Lairet, and in Parc Maufils in Maizerets, at least 80 houses on large lots by the mid-1930s. During the Second World War, small wartime houses went up quickly in both neighbourhoods. A big lot with a shed, a garden and a house built low to the ground is exactly what a groundhog looks for.

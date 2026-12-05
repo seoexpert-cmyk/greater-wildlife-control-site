@@ -10,8 +10,6 @@ Cochrane is a red squirrel town. The valley around it is mostly grassland and as
 
 They're small, but they make up for it in noise and attitude. A red squirrel that gets into an attic chatters, scolds, stashes food in the insulation and chews whatever is in its way. And because they defend a territory, one that's settled into your house won't share it.
 
-Here's how to tell what you've got, why Cochrane homes attract them, what Alberta law allows, and how we get them out.
-
 ## Meet Cochrane's squirrels
 
 **Red squirrel.** Alberta's native tree squirrel is rusty red with a white belly and a white ring around the eye. The province says red squirrels favour mature trees that produce pine or spruce cones. They cut cones in the fall and store them for winter and spring. They usually nest high in tree cavities, but some dig burrows in the ground, which are called middens. A big pile of cone scales under a spruce tree is a red squirrel's pantry.

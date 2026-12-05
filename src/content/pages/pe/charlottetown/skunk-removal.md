@@ -10,8 +10,6 @@ Striped skunks are another fur-trade import. Island newspapers mentioned skunk r
 
 A skunk doesn't climb into attics the way a raccoon does. It wants a dry, dark space at ground level: under a deck, a back step, a shed floor or an old porch. Charlottetown has no shortage of those, from the low porches on older downtown houses to the newer decks on the city's edges.
 
-Here's what we look for, what the City and Province offer, and how we move a skunk out without anyone getting sprayed.
-
 ## Where skunks settle in Charlottetown
 
 **Older porches and additions.** Around downtown and the historic core, many wood houses have porches, sunrooms and back additions that sit on posts or shallow footings. Over the years the skirting rots or gets knocked loose, and a skunk only needs a gap about the size of your fist to get underneath.

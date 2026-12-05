@@ -14,7 +14,7 @@ This page covers the whole picture of wildlife control in Toronto. Which animals
 
 ## Who's actually getting into Toronto buildings
 
-Not every animal is equally likely. Here's what the calls tend to be, roughly in order.
+Not every animal is equally likely.
 
 **Raccoons.** Toronto is famous for them, and for good reason. They tear open soffit corners, roof vents and chimney flues, and they treat garbage night like a buffet. Our [raccoon removal in Toronto](/on/toronto/raccoon-removal) page goes deep on attic evictions and baby season.
 

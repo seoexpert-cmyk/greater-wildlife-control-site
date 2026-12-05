@@ -10,8 +10,6 @@ A lot of Pilot Butte's houses are young. The town was the fastest-growing popula
 
 Newer attics are usually built with roof trusses, blown-in insulation, plastic vent hoods and vinyl or aluminum soffit. They're tight and efficient, but there's very little room to move, and the insulation is loose fill that animals tunnel through easily. When birds, bats or mice get in, the damage spreads out sideways through the fill rather than staying in one spot.
 
-Here's how I restore a Pilot Butte attic after the animals are out.
-
 ## What animals leave in newer attics
 
 **Birds.** House sparrows and starlings build nests inside bath fan and dryer vents, or squeeze through gaps in soffit and nest on top of the insulation at the eaves. Their nests block the vent and their droppings collect around it.
@@ -71,7 +69,7 @@ We air-seal around fixtures and penetrations, repair vapour barrier, install baf
 
 ## When a full restoration isn't needed
 
-Not every animal problem needs a big cleanup. If birds only got as far as the vent duct, the fix may be pulling the nest, replacing a section of duct and guarding the hood. If a few mice got into one corner of the attic, a spot removal and seal may be enough. I'll tell you honestly which one you're looking at.
+Not every animal problem needs a big cleanup. If birds only got as far as the vent duct, the fix may be pulling the nest, replacing a section of duct and guarding the hood. If a few mice got into one corner of the attic, a spot removal and seal may be enough. I'll tell you plainly which one you're looking at.
 
 Where it does get bigger is with bats that have used an attic for several summers, or mice that have spread through the whole floor of blown-in insulation. In those cases, partial cleanup leaves odour and droppings behind, and it's better to take out the contaminated layer and start fresh.
 

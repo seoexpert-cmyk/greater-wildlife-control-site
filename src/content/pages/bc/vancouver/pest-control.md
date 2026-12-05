@@ -10,8 +10,6 @@ Vancouver's pest problems follow two things: the lanes and the rain. Rats travel
 
 Add a housing stock that runs from pre-war character houses to 1970s Vancouver Specials to newer laneway homes, and you get a lot of gaps, cracks and soft spots for pests to use. My job is to find them and close them, and to keep pest control inside the rules BC put in place over the last ten years.
 
-Here's what we see most in Vancouver and how we handle it.
-
 ## Rats in Vancouver live by the block
 
 The City says both Norway rats and roof rats are common in Vancouver. Norway rats burrow and live low, under slabs, sheds and decks. Roof rats climb, and they're the ones that end up in attics and upper walls.

@@ -10,7 +10,7 @@ Skunks are the animal I'd expect to find under an Airdrie deck before anything e
 
 Airdrie residents have been raising this with the City for years. In 2019, DiscoverAirdrie reported that many people were frustrated the City doesn't offer skunk removal. The City's manager of parks and public works said skunks are a natural part of the city, and that the City would focus on education, working with the Alberta Institute for Wildlife Conservation. Anyone who wanted a skunk removed was pointed to a private company.
 
-That's still the gap we fill. Here's why skunks pick Airdrie yards, how to tell you have one, what Alberta law says, and how we get them out and keep them out.
+That's still the gap we fill.
 
 ## Why skunks settle in Airdrie yards
 

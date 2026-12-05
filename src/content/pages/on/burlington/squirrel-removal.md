@@ -41,7 +41,7 @@ So before we close anything, I check for a nest and listen for young. If they're
 
 ## How we remove squirrels
 
-The general version of this is on our [squirrel removal service](/services/squirrel-removal) page, but here's how it plays out on a Burlington home.
+The general version is on our [squirrel removal service](/services/squirrel-removal) page. On a Burlington home it goes like this.
 
 ### 1. Walk the whole roofline
 
@@ -84,4 +84,4 @@ Burlington also prohibits feeding wildlife under its Lot Maintenance By-law (049
 
 ## Getting started in Burlington
 
-Greater Wildlife Control works across Burlington and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). Whether you're under the old trees of Roseland, on a 1950s lot in Aldershot or in a newer build in Alton Village, we'll find the opening, get the squirrels out safely, and close the roof properly. Toronto homeowners can read about [how our Toronto crew handles squirrels](/on/toronto/squirrel-removal) in that city's denser neighbourhoods.
+Greater Wildlife Control works across Burlington and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). If you're under the old trees of Roseland, on a 1950s lot in Aldershot or in a newer build in Alton Village, we'll find the opening, get the squirrels out safely, and close the roof properly. Toronto homeowners can read about [how our Toronto crew handles squirrels](/on/toronto/squirrel-removal) in that city's denser neighbourhoods.

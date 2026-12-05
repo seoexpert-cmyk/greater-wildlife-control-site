@@ -53,7 +53,7 @@ On the legal side, groundhogs are covered by New Brunswick's Fish and Wildlife A
 
 ## How we get groundhogs out
 
-Our [groundhog removal service page](/services/groundhog-removal) has the general version. Here's how it works on Saint John properties.
+Our [groundhog removal service page](/services/groundhog-removal) has the general version.
 
 ### 1. Map the burrow
 

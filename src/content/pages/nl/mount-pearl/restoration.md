@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Restoration in Mount Pearl splits into two kinds of jobs: up and down. Up is the attic, where red squirrels, bats and nesting birds leave droppings, nests and torn insulation. Down is the basement, crawlspace or garage, where rats and mice from the Waterford River valley and nearby yards nest and leave their mess.
 
-Both need the same thing in the end: contaminated material out, surfaces cleaned and sanitised, damage repaired, and the house closed so it doesn't happen again. Here's how we approach each in Mount Pearl homes.
+Both need the same thing in the end: contaminated material out, surfaces cleaned and sanitised, damage repaired, and the house closed so it doesn't happen again.
 
 ## What we find in Mount Pearl homes
 

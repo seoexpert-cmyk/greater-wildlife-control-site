@@ -10,8 +10,6 @@ A lot of people in Surrey don't know opossums live here until one turns up on th
 
 They're real, and they're here to stay. The province says the Virginia opossum's range in BC covers the Lower Mainland, the Fraser Valley and Hornby Island. Surrey sits right in that range. I can't point you to any count of how many live in Surrey, and I wouldn't call them common. But they do turn up, and when they do, BC has an unusual rule that changes how we deal with them.
 
-Here's what you're dealing with, what the law says, and how we get an opossum out from under your house without breaking it.
-
 ## An introduced animal with a long history here
 
 The Virginia opossum isn't native to BC. The Invasive Species Council of BC says it was introduced to Washington State in 1925 and has been in southern BC since 1949. It's North America's only marsupial. The young are born tiny, finish growing in the mother's pouch, and later ride on her back.

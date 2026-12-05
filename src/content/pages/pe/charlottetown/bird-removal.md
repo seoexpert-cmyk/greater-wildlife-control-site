@@ -10,8 +10,6 @@ Birds don't chew their way in. They find an opening that's already there and fil
 
 The harbour makes a difference too. Charlottetown sits where three rivers meet the sea, and the waterfront, Victoria Park and the busy streets of the old downtown all draw birds that like to live near people. Some of those birds are protected by law, and some aren't. Which one you have decides what we're allowed to do and when.
 
-Here's how I sort that out, and how we get birds out of a building and keep them out.
-
 ## Which birds cause trouble in Charlottetown
 
 **European starlings.** Starlings nest in cavities, so a vent with a broken flap or a hole in the soffit is perfect for them. They're loud, they return to the same spot, and their nests are big and messy.

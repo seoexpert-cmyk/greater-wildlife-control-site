@@ -41,7 +41,7 @@ Where you live in Saskatoon changes the odds. In the river neighbourhoods, like 
 
 ## Health, safety and Saskatchewan's rules
 
-**Porcupines and muskrats are protected.** A Ministry of Environment conservation officer, writing about Saskatchewan's Wildlife Regulations, 1981, describes the porcupine and the muskrat as fully protected wildlife. Protected animals can't be hunted unless a licence or permit allows it. In other words, if it's a porcupine under your deck, trapping or killing it isn't something to do on your own. We move it along and close the space.
+**Porcupines and muskrats are protected.** A Ministry of Environment conservation officer, writing about Saskatchewan's Wildlife Regulations, 1981, describes the porcupine and the muskrat as fully protected wildlife. Protected animals can't be hunted unless a licence or permit allows it. If it's a porcupine under your deck, trapping or killing it isn't something to do on your own. We move it along and close the space.
 
 **Skunks and raccoons are treated differently.** Under the same regulations, people may hunt skunks and raccoons without a licence outside parks and other protected areas, and the officer lists both as unprotected wildlife. Both also have an open trapping season in the province's Trappers Guide. That doesn't make it safe or sensible to tackle one yourself.
 

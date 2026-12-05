@@ -10,8 +10,6 @@ The Town of White City tells its own origin story plainly. Around 1950, the land
 
 That history still shows in the wildlife. White City is surrounded by open land, and its edges meet fields, ditches and shelterbelts. The animals that find their way to houses here tend to be prairie animals: skunks, ground squirrels, jackrabbits, the occasional porcupine, and the birds and bats that use buildings everywhere.
 
-Here's what I see around White City, what the rules are, and how I deal with it.
-
 ## Which animals cause calls around White City
 
 White City is a small town, and I haven't found local counts for any species, so I'll stick to what's well supported.

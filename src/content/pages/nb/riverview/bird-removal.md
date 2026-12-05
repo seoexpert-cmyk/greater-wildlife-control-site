@@ -8,9 +8,9 @@ source: "Claude draft"
 
 Riverview's bird calls tend to start with a sound. Sometimes it's a loud drumming on the side of the house early on a spring morning. Sometimes it's scratching and chirping inside a bathroom fan or dryer vent. Sometimes it's both, because one problem often leads to the other.
 
-Here's how it usually goes. A woodpecker drills a hole in wood siding or trim. It might be looking for insects, or excavating a nest, or just drumming to claim territory. The woodpecker moves on, and a pair of European starlings moves into the hole. Before long, there's a nest inside the wall.
+A woodpecker drills a hole in wood siding or trim. It might be looking for insects, or excavating a nest, or just drumming to claim territory. The woodpecker moves on, and a pair of European starlings moves into the hole. Before long, there's a nest inside the wall.
 
-Because Riverview is full of homes surrounded by mature trees, and close to the forest at Mill Creek Nature Park, it has plenty of both woodpeckers and starlings. Here's what to know about each, and how we deal with them.
+Because Riverview is full of homes surrounded by mature trees, and close to the forest at Mill Creek Nature Park, it has plenty of both woodpeckers and starlings.
 
 ## The birds behind most Riverview calls
 

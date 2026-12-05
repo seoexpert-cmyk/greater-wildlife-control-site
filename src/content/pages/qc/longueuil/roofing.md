@@ -10,7 +10,7 @@ With the 2026 rules in Longueuil, a raccoon that's caught can't be driven away. 
 
 That puts the roof front and centre. If the raccoon stays in the neighbourhood, the only thing standing between it and your attic is how well your roof is put together. A torn vent or a soft fascia board isn't a small repair anymore. It's the reason the animal comes back.
 
-We fix wildlife damage on roofs: soffit, fascia, vents, flashing, chimney tops and the roof deck under a hole. We don't do full re-roofs. Here's how that work looks in Longueuil.
+We fix wildlife damage on roofs: soffit, fascia, vents, flashing, chimney tops and the roof deck under a hole. We don't do full re-roofs.
 
 ## Longueuil roofs, borough by borough
 

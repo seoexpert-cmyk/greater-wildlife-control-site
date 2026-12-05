@@ -45,7 +45,7 @@ So from May to about early July, I assume a den under your deck has babies in it
 
 ## Rabies and the law in Manitoba
 
-This is the part of the job that's different on the Prairies, so I want to be clear about it.
+This is the part of the job that's different on the Prairies.
 
 **Rabies is real here.** Manitoba Health tracks rabies cases every year. In 2025 the province had 10 positive animals: five striped skunks, three bats, one other wild animal and one dog. Of the 15 animals sent in for testing from the Winnipeg region that year, the one positive was a dog. That tells you rabies isn't something only farms deal with.
 

@@ -10,8 +10,6 @@ Brossard has banned chemical pesticides since 2003. That doesn't mean nothing ca
 
 So in Brossard, good pest control is mostly good documentation and good sealing. You find out exactly what you're dealing with, you fix the conditions that let it in, you use traps and low-impact methods, and you keep a record. In most homes, that's enough. When it isn't, the record is what the permit process asks for anyway.
 
-Here's what that looks like across Brossard's mix of 1960s houses, newer homes and tall condo buildings.
-
 ## Pests in Brossard homes and buildings
 
 **Mice.** Fall brings them in from yards, fields and the edges of the Bois de Brossard. In houses from the city's early sectors, sill plates and service entries have had 50-plus years to open up.

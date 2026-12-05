@@ -10,7 +10,7 @@ Brampton has two kinds of squirrel neighbourhood, and they fail in different way
 
 Either way, the squirrel ends up on your roof edge. From there it needs a gap about the size of a golf ball, and if there isn't one, it'll chew one.
 
-Most calls I get for squirrel removal in Brampton start the same way: scratching in the ceiling at 7 in the morning, and again late in the afternoon. That timing is the first clue. Here's what it usually means, where they get in on Brampton houses, and how we get them out without leaving babies behind.
+Most calls I get for squirrel removal in Brampton start the same way: scratching in the ceiling at 7 in the morning, and again late in the afternoon. That timing is the first clue.
 
 ## Squirrel, raccoon or mouse?
 

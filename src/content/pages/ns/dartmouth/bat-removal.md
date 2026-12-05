@@ -10,15 +10,13 @@ Bats feed on insects, and few places in Nova Scotia make insects easier to find 
 
 That's partly why I take bat calls in Dartmouth seriously, and why I handle them gently. The bats in your attic are probably little brown bats, a species that's been devastated in this province. According to CBC News, little brown bats and northern long-eared bats in Nova Scotia have both declined by more than 90 per cent, a collapse tied to white-nose syndrome since 2011. A researcher quoted in early 2025 said the population has levelled off, but recovery could take decades.
 
-Here's how bats get into Dartmouth homes, what the law requires, and how we move a colony out without harming it.
-
 ## What white-nose syndrome did to Nova Scotia's bats
 
 White-nose syndrome is caused by a fungus that infects bats while they hibernate in caves and mines. CBC reported that it was first noticed in New York state in 2006, and that it's been blamed for the huge decline of hibernating bats in Nova Scotia and New Brunswick since 2011.
 
 When Nova Scotia added three bat species to its list of species at risk in July 2013, the province said the bats had dropped by an estimated 90 per cent over two years. The province also said the disease carries no health risk to people, and asked the public to stay out of caves and old mines to avoid spreading it.
 
-The good news is that survivors seem to be tolerating the disease better, and a few caves now hold slightly more bats. The hard part is that a female has only one pup a year, so every colony that survives is valuable.
+Survivors seem to be tolerating the disease better, and a few caves now hold slightly more bats. The hard part is that a female has only one pup a year, so every colony that survives is valuable.
 
 ## Where bats get into Dartmouth homes
 
@@ -59,7 +57,7 @@ In practice, that means we can't harm the bats, and we have to time the work car
 
 ## How we exclude bats
 
-The [bat removal service](/services/bat-removal) page explains our method in general. In Dartmouth, here's how it works.
+The [bat removal service](/services/bat-removal) page explains our method in general.
 
 ### 1. Watch the house at dusk
 

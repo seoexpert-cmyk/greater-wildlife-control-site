@@ -10,8 +10,6 @@ Dieppe is a city of open ground. Marshes along the Petitcodiac, fields at the ed
 
 Before we touch anything, we identify the bird. Federal law protects most native birds and their nests, and a few introduced species are handled differently. Getting that right is the first step on every job.
 
-Here's what I find in Dieppe and how we handle it.
-
 ## Birds that cause problems in Dieppe
 
 **Swallows under the eaves.** Homes that back onto fields or marsh sometimes get swallows nesting under the eaves, on light fixtures or in the peak of a garage. Swallows feed on insects over open land and water, and Dieppe's marshes produce a lot of insects. Swallows are native, and their active nests are protected.

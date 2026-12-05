@@ -10,7 +10,7 @@ Esquimalt roofs live by the sea. From Saxe Point and Macaulay Point to West Bay 
 
 Add flat-roofed apartment buildings, gulls from one of the west coast's great natural harbours, and raccoons that move between the shoreline and the rooftops, and you get roof damage that needs a seaside approach.
 
-We repair animal damage to Esquimalt roofs and fit guards to keep animals out. We're not a roofing contractor and don't do full re-roofs. Here's what we fix and how.
+We repair animal damage to Esquimalt roofs and fit guards to keep animals out. We're not a roofing contractor and don't do full re-roofs.
 
 ## Why seaside roofs fail around animals
 

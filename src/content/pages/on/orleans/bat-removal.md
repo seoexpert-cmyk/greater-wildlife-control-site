@@ -10,8 +10,6 @@ Stand on the beach at Petrie Island on a warm June evening and you may see them:
 
 Bat calls are different from any other job we do. The animal is small and mostly harmless to the house, but the rules around it are strict, the timing is narrow, and the health question is serious. Get the order wrong and you can trap a colony inside your walls or break the law.
 
-Here's what you need to know before anyone touches a bat in an Orléans home.
-
 ## Why Orléans has bats, and why fewer than it used to
 
 Bats feed over open water, marsh and forest edges, and Orléans has all three. Petrie Island's wetlands are provincially significant, and the Friends of Petrie Island note that bats are drawn to the sapwells left by sapsuckers in the island's trees. Inland, the Mer Bleue Bog is a 3,500-hectare Greenbelt wetland, recognised under the Ramsar Convention as internationally important.
@@ -46,7 +44,7 @@ Bat droppings that build up in an attic can also grow a fungus that causes histo
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) page describes the method. Here's how timing works for an Orléans home.
+Our [bat removal service](/services/bat-removal) page describes the method.
 
 ### 1. Watch and identify
 

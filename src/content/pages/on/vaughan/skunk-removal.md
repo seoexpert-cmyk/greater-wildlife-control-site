@@ -68,8 +68,6 @@ If there are young, the plan changes. When the kits are big enough to follow her
 
 ## Skunk removal in Vaughan, step by step
 
-Here's how it actually goes when you book us.
-
 1. **Walk the whole lot.** The hole you found is only the start. Deck perimeter, shed base, front and back steps, the AC pad, window wells, the foundation line. Skunks often dig a second exit, so I'm looking for every opening, active or old. I'm also looking at the soil, the grading and anything that might be undermined.
 2. **Confirm it's a skunk and whether it's alone.** Tracks, digging, smell and the season tell me most of what I need.
 3. **A written plan and quote.** What we're doing, where, and what it costs, before we start.

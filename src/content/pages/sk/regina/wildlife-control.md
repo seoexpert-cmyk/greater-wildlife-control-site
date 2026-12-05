@@ -10,7 +10,7 @@ Regina wasn't built in a forest. It was built on open grassland, and almost ever
 
 Wascana Creek runs through the city and fills Wascana Lake, the centre of a park of roughly 930 hectares. The Royal Saskatchewan Museum's urban wildlife project put cameras across the city and described a green corridor running from northwest to southeast Regina. Animals use it the way people use Ring Road. If your house backs onto that corridor, or sits under the old elms of Lakeview or Cathedral, you're closer to wildlife than you might think.
 
-I handle the whole job: finding out what the animal is, getting it out humanely, closing the way in, and cleaning up after it. Here's how that looks in Regina specifically.
+I handle the whole job: finding out what the animal is, getting it out humanely, closing the way in, and cleaning up after it.
 
 ## The animals behind most Regina calls
 

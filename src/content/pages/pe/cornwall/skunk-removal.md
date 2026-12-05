@@ -10,8 +10,6 @@ In Cornwall, skunk season often starts with the lawn. One morning you step outsi
 
 Cornwall is a good place to be a skunk. The town grew out of farming country, and fields, hedgerows and woodlots still border many neighbourhoods. New subdivisions add lawns full of grubs and decks and sheds with open space underneath. Homes close to the North River and West River have shoreline and woods next door.
 
-Here's how we handle skunks in Cornwall, what PEI's rules say, and how to keep a skunk from moving back in.
-
 ## A fur-farm animal that stayed
 
 Striped skunks weren't originally part of PEI's wildlife. Island newspapers mentioned skunk ranching as early as 1903, but by the early 1920s the skunk farms were gone and the animals had been let loose. They settled in well.

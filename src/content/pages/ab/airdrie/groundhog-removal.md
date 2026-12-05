@@ -10,7 +10,7 @@ Airdrie doesn't have groundhogs. Woodchucks, as they're also called, live in cen
 
 Airdrie is right in the middle of gopher country. The city is built on prairie, ringed by farmland, and growing outward into fields every year. The best-known gopher in Canada even lives next door. Balzac Billy, the "Prairie Prognosticator" who makes a Groundhog Day forecast each February 2 in Balzac, between Airdrie and Calgary, is a costumed Richardson's ground squirrel.
 
-So this page is about gophers. Here's why they're in your yard, what the City does on its own land, what Alberta law says, and how we deal with them.
+So this page is about gophers.
 
 ## Why there are no groundhogs here
 

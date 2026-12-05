@@ -6,7 +6,7 @@ path: "/nl/corner-brook/raccoon-removal"
 source: "Claude draft"
 ---
 
-A good share of the "raccoon" calls I take in Corner Brook come from people who grew up somewhere else. They hear something heavy in the ceiling at night, or find the bin knocked over on a steep driveway, and the mainland reflex kicks in. Here's the thing: raccoons don't live on the island of Newfoundland. They aren't native, they were never introduced, and they don't show up on the island's mammal list at all.
+A good share of the "raccoon" calls I take in Corner Brook come from people who grew up somewhere else. They hear something heavy in the ceiling at night, or find the bin knocked over on a steep driveway, and the mainland reflex kicks in. Raccoons don't live on the island of Newfoundland. They aren't native, they were never introduced, and they don't show up on the island's mammal list at all.
 
 That doesn't mean nothing is there. It means the animal has a different name, and the fix depends on getting that name right.
 

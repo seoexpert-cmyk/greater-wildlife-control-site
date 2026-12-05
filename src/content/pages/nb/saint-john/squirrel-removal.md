@@ -10,8 +10,6 @@ When someone in Saint John tells me they have a squirrel in the attic, my first 
 
 All three live around the city. They're on the mammal list for Fundy National Park just up the coast, and the mixed forest in Rockwood Park and along the river gives them plenty of cones, nuts and cavity trees close to houses. The houses themselves are old, and old houses have gaps.
 
-Below, I'll sort out which is which, show where they get into Saint John houses, and explain how we shut them out.
-
 ## Which squirrel is in the attic?
 
 **Red squirrels** are small, rusty-red and loud. They chatter, scold and cache food. In an attic, you'll often find piles of cone scales or seed husks. They chew hard on wood and will gnaw an entrance bigger if they want to.
@@ -61,7 +59,7 @@ Legally, squirrels are wildlife under New Brunswick's Fish and Wildlife Act, whi
 
 ## How we get squirrels out
 
-The general version is on our [squirrel removal service page](/services/squirrel-removal). Here's how we apply it to Saint John houses.
+The general version is on our [squirrel removal service page](/services/squirrel-removal).
 
 ### 1. Inspect top to bottom
 

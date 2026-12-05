@@ -10,7 +10,7 @@ Dartmouth is known as the City of Lakes, and raccoons take that seriously. Lake 
 
 The old Shubenacadie Canal ties those lakes together. Shubie Park, between Lake Micmac and Lake Charles, wraps woods and trails around a surviving stretch of the canal, and the Shubie Canal Greenway, a 9.25 km trail, starts from the park. For a raccoon, that's a long, quiet corridor with water, cover and a neighbourhood on each side.
 
-Most of the raccoon removal work I do in Dartmouth falls into two camps. Older homes downtown and in Woodside have tired wood and old chimneys. Newer subdivisions have tight, modern roofs, but also plenty of plastic vents and soffit panels that a raccoon can pop out in a minute. Here's how both play out, and what Nova Scotia's rules mean for you.
+Most of the raccoon removal work I do in Dartmouth falls into two camps. Older homes downtown and in Woodside have tired wood and old chimneys. Newer subdivisions have tight, modern roofs, but also plenty of plastic vents and soffit panels that a raccoon can pop out in a minute.
 
 ## Lakes, woods and raccoons
 
@@ -49,7 +49,7 @@ Our view is that trapping is rarely the right answer in a subdivision. A trapped
 
 ## How we remove raccoons in Dartmouth
 
-You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page. Here's how it works on a Dartmouth house.
+You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page.
 
 ### 1. Inspect the roof and the yard
 

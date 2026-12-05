@@ -10,7 +10,7 @@ West St. Paul grew by about a quarter between 2016 and 2021, and much of that gr
 
 Water adds to it. The Red River valley is low and flat, creeks and ditches cross the RM, and moisture draws carpenter ants and other insects to damp wood. And like the rest of Manitoba, West St. Paul doesn't have Alberta's rat-free status.
 
-Here's what I deal with in West St. Paul, and how I handle it: inspect, seal, then treat only what's left.
+Paul, and how I handle it: inspect, seal, then treat only what's left.
 
 ## Pests I see in West St. Paul
 

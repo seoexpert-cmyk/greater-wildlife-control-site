@@ -10,8 +10,6 @@ Most squirrel calls I get in Brossard come from the same kind of street: a row o
 
 Grey squirrels, including the black-coated ones, are the usual culprits. They're active in daylight, they chew, and once they've found a warm attic they don't give it up easily.
 
-Here's how I tell where they're getting in, when babies are likely, and how we close a house up for good.
-
 ## Why Brossard houses attract squirrels
 
 Brossard grew fast. The population went from about 3,600 in 1956 to more than 52,000 by 1981, and the street layout still shows it: every street in a sector starts with that sector's letter, a system set up in the 1960s to help people find their way around curving subdivision streets. Sectors M and V were the first built after the city was incorporated in 1958.
@@ -47,13 +45,13 @@ That timing matters. If I seal a squirrel out between April and late summer with
 
 Grey squirrels aren't a protected species, but Quebec's Act respecting the conservation and development of wildlife still applies. It favours scaring an animal off over capturing or killing it, and it only allows capture under conditions set by regulation. Brossard's own guidance also says capture and relocation aren't recommended, and the province warns that moving animals can spread disease and parasites. A squirrel dropped somewhere new often doesn't survive, and if it's a nursing mother, the young she leaves behind won't either.
 
-Squirrels aren't part of the province's 2026 rabies movement ban, which covers raccoons, skunks, foxes and coyotes. That said, Montérégie public health says any significant exposure to a wild mammal can carry a rabies risk. If a squirrel bites or scratches someone, wash it with soap and water for 10 to 15 minutes and call Info-Santé 811.
+Squirrels aren't part of the province's 2026 rabies movement ban, which covers raccoons, skunks, foxes and coyotes. Montérégie public health says any significant exposure to a wild mammal can carry a rabies risk. If a squirrel bites or scratches someone, wash it with soap and water for 10 to 15 minutes and call Info-Santé 811.
 
 There's also a fire risk. Squirrels chew wiring in attics, and nests made of insulation and leaves can sit right beside a light fixture or junction box. We check for chewed wires as part of every inspection and tell you if an electrician should look.
 
 ## How we get squirrels out
 
-The overall method is on our [squirrel removal service page](/services/squirrel-removal). Here's how it goes in Brossard.
+The overall method is on our [squirrel removal service page](/services/squirrel-removal).
 
 ### 1. Find every entry
 
@@ -86,4 +84,4 @@ We remove nesting material and droppings, replace soiled insulation where needed
 
 ## Book a squirrel inspection in Brossard
 
-Whether you're on a tree-lined street in sector V, near Parc des Sansonnets, or in a newer townhouse close to the REM, Greater Wildlife Control will find where the squirrels are getting in, keep any young with their mother, and seal your roof with materials they can't chew. We also cover the rest of the [Greater Montreal Area](/qc/greater-montreal-area). Until we arrive, don't block the hole: a trapped squirrel can chew into the living space.
+If you're on a tree-lined street in sector V, near Parc des Sansonnets, or in a newer townhouse close to the REM, Greater Wildlife Control will find where the squirrels are getting in, keep any young with their mother, and seal your roof with materials they can't chew. We also cover the rest of the [Greater Montreal Area](/qc/greater-montreal-area). Until we arrive, don't block the hole: a trapped squirrel can chew into the living space.

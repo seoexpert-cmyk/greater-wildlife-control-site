@@ -10,7 +10,7 @@ On a summer evening in Cornwall, you might see bats over the West River or North
 
 White-nose syndrome, a fungal disease that kills bats during hibernation, was confirmed on Prince Edward Island in 2013. Researchers on the Island have since described huge collapses in the little brown and northern myotis populations, and one estimate puts the loss at about 90 per cent of PEI's bats.
 
-That makes bat work in Cornwall a careful job. Bats can be moved out of a house or barn safely, but it has to be done at the right time, with no harm to a single bat. Here's how we approach it.
+That makes bat work in Cornwall a careful job. Bats can be moved out of a house or barn safely, but it has to be done at the right time, with no harm to a single bat.
 
 ## Which bats live on PEI
 

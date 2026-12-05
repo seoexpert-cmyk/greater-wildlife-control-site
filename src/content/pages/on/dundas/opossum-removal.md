@@ -35,7 +35,7 @@ If the animal you saw had a ringed tail and a black mask, it's a raccoon. Our pa
 
 ## Health, safety and the law
 
-**Rabies.** Opossums are rarely found with rabies. Their low body temperature is thought to make it hard for the virus to take hold. That said, any mammal can carry it, so don't handle one. If you or a pet is bitten or scratched, wash the area with soap and water and see a doctor or vet.
+**Rabies.** Opossums are rarely found with rabies. Their low body temperature is thought to make it hard for the virus to take hold. Any mammal can carry it, so don't handle one. If you or a pet is bitten or scratched, wash the area with soap and water and see a doctor or vet.
 
 **Other concerns.** Opossums can carry fleas and mites, and a den under a deck collects droppings and nesting material. If an opossum dies under a structure, the smell is strong. We clean up and remove soiled material in protective gear.
 

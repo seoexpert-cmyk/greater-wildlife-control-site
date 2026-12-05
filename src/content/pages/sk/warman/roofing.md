@@ -14,7 +14,7 @@ We repair the roof parts animals damage or use to get in, and we upgrade them so
 
 ## The details I check first on newer homes
 
-Builders follow the code, but the code doesn't require a roof to be squirrel-proof or bird-proof. Here's what tends to fail first:
+Builders follow the code, but the code doesn't require a roof to be squirrel-proof or bird-proof. What tends to fail first:
 
 **Ridge vent ends.** The ridge vent runs along the peak. If its ends aren't capped tightly, the open end is a ready-made bat and wasp entrance.
 

@@ -6,7 +6,7 @@ path: "/pe/kensington/opossum-removal"
 source: "Claude draft"
 ---
 
-If you're searching for opossum removal in Kensington, here's the short answer: Prince Edward Island has no wild opossums. The Virginia opossum, the only marsupial in North America, gets into Canada in just three places: southern Ontario, southern Quebec and a sliver of southwestern British Columbia. Atlantic Canada isn't part of its range.
+If you're searching for opossum removal in Kensington, Prince Edward Island has no wild opossums. The Virginia opossum, the only marsupial in North America, gets into Canada in just three places: southern Ontario, southern Quebec and a sliver of southwestern British Columbia. Atlantic Canada isn't part of its range.
 
 The longer answer is that something is clearly out there. Maybe you caught a grey shape with a long tail slipping behind the barn, or something low and pale ducking under the deck after dark. People who've lived in Ontario or travelled south often reach for "opossum." Around Kensington, it'll be one of a handful of other animals.
 
@@ -90,4 +90,4 @@ Droppings, bedding and soiled insulation or hay come out in sealed bags, handled
 
 ## Book an inspection in Kensington
 
-Whatever is living in your barn or under your deck, we'll identify it honestly and handle it the right way. We serve Kensington and the [Greater Summerside Area](/pe/greater-summerside-area). Since a raccoon is the most likely answer, our [Kensington raccoon removal](/pe/kensington/raccoon-removal) page is a good next read.
+Whatever is living in your barn or under your deck, we'll identify it and handle it the right way. We serve Kensington and the [Greater Summerside Area](/pe/greater-summerside-area). Since a raccoon is the most likely answer, our [Kensington raccoon removal](/pe/kensington/raccoon-removal) page is a good next read.

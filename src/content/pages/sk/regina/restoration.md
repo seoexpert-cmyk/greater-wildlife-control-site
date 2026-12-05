@@ -10,7 +10,7 @@ Lakeview was subdivided in 1906 and mostly built by the time the Depression hit.
 
 Older Regina attics have been through a lot. Many have had insulation added two or three times. Some still have original board sheathing with gaps between the boards. Most were never designed for the airflow a modern attic needs. When a fox squirrel or a colony of bats has lived up there for a season, the damage isn't just droppings. It's insulation that no longer insulates, vapour barrier with holes in it, and frost on the underside of the roof deck in January.
 
-Restoration is the part of the job that comes after the animal is gone and the entry points are sealed. Here's how I approach it in Regina.
+Restoration is the part of the job that comes after the animal is gone and the entry points are sealed.
 
 ## What animals leave behind in a Regina attic
 

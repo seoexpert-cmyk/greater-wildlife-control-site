@@ -90,4 +90,4 @@ The door comes off and the opening is closed with galvanized steel mesh, metal f
 
 ## Book an Orléans squirrel inspection
 
-Whether you're under the old maples in Queenswood Heights, on a ravine lot near Bilberry Creek, or in the newer streets toward Avalon, Greater Wildlife Control will find every way in, protect any young, and seal the roof properly. We work right across the [Ottawa region](/on/greater-ottawa-area). Have family in the GTA with the same problem? Our [Toronto squirrel crew](/on/toronto/squirrel-removal) uses the same methods.
+If you're under the old maples in Queenswood Heights, on a ravine lot near Bilberry Creek, or in the newer streets toward Avalon, Greater Wildlife Control will find every way in, protect any young, and seal the roof properly. We work right across the [Ottawa region](/on/greater-ottawa-area). Have family in the GTA with the same problem? Our [Toronto squirrel crew](/on/toronto/squirrel-removal) uses the same methods.

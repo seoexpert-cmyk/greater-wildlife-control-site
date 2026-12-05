@@ -10,8 +10,6 @@ Plaza owners usually notice the sidewalk before they notice the birds. There's a
 
 Bird removal in Mississauga is a lot of that kind of work. There are strip plazas, big-box centres, warehouses and condo towers here, and every one has ledges, sign cabinets and rooftop equipment that birds love. Then there's the house side: sparrows and starlings moving into dryer vents and soffits from Meadowvale to Churchill Meadows every spring.
 
-Here's how I'd explain it if you were walking the property with me.
-
 ## Who's making the mess?
 
 **Pigeons.** Feral rock pigeons, here all year and nesting several times a season on ledges, balconies, garages and rooftop units. Their droppings are our biggest cleanup headache.

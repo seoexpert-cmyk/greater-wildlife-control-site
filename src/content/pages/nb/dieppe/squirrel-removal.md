@@ -10,8 +10,6 @@ A lot of Dieppe homes are less than twenty years old, and many owners assume a n
 
 The pattern I see most in Dieppe goes like this. A subdivision goes in next to a woodlot or a strip of trees that the developer left standing. The red squirrels that live in those trees start exploring the new houses. Within a few seasons, one finds a gap at the end of a ridge vent or behind a gutter, chews it a little wider, and moves into the attic.
 
-Here's what draws them in, how to know you have one, and how we get them out without leaving a nest of young behind.
-
 ## Where Dieppe squirrels come from
 
 **Leftover woods.** Dieppe's newer neighbourhoods were cut out of forest and farmland, and many still border stands of spruce, fir and mixed hardwood. Those trees are full of red squirrels, which feed heavily on conifer seeds.

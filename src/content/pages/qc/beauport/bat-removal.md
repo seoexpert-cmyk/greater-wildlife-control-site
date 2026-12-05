@@ -47,7 +47,7 @@ Winter brings its own exception. A bat that shows up in January is very likely a
 
 ## How we exclude bats
 
-Here's how a typical job runs. You can read more on our [bat removal service](/services/bat-removal) page.
+You can read more on our [bat removal service](/services/bat-removal) page.
 
 ### 1. Survey the house at dusk
 
@@ -78,4 +78,4 @@ Once the bats are gone, the devices come off and every opening is closed. We rem
 
 ## Book a bat inspection
 
-Whether you're near the falls, along the river trail or anywhere else in the [Greater Quebec City Area](/qc/greater-quebec-city-area), Greater Wildlife Control will find the colony, wait out the pup season, and seal your home in the right window. If you're not sure the noise is bats, our [Toronto squirrel removal](/on/toronto/squirrel-removal) page describes what squirrels sound like by comparison. Book an inspection and we'll look before anything is closed.
+If you're near the falls, along the river trail or anywhere else in the [Greater Quebec City Area](/qc/greater-quebec-city-area), Greater Wildlife Control will find the colony, wait out the pup season, and seal your home in the right window. If you're not sure the noise is bats, our [Toronto squirrel removal](/on/toronto/squirrel-removal) page describes what squirrels sound like by comparison. Book an inspection and we'll look before anything is closed.

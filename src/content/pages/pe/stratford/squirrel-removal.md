@@ -10,7 +10,7 @@ Most people in Stratford know the red squirrel. It's the small, rust-coloured on
 
 If you've moved here from away, you might be expecting grey squirrels. There aren't any on Prince Edward Island. The Island has red squirrels, northern flying squirrels and chipmunks, and that's the whole list.
 
-Stratford's mix of woods, shoreline and new subdivisions gives red squirrels a lot of room to work. Here's how they get into homes in town and how we get them out.
+Stratford's mix of woods, shoreline and new subdivisions gives red squirrels a lot of room to work.
 
 ## Squirrels on the Island
 

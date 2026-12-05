@@ -49,7 +49,7 @@ The City's own advice: leave a bat you find outside alone during the day, since 
 
 ## How we handle bats in a Burnaby home
 
-The general approach is on our [bat removal service](/services/bat-removal) page. Here's how it runs in Burnaby.
+The general approach is on our [bat removal service](/services/bat-removal) page.
 
 ### 1. Watch the exit
 

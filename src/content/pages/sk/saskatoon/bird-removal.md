@@ -10,8 +10,6 @@ Birds are the one wildlife problem where the first question isn't how to get the
 
 Most bird calls here come down to a handful of species. House sparrows and European starlings stuff nests into dryer vents, bathroom fans and gaps in the soffit. Rock pigeons roost on ledges, under decks and on apartment balconies. Northern flickers, a native woodpecker, sometimes hammer on siding or chimney flashing. Each one is handled differently under the law.
 
-Here's how to tell them apart, what federal and Saskatchewan rules say, and how I bird-proof a house so the problem doesn't come back every spring.
-
 ## Why Saskatoon houses attract nesting birds
 
 Our spring comes late and fast. When the snow goes in April, cavity-nesting birds are in a hurry to find a warm, sheltered spot, and a house gives them plenty.

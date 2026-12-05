@@ -10,7 +10,7 @@ A lot of people in Vaughan figure raccoons are an old-house problem. Then one ri
 
 Think about how this city is laid out. You've got whole subdivisions of newer homes with plastic roof vents and vinyl soffits, and a lot of them back right onto the Humber River valley, woodlots, hydro corridors and stormwater ponds. Raccoons sleep in that green space and walk into the neighbourhood every night to eat. Green bins, pet food, a barbecue that didn't get scraped, and then a warm attic behind a vent they can pry open with their hands. For a raccoon, that's a pretty good deal.
 
-So let me walk you through it the way I would if we were standing in your driveway: how to tell it's actually a raccoon, how they're getting onto your roof, why spring changes the whole job, what we do once we're on site, the cleanup nobody likes to think about, and how we close the house so you're not dealing with this again next year.
+So let me go over it the way I would if we were standing in your driveway: how to tell it's actually a raccoon, how they're getting onto your roof, why spring changes the whole job, what we do once we're on site, the cleanup nobody likes to think about, and how we close the house so you're not dealing with this again next year.
 
 ## What a raccoon in the attic actually sounds like
 
@@ -18,7 +18,7 @@ Raccoons work nights. The noise usually starts after dark when the animal heads 
 
 In spring, listen for babies. Raccoon kits make a high, chittering sound, and it tends to come from one spot near the eaves and go on and off through the day while mom sleeps.
 
-Here's what else I'd look for:
+I'd also look for:
 
 - Droppings about ¾ of an inch thick and 2 to 3 inches long, way bigger than anything a squirrel leaves, and usually piled in one place
 - A musky, ammonia smell near the attic hatch or in an upstairs closet
@@ -102,7 +102,7 @@ Raccoons pick a toilet spot and keep going back to it. Over a few months that be
 
 Raccoon droppings can carry the eggs of a roundworm called *Baylisascaris procyonis*. The eggs become infectious a few weeks after they're passed and can last for years. If you disturb the pile, that dust gets into the air, and swallowing or breathing it in can cause serious neurological illness. Raccoon urine and droppings can also carry leptospirosis and salmonella, and rabies is always a concern with a bite.
 
-Here's how we handle it:
+How we handle it:
 
 - We mist the droppings lightly to keep the dust down, then scoop them out and double-bag them.
 - HEPA vacuums pick up the fine material. A regular vacuum spreads it.
@@ -117,11 +117,11 @@ You can stay in the house through all of this. We seal off the work area and kee
 
 ## Closing up the house for good
 
-Honestly, the sealing is what decides whether you ever see us again.
+The sealing is what decides whether you ever see us again.
 
 Every opening on the inspection list gets closed, not only the one the raccoon was using. We use galvanized steel mesh in ¼ or ½ inch, metal flashing, steel vent covers and proper chimney caps, and we fasten everything into the framing. Screwing into shingles or vinyl alone won't hold. Raccoons are strong. Chicken wire, spray foam, duct tape and plastic covers are basically a suggestion to them.
 
-On a newer Vaughan home, that often means swapping plastic box vents for steel guards, reinforcing the ridge vent, and backing the soffit corners with metal. On an older Woodbridge house, it's usually replacing rotted fascia and soffit and closing gaps around chimneys and utility lines. Either way, we try to make the repairs blend into the trim so your roofline doesn't look patched. Ask us what the warranty covers when we give you the price, and we'll walk you through it.
+On a newer Vaughan home, that often means swapping plastic box vents for steel guards, reinforcing the ridge vent, and backing the soffit corners with metal. On an older Woodbridge house, it's usually replacing rotted fascia and soffit and closing gaps around chimneys and utility lines. Either way, we try to make the repairs blend into the trim so your roofline doesn't look patched. Ask us what the warranty covers when we give you the price, and we'll go over it.
 
 Then there's your side of it:
 
@@ -133,7 +133,7 @@ Then there's your side of it:
 
 ## Questions worth asking whoever you call
 
-Whether it's us or anyone else, here's what I'd want to know before letting someone on my roof:
+Whoever you hire, I'd ask these before letting anyone on the roof:
 
 - Will you inspect before giving a price? A quote over the phone can't know how many openings there are.
 - What do you do if there are kits?
@@ -154,4 +154,4 @@ And watch out for anyone promising to "just trap it" without looking at the hous
 
 ## Hearing it tonight? Let's get it sorted
 
-If something heavy is moving over your ceiling after dark, or there's a vent hanging off your roof, call Greater Wildlife Control and we'll get someone out to you. We'll find out what's up there and how it's getting in, then walk you through getting it out, cleaning up and closing the house for good.
+If something heavy is moving over your ceiling after dark, or there's a vent hanging off your roof, call Greater Wildlife Control and we'll get someone out to you. We'll find out what's up there and how it's getting in, then go over getting it out, cleaning up and closing the house for good.

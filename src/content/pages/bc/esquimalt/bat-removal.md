@@ -10,7 +10,7 @@ Stand by the Gorge or along the harbour shore on a summer evening and you'll oft
 
 The Township's older homes suit them well. A century of re-siding, re-roofing and additions leaves gaps under trim boards, behind cladding and along roof edges that are just wide enough for a bat. A warm attic or wall cavity close to good feeding over the water is exactly what a female bat wants when she's raising a pup.
 
-Bat removal in Esquimalt isn't about getting rid of bats. It's about moving a protected animal out of your house at the right time and making sure it can't get back in. Here's how that works.
+Bat removal in Esquimalt isn't about getting rid of bats. It's about moving a protected animal out of your house at the right time and making sure it can't get back in.
 
 ## Which bats live around Esquimalt
 

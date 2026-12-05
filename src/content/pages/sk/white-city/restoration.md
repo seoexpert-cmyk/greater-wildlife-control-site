@@ -10,8 +10,6 @@ White City has two kinds of houses, and they need two kinds of restoration. The 
 
 When an animal has been living in the attic, the age of the house decides what I find when I go up there. An older attic may have several layers of insulation, older materials and little ventilation. A newer one has blown-in fill and plastic vents, and the mess spreads differently. The cleanup has to match.
 
-Here's how restoration works in White City once the animals are out.
-
 ## What animals leave behind
 
 **Bats.** Big brown bats can use buildings year-round in Saskatchewan, and little brown bats form summer maternity colonies. Guano collects under the roost. Our [White City bat removal page](/sk/white-city/bat-removal) covers the permit and timing rules that have to come first.

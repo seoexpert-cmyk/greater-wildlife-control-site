@@ -10,8 +10,6 @@ Every bird job starts with the same question: which bird is it? Federal law draw
 
 Warman is a good example of why the species question matters. The city sits in open farm country north of Saskatoon, with acreages, farmyards and shelterbelts on every side, and a growing set of newer neighbourhoods inside its limits. The City of Warman manages a drainage network of channels and ponds to handle storm runoff. Open country, outbuildings and water bring in a wide range of birds, and many of them are protected.
 
-Here's how we sort it out on a Warman house, what the rules are, and how we keep birds from coming back.
-
 ## The birds we deal with most
 
 **European starlings.** Glossy, speckled and noisy. Starlings nest in dryer vents, fan exhausts and soffit gaps, and they defend those spots hard.

@@ -10,7 +10,7 @@ Plenty of Markham homeowners had never seen an opossum until one turned up on th
 
 Parks Canada describes the opossum in Rouge National Urban Park as a nocturnal scavenger that prefers forested areas near water. The park also credits it with eating large numbers of ticks, which helps limit Lyme disease risk. That's a fair trade for a backyard visitor. The trouble starts when the visitor moves in. Homes that back onto the Rouge River and its tributary valleys see the most of them.
 
-Most of the time an opossum is just passing through. It's when one stops and makes a den under your porch or in your garage that it becomes a job. Here's what I look for and how we handle it.
+Most of the time an opossum is just passing through. It's when one stops and makes a den under your porch or in your garage that it becomes a job.
 
 ## Where opossums den in Markham
 

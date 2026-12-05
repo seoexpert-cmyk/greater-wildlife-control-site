@@ -10,7 +10,7 @@ The City of St. Albert doesn't pretend skunks are rare. Its own wildlife page sa
 
 The trouble starts when one decides to stay. A skunk denning under a deck, the front steps or a shed brings a smell that seeps into the house, a dog that keeps getting sprayed, and the chance of a litter of kits right under your feet. The City's advice is to close those spaces off, but only after making sure nothing is inside. That last part is where we come in.
 
-Here's how skunks use St. Albert neighbourhoods, what the law and the City cover, and how we move one out.
+Albert neighbourhoods, what the law and the City cover, and how we move one out.
 
 ## How skunks use St. Albert
 

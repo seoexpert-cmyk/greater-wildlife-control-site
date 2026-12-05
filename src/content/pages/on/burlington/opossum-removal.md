@@ -6,7 +6,7 @@ path: "/on/burlington/opossum-removal"
 source: "Claude draft"
 ---
 
-Let me be upfront: opossums aren't one of Burlington's everyday wildlife problems. Raccoons, squirrels and skunks make up most of the calls here. When someone in Burlington phones about an opossum, it's often the first one they've ever seen, and the first question is usually "What on earth is that?"
+Opossums aren't one of Burlington's everyday wildlife problems. Raccoons, squirrels and skunks make up most of the calls here. When someone in Burlington phones about an opossum, it's often the first one they've ever seen, and the first question is usually "What on earth is that?"
 
 That's fair. The Virginia opossum is North America's only marsupial, and it moved north into Ontario over time. Today it's found across southern Ontario, but it's still less familiar than the animals Burlington residents grew up with. The City of Burlington's own wildlife guidance talks about raccoons, squirrels, foxes, coyotes, geese and pigeons, but doesn't mention opossums at all.
 

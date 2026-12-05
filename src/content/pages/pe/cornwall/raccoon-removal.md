@@ -10,8 +10,6 @@ Cornwall sits just west of Charlottetown, on gently rolling land with the North 
 
 Raccoons love that kind of place. Two river shorelines give them food and cover. Farm fields and woodlots still border the town. And every new street adds attics, decks, sheds and green compost carts.
 
-Here's what I look for when a Cornwall family calls about raccoons, what PEI's rules mean for you, and how we move them out and keep them out.
-
 ## How raccoons got here, and why they thrive in Cornwall
 
 Raccoons aren't native to Prince Edward Island. A writer in 1861 noted they weren't here at all. They were brought over in the early 1900s to be ranched for fur, and when ranching didn't pay off, they were turned loose. They've been spreading across the Island ever since.
@@ -53,7 +51,7 @@ The sound is usually the first clue: heavy thumps and a dragging noise overhead,
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page explains our approach in more detail. Here's how it usually goes in Cornwall.
+Our [raccoon removal service](/services/raccoon-removal) page explains our approach in more detail.
 
 ### 1. Inspect inside and out
 

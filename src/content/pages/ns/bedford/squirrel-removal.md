@@ -10,8 +10,6 @@ If something is skittering across your Bedford ceiling at seven in the morning, 
 
 What makes Bedford a little different is how close the forest sits to the houses. Hemlock Ravine Park is just down the Bedford Highway, the Sackville River runs through wooded banks, and many of the newer streets on the hill were carved straight out of mixed forest. Squirrels don't have to cross open ground to reach a roof.
 
-Here's how to tell which squirrel you've got, what Nova Scotia allows, and how we seal them out for good.
-
 ## Two squirrels, different rules
 
 The province's nuisance squirrel guidance names two species that get into buildings here: the red squirrel and the northern flying squirrel.

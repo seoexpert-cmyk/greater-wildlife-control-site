@@ -45,7 +45,7 @@ Never pick up a bat with bare hands, alive or dead.
 
 ## Saskatchewan's bat exclusion rules
 
-Here's what makes bat work different. The province only wants one-way exits installed at certain times of year:
+The province only wants one-way exits installed at certain times of year:
 
 - **May:** bats are back but haven't given birth yet, so they can find a new roost before the pups arrive.
 - **June to August:** pups are born in June and can't fly at first. Sealing a roost now traps them inside. This is the maternity season, and we don't exclude during it.

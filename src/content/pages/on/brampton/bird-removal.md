@@ -10,8 +10,6 @@ A bird problem in Brampton usually starts with a sound you can't place. A scratc
 
 The first thing I do on a bird job isn't remove anything. It's figure out what bird it is. In Ontario that one fact decides what's allowed, when, and how. A starling in a dryer vent and a chimney swift in a downtown chimney look like the same job from the kitchen, but the law treats them completely differently.
 
-Here's how bird removal in Brampton works, and why the species matters so much.
-
 ## Which birds end up in Brampton homes
 
 **European starlings** are the most common bird I find in vents. They nest only in cavities, and dryer, stove and exhaust fan vents are some of their favourite spots. They're loud, messy and not native to North America.

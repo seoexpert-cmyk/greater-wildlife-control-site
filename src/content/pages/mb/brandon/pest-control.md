@@ -10,8 +10,6 @@ A lot of pest control in Brandon starts at the back lane. The city's collection 
 
 The other big factor is the season. Brandon's winters are long and cold, and mice start looking for a way indoors as soon as the nights turn. Cluster flies do the same thing in late summer, crawling into walls to spend the winter. And in summer, yellowjackets build nests in walls, decks and the ground.
 
-Here's what I see in Brandon, and how I deal with it: find the gaps, seal them, then treat only what's left.
-
 ## Common pests in Brandon homes
 
 **Mice.** House mice and deer mice move indoors in fall. Manitoba Health says deer mice are the most common hantavirus host, and that they often come into homes and older buildings in the fall. Gaps at garage doors, weep holes, utility lines, dryer vents and old foundations are the usual way in.

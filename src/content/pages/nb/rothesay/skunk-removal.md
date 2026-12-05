@@ -10,8 +10,6 @@ Rothesay spent a long stretch of its history as a summer town, and houses built 
 
 Skunks aren't climbers. They live at ground level, under anything that gives them a dry, sheltered den with a narrow way in. In Rothesay, that means verandas and porches on older houses, decks and sheds on newer ones, and the occasional gap in an old stone foundation.
 
-Here's what gives a skunk away, where New Brunswick's rules come in, and how we get one out from under a porch with no trap involved.
-
 ## Where skunks den in Rothesay
 
 **Under porches and verandas.** Lattice skirting rots, breaks or gets pushed aside, and the open space underneath is perfect for a skunk. On a big wraparound porch, there can be a lot of space to work with.

@@ -10,7 +10,7 @@ In a town that has grown as quickly as Cornwall, a lot of houses are new, and ne
 
 Cornwall also still has a foot in farm country. Barns, sheds and older farmhouses sit around the town's edges, and the West River and North River shorelines draw plenty of birds. So we see a wide mix of bird problems, from a single nest in a dryer vent to pigeons in a barn loft.
 
-The first question on every job is which bird it is, because the law treats them very differently. Here's how we work through it.
+The first question on every job is which bird it is, because the law treats them very differently.
 
 ## The birds we see most in Cornwall
 

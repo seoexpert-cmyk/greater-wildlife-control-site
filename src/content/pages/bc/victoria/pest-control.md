@@ -10,8 +10,6 @@ Victoria's buildings are old by Canadian standards. Wood-frame houses in James B
 
 That's the backdrop for most pest work here. Rats and mice find their way through old foundations. Carpenter ants and dampwood termites find wood that has been wet for years. Silverfish, which the province says are most common in older buildings, find damp bathrooms and basements.
 
-Here's what we see in Victoria and how we deal with it, within the City's pesticide rules and BC's restrictions on rat poison.
-
 ## Rats on the south Island
 
 The province's coastal species tables list both Norway rats and roof rats as common in the lowlands of southeastern Vancouver Island, and CTV reported a pest control operator's view that rats were a growing problem on the south Island.

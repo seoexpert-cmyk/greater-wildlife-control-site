@@ -10,7 +10,7 @@ Cornwall was a farming community long before it was a growing town, and its edge
 
 Groundhogs don't appear in the historical records of PEI's native mammals. They're not on the Province's list of furbearers. They're also missing from Parks Canada's list of mammals for PEI National Park. If one ever did turn up in Cornwall, it would be a rare and surprising event, and I'd want to see it before planning around it.
 
-But something is digging under your shed, deck or fence line. Here's what it probably is, how to tell, and how we deal with it.
+But something is digging under your shed, deck or fence line.
 
 ## Why the Island has no groundhogs
 
@@ -81,7 +81,7 @@ Once the den is empty, we bury galvanized steel mesh in an L-shape around the de
 
 ### 5. Fill and follow up
 
-We fill the old burrow and check back to make sure it stays closed. If the digging was in a field or along a fence line rather than near a building, we'll also tell you honestly when it's better left alone.
+We fill the old burrow and check back to make sure it stays closed. If the digging was in a field or along a fence line rather than near a building, we'll also tell you plainly when it's better left alone.
 
 ## Keeping diggers away
 

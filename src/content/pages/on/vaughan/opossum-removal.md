@@ -10,7 +10,7 @@ Opossums tend to show up closest to the house when the weather turns cold. Someb
 
 That timing isn't a coincidence. The Virginia opossum is a southern animal that has spread north into Ontario, and it isn't built for our winters. It doesn't hibernate, and its bare ears, toes and tail are prone to frostbite. In a cold snap, it goes looking for anywhere warmer than outside, and a two-car garage left open overnight is about as good as it gets.
 
-Opossum removal in Vaughan is often more about patience and good timing than force. Opossums wander and many don't stay long. But when one settles into a garage, a window well or the hollow under a front porch, or when there's a mother carrying young, it needs a proper plan. Here's how I approach it.
+Opossum removal in Vaughan is often more about patience and good timing than force. Opossums wander and many don't stay long. But when one settles into a garage, a window well or the hollow under a front porch, or when there's a mother carrying young, it needs a proper plan.
 
 ## Where opossums turn up around Vaughan
 

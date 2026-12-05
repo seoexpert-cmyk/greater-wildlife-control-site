@@ -10,7 +10,7 @@ Groundhogs are field animals. They like open, grassy ground with a hedgerow, a w
 
 Take the area the City calls Block 41, bounded by Teston Road, Pine Valley Drive, Kirby Road and Weston Road. The City's draft plan describes it as largely undeveloped: a mix of farmland, estate homes and remnant natural areas, with the East Purpleville Creek valley running through and about 40 per cent of the land in natural features. Areas like that are being planned for new neighbourhoods. When fields turn into streets, the groundhogs that lived along the fencerows don't vanish. They move to the nearest dry, protected ground, and that's often under a brand-new porch.
 
-So groundhog removal in Vaughan tends to look a bit different from what you'd see in an older city. The animals are coming from fields and valley edges, and the houses they dig under are new, built on backfill that hasn't had years to settle. Here's what I'd tell you on the driveway.
+So groundhog removal in Vaughan tends to look a bit different from what you'd see in an older city. The animals are coming from fields and valley edges, and the houses they dig under are new, built on backfill that hasn't had years to settle.
 
 ## Signs it's a groundhog and not something else
 

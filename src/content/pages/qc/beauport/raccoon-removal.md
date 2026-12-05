@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Beauport has some of the oldest settled ground in North America. The seigneury was granted to Robert Giffard in 1634, and the first families were farming here by about 1636. Nearly four centuries of building means a raccoon in Beauport has a lot of choice: a stone house with a big chimney on Avenue Royale, a 1970s split-level in a former farm field, or a garage backing onto the wooded cliff above rue Sauriol.
 
-I treat those three houses very differently. A heritage roof has its own weak points, a suburban one has others, and the wooded strips that run through the borough decide how quickly the next raccoon shows up. Here's how I read a Beauport property, what Quebec's rules actually let you do, and how we get a raccoon out without leaving young behind.
+I treat those three houses very differently. A heritage roof has its own weak points, a suburban one has others, and the wooded strips that run through the borough decide how quickly the next raccoon shows up.
 
 ## Where raccoons live in Beauport
 
@@ -55,7 +55,7 @@ In the municipalities around the rabies outbreaks, moving live raccoons is now b
 
 ## Our eviction process, step by step
 
-Every job under our [raccoon removal service](/services/raccoon-removal) runs in the same sequence. Here's how it plays out on a Beauport house.
+Every job under our [raccoon removal service](/services/raccoon-removal) runs in the same sequence.
 
 ### 1. Walk the roof and the chimney
 

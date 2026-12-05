@@ -10,8 +10,6 @@ An island surrounded by two rivers is good bat country. Bats feed on night-flyin
 
 So when someone in Laval calls me about bats, I treat it differently from any other animal. Some of the bats in Laval attics are among the most threatened mammals in the province. And bats are also the animal most tied to human rabies in Quebec. Both facts shape what we do and when we do it.
 
-Here's how to tell you have bats, what to do if one is loose in the house, and why timing matters so much.
-
 ## Which bats use Laval houses
 
 Quebec has eight bat species, and only some of them use buildings.

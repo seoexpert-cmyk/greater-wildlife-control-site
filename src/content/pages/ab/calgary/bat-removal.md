@@ -10,8 +10,6 @@ Calgary sits where the Bow and Elbow rivers meet, and bats need water. The City 
 
 Bats are also one of the most heavily protected animals you can find in a Calgary house. It's illegal to kill them in Alberta, and the species most likely to be in your attic is endangered. That shapes everything about how and when we get them out.
 
-Here's how to tell if you have bats, what the law says, how rabies works in Alberta, and how a legal exclusion goes.
-
 ## Which bats live in Calgary
 
 Alberta has at least nine bat species. According to the City, seven of them can be found in Calgary in summer: big brown, little brown, silver-haired, red, hoary, long-eared and long-legged bats. Most of those roost in trees.

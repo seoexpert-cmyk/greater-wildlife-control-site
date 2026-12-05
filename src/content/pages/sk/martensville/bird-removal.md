@@ -61,7 +61,7 @@ Nesting season runs from spring into summer. That's when chirping in a vent is m
 
 ## How we deal with birds on Martensville homes
 
-Our general approach is on the [bird removal service](/services/bird-removal) page. Here's how it works on a typical house here.
+Our general approach is on the [bird removal service](/services/bird-removal) page.
 
 ### 1. Identify the bird
 

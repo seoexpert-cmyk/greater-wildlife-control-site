@@ -10,8 +10,6 @@ Roof repairs in Brampton have a problem you don't see in a lot of places: gettin
 
 We're not a general re-roofing company. We repair the damage animals do to roofs: torn soffit and fascia, chewed or ripped vents, lifted shingles, soft roof deck, broken flashing, and uncapped chimneys. Then we guard those spots with steel so the animal doesn't come back.
 
-Here's what we find on Brampton roofs and how we fix them.
-
 ## Where animals get into Brampton roofs
 
 **Roof vents.** Plastic box vents and ridge vents on newer homes are easy targets. Raccoons pull them off, and squirrels chew through the edges.

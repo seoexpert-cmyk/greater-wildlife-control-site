@@ -8,9 +8,9 @@ source: "Claude draft"
 
 Edmonton is built around the North Saskatchewan River, and the river valley and its ravines reach deep into the city. Mill Creek Ravine cuts through the old southside. Whitemud Creek and Blackmud Creek run up through the southwest. MacKinnon Ravine edges Glenora. For wildlife, those green corridors are highways, and the houses along them are the first stop.
 
-The City of Edmonton no longer rents wildlife traps. Its own guidance lists skunks, gophers, porcupines, squirrels, magpies and crows as animals residents can trap on their own property, and it points people to private wildlife and pest control companies or to changes around the yard. In other words, wildlife on your property is your call.
+The City of Edmonton no longer rents wildlife traps. Its own guidance lists skunks, gophers, porcupines, squirrels, magpies and crows as animals residents can trap on their own property, and it points people to private wildlife and pest control companies or to changes around the yard. Wildlife on your property is your call.
 
-That's where we come in. Here's what actually causes calls in Edmonton, how the law works, and how we handle a job from inspection to repair.
+That's where we come in.
 
 ## The animals behind Edmonton wildlife calls
 

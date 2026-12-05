@@ -10,8 +10,6 @@ If you hear scurrying in the ceiling at 7 a.m. and it's quiet by the time you ge
 
 Squirrels don't need much. A small gap at a soffit corner is enough, and if it isn't quite big enough, they'll chew it bigger. What changes from one Markham neighbourhood to the next is how they reach the roof and how many neighbours share the problem.
 
-Here's what I look for, why baby season matters twice a year, and how we get squirrels out and keep them out.
-
 ## Signs you have squirrels and not something bigger
 
 Eastern grey squirrels, including the black ones that are so common in Ontario, don't hibernate. They're out in daylight, and in winter they're most active around midday, which is the opposite of a raccoon. If what you're hearing is heavy and nocturnal, compare it against our [Toronto raccoon page](/on/toronto/raccoon-removal) instead.

@@ -37,7 +37,7 @@ This page covers the pests we deal with in Kanata, why attached housing changes 
 
 In a detached house, sealing the building is straightforward. You walk the whole outside and close every gap. In a row house or townhome, part of your building envelope is shared, and some of it you can't reach.
 
-Here's what we look at in Kanata's attached homes:
+In Kanata's attached homes we check:
 
 - The shared foundation line: Gaps where foundations meet, or where a slab or step crosses from one unit to the next.
 - Garage walls: Attached garages often share a wall with the next unit, and the garage is where rodents get in first.

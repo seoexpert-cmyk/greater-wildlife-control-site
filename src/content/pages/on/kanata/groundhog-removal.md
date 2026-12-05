@@ -10,7 +10,7 @@ Groundhogs are field animals. They like open, grassy ground with a fencerow or a
 
 The Kanata North plan covers about 181 hectares along both sides of March Road, north of the existing neighbourhoods, with room for around 3,000 homes. South of Hazeldean Road, the Fernbank lands between Kanata South and Stittsville cover roughly 674 hectares that the City describes as mostly rural and farm uses: cultivated fields, fallow land, scrub and woodlots. On the west side, the Kanata West development area runs along the Carp River. When those fields become backyards, the groundhogs already living there don't leave. They move under the nearest deck.
 
-So most of my groundhog calls in Kanata come from the newer streets where houses meet what's left of the open land. Here's what a groundhog does to a yard, why new houses are easy for them, and how we move them out without hurting them.
+So most of my groundhog calls in Kanata come from the newer streets where houses meet what's left of the open land.
 
 ## Why new Kanata houses are easy targets
 

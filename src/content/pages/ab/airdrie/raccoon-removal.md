@@ -6,11 +6,9 @@ path: "/ab/airdrie/raccoon-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you about raccoons in Airdrie. They aren't a daily call here the way they are in Ontario. We didn't find a single news report of a raccoon in an Airdrie neighbourhood while researching this page. But the province says raccoons, which used to live mainly in southeast Alberta, have recently pushed their range into central Alberta. Calgary has a small but growing population just a few kilometres down Highway 2. So a raccoon in Airdrie is uncommon, not impossible.
+They aren't a daily call here the way they are in Ontario. We didn't find a single news report of a raccoon in an Airdrie neighbourhood while researching this page. But the province says raccoons, which used to live mainly in southeast Alberta, have recently pushed their range into central Alberta. Calgary has a small but growing population just a few kilometres down Highway 2. So a raccoon in Airdrie is uncommon, not impossible.
 
 That means the first job on any Airdrie raccoon call is to find out what you really have. Most of the time the heavy animal under the deck turns out to be a skunk or a porcupine. When it really is a raccoon, we handle it the same careful way we would anywhere, and we seal the house so the next one can't follow.
-
-Here's how raccoons could reach your street, how to tell their signs apart from other animals, what Alberta law says, and what we do.
 
 ## How a raccoon would get to Airdrie
 
@@ -75,7 +73,7 @@ Newer roofs tend to fail at plastic vent covers and soffit edges rather than at 
 
 ## Keeping raccoons away from your Airdrie yard
 
-The good news is that preventing raccoons also keeps out the skunks and porcupines that are far more common here.
+Preventing raccoons also keeps out the skunks and porcupines that are far more common here.
 
 - **Secure the carts:** keep garbage and compost carts closed and in the garage or a shed until collection, as the province suggests.
 - **Feed pets indoors:** or pick up dishes right after meals so there's no food left on the deck overnight.
@@ -86,4 +84,4 @@ The good news is that preventing raccoons also keeps out the skunks and porcupin
 
 ## Book an Airdrie wildlife inspection
 
-Whether you're on a pond in Kings Heights, in Old Town, or on a new street at the edge of the fields, we'll tell you honestly what's living in your home before we touch it. See our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal) for everything else we handle in the city, or our [Greater Calgary Area](/ab/greater-calgary-area) page for nearby communities.
+If you're on a pond in Kings Heights, in Old Town, or on a new street at the edge of the fields, we'll tell you plainly what's living in your home before we touch it. See our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal) for everything else we handle in the city, or our [Greater Calgary Area](/ab/greater-calgary-area) page for nearby communities.

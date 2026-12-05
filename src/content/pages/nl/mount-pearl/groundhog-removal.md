@@ -10,8 +10,6 @@ Here's the short version: there are no groundhogs in Mount Pearl. The groundhog,
 
 That's actually useful to know, because the animals that do these things here behave differently from groundhogs. Some dig, some don't. Some are active all winter. Some do their damage under the snow where you can't see it until spring. The right fix depends on which one you've got.
 
-Here's how to work it out in a Mount Pearl yard, and what we do once we know.
-
 ## The groundhog gap
 
 Newfoundland's isolation kept a lot of common mainland animals off the island, and the groundhog is one of them. Other animals that now live here, like snowshoe hares and red squirrels, were introduced on purpose. Groundhogs never were.

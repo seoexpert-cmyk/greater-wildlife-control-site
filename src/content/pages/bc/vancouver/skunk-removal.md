@@ -10,7 +10,7 @@ Skunks in Vancouver don't want your attic. They want the dark, dry space under i
 
 Most skunk removal calls I get in Vancouver start one of two ways. Either the smell drifts up through the floor of a character house, or the lawn gets torn up overnight in fall and somebody blames the raccoons. Often it was a skunk looking for chafer beetle grubs.
 
-This fall there's a third reason people are calling. In October, a skunk that bit people in the West End tested positive for rabies. Here's what that means, what's normal for skunks here, and how we get them out without leaving babies under your deck.
+This fall there's a third reason people are calling. In October, a skunk that bit people in the West End tested positive for rabies.
 
 ## The October rabies case, in plain terms
 
@@ -55,7 +55,7 @@ In practice, a caged skunk is a spray risk for whoever carries it, and the BC SP
 
 ## How we evict a skunk
 
-Our [skunk removal service](/services/skunk-removal) page has the general approach. Here's how it goes in Vancouver.
+Our [skunk removal service](/services/skunk-removal) page has the general approach.
 
 ### 1. Find the den and check the season
 

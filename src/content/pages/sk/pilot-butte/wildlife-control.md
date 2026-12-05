@@ -10,11 +10,11 @@ Pilot Butte takes its name from Butte Hill, the flat-topped rise in Inland Park 
 
 Between 2016 and 2021, Pilot Butte was the fastest-growing population centre in Saskatchewan, reaching 2,638 people. A lot of the housing is new. Most of the trees were planted by hand, and many were replanted after a storm on August 26, 1995 destroyed most of the trees in town.
 
-That shapes the wildlife calls here. With fewer mature trees than Regina's older neighbourhoods, the animals that cause problems in Pilot Butte are mostly the ones that live at ground level or come in from the fields. Here's what I see, and how I handle it.
+That shapes the wildlife calls here. With fewer mature trees than Regina's older neighbourhoods, the animals that cause problems in Pilot Butte are mostly the ones that live at ground level or come in from the fields.
 
 ## What actually causes wildlife calls in Pilot Butte
 
-I'll be straight about this: Pilot Butte is a small town, and I don't have local counts for any species. What follows is what the landscape and the province's own information point to.
+Worth saying plainly: Pilot Butte is a small town, and I don't have local counts for any species. What follows is what the landscape and the province's own information point to.
 
 **Skunks.** Rabies in Saskatchewan is most often found in skunks, according to the province. Skunks den under decks, sheds and front steps, and new subdivisions are full of low decks with open space underneath. Our [Pilot Butte skunk removal page](/sk/pilot-butte/skunk-removal) covers dens in detail.
 

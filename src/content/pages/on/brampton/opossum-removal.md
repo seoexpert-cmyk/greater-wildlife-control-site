@@ -10,8 +10,6 @@ The City of Brampton now gives the opossum its own page in the wildlife section,
 
 When people call me about one, it's usually because they've found a pale, rat-tailed animal the size of a house cat in the garage, or hissing at the dog from under the deck. The usual first question is whether it's dangerous. Mostly, it isn't. But it can still make a mess of a garage, a crawl space or a shed, and once it's found a warm spot it can stay.
 
-Here's what to know about opossum removal in Brampton, what's normal for them, and what we do when one won't move on.
-
 ## Where Brampton's opossums come from
 
 Opossums like edges: places where woods, water and backyards meet. Brampton has a lot of those, and many of them are new.
@@ -22,7 +20,7 @@ That pattern of new houses backing onto creek corridors, woodlots and fields is 
 
 ## Is it an opossum?
 
-You'll often see an opossum before you know it's living with you. Here's what points to one that's settled in:
+You'll often see an opossum before you know it's living with you. Signs one has settled in:
 
 - **Pale face, bare tail:** A greyish-white animal with a pointed pink nose, black ears and a long, hairless tail. Nothing else in Brampton looks like it.
 - **Messy garage or shed:** Knocked-over bags, torn pet food, droppings in a corner, and a nest of leaves or rags in the back.

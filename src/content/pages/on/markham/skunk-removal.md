@@ -14,7 +14,7 @@ This page is about the skunk calls I see in Markham, from yards near the Rouge v
 
 ## Signs a skunk has moved in
 
-Skunks are mostly active from evening through the night, though you'll sometimes spot one foraging earlier in the day. Here's what tells you it's living on your property, not just passing through:
+Skunks are mostly active from evening through the night, though you'll sometimes spot one foraging earlier in the day. Signs it's living on your property rather than passing through:
 
 - **Holes in the lawn:** small, shallow cone-shaped holes, usually in a cluster, where it dug for grubs overnight.
 - **A burrow at the edge:** a fist-sized or larger hole along the side of a porch, deck, shed or step, often with loose soil swept out.

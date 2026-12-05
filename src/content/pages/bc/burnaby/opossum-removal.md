@@ -16,7 +16,7 @@ This page explains how to tell, where opossums would most likely turn up in Burn
 
 The province describes the Virginia opossum as roughly the size of a house cat, with grizzled grey fur, a pale pointed face, black ears with light tips, black lower legs with white toes, and a long, mostly hairless tail that looks scaly. It's the only marsupial in Canada.
 
-Here's what gets mistaken for one in Burnaby:
+What usually gets mistaken for one in Burnaby:
 
 **Norway rats.** The City lists rats among Burnaby's wildlife. A big rat seen at night along a fence has the same pointed face and naked tail, just at a smaller size. If the animal disappears into a hole in the ground, it's almost certainly a rat.
 

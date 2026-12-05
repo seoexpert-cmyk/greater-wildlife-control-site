@@ -10,7 +10,7 @@ Every late winter, the Town of Cochrane puts out the same reminder: it's skunk m
 
 Then comes the next surprise: finding someone to deal with it. CTV once reported on a Cochrane couple who found a skunk denning under their backyard shed. They called the province and were told Alberta Fish and Wildlife doesn't remove nuisance animals. Officers mainly respond to bears, cougars, moose and other dangerous wildlife. The province recommended a pest control company. The couple also tried the Cochrane Ecological Institute, which said its mandate is orphaned and injured animals, not healthy skunks under a shed.
 
-That's the gap we fill. Here's why skunks do well in Cochrane, what to look for, what the law says, and how we handle them.
+That's the gap we fill.
 
 ## Why skunks like Cochrane
 
@@ -80,4 +80,4 @@ That's why a winter den under your shed might hold more than one skunk. Before w
 
 ## Book a Cochrane skunk inspection
 
-If there's a smell under your shed or a fresh hole beside the deck, we'll find out what's living there and handle it safely, whether you're near the Bow, in Sunset Ridge or out near the Ranche. For the other animals we deal with in town, visit [our Cochrane wildlife page](/ab/cochrane-wildlife-removal), and for nearby communities, our [Greater Calgary Area](/ab/greater-calgary-area) hub.
+If there's a smell under your shed or a fresh hole beside the deck, we'll find out what's living there and handle it safely anywhere from the Bow to Sunset Ridge and out near the Ranche. For the other animals we deal with in town, visit [our Cochrane wildlife page](/ab/cochrane-wildlife-removal), and for nearby communities, our [Greater Calgary Area](/ab/greater-calgary-area) hub.

@@ -10,7 +10,7 @@ Stand on a deck in Massey Drive at dusk in July and you may see them: small bats
 
 In this part of Newfoundland, that question comes with a serious answer. The bats that roost in buildings here are almost always little brown bats, which are listed as endangered by the province and under the federal Species at Risk Act. White-nose syndrome, the disease that has devastated bat populations across eastern North America, has been found in western Newfoundland since 2017.
 
-So bats can be moved out of a house, but only in the right way and at the right time. Here's what that looks like in Massey Drive.
+So bats can be moved out of a house, but only in the right way and at the right time.
 
 ## The bats living around Massey Drive
 
@@ -59,7 +59,7 @@ If it lands and stays put, put on thick gloves, cover it with a container, slide
 
 ## How we exclude bats in Massey Drive
 
-Our general [bat removal service](/services/bat-removal) page has more detail. Here's how we handle bats in Massey Drive.
+Our general [bat removal service](/services/bat-removal) page has more detail.
 
 ### 1. Inspect at dusk
 

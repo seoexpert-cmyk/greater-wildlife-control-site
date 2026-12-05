@@ -10,7 +10,7 @@ Brampton has more standing water than people tend to notice. Professor's Lake in
 
 On a summer evening, a bat leaves its roost at dusk, feeds over that water, and comes back before dawn. If its roost is the attic of a house a few streets from the lake, that's where it comes back to.
 
-Bat removal in Brampton is a different kind of job from anything else we do. You can't rush it, you can't trap your way out of it, and the calendar decides a lot of it. Here's why.
+Bat removal in Brampton is a different kind of job from anything else we do. You can't rush it, you can't trap your way out of it, and the calendar decides a lot of it.
 
 ## Which bats live in Brampton houses
 
@@ -86,4 +86,4 @@ Once the colony is out, the exits come down and those gaps get sealed. Then we c
 
 ## Bats in your Brampton home?
 
-Whether you're near Professor's Lake, Heart Lake or a stormwater pond in a newer subdivision, Greater Wildlife Control will find how bats are getting in, plan around the pup season, and seal your house once they're out. We cover the whole [Greater Toronto Area](/on/greater-toronto-area), and our [bat exclusion service](/services/bat-removal) page explains the one-way exits we use. If the attic noise is in the morning and sounds like running, though, it's probably a squirrel, so see our [Toronto squirrel removal](/on/toronto/squirrel-removal) page.
+If you're near Professor's Lake, Heart Lake or a stormwater pond in a newer subdivision, Greater Wildlife Control will find how bats are getting in, plan around the pup season, and seal your house once they're out. We cover the whole [Greater Toronto Area](/on/greater-toronto-area), and our [bat exclusion service](/services/bat-removal) page explains the one-way exits we use. If the attic noise is in the morning and sounds like running, though, it's probably a squirrel, so see our [Toronto squirrel removal](/on/toronto/squirrel-removal) page.

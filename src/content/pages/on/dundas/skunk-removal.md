@@ -10,8 +10,6 @@ Skunks don't climb into attics. They live at ground level, and they want one thi
 
 The other half of the story is food. Dundas sits between the meadows and forest of the Dundas Valley and the wetlands at the end of Spencer Creek. A skunk can spend the night working through lawns full of grubs and be back under your porch by sunrise.
 
-Here's what skunk activity looks like in Dundas, what the rabies picture is now, and how we move a skunk out without anyone getting sprayed.
-
 ## Why skunks settle in Dundas yards
 
 **Small, low houses.** In the streets around Melville, a City heritage study found that about one building in six is a cottage: worker's cottages, Ontario cottages and Gothic Revival cottages. Those are one or one-and-a-half storey houses, often with a porch or a rear addition sitting close to the ground. Over a century, the soil under those porches settles and the gap gets bigger. It's the exact space a mother skunk looks for in spring.

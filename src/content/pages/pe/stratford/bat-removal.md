@@ -10,7 +10,7 @@ There's a good chance you've watched bats over the water in Stratford on a summe
 
 White-nose syndrome, a fungal disease of hibernating bats, was confirmed on Prince Edward Island in 2013. Island researchers have since reported huge collapses in the little brown and northern myotis populations, with an estimate that about 90 per cent of PEI's bats have been lost. The little brown and northern myotis are both listed as endangered under federal law.
 
-So bat work in Stratford is about getting bats out of your house without hurting a single one. That's doable, but it depends heavily on the time of year. Here's what you need to know.
+So bat work in Stratford is about getting bats out of your house without hurting a single one. That's doable, but it depends heavily on the time of year.
 
 ## Bats on PEI
 

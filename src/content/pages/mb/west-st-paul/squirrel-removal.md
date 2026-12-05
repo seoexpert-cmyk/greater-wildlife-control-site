@@ -95,5 +95,4 @@ If the noise is heavy and happens late at night, it may be a raccoon. If it's a 
 
 Let me know which side of the house the noise is on and whether trees overhang that part of the roof.
 
-
 If squirrels are chewing into your home anywhere in West St. Paul or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), I'll find the entry, handle any babies properly and seal it with metal. See our [West St. Paul wildlife removal](/mb/west-st-paul-wildlife-removal) page for the other animals we handle.

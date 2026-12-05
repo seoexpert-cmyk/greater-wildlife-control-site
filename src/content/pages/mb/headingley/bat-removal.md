@@ -53,7 +53,7 @@ White-nose syndrome hits during hibernation, so every bat that makes it through 
 
 ## How I exclude bats
 
-The general method is on our [bat removal service](/services/bat-removal) page. Here's how it works on a Headingley home or outbuilding.
+The general method is on our [bat removal service](/services/bat-removal) page.
 
 ### 1. Watch the exit
 

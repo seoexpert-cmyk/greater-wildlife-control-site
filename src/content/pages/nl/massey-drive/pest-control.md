@@ -8,7 +8,7 @@ source: "Claude draft"
 
 In a town like Massey Drive, where homes back onto woods and trails, most pest problems start outside the house. Mice move into the garage where the snowmobile is stored. Carpenter ants ride in on firewood. Wasps build in the shed. Cluster flies come from the fields and lawns around town. By the time a pest is in your kitchen, it's usually been living a few metres away for a while.
 
-That's where I focus in Massey Drive: the outbuildings, woodpiles and edges of the property, as well as the house itself. Here's what I see most and how we deal with it.
+That's where I focus in Massey Drive: the outbuildings, woodpiles and edges of the property, as well as the house itself.
 
 ## Mice and deer mice
 

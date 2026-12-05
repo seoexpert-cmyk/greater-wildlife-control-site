@@ -91,4 +91,4 @@ If there's been spraying, we treat the area under the structure and the soil aro
 
 ## Book a skunk inspection
 
-Whether you're on a lot that backs onto the Bois de Brossard, by the Rivière Saint-Jacques, or on an older street in sector A or R, Greater Wildlife Control will find the den, check for young, evict the skunk on site and seal the space so another one doesn't move in. We cover all of Brossard and the [Greater Montreal Area](/qc/greater-montreal-area). Until then, don't block the hole or try to flush the skunk out.
+If you're on a lot that backs onto the Bois de Brossard, by the Rivière Saint-Jacques, or on an older street in sector A or R, Greater Wildlife Control will find the den, check for young, evict the skunk on site and seal the space so another one doesn't move in. We cover all of Brossard and the [Greater Montreal Area](/qc/greater-montreal-area). Until then, don't block the hole or try to flush the skunk out.

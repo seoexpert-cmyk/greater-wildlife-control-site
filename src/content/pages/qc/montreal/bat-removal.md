@@ -10,8 +10,6 @@ Bat calls in Montreal come in two kinds. The first is a single bat flying circle
 
 Both need care, for different reasons. A bat in the house raises the rabies question, and in July 2026 a bat with rabies was found in Montreal. A colony in the walls is often made up of species that Quebec now lists as threatened, which means the timing of anything we do is set by the bats' calendar, not ours.
 
-Here's what to do in each case, what the rules are, and how we get bats out of Montreal buildings without harming them.
-
 ## Montreal's bats
 
 Les amis de la montagne lists four bats on Mount Royal: the little brown bat, the big brown bat, the northern long-eared bat and the hoary bat. The hoary bat is a tree bat that the city has recorded in parks such as Angrignon, Dieppe and the nature parks at Pointe-aux-Prairies and Île-Bizard. It rarely uses buildings.

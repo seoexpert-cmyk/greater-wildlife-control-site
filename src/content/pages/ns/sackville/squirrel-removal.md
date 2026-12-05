@@ -10,8 +10,6 @@ Sackville Lakes Provincial Park is a big block of mixed forest in the middle of 
 
 The houses those squirrels move into are mostly from the 1970s and 1980s, when Lower Sackville grew quickly. Decades of weather have opened small gaps along soffit, fascia and vents, and a squirrel can turn a small gap into a big one in an afternoon.
 
-Here's how to tell which squirrel is in your house, what Nova Scotia allows, and how we get them out and keep them out.
-
 ## Red squirrels and flying squirrels
 
 The province's nuisance squirrel guidance names two species that get into homes in Nova Scotia.
@@ -57,7 +55,7 @@ Garages and sheds deserve a look too. Red squirrels often start in a shed or det
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses a consistent method. Here's how it works on a Sackville home.
+Our [squirrel removal service](/services/squirrel-removal) uses a consistent method.
 
 ### 1. Inspect the roofline
 

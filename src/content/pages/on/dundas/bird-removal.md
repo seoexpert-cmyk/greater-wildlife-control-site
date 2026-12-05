@@ -10,8 +10,6 @@ Long before it was called Dundas, people called this spot Coote's Paradise, afte
 
 Bird calls are different from most wildlife jobs, because the first question isn't how to get the bird out. It's which bird it is. Some species are protected by federal law and their active nests can't be touched. Others aren't protected at all. A few, like the chimney swift, are a species at risk that Dundas has more reason than most towns to watch for.
 
-Here's how I sort that out on a Dundas property, and how we deal with the birds that can be moved.
-
 ## Which birds cause trouble in Dundas
 
 **European starlings.** Starlings nest in cavities, and in town that means bathroom and dryer vents, gaps in soffits and holes behind loose siding. They're noisy, they pack a vent full of grass and twigs, and they come back to the same opening year after year.

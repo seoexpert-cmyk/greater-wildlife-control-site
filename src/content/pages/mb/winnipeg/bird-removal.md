@@ -10,8 +10,6 @@ Bird calls in Winnipeg usually start with a sound in the wall, not a sighting. S
 
 What you're allowed to do next depends entirely on which bird it is. Most native birds and their active nests are protected by federal law, and that law doesn't change when you cross into Manitoba. A few common city birds aren't covered at all. Getting that one question right is most of the job.
 
-Here's how I sort out a bird problem on a Winnipeg house, what the rules say, and how to keep the next nest out of your vents.
-
 ## Why Winnipeg houses attract nesting birds
 
 Birds want what any animal wants: a dry, sheltered spot near food. A Winnipeg house delivers that in a few predictable places.

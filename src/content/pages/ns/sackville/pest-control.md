@@ -8,7 +8,7 @@ source: "Claude draft"
 
 A house built in Sackville in the 1970s has had about fifty winters to settle, shrink and crack. Weatherstripping wears out. Caulking dries up. The sill plate sitting on the foundation gets a little gap here and there. None of that matters much to people, but to a mouse it's an open door.
 
-That's the core of pest control in Sackville. Most homes here come from the same building boom, built to similar plans, and they're all reaching the age where small gaps add up. Here's what gets in, where it gets in, and how we deal with it.
+That's the core of pest control in Sackville. Most homes here come from the same building boom, built to similar plans, and they're all reaching the age where small gaps add up.
 
 ## Mice and the split-entry house
 

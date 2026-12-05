@@ -10,7 +10,7 @@ If you're hearing something heavy walking across the ceiling around 9 or 10 at n
 
 Toronto is about as good as it gets for a raccoon, which is why raccoon removal in Toronto keeps us busy pretty much all year. There's food on every street on garbage night, there are ravines to travel along, and there are a lot of older houses with soft wood soffits and roof vents that pop off with one good pull. So we see this constantly, from the Annex and Leslieville out to North York and Scarborough.
 
-Here's how we actually deal with it: what we look for on the roof, why the time of year changes everything, and how we get the animals out without trapping a mom away from her babies. We'll also cover the part most people skip, which is sealing the house so you aren't calling us again next spring.
+We'll also cover the part most people skip, which is sealing the house so you aren't calling us again next spring.
 
 ## Where they're getting in
 
@@ -114,4 +114,4 @@ If you think you've got raccoons, don't block the hole yet. If there are babies 
 
 ## Let's find out what's up there
 
-If something heavy is moving around over your head at night, book an inspection with Greater Wildlife Control. We'll check the roof and the attic, tell you what's living in your house and how it's getting in, and walk you through what it'll take to get it out, clean it up and keep it out.
+If something heavy is moving around over your head at night, book an inspection with Greater Wildlife Control. We'll check the roof and the attic, tell you what's living in your house and how it's getting in, and go over what it'll take to get it out, clean it up and keep it out.

@@ -10,8 +10,6 @@ The Halifax peninsula is small, old and green, and raccoons like all three of th
 
 Most raccoon removal calls I take in Halifax start the same way: thumping in the ceiling around midnight, or a scrape in the chimney that wasn't there last week. The fix is almost never a trap. It's finding the soft spot in an old house, getting the animal out without leaving babies behind, and closing the house up properly.
 
-Here's how raccoons get into peninsula homes, what Nova Scotia's rules say, and what we actually do about it.
-
 ## Why the peninsula suits raccoons so well
 
 The province's own nuisance wildlife page describes raccoons resting by day in hollow trees, dense brush, old buildings, barns and chimneys, and notes that in towns and cities they use mature trees, attics, sheds and storm sewers. That's close to a description of Halifax.

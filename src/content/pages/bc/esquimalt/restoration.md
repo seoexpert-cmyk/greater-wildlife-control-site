@@ -10,8 +10,6 @@ Some restoration jobs announce themselves by smell. In Esquimalt, the strongest 
 
 The other common Esquimalt job is quieter but bigger: cleaning up after raccoons and rats in rental homes and the low-rise apartment buildings that went up in the township from the 1950s to the 1970s. There, the challenge is doing the work properly while people are still living in the building.
 
-Here's how we handle both.
-
 ## Otters and mink: cleanup under decks and boathouses
 
 The BC SPCA says river otters den in sheds and boathouses and dig into yards and embankments, and that otters and mink may dig under fences and floors. Both are furbearers under the BC Wildlife Act. They have one litter a year in early spring, and the SPCA advises waiting until the young can leave before closing a den.

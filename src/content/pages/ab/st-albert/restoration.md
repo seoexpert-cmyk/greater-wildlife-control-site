@@ -10,8 +10,6 @@ For most of St. Albert's history, attic cleanup after an animal meant squirrels,
 
 That changes how we approach restoration in St. Albert. A raccoon that has lived in an attic, a crawlspace or under a deck leaves a latrine, and that latrine needs careful handling.
 
-Here's what we find, what the health risks are, and how we put an attic or crawlspace back in order once the animals are gone.
-
 ## What animals leave behind in St. Albert homes
 
 **Raccoons** pick one spot to use as a toilet and return to it again and again. In an attic, it's usually a corner away from the entry. Under a deck or in a crawlspace, it's often near the back. They also flatten insulation, tear ducting and vapour barrier, and can leave a strong smell.

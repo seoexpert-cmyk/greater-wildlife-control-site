@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Groundhogs, or woodchucks as they're usually called in Alberta, are a real animal in this part of the province. Unlike Calgary, where every "groundhog" turns out to be a gopher, central Alberta sits inside the woodchuck's range. They've been seen as close as the North Saskatchewan River valley in Edmonton.
 
-That said, a woodchuck isn't the most common digger in a Sherwood Park yard. When someone calls about holes or mounds in the lawn, it's worth ruling out two other diggers first: the northern pocket gopher and the Richardson's ground squirrel. The three animals look nothing alike up close, and they're handled differently under Alberta's rules.
+A woodchuck isn't the most common digger in a Sherwood Park yard. When someone calls about holes or mounds in the lawn, it's worth ruling out two other diggers first: the northern pocket gopher and the Richardson's ground squirrel. The three animals look nothing alike up close, and they're handled differently under Alberta's rules.
 
 This page covers how to tell which one you have, what the province allows, and how we move a woodchuck out from under a shed or deck.
 

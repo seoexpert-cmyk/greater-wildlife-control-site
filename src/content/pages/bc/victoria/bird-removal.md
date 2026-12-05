@@ -10,8 +10,6 @@ Bird calls in Victoria fall into two very different groups, and the law treats t
 
 The first thing I do on any bird job is work out which bird it is, because a gull and a pigeon may be sitting on the same roof but one is federally protected and the other isn't.
 
-Here's what we see in Victoria, what's allowed, and how we keep birds off a building for good.
-
 ## Why gulls moved onto Victoria's roofs
 
 Glaucous-winged gulls traditionally nest on small rocky islets around the south Island. The Times Colonist reported that gulls were moving into the downtown core to nest on roofs, to avoid the bald eagles that were increasingly raiding their usual nesting grounds. That's a big change in where people meet gulls, and it's why building managers in Old Town and around the Inner Harbour now deal with nesting colonies overhead.

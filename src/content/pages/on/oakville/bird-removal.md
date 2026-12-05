@@ -10,8 +10,6 @@ A surprising number of our spring calls come in after the furnace repair tech ha
 
 That's the kind of bird removal in Oakville we do most: small birds in the openings on the outside of a house. Dryer vents, bathroom fans, kitchen range hoods, and the intake and exhaust pipes on high-efficiency furnaces and water heaters. The jobs are usually small. But some of those openings carry exhaust gases out of your home, and some of the birds that use them are protected by law, so the order you do things in matters.
 
-Here's how I'd walk you through it if we were standing on the side lawn looking at your vents: which birds move in, why each kind of vent is its own problem, what you're allowed to touch and when, how we clear it out, and what stops the same pair from coming back next spring.
-
 ## The birds that go for vents
 
 **European starlings** are the ones I find most. They're glossy, speckled, loud, and they nest in holes. A dryer hood or bathroom vent looks a lot like the tree cavity a starling would use in the woods, only drier. They pack the duct with grass and straw and come back to the same opening every year if it's still open.

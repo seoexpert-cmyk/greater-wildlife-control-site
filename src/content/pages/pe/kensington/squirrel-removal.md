@@ -10,8 +10,6 @@ Drive out of Kensington in any direction and you'll pass woodlots and rows of tr
 
 What you won't find here is the big eastern grey squirrel that's so common in Ontario and the northeastern U.S. Greys have never been part of Prince Edward Island's wildlife. Kensington's squirrels are reds and, less often, northern flying squirrels.
 
-Here's how squirrels get into homes and farm buildings around Kensington, how to tell which one you have, and how we get them out.
-
 ## Which squirrels live around Kensington
 
 **Red squirrels.** The squirrel every Islander knows. It appears on Parks Canada's list of PEI mammals and on the Province's furbearer list. A study of PEI's historical mammal records found three squirrel species living on the Island and noted the grey squirrel's total absence. Red squirrels are about half the size of a grey, rusty red with a white belly and a white ring around the eye.
@@ -59,7 +57,7 @@ Red squirrels are busy during the day, especially in the morning. You'll hear fa
 
 ## How we get squirrels out
 
-There's more about our method on our [squirrel removal service](/services/squirrel-removal) page. Here's how a Kensington job goes.
+There's more about our method on our [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Map the openings
 

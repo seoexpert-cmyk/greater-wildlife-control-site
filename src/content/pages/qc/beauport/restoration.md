@@ -10,8 +10,6 @@ Red squirrels are hoarders. Where grey squirrels scatter their food, red squirre
 
 The other half of the work is in the borough's oldest houses. Along Avenue Royale, the Beauport heritage site holds hundreds of buildings of heritage interest. Their attics were built long before modern insulation and vapour barriers, and they've often been upgraded in pieces over the years. When an animal gets into one of those attics, the cleanup has to respect what's there and still leave the space working properly for a Quebec winter.
 
-Here's what restoration looks like in Beauport, the risks Quebec health authorities point to, and how we put an attic back together.
-
 ## What we find in Beauport attics
 
 **Red squirrel nests and caches.** Shredded insulation and vapour barrier, droppings and urine, plus food stores. Caches can attract insects and mice once the squirrel is gone.

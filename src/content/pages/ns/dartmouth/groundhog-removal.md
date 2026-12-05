@@ -10,8 +10,6 @@ The groundhog is one of the few animals in Nova Scotia that truly hibernates. Th
 
 Dartmouth has a lot of the edge habitat groundhogs like. The wildlife park calls them a familiar sight in fields, fence rows and rock piles. In Dartmouth, that translates into the grassy margins of trails and greenways, the open land beside new construction, rock-filled slopes at the back of subdivision lots, and the long strips of lawn that run behind houses near the lakes.
 
-Here's how groundhogs end up under Dartmouth decks, why their burrows cause problems, and how we move them out humanely.
-
 ## Where groundhogs settle in Dartmouth
 
 **The canal greenway and trail edges.** The Shubie Canal Greenway and the trails around Shubie Park and the lakes have grassy, sunny edges with brush nearby. That's good groundhog habitat, and yards that back onto it see more of them.

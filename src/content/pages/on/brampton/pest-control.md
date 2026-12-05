@@ -10,7 +10,7 @@ Brampton has been building outward for decades, and the mice notice. Mount Pleas
 
 Older parts of the city have a different pattern. Bramalea, built from the 1960s, has houses that are now well past fifty, with foundations, weep holes and garage seals that have opened up over time. Downtown and Churchville have older homes still.
 
-So pest control in Brampton isn't one story. It's about what's next to your house and what the house is made of. Here's how we approach it.
+So pest control in Brampton isn't one story. It's about what's next to your house and what the house is made of.
 
 ## What's bugging Brampton homes
 

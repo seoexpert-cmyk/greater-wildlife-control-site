@@ -59,7 +59,7 @@ That's also why the spring melt brings so many calls. A fox that started digging
 
 ## How we deal with dens and odours
 
-You can read our general approach on the [skunk removal service](/services/skunk-removal) page. In Massey Drive, here's how it goes.
+You can read our general approach on the [skunk removal service](/services/skunk-removal) page.
 
 ### 1. Find out what it is
 

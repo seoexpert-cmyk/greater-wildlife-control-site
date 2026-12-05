@@ -59,7 +59,7 @@ We close openings with galvanized steel mesh, metal flashing and concrete patchi
 
 ### 5. Take away the attraction
 
-We clean up, and we walk you through what drew the animal in, whether it's garbage, salt on wood, pet food or a gap under the deck.
+We clean up, and we go over what drew the animal in, whether it's garbage, salt on wood, pet food or a gap under the deck.
 
 ## The rules and the health risks
 

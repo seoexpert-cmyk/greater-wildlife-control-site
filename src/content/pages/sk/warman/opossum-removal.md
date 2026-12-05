@@ -10,7 +10,7 @@ I'll start with the honest answer: wild opossums don't live in Warman, or anywhe
 
 That doesn't mean whatever you saw wasn't real. Warman has grown quickly, and plenty of people moving here come from places where opossums are a normal sight. When a grey, long-tailed animal shows up on a doorbell camera or scurries under a shed, "opossum" is the first word that comes to mind.
 
-So this page is about the animals that actually get mistaken for opossums around Warman, how to tell them apart, and how we deal with each one. The good news is that every one of them leaves clues, and once we know which animal it is, the fix is usually straightforward.
+So this page is about the animals that actually get mistaken for opossums around Warman, how to tell them apart, and how we deal with each one. Every one of them leaves clues, and once we know which animal it is, the fix is usually straightforward.
 
 ## Why the mix-up happens in Warman
 

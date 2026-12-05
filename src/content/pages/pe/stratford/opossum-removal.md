@@ -10,7 +10,7 @@ Stratford has gained a lot of new residents in recent years, and some of them co
 
 The Virginia opossum is the only opossum in Canada, and its range here is southern Ontario, southern Quebec and the southwest corner of British Columbia. It doesn't occur in Atlantic Canada. Nobody brought it to the Island the way raccoons and skunks were brought for fur farming, and it couldn't have crossed the Northumberland Strait on its own.
 
-That still leaves an animal under your deck. Here's what it probably is in Stratford, how to tell, and what we do about it.
+That still leaves an animal under your deck.
 
 ## What the records show
 
@@ -57,7 +57,7 @@ A raccoon climbs, so the problem may extend to the roof and attic. A skunk stays
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live. In Stratford, here's what happens.
+Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live.
 
 ### 1. Confirm the species
 
@@ -90,4 +90,4 @@ We remove droppings and nest material with protective gear and HEPA filters, and
 
 ## Book an inspection in Stratford
 
-If something is living under your deck or raiding your green cart, we'll tell you honestly what it is and deal with it the right way. We serve Stratford and the [Greater Charlottetown Area](/pe/greater-charlottetown-area). For the animal you most likely have, see our [Stratford raccoon removal](/pe/stratford/raccoon-removal) page.
+If something is living under your deck or raiding your green cart, we'll tell you plainly what it is and deal with it the right way. We serve Stratford and the [Greater Charlottetown Area](/pe/greater-charlottetown-area). For the animal you most likely have, see our [Stratford raccoon removal](/pe/stratford/raccoon-removal) page.

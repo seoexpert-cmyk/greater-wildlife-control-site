@@ -10,8 +10,6 @@ An attic in Saint John has a harder life than most. The city sits on the Bay of 
 
 Restoration is the work that comes after the animal is out and the entry is sealed: removing what it contaminated, repairing what it damaged and putting the space back so it stays dry and clean.
 
-Here's how that works in Saint John homes, and what you should know about the health risks involved.
-
 ## Why damp makes animal damage worse
 
 Animal urine and droppings add moisture and organic material to insulation. In a dry attic that's bad enough. In a damp one, it's worse. Soaked insulation stays wet longer, smells stronger and can support mould growth on the wood beside it.

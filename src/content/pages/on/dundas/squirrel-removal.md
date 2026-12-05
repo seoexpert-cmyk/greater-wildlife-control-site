@@ -53,7 +53,7 @@ Squirrels aren't a major disease concern for most homeowners, but the damage the
 
 ## Our process for Dundas homes
 
-You can read more about the general approach on our [squirrel removal service](/services/squirrel-removal) page. Here's how it plays out on a typical Dundas house.
+You can read more about the general approach on our [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Full roof and attic inspection
 

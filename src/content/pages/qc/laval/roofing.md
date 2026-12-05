@@ -28,7 +28,6 @@ Our repairs respect those forms. We rebuild what was there and armour it, rather
 
 Location plays a part. Houses near Bois Papineau, Bois de l'Équerre or the wooded banks of the two rivers have more squirrels and raccoons passing every night, and the damage I see there tends to be repeated: a corner patched with plywood one year, chewed open again the next. The fix has to be stronger than the animal, not just cover the hole.
 
-
 - **Soffit corners:** Where two runs of soffit meet at a hip, the panels flex and a squirrel or raccoon can open them up.
 - **Fascia behind the eavestrough:** Rotten fascia boards are easy to chew. The eavestrough hides the damage until it's large.
 - **Roof vents:** Plastic and thin metal box vents are chewed or torn off. Raccoons sometimes rip one out in a night.

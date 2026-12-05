@@ -10,8 +10,6 @@ Most bird problems in Mount Pearl start at a vent. A dryer vent with a flap that
 
 The result is usually noise first: rustling and scratching in the wall, then a chorus of peeping once the eggs hatch. Sometimes it's a smell, or a dryer that suddenly takes twice as long to dry a load because the vent is packed with grass.
 
-Here's how we handle birds in Mount Pearl homes, what federal law says about nests, and how to stop the same vent from filling up next spring.
-
 ## Which birds end up in Mount Pearl walls
 
 **European starlings** are the most frequent vent nesters I deal with. They're glossy, dark and noisy, and they'll pack a vent duct with twigs, grass and litter.

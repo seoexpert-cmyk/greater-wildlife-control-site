@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Skunks rarely end up in a Beauport attic. They're poor climbers and stay close to the ground. What they do find, all over the borough, is the space under things: a deck, a back porch on posts, a shed sitting on blocks, a crawl space with a loose panel. The first sign is usually the smell drifting in through a basement window, or a dog that comes back from the yard much less welcome than it left.
 
-Most of my skunk calls here come from the neighbourhoods built in the 1960s and 1970s, when Beauport changed from farmland to a bedroom suburb. Those lots have decks and sheds that were built fast and have settled over the years, and the soil underneath is easy to dig. Here's what I look for, how the season changes the job, and what Quebec allows you to do.
+Most of my skunk calls here come from the neighbourhoods built in the 1960s and 1970s, when Beauport changed from farmland to a bedroom suburb. Those lots have decks and sheds that were built fast and have settled over the years, and the soil underneath is easy to dig.
 
 ## Why skunks settle in Beauport yards
 

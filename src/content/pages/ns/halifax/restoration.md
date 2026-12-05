@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Getting an animal out of a Halifax attic is only half the job. What it leaves behind is the part that can make a house smell, hold moisture or make someone sick. A raccoon that spent one winter over your bedroom can leave a latrine, packed-down insulation and torn vapour barrier. A bat colony leaves guano that builds up in the same corner year after year.
 
-Restoration is the cleanup and repair that follows removal. Here's what that looks like in Halifax houses, which run from century-old wood frame on the peninsula to newer homes with blown-in insulation in the suburbs.
+Restoration is the cleanup and repair that follows removal.
 
 ## What animals leave behind
 

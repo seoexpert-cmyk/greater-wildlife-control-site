@@ -6,11 +6,9 @@ path: "/ab/cochrane/opossum-removal"
 source: "Claude draft"
 ---
 
-Here's the short answer: Cochrane has no wild opossums. Canada's only opossum, the Virginia opossum, lives in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. It's slowly moving north, but it's nowhere near the foothills of Alberta, and a winter at nearly 1,200 metres would be rough on an animal with a naked tail and thin ears.
+Cochrane has no wild opossums. Canada's only opossum, the Virginia opossum, lives in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. It's slowly moving north, but it's nowhere near the foothills of Alberta, and a winter at nearly 1,200 metres would be rough on an animal with a naked tail and thin ears.
 
 Cochrane does, though, have a long list of other animals that shuffle around at night, hide under sheds and make people wonder what they just saw. Being on the edge of the foothills means more wildlife in town than in most places this close to Calgary. Some of those animals look a lot like an opossum in a quick flashlight beam.
-
-Here's what you most likely saw, how to tell them apart, and how we handle each one.
 
 ## Why there are no opossums in the foothills
 

@@ -10,8 +10,6 @@ If you live in Moncton, you've probably heard the city's least favourite nicknam
 
 They're not the only one. Carpenter ants work on damp sills and porches, wasps build in wall cavities every summer, and cluster flies crawl out of upstairs windows on the first warm days of spring.
 
-Here's how pest control works in Moncton: who's responsible for what, where pests get into local homes, and how we deal with them without fogging your house.
-
 ## What the City handles and what you handle
 
 The City of Moncton controls rodents on City property and in the street right-of-way. On your own lot, rodent control is the landowner's job. That surprises a lot of people who see a rat cross the sidewalk and assume someone will come.

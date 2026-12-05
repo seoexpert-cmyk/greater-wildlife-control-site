@@ -10,8 +10,6 @@ The City of Surrey's advice on rats and mice includes one number that sums up ho
 
 Surrey has a huge range of buildings to seal. New townhouses and detached homes in Clayton and Grandview. Older ranchers and split-levels in Newton, Fleetwood and Guildford. Farmhouses, barns and outbuildings in Cloverdale and South Surrey. Each one leaks in different places.
 
-Here's how we handle pests across Surrey, and the rules that shape what we can use.
-
 ## Where Surrey's pests come from
 
 **Farm edges.** Much of south and east Surrey is farmland along the Serpentine and Nicomekl rivers. Mice and rats live in field margins, hedgerows and barns, and move into houses as the weather turns.

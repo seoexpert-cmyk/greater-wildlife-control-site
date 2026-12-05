@@ -10,8 +10,6 @@ Markham was farm country long before it was a suburb. By the 1850s most of the o
 
 That's the heart of most groundhog removal calls I get in Markham. A groundhog wants open ground with a forest edge nearby, soft soil to dig in, and plenty of clover and grass. A brand new backyard at the edge of a field, with a deck and a garden shed, gives it all of that plus a roof.
 
-Here's how to tell what's going on, when the work can safely be done, and how we keep a groundhog from digging back in.
-
 ## Why Markham's edges are groundhog country
 
 Parks Canada describes the groundhog in Rouge National Urban Park as an animal of open fields and forest edges. Markham has a lot of both, and they're getting closer to people's houses.
@@ -57,7 +55,7 @@ Timing is everything with a groundhog job. Get it wrong and you either trap babi
 
 ## How we evict a groundhog in Markham
 
-We use eviction and dig-proofing rather than trapping. The [groundhog removal service page](/services/groundhog-removal) covers the general method; here's how it goes on a Markham property.
+We use eviction and dig-proofing rather than trapping. The [groundhog removal service page](/services/groundhog-removal) covers the general method. On a Markham property it goes like this.
 
 ### 1. Find every hole
 

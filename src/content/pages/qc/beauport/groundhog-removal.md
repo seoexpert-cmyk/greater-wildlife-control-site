@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Beauport was farm country for more than three hundred years. The land stayed mostly agricultural until the middle of the 20th century, when subdivisions spread over the fields in the 1960s and 1970s. Groundhogs did well on those farms, and many of them simply stayed when the houses went up. Today they dig under sheds, decks and garden beds across the borough, and on the banks along the river corridors.
 
-A groundhog isn't dangerous the way a raccoon in the attic can be, but a burrow under a shed or a foundation slab can do real damage over time. Here's how to spot one, what Quebec allows, and how we move a groundhog out for good.
+A groundhog isn't dangerous the way a raccoon in the attic can be, but a burrow under a shed or a foundation slab can do real damage over time.
 
 ## Why groundhogs like Beauport
 

@@ -10,8 +10,6 @@ A lot of Burnaby houses back onto trees. Lots in Capitol Hill, Westridge, Forest
 
 Forest-edge living shapes most of the pest work we do here. Ants and wasps come from the woods. Mice and rats come along the fence lines and woodpiles. Damp from the trees and the rain keeps wood soft enough for insects to move into.
 
-Here's how we handle the pests that come with Burnaby's trees, and the rules that apply.
-
 ## Why the forest edge matters
 
 The province's guide to household pests says about 80% of carpenter ant main nests are outdoors in rotting wood, with satellite nests in nearby homes. That's the pattern on a Burnaby lot that backs onto Central Park, Robert Burnaby Park or the slopes of Burnaby Mountain: the colony lives in a stump or fallen log, and the house is an outpost.

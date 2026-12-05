@@ -69,7 +69,7 @@ Raccoons pick one or two spots as a toilet. Squirrels go wherever they please. E
 
 The health side matters too. Raccoon droppings can carry roundworm eggs that last a long time and are dangerous if they're breathed in or swallowed. This isn't a job for a dust mask from the hardware store and a box of garbage bags.
 
-Here's what we do:
+What we do:
 
 - Bag and remove soiled insulation and nesting
 - Clean and disinfect the wood framing and the underside of the roof deck
@@ -78,8 +78,6 @@ Here's what we do:
 - Make sure the soffit vents are open and baffled so the attic can breathe
 
 ## What a roof repair in Mississauga involves, in order
-
-Here's how a typical job runs.
 
 **Look at the roof and the attic together.** I check every soffit corner, the fascia, all the vents, the plumbing stacks, the chimney flashing, the valleys and anywhere a lower roof meets a wall. Then I go in the attic and look at the wood, the insulation and the light coming through where it shouldn't.
 

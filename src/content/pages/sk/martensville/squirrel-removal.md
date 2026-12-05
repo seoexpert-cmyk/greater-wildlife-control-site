@@ -10,7 +10,7 @@ When someone in Martensville tells me they have a squirrel problem, the first th
 
 This page is about red squirrels. They're small, rusty brown with a white belly and a white ring around the eye, and they're loud. They also don't hibernate, so a red squirrel that moves into your attic in October is going to be up there, active, all winter long.
 
-Martensville is a young, fast-growing city on former farmland, and that shapes where red squirrels show up and how they get in. Here's what I look for and how we deal with it.
+Martensville is a young, fast-growing city on former farmland, and that shapes where red squirrels show up and how they get in.
 
 ## Where red squirrels live around Martensville
 
@@ -55,7 +55,7 @@ Red squirrels are good climbers and very good chewers. Rodent teeth never stop g
 
 ## Our removal process
 
-Our approach is laid out on the main [squirrel removal service](/services/squirrel-removal) page. Here's how it plays out on a Martensville house.
+Our approach is laid out on the main [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Find every opening
 

@@ -10,8 +10,6 @@ Vancouver raccoons have it easy. They've got Stanley Park on one end of the peni
 
 The rain is the part people forget. Months of wet weather soften fascia boards, rot the ends of rafter tails and lift the edges of old roofing. A raccoon doesn't need to make a hole when the house has already started one for it.
 
-Here's what I look for in this city, what BC's rules actually say, and how we get raccoons out without leaving babies behind.
-
 ## Where Vancouver raccoons come from
 
 The Park Board says plainly that the park's raccoons have learned to come out in daylight to scavenge and take food from visitors. That's a population that has lost its fear of people, and it doesn't stop at the park boundary. The West End sits right next to it, and raccoons there turn up on balconies, roof decks and in the crawl spaces under older houses and low-rises.
@@ -96,4 +94,4 @@ Fall brings a second wave. The City says European chafer beetle damage shows up 
 
 ## Book a raccoon inspection
 
-Whether you're in the West End, Kitsilano, East Van or anywhere across the [Greater Vancouver Area](/bc/greater-vancouver-area), Greater Wildlife Control will find where the raccoon got in, check for kits, move the family out together and seal the house before the next rain gets under it. Until we arrive, don't block the hole and don't go into the attic.
+If you're in the West End, Kitsilano, East Van or anywhere across the [Greater Vancouver Area](/bc/greater-vancouver-area), Greater Wildlife Control will find where the raccoon got in, check for kits, move the family out together and seal the house before the next rain gets under it. Until we arrive, don't block the hole and don't go into the attic.

@@ -10,8 +10,6 @@ The older roofs in Rothesay are some of the most complicated I work on. A house 
 
 Our roofing work is wildlife-damage repair and prevention. We fix what raccoons, squirrels, bats and birds have damaged on a roof and roofline, and we harden those spots so it doesn't happen again. We don't do full re-roofs. If your roof covering is near the end of its life, we'll tell you plainly.
 
-Here's what that work involves on Rothesay's older houses, and on the newer homes in the parts of town that joined in 1998.
-
 ## Why complex roofs attract animals
 
 Animals look for two things on a roof: a sheltered approach and an opening they can work on without being exposed. Complex roofs give them both.

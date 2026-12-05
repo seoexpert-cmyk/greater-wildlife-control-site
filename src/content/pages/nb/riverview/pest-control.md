@@ -10,8 +10,6 @@ Riverview has more trees in it than most towns its size. Mill Creek Nature Park 
 
 That doesn't mean Riverview is rat-free. It shares a waste system and a riverbank with Moncton and Dieppe, and rats don't respect municipal borders. But the mix is different, and so is the approach.
 
-Here's what I see most in Riverview homes, why, and how we deal with it.
-
 ## Why wooded lots change the pest picture
 
 Trees bring shade, moisture, dead wood and leaf litter. That's carpenter ant habitat. Stumps, old fence posts and fallen limbs at the edge of a lot can hold a parent colony, and the ants send out satellite colonies into the house when they find damp wood there.

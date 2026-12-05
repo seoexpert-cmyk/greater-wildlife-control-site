@@ -57,7 +57,7 @@ Never grab a squirrel by hand. They bite hard, and a cornered one will defend it
 
 ## How we remove grey squirrels from a Victoria home
 
-There's more detail on the [squirrel removal service](/services/squirrel-removal) page. Here's how a typical Victoria job runs.
+There's more detail on the [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Find every opening
 

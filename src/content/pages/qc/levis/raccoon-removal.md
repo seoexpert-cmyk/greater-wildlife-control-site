@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Stand on the terrace in Vieux-Lévis and you're looking straight across the St. Lawrence at Old Quebec. Turn around and you're looking at a very different kind of city. Lévis as it stands today was created in 2002, when ten municipalities merged, among them the old city of Lévis, Charny, Saint-Romuald and Saint-Étienne-de-Lauzon. It's a mix of dense 19th-century streets on the heights, waterfront sectors, newer suburbs and a lot of open land. About 48 percent of the city is farmland and another 36 percent is forest.
 
-That mix is why raccoon calls in Lévis are so varied. A raccoon in a Vieux-Lévis attic and a raccoon in a Saint-Nicolas garage need two different plans. Here's how I approach both, what changes because of rabies in southern Quebec, and what the province lets you do.
+That mix is why raccoon calls in Lévis are so varied. A raccoon in a Vieux-Lévis attic and a raccoon in a Saint-Nicolas garage need two different plans.
 
 ## How the city's layout shapes raccoon problems
 
@@ -51,7 +51,7 @@ One practical note for garages: in the suburban sectors, I often find raccoons i
 
 ## How we evict a raccoon
 
-Every job follows our [raccoon removal service](/services/raccoon-removal) process. Here's what it looks like in Lévis.
+Every job follows our [raccoon removal service](/services/raccoon-removal) process.
 
 ### 1. Find all the ways in
 

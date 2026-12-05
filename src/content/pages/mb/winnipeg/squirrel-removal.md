@@ -55,7 +55,7 @@ Our approach doesn't need any of the risky options. A one-way door lets the squi
 
 ## How we get squirrels out
 
-There's an overview of the method on our [squirrel removal service](/services/squirrel-removal) page. Here's how we run it on a Winnipeg house.
+There's an overview of the method on our [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Find every hole
 

@@ -8,9 +8,7 @@ source: "Claude draft"
 
 On a lot of Hamilton roofs, the weakest point isn't the shingles. It's everything that pokes through them. Chimneys, plumbing stacks, exhaust hoods, box vents, the old roof hatch nobody uses. Every penetration is a seam, and every seam is something a raccoon can pull or a squirrel can chew.
 
-Let me be clear about what this page is. We're not a re-roofing company, and we won't try to sell you a whole new roof. Our roofing work is repairing the damage wildlife does, closing the gaps they used, and fitting the parts of the roof they attack most with materials they can't get through.
-
-Here's what that looks like on Hamilton's housing, from century-old brick in the lower city to the bungalows and two-storeys on the Mountain.
+We're not a re-roofing company, and we won't try to sell you a whole new roof. Our roofing work is repairing the damage wildlife does, closing the gaps they used, and fitting the parts of the roof they attack most with materials they can't get through.
 
 ## The chimney problem in the lower city
 

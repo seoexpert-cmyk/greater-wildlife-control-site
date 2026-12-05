@@ -10,8 +10,6 @@ Groundhogs are edge animals. They want open grass to graze on and cover close by
 
 You may know it as a woodchuck. Either way, it's a native here, and Fundy National Park lists it among its mammals. They're not rare, and they're not going anywhere. What we can do is keep them from setting up house under yours.
 
-Here's how to tell you've got one, why the burrow is the real issue and how we get a groundhog out.
-
 ## Getting to know the neighbour
 
 A groundhog is a big, heavy-set member of the squirrel family. Adults are about the size of a large cat, brown with a frosted look, with a short tail and small round ears. They're out during the day, mostly morning and late afternoon, and they eat grass, clover, dandelions and anything in a vegetable garden.

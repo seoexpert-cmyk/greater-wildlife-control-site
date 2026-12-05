@@ -10,7 +10,7 @@ West St. Paul sits right against Winnipeg's northern edge, on the west side of t
 
 It's also growing fast. The population rose from 5,368 in 2016 to 6,682 in 2021, an increase of about 24.5 percent. That means new homes going up on land that, until recently, was field, bush or riverbank.
 
-The Red River and its tree-lined banks are a wildlife corridor running north out of the city, and creeks like Grassmere Creek feed into it. When new houses are built close to those corridors, animals don't move away. They move in. Here's what I see in West St. Paul, and how I handle it.
+The Red River and its tree-lined banks are a wildlife corridor running north out of the city, and creeks like Grassmere Creek feed into it. When new houses are built close to those corridors, animals don't move away. They move in. Paul, and how I handle it.
 
 ## Which animals cause calls here
 

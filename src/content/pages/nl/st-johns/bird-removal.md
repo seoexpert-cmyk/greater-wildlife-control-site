@@ -10,7 +10,7 @@ Bird calls in St. John's tend to come in a rush every spring. Someone hears scra
 
 The first question I ask isn't how to get the birds out. It's which bird it is. In Canada, that decides what you're allowed to do, and in a harbour city, the answer can be anything from a house sparrow to a gull.
 
-Here's how bird problems show up in St. John's houses, what the federal rules say, and how we clear and protect a building.
+John's houses, what the federal rules say, and how we clear and protect a building.
 
 ## The birds behind most St. John's calls
 

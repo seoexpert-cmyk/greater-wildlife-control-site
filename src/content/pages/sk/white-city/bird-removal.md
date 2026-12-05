@@ -10,8 +10,6 @@ White City was laid out on open pasture, and the birds that live here now are mo
 
 Most bird problems in town come down to a house giving a bird exactly what it wants: a sheltered hole, a ledge, or an open garage. The fix is usually simple. What makes it tricky is that the law treats different birds very differently, and timing matters.
 
-Here's what I find on White City homes, which birds are protected, the health risks, and how we bird-proof a house without breaking the rules.
-
 ## The birds that cause trouble in White City
 
 **European starlings** go for dryer vents, bathroom fan exhausts and any gap in soffit or fascia. They pack the opening with grass and can raise a noisy brood inside the duct.

@@ -10,8 +10,6 @@ Groundhogs like grass, and Sackville has a lot of it. The subdivisions built fro
 
 The trouble starts when the burrow ends up under something you care about. A shed floor settles. A deck post leans. A patio stone sinks. By the time a homeowner notices, the burrow may have been there for a year or more.
 
-Here's how groundhogs live in Sackville, how to tell their burrows from others, and how we get them out for good.
-
 ## Where groundhogs settle in Sackville
 
 The Shubenacadie Wildlife Park, run by the province, says groundhogs are common in fields, fence rows and rock piles. In Sackville, that means a few typical spots.

@@ -10,8 +10,6 @@ In Burnaby, the roof problem usually starts with a tree. Big Douglas-firs, cedar
 
 Our roofing work is about what happens next. We repair the soffit, vents, fascia and flashing that animals damage, and we fit guards that keep them from coming back. We don't replace whole roofs. If your roof is worn out, you need a roofer. If it's been chewed, pried or torn by wildlife, that's us.
 
-Here's how tree cover shapes roof damage in Burnaby, and how we fix it.
-
 ## How trees put animals on Burnaby roofs
 
 The City describes the Burnaby Mountain Conservation Area as about 576 hectares of forested trails with both deciduous and coniferous trees. Central Park, Robert Burnaby Park and the ravines carry that canopy into the neighbourhoods. Grey squirrels and raccoons move through it easily, and they don't stop at the property line.

@@ -32,7 +32,7 @@ Raccoons need three things: a route to travel, food, and a dry den. Burlington o
 
 ## Signs you've got a raccoon
 
-Squirrels and raccoons can sound alike to a homeowner at 2 a.m., but they're different jobs. If the noise is light and quick and mostly in the morning, read our guide to [squirrels in Toronto attics](/on/toronto/squirrel-removal) for what that usually means. For raccoons, here's what I'd look for:
+Squirrels and raccoons can sound alike to a homeowner at 2 a.m., but they're different jobs. If the noise is light and quick and mostly in the morning, read our guide to [squirrels in Toronto attics](/on/toronto/squirrel-removal) for what that usually means. For raccoons, I look for:
 
 - **Heavy night noise:** Thumping, rolling or dragging overhead after dark and again before sunrise.
 - **Damaged roof vents:** A bent, chewed or lifted vent cover, or shingles peeled back along the ridge.
@@ -103,4 +103,4 @@ That's why "drive it to the country" isn't an option, and Burlington's neighbour
 
 ## Book a Burlington inspection
 
-Whether you're in Aldershot, Roseland, Millcroft, Alton Village or anywhere else across the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control can find how the raccoon is getting in, get it out without harming any kits, and seal the house so the next one can't follow. If you have family in the city, our [Toronto raccoon team](/on/toronto/raccoon-removal) follows the same steps there.
+If you're in Aldershot, Roseland, Millcroft, Alton Village or anywhere else across the [Greater Hamilton Area](/on/greater-hamilton-area), Greater Wildlife Control can find how the raccoon is getting in, get it out without harming any kits, and seal the house so the next one can't follow. If you have family in the city, our [Toronto raccoon team](/on/toronto/raccoon-removal) follows the same steps there.

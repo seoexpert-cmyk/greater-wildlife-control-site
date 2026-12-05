@@ -10,8 +10,6 @@ Raccoon work in Brossard changed this year. Raccoon rabies has been spreading th
 
 That actually suits the way we've always preferred to work. A raccoon that's evicted from your roof and blocked from getting back in stays in its own neighbourhood, which is what the province wants, and your house stays closed.
 
-Here's what's going on with rabies around Brossard, why the city's housing gives raccoons so many ways in, and how we get them out.
-
 ## Raccoon rabies around Brossard in 2026
 
 The outbreak started with a case in Saint-Armand in December 2024. A second hot spot showed up near Stanstead in August 2025, and a third appeared in June 2026 around Saint-Anicet in western Montérégie. Quebec's government says cases have risen sharply since the start of 2026, especially in Montérégie, and the regional public health department counted more than 100 rabid raccoons by April 2026.
@@ -39,7 +37,7 @@ The newer side of the city is different. Around Quartier DIX30 and the Solar Uni
 
 ## Signs you're dealing with a raccoon
 
-Raccoons are heavy and they move like it. Here's what usually tips people off:
+Raccoons are heavy and they move like it. What usually tips people off:
 
 - **Heavy thumps after dark:** A slow, heavy walking sound in the ceiling, usually starting after sunset and again before dawn. Squirrels sound lighter and are busy in daylight.
 - **A damaged roof vent:** A box vent that's bent, lifted or missing, often with shingle granules scattered below.

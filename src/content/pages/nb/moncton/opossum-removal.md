@@ -10,7 +10,7 @@ Every so often someone in Moncton calls to say an opossum is living under their 
 
 The Virginia opossum, North America's only marsupial, has a Canadian range limited to southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It hasn't established itself anywhere in Atlantic Canada, and New Brunswick winters are hard on an animal with a bare tail and thin, bare ears. I'm not aware of any established population in the province.
 
-So this page is honest about that. Below, I'll go through the animals people in Moncton most often mistake for an opossum, how to tell them apart, and how we deal with each one.
+So this page is honest about that.
 
 ## Opossums aren't found in New Brunswick
 
@@ -45,7 +45,7 @@ Almost every opossum sighting I hear about in Moncton happened at night, in a ca
 
 Social media plays a part too. Opossums are popular online, and people who grew up in Ontario or the United States know them well. When they see something unfamiliar in a New Brunswick yard, the opossum is the animal that comes to mind.
 
-The good news is that the evidence left behind is much easier to read than a glimpse in the dark. Droppings, tracks and the shape of the hole tell me what's there, and a trail camera can confirm it. I'd much rather spend a few minutes identifying the animal than set up the wrong solution.
+The evidence left behind is much easier to read than a glimpse in the dark. Droppings, tracks and the shape of the hole tell me what's there, and a trail camera can confirm it. I'd much rather spend a few minutes identifying the animal than set up the wrong solution.
 
 ## Health and the law
 

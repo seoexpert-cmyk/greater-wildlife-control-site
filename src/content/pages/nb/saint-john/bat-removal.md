@@ -10,8 +10,6 @@ Bats in a Saint John house are a delicate job, and not because they're hard to g
 
 So when I'm called to a bat problem, I'm not thinking about getting rid of bats. I'm thinking about getting them out of your living space without hurting them, at a time of year when that's safe, and making sure they can't come back in.
 
-Here's what that looks like in this city, with its old brick rows, wood-frame houses and the river close by.
-
 ## Bats that live around Saint John
 
 Six bat species are listed for Fundy National Park, along the coast from here: big brown bat, little brown myotis, northern myotis, silver-haired bat, eastern red bat and hoary bat. The last three mostly roost in trees and migrate. The ones that move into buildings are mainly:

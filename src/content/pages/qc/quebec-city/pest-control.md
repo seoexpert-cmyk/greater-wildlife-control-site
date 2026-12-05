@@ -14,7 +14,7 @@ The rest of the job, for mice, cluster flies, ladybugs, spiders and earwigs, is 
 
 ## What the city lists as common pests
 
-The City of Québec's pest control page covers spiders, ladybugs, carpenter ants, field and pavement ants, wasps, cluster flies, earwigs and mice. Here's how each one shows up in local homes.
+The City of Québec's pest control page covers spiders, ladybugs, carpenter ants, field and pavement ants, wasps, cluster flies, earwigs and mice.
 
 **Carpenter ants.** The city notes they only nest in damp or decayed wood. Old wooden galleries on Limoilou plexes, porches, window frames and sill plates that have taken years of snowmelt are typical.
 

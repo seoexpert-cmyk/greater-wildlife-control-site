@@ -8,7 +8,7 @@ source: "Claude draft"
 
 In Massey Drive, the two animals that leave the biggest messes in attics are red squirrels and bats. Squirrels shred insulation and stash food. Bats leave guano that builds up under the same roost year after year. Both can make a house smell, hold moisture and pose health risks long after the animals themselves are gone.
 
-Restoration is the cleanup and repair that follows. Here's how we handle it in Massey Drive, with special care for bats, which are endangered in Newfoundland and Labrador and have been hit hard by white-nose syndrome in this part of the island.
+Restoration is the cleanup and repair that follows.
 
 ## What we clean up in Massey Drive homes
 

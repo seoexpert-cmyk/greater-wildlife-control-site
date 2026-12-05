@@ -10,8 +10,6 @@ Edmonton has been called Canada's magpie capital. Dick Cannings of Bird Count Ca
 
 Magpies are only part of the picture, though. The bird calls I get in Edmonton also involve pigeons on ledges and under decks, starlings and house sparrows in dryer and bathroom vents, and the occasional protected bird nesting somewhere inconvenient. The first question is always the same: which bird is it? That decides what the law lets us do and when.
 
-Here's what's nesting on Edmonton homes, which birds are protected, and how I handle each one.
-
 ## Magpies: Edmonton's loudest neighbours
 
 Magpies are smart, they're bold, and they don't migrate away for the winter. Cannings told CBC that most Canadian bird species have declined over the past 40 years, but magpie numbers have held steady.
@@ -84,4 +82,4 @@ On ledges and beams where pigeons roost, I install spikes, netting or slope cove
 
 ## Book an Edmonton bird inspection
 
-From vent nests in Mill Woods to pigeons on a downtown balcony, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll identify the bird, follow the rules that apply to it and close the opening for good. If the bird is protected and nesting, I'll tell you honestly that the right move is to wait, and plan the work for after the young have flown. Read more about our [bird removal service](/services/bird-removal), or see everything we handle across [Edmonton](/ab/edmonton-wildlife-removal).
+From vent nests in Mill Woods to pigeons on a downtown balcony, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll identify the bird, follow the rules that apply to it and close the opening for good. If the bird is protected and nesting, I'll tell you plainly that the right move is to wait, and plan the work for after the young have flown. Read more about our [bird removal service](/services/bird-removal), or see everything we handle across [Edmonton](/ab/edmonton-wildlife-removal).

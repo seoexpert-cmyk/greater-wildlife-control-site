@@ -10,8 +10,6 @@ On the Halifax peninsula, yards are small and houses sit close together. That ch
 
 Striped skunks don't need much space. A gap under a front step, a hole beside a shed floor or a pocket under a low deck will do. When a mother skunk picks one of those spots in late spring, the whole block knows by the smell soon after.
 
-Here's how skunks live on the peninsula, what Nova Scotia's rules say, and how we move one out without anyone getting sprayed.
-
 ## A skunk's year in Halifax
 
 Nova Scotia's page on nuisance skunks lays out the calendar, and it explains a lot of the calls I get.

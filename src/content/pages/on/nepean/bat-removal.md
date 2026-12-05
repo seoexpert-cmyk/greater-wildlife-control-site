@@ -10,7 +10,7 @@ Bats eat flying insects, and insects hatch over water. Nepean has a lot of water
 
 What bats need besides food is a warm, dry, quiet roost, and that's where houses come in. A 1960s or 1970s attic, with a few small gaps where the roof meets the wall, is exactly that. Ontario's guidance is to seal any gap wider than about 5 mm, which tells you how little space a bat needs.
 
-Bat work is the one job where getting the timing wrong can kill an entire colony, or break the law. Here's how we do it in Nepean.
+Bat work is the one job where getting the timing wrong can kill an entire colony, or break the law.
 
 ## Which bats end up in Nepean homes
 
@@ -82,4 +82,4 @@ Once we're sure the roost is empty, we take the devices down and seal those last
 
 ## Book a bat inspection in Nepean
 
-Whether you're near the Rideau River, along the Jock in Barrhaven, or beside Stony Swamp in Bells Corners, we'll time the work properly, protect the bats and make sure they don't get back in. Bat calls from anywhere in [the Ottawa area](/on/greater-ottawa-area) get the same careful timing, and our [wildlife services for Nepean](/on/nepean-wildlife-removal) cover the other animals too.
+If you're near the Rideau River, along the Jock in Barrhaven, or beside Stony Swamp in Bells Corners, we'll time the work properly, protect the bats and make sure they don't get back in. Bat calls from anywhere in [the Ottawa area](/on/greater-ottawa-area) get the same careful timing, and our [wildlife services for Nepean](/on/nepean-wildlife-removal) cover the other animals too.

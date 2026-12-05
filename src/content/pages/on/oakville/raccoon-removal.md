@@ -10,8 +10,6 @@ Some of the nicest houses in Oakville are the hardest ones to keep a raccoon out
 
 The rest happens up north. The newer streets in Palermo, Joshua Creek and Iroquois Ridge don't have old wood to tear at, but they have plastic roof vents, vinyl soffit and stone veneer that a raccoon can climb about as easily as you'd climb a ladder. And no matter which end of town you're in, you're never far from the Sixteen Mile Creek or Bronte Creek valleys. Raccoons sleep down there during the day and walk up into the neighbourhoods once it's dark.
 
-So here's what I'd want you to know: what to look and listen for, where they get into houses here, how the time of year decides what we can and can't do, how a job actually runs on your roof, and roughly what it costs.
-
 ## What you'll notice first
 
 Most people hear it before they see a thing. Raccoons are night animals, so the noise starts a little after sunset when one heads out to feed, then comes back in the small hours when it returns to sleep. It's a solid, heavy animal, and you can tell: slow footsteps, something being dragged, the occasional bump against a rafter, sometimes a low purring churr. Squirrels keep daytime hours and weigh a fraction as much. Mice are a faint scratch inside the wall.

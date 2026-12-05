@@ -10,8 +10,6 @@ If any town near Calgary was going to have bats in its attics, it's Cochrane. Th
 
 Bats are also the one animal where the calendar matters more than anything else. In Alberta, there are dates when you can't touch a roost, and the bat most likely to be in your attic is endangered. So when you call us about bats in Cochrane, the first questions are what month it is and which bat it is.
 
-Here's what to know, and how we handle it.
-
 ## Why bats choose Cochrane homes
 
 **The Bow River.** The City of Calgary notes that bats are typically found within about 2 km of rivers, ponds and wetlands. Cochrane is built along the Bow, with Big Hill Creek and other small valleys feeding into it. That's a lot of insect-rich water close to houses. Downstream, Glenbow Ranch Provincial Park protects more than 1,300 hectares along the north bank, so much of the river corridor between Cochrane and Calgary stays undeveloped.
@@ -39,7 +37,7 @@ Here's what to know, and how we handle it.
 
 **Rabies.** Bats are the only animals that carry rabies in Alberta. Every positive animal from 2023 to 2025 was a bat. The province says the overall risk is very low, but any contact counts. If a bat has bitten, scratched or touched a person, call Health Link at 811 or your doctor right away. For a pet, call your vet. The Rabies Hotline is 1-844-427-6847.
 
-**Putting the risk in perspective.** Alberta's numbers help here. Among bats sent in for testing because they seemed sick or had contact with people, about 5 to 10% of big brown bats tested positive. But in samples taken from nursery colonies since 1979, the rate has been about 1 in 1,500. In other words, a healthy colony in your attic is very unlikely to carry rabies. A bat that's on the floor, can't fly, or ends up touching someone is a different story. That's the bat to keep away from and report.
+**Putting the risk in perspective.** Alberta's numbers help here. Among bats sent in for testing because they seemed sick or had contact with people, about 5 to 10% of big brown bats tested positive. But in samples taken from nursery colonies since 1979, the rate has been about 1 in 1,500. A healthy colony in your attic is very unlikely to carry rabies. A bat that's on the floor, can't fly, or ends up touching someone is a different story. That's the bat to keep away from and report.
 
 ## How we exclude bats from Cochrane homes
 

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Nearly half of Lévis is farmland. Drive out past the edges of Saint-Nicolas, Saint-Jean-Chrysostome, Pintendre or Saint-Étienne-de-Lauzon and you're among hayfields and pasture within minutes. Groundhogs have lived in those fields for generations. As new streets are built on what used to be farmland, the groundhogs don't leave. They just start digging under the new sheds and decks.
 
-I get groundhog calls from every part of Lévis, but most come from these edge neighbourhoods, where a backyard fence is often the only thing between a vegetable garden and a field. Here's what a groundhog is after, how to spot the burrow, what Quebec's rules allow and how we get it out.
+I get groundhog calls from every part of Lévis, but most come from these edge neighbourhoods, where a backyard fence is often the only thing between a vegetable garden and a field.
 
 ## Why groundhogs thrive in Lévis
 
@@ -50,8 +50,6 @@ The province strongly advises against moving groundhogs elsewhere, since relocat
 The province's advice is to start control in early spring and to close the burrows of removed animals so a new groundhog doesn't move in. That's how we work too.
 
 ## How we remove a groundhog
-
-Here's how our [groundhog removal service](/services/groundhog-removal) handles a Lévis yard.
 
 ### 1. Find every entrance
 

@@ -10,8 +10,6 @@ Bedford has plenty of what a skunk looks for in a home: dry space under a deck, 
 
 Most skunk calls I get in Bedford begin with a smell under the deck, a line of small cone-shaped holes in the lawn, or a dog that came in from the backyard and had a bad night. The answer is rarely a trap. It's figuring out whether the skunk is alone, letting it leave on its own terms, and then closing the space so the next one can't use it.
 
-Here's how skunks live in Bedford, what the law says, and how we get them out without getting sprayed.
-
 ## How skunks spend the year here
 
 Nova Scotia's skunk guidance gives a clear calendar, and it shapes every job.

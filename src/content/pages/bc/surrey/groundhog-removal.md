@@ -6,7 +6,7 @@ path: "/bc/surrey/groundhog-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: groundhogs don't live in Surrey. If you're looking for groundhog removal in Surrey, the animal you've seen is something else, and getting the name right is the first step to fixing the problem.
+Groundhogs don't live in Surrey. If you're looking for groundhog removal in Surrey, the animal you've seen is something else, and getting the name right is the first step to fixing the problem.
 
 The groundhog, or woodchuck, is a BC animal, but not a coastal one. WildSafeBC says it's found across much of mainland BC but is generally absent from the coast and from the dry grasslands of the Interior. Surrey, on the wet coastal lowlands between the Fraser River and Boundary Bay, is outside its range.
 

@@ -63,7 +63,7 @@ That's why we use exclusion. The raccoon leaves on its own, stays in its own ter
 
 ## How we get raccoons out
 
-The method is explained in more detail on our [raccoon removal service page](/services/raccoon-removal). Here's how it goes on a Laval house.
+The method is explained in more detail on our [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Inspect the whole roofline
 
@@ -96,4 +96,4 @@ The door comes off, and the opening gets heavy-gauge galvanized mesh and metal f
 
 ## Book a Laval inspection
 
-Whether you're in Sainte-Rose by the Mille Îles, Laval-des-Rapides by the Prairies or anywhere in between, Greater Wildlife Control serves the whole island and the rest of the [Greater Montreal Area](/qc/greater-montreal-area). We'll find where the raccoon is getting in, get it out humanely, keep the family together and close up the house behind it.
+If you're in Sainte-Rose by the Mille Îles, Laval-des-Rapides by the Prairies or anywhere in between, Greater Wildlife Control serves the whole island and the rest of the [Greater Montreal Area](/qc/greater-montreal-area). We'll find where the raccoon is getting in, get it out humanely, keep the family together and close up the house behind it.

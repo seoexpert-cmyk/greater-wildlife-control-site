@@ -10,8 +10,6 @@ When Bill Teron started building Kanata in the 1960s, he wanted a garden city: h
 
 So a lot of the raccoon calls I take in Kanata come from the older east side, from Beaverbrook and the streets around it, where a branch over the roof does the work a ladder would. The newer parts of Kanata get raccoons too, but the way in is different, and I'll cover that below.
 
-Here's how I find where a raccoon is getting in, what the rabies picture looks like around Ottawa right now, what Ontario law lets anyone do, and how to keep the next one out.
-
 ## Why Kanata's older streets suit raccoons
 
 Raccoons are climbers first. A grey squirrel needs a gap the size of a golf ball. A raccoon needs a branch, a downspout or a corner of brick, and then something it can tear open with its hands.

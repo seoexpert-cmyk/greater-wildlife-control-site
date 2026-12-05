@@ -84,5 +84,4 @@ Spring flooding in West St. Paul can reshape what's going on underground. Burrow
 
 A count of the holes and a note of whether they're near the river or up by the house will help me plan the visit.
 
-
 If something is digging up your yard or under your buildings in West St. Paul or anywhere in the [Greater Winnipeg Area](/mb/greater-winnipeg-area), I'll find out what it is and deal with it properly. For the other animals we handle, see our [West St. Paul wildlife removal](/mb/west-st-paul-wildlife-removal) page.

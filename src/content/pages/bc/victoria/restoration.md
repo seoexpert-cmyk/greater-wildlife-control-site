@@ -10,8 +10,6 @@ Restoration in Victoria comes in two shapes. In the older residential neighbourh
 
 Both need careful cleanup, and both are complicated by the age of the buildings. Victoria's housing stock is old, and the materials inside it aren't always what they seem.
 
-Here's how we clean up and rebuild after wildlife in Victoria, and what's different about doing it here.
-
 ## Downtown: guano on roofs and ledges
 
 In 2013 the Times Colonist reported that gulls were nesting more in Victoria's urban core and on roofs, to get away from bald eagles raiding their traditional nesting sites. The article noted that parents and chicks leave a lot of guano concentrated in one area. Pigeons add to it on the ledges, cornices and window heads of older commercial buildings in Old Town and Chinatown.

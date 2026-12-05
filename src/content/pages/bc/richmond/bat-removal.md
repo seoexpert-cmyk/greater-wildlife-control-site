@@ -10,8 +10,6 @@ Richmond takes its bats seriously. The City says it was the first Lower Mainland
 
 So when a homeowner calls me about bat removal in Richmond, I start from the same place the City does. Bats here are protected, useful and under real pressure. The goal is never to kill them or chase them out mid-summer. It's to get them out of your living space at the right time and give them a reason to stay outside.
 
-Here's how that works, and why the calendar matters more than anything else on a bat job.
-
 ## Ten species on a small, flat delta
 
 Richmond's bat guide says BC has 17 of Canada's 18 bat species, and 10 of them are found in Richmond, including the little brown bat. Acoustic surveys reported in the Richmond News picked up six species around Terra Nova alone.

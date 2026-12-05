@@ -10,8 +10,6 @@ Esquimalt is a harbour town, and harbour towns have birds. Gulls ride the wind o
 
 All that birdlife is part of what makes the Township a nice place to live, right up until a gull starts dive-bombing you on your own roof or a starling packs your dryer vent with straw. Bird removal in Esquimalt starts with working out which bird it is, because that decides what the law lets anyone do about it.
 
-Here's how we approach it in the Township.
-
 ## The birds behind most Esquimalt calls
 
 **Glaucous-winged gulls.** This is the big grey-and-white gull you see everywhere on the south Island. Gulls nest on rooftops, and Esquimalt has plenty of them close to the water: apartment blocks from the 1950s to 1970s, commercial buildings and industrial roofs near the harbour. Once a pair has eggs, they'll defend the roof aggressively, and the chicks stay up there until they can fly.

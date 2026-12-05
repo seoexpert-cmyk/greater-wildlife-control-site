@@ -10,7 +10,7 @@ Cochrane doesn't have groundhogs, but it's easy to see why people think it does.
 
 The big animal on the rocks is a marmot, a close cousin of the groundhog that lives in the mountains and foothills. The digger in your yard is a Richardson's ground squirrel, the gopher of the southern Alberta grasslands. True groundhogs, or woodchucks, live in central and northern Alberta, in field edges and lowland forests, not on the foothill grasslands around Cochrane.
 
-So this page is mostly about gophers, with a word on the other look-alikes. Here's why they're in your yard, what Alberta allows, and how we deal with them.
+So this page is mostly about gophers, with a word on the other look-alikes.
 
 ## Groundhog, marmot or gopher?
 
@@ -73,7 +73,7 @@ We bury mesh under patios, sheds and along walkway edges, line garden beds with 
 
 ### 5. Adjust the yard and check back
 
-Removal alone doesn't last on a property that backs onto open grassland. Young gophers spread out in early summer looking for new ground, and a short, open lawn is an invitation. We walk you through the changes that make your yard less appealing, then check back the following spring, when adults first come up, to catch any new holes early.
+Removal alone doesn't last on a property that backs onto open grassland. Young gophers spread out in early summer looking for new ground, and a short, open lawn is an invitation. We go over the changes that make your yard less appealing, then check back the following spring, when adults first come up, to catch any new holes early.
 
 Our [groundhog removal service](/services/groundhog-removal) page explains how we deal with true groundhogs where they live.
 

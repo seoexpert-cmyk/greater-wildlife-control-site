@@ -10,8 +10,6 @@ Bird calls in Nepean usually start with a sound in the wall. A homeowner in Cent
 
 What we do next depends on what kind of bird it is. That isn't a technicality. Some birds nesting in your house are protected by federal law, and some aren't. Nepean is also surrounded by good bird habitat, from the Rideau River and Jock River to the wetlands of Stony Swamp, so we meet a wider mix of species here than you might expect in a suburb.
 
-Here's how I sort it out and fix it.
-
 ## The birds we deal with most in Nepean
 
 **European starlings.** Starlings nest only in cavities, and the vents on a house are perfect. Dryer vents, bathroom and kitchen exhaust fans, and gable vents with missing screens are their favourites. They can even lift the metal flaps on a vent hood. Nepean has thousands of homes with exterior vents a short reach from the ground or a deck railing, in every era from 1960s bungalows to new townhouses.

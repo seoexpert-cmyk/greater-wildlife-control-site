@@ -10,8 +10,6 @@ In Dieppe's newer neighbourhoods, a skunk problem often starts with the lawn. Fr
 
 The second most common Dieppe skunk call is one I don't get as often in older parts of the region: a skunk stuck in a basement window well. Many newer homes have deep egress wells around basement windows, and a skunk wandering along the foundation at night can fall in and not climb out.
 
-Here's how skunks use Dieppe yards, how to tell you have one, and how we deal with them without anyone getting sprayed.
-
 ## How skunks use Dieppe yards
 
 **Lawns with grubs.** Striped skunks eat a lot of insects, and beetle larvae in lawns are a favourite. In late summer and fall, when grubs are near the surface, skunks dig small cone-shaped holes all over a yard.

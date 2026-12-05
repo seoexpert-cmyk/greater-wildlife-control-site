@@ -65,7 +65,7 @@ Timing matters. We won't exclude bats while the pups can't yet fly. Shutting out
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) uses the same principles everywhere. On a Sackville home, here's how it works.
+Our [bat removal service](/services/bat-removal) uses the same principles everywhere.
 
 ### 1. Inspect and watch the exits
 

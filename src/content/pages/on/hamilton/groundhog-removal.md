@@ -10,7 +10,7 @@ Most people picture Hamilton as a steel town on a harbour. On a map, it's mostly
 
 That matters for groundhogs, because groundhogs live on edges. They want open grass to graze, soft soil to dig in, and something solid nearby to tunnel under. In Hamilton, the line between subdivision and field runs for kilometres, and every house along it is a candidate.
 
-Groundhog calls here come in two flavours: a burrow under a shed or deck in a backyard that borders open land, and a burrow along a foundation or retaining wall that's started to cause real damage. Here's how I deal with both.
+Groundhog calls here come in two flavours: a burrow under a shed or deck in a backyard that borders open land, and a burrow along a foundation or retaining wall that's started to cause real damage.
 
 ## Where groundhogs dig in Hamilton
 

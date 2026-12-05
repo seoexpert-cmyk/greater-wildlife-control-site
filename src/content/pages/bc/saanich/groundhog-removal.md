@@ -43,7 +43,7 @@ The other draw is shelter. Rabbits and rats both like the dry, protected space u
 
 Under BC's Designation and Exemption Regulation, eastern cottontails and European rabbits are both on Schedule C. The province says cottontails can be hunted and trapped in BC.
 
-There's a catch that most people don't know. The same regulation's live-trap-and-release exemption, the one that lets landowners trap some animals on their land and let them go nearby, specifically doesn't apply to eastern cottontails or European rabbits. In other words, you can't just catch rabbits in your Gordon Head yard and drive them out to the Blenkinsop farm fields. Released rabbits just become someone else's problem, and the province already calls cottontails a threat to native species through competition and overgrazing.
+There's a catch that most people don't know. The same regulation's live-trap-and-release exemption, the one that lets landowners trap some animals on their land and let them go nearby, specifically doesn't apply to eastern cottontails or European rabbits. You can't just catch rabbits in your Gordon Head yard and drive them out to the Blenkinsop farm fields. Released rabbits just become someone else's problem, and the province already calls cottontails a threat to native species through competition and overgrazing.
 
 Saanich has its own rule too: the District's Animals Bylaw prohibits feeding rabbits and deer. That includes leaving out food for them on purpose. The province says cottontails breed several times a year, three to eight young at a time, and those young can breed themselves within two or three months. A handful of well-fed rabbits doesn't stay a handful for long.
 

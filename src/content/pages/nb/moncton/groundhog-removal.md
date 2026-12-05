@@ -10,8 +10,6 @@ Groundhogs, also called woodchucks, are found right across New Brunswick, and Mo
 
 Most of my groundhog calls in Moncton come in late spring and early summer. Someone notices a big hole under the shed, a mound of fresh dirt by the deck, or the beans in the garden disappearing one row at a time. A groundhog doesn't climb into the house like a raccoon, but its digging can do real damage.
 
-Here's how to recognize a groundhog problem, what the law says in New Brunswick, and how we get one out and keep it out.
-
 ## Why groundhogs dig in Moncton yards
 
 Groundhogs eat grasses, clover, dandelions and garden vegetables, and they need a safe burrow close to that food. Moncton has plenty of both.

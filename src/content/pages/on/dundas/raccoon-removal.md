@@ -24,7 +24,7 @@ Below is what I look for on Dundas homes in particular, how we get a raccoon out
 
 Take the streets around Melville Street, just north of downtown. The City's heritage study of that area counted 424 properties and found that about three quarters of the buildings went up between 1870 and 1930, with older ones from the 1830s onward clustered at the east end. Queen Anne houses there have irregular roofs, front-facing gables, overhanging eaves and verandahs. There are plenty of small worker's cottages, too.
 
-Here's what that means on a ladder:
+On a ladder, that means:
 
 - **Verandah roofs** give a raccoon a low, easy platform. From there it pulls at the joint where the verandah roof meets the main wall.
 - **Gables and dormers** create valleys and inside corners where soffits were patched more than once over a hundred years.
@@ -48,7 +48,7 @@ If the sound is light and quick and happens in the morning, it's probably a squi
 
 **Roundworm is the bigger day-to-day concern.** Raccoon latrines can hold the eggs of raccoon roundworm, *Baylisascaris procyonis*. The eggs survive for years, and swallowing them, usually from dust on hands, can cause serious harm. We clean latrines with respirators, HEPA vacuums and sealed bags. Please don't sweep one up yourself.
 
-**Rabies.** You probably know Hamilton was the starting point of Ontario's raccoon strain rabies outbreak in 2015. The good news is that the province reported no raccoon strain cases anywhere in Ontario in 2024 or in 2025, and it still drops vaccine baits over Hamilton every August. Don't let that make you careless. Never handle a raccoon, keep pets vaccinated, and if anyone is bitten or scratched, wash the wound with soap and water and see a doctor right away.
+**Rabies.** You probably know Hamilton was the starting point of Ontario's raccoon strain rabies outbreak in 2015. The province reported no raccoon strain cases anywhere in Ontario in 2024 or in 2025, and it still drops vaccine baits over Hamilton every August. Don't let that make you careless. Never handle a raccoon, keep pets vaccinated, and if anyone is bitten or scratched, wash the wound with soap and water and see a doctor right away.
 
 **The law.** Ontario's Fish and Wildlife Conservation Act lets a property owner, or someone working for them, deal with a wild animal that's damaging their property. A live-caught animal must be released within 24 hours and within 1 kilometre of where it was caught. A wildlife removal company can capture and release, but it can't kill. In practice, eviction with a one-way door works better than trapping, because a raccoon let go a kilometre away is still in your neighbourhood.
 

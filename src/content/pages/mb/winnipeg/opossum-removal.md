@@ -6,11 +6,11 @@ path: "/mb/winnipeg/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: you don't have an opossum in Winnipeg. The Virginia opossum is the only opossum in Canada, and its range here stops at southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It's slowly pushing north, but that range doesn't include the Prairies.
+You don't have an opossum in Winnipeg. The Virginia opossum is the only opossum in Canada, and its range here stops at southern and southeastern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It's slowly pushing north, but that range doesn't include the Prairies.
 
 People still search for opossum removal here, and I understand why. You catch a glimpse of a pale, low, shuffling animal in the flashlight, it ducks under the deck, and the internet suggests "opossum." If you moved here from Ontario or the States, it's a natural guess.
 
-The real answer in Winnipeg is almost always one of a handful of other animals. Here's how to tell which one you're dealing with, and how we handle each of them.
+The real answer in Winnipeg is almost always one of a handful of other animals.
 
 ## Why opossums aren't here
 
@@ -78,4 +78,4 @@ We clear out bedding and droppings, treat raccoon latrines properly, and deodori
 
 ## Book a Winnipeg wildlife inspection
 
-If something is living under your deck anywhere in Winnipeg or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), we'll tell you honestly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains how we handle opossums where they do live. For the animals we usually find here, see our [Winnipeg skunk removal](/mb/winnipeg/skunk-removal) page.
+If something is living under your deck anywhere in Winnipeg or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), we'll tell you plainly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains how we handle opossums where they do live. For the animals we usually find here, see our [Winnipeg skunk removal](/mb/winnipeg/skunk-removal) page.

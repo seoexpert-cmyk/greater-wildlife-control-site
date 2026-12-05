@@ -10,8 +10,6 @@ Most skunk calls I get in Stoney Creek start the same way. Someone's dog came in
 
 Skunks do well across Stoney Creek, but I see the most trouble on the Mountain. Upper Stoney Creek grew up on what used to be farmland, and a lot of it still borders farm fields, hedgerows and meadow. New lawns, new decks and old fields side by side are exactly what skunks like.
 
-Here's how I find a skunk den in this part of Hamilton, why rabies is a real concern for skunks here, and how we move them out without anyone getting sprayed.
-
 ## Why skunks live so close to people here
 
 Skunks don't usually dig their own dens. Hinterland Who's Who says they mostly take over old burrows dug by groundhogs, foxes and similar animals, or settle in stumps, rock piles and spaces under houses, porches and cellars. That last part is the problem in a subdivision.
@@ -53,7 +51,7 @@ Skunks are pretty quiet, so you'll usually notice the evidence before you see th
 
 Skunks were a major part of the rabies outbreak that started in Hamilton. Between December 2015 and June 2017, 338 animals tested positive for raccoon-strain rabies in Ontario, and 74 percent were in the Hamilton area. Skunks made up about 30 percent of all cases. The federal report on the outbreak calls them the main spillover species from raccoons.
 
-Cases have dropped a lot since then, and the province reports the outbreak has stayed within 65 km of the first Hamilton case. But Ontario still targets skunks in its baiting and its trap, vaccinate and release work every year. Here's what that means for you:
+Cases have dropped a lot since then, and the province reports the outbreak has stayed within 65 km of the first Hamilton case. But Ontario still targets skunks in its baiting and its trap, vaccinate and release work every year. In practice:
 
 - **Keep your distance from skunks out in daylight** that look wobbly, unafraid or partly paralyzed.
 - **Keep pet vaccines up to date.** Dogs meet skunks far more often than people do.
@@ -65,7 +63,7 @@ On the law: under Ontario's rules, a skunk caught for damaging property has to b
 
 ## How we move skunks out
 
-There's more detail about our approach on our [skunk removal service](/services/skunk-removal) page. Here's what it looks like on a Stoney Creek property.
+There's more detail about our approach on our [skunk removal service](/services/skunk-removal) page.
 
 ### 1. Find the den and every way in
 

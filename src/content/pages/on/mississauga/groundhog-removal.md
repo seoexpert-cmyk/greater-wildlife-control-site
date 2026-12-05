@@ -10,7 +10,7 @@ A groundhog doesn't always live in one place all year. Many keep two homes: a de
 
 That pattern explains a lot of the groundhog removal calls we get here. The city is laced with creek corridors. The Cooksville Creek Trail runs about 3.4 km from south of Rathburn Road down to Lakeshore Road and the Waterfront Trail. The Sawmill Valley Trail heads into a wooded valley off Burnhamthorpe Road West, and Etobicoke Creek runs along part of the city's eastern side. Each of those green strips gives a groundhog shelter, and each one is lined with backyards full of clover, vegetable beds and sheds.
 
-So when a groundhog shows up under your shed in May, it may have walked up from the valley. Here's how to confirm it, when it's safe to move it along, and how to make sure it doesn't dig back in.
+So when a groundhog shows up under your shed in May, it may have walked up from the valley.
 
 ## What a groundhog does to a Mississauga yard
 

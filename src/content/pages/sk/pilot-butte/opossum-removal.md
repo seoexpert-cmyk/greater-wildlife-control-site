@@ -6,7 +6,7 @@ path: "/sk/pilot-butte/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll be straight with you: there are no wild opossums in Pilot Butte. There aren't any anywhere in Saskatchewan. The Virginia opossum is the only opossum in Canada, and its Canadian range is limited to southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia.
+There are no wild opossums in Pilot Butte. There aren't any anywhere in Saskatchewan. The Virginia opossum is the only opossum in Canada, and its Canadian range is limited to southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia.
 
 So why does this page exist? Because people still search for it. Some have moved here from Ontario, where opossums are a normal backyard visitor. Others caught a grainy shape on a doorbell camera at two in the morning: grey, low to the ground, with a long tail. And sometimes a neighbour swears they saw one crossing a back lane.
 
@@ -18,7 +18,7 @@ Opossums are built for mild winters. They don't hibernate and they don't store m
 
 Pilot Butte sits on open plain east of Regina, with long, deep-cold winters and steady wind across flat ground. Without a heated building to hide in all winter, an opossum wouldn't make it here. If one ever did turn up, it would almost certainly be an escaped or released pet, and I'd want to know about it.
 
-The good news is that every animal people mistake for an opossum here is one we deal with regularly, and the fixes for all of them start the same way: find out where it's sheltering, and close that space off.
+Every animal people mistake for an opossum here is one we deal with regularly, and the fixes for all of them start the same way: find out where it's sheltering, and close that space off.
 
 ## What people in Pilot Butte mistake for an opossum
 

@@ -10,8 +10,6 @@ Bats are the one animal where the calendar matters more than anything I do on th
 
 Saskatoon is a good city for bats. The South Saskatchewan River and the Meewasin Valley produce clouds of insects on summer evenings, and the old trees and older houses along the riverbank give bats plenty of places to roost. That's good for the bats and for anyone who hates mosquitoes. It's less good when the roost is in your attic.
 
-Here's what Saskatchewan's rules say, how to tell if you have bats, and how we move them out without harming them.
-
 ## Saskatchewan's bats and why they're protected
 
 The Government of Saskatchewan lists eight bat species in the province. Two of them, the little brown bat and the northern long-eared bat, are listed as endangered under the federal Species at Risk Act. Three migratory tree bats, the eastern red, hoary and silver-haired bats, are noted by the province as under consideration for federal endangered listing. The province notes the silver-haired bat will roost in prairie cities.
@@ -56,7 +54,7 @@ The Government of Saskatchewan says rabies in this province is found most often 
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) page has more on the method. Here's how it runs in Saskatoon.
+Our [bat removal service](/services/bat-removal) page has more on the method.
 
 ### 1. Inspect and watch the exit
 

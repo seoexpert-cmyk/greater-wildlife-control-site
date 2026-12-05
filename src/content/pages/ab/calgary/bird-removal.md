@@ -10,8 +10,6 @@ Bird calls in Calgary come in two very different kinds. The first is the familia
 
 That second one is almost always a northern flicker, a large woodpecker, and it's the call that frustrates homeowners most. It's protected by federal law, and its target is one of the most common wall finishes in the city.
 
-Here's how to tell which bird you have, which ones the law protects, and how we get them out and keep them out.
-
 ## The flicker problem: why Calgary walls get drilled
 
 Plenty of Calgary homes are finished with a stucco system that's a hard coat over foam insulation. To a flicker, a wall like that sounds hollow. In a 2015 CBC report, a stucco contractor explained that the birds go after that hollow drumming sound as part of mating. His Calgary calls had gone from a few a month to 50 or 60. The board of one seniors' complex estimated its repairs at $15,000. CTV has also reported flickers working on wood-sided houses, including a home in Edgemont in the northwest.

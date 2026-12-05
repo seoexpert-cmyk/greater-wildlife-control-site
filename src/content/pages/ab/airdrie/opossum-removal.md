@@ -10,8 +10,6 @@ If you've searched "opossum removal Airdrie," I'll save you some worry. There ar
 
 So why do we still get the question? Lots of people moving to Airdrie come from Ontario, the U.S. or the B.C. coast, where opossums are normal backyard animals. A greyish animal waddling across the lawn at night looks familiar, and an opossum is the first thing that comes to mind.
 
-Here's what that animal is much more likely to be in Airdrie, how to tell them apart, and what we do about each one.
-
 ## Why opossums don't live in Airdrie
 
 Opossums do best in mild, wet climates. Their tails and ears are bare, which makes them easy targets for frostbite. Airdrie sits on open prairie in a region that sees long, cold winters, and nothing in the opossum's known Canadian range comes close.

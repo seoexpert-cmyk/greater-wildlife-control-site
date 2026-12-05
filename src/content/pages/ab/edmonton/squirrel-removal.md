@@ -10,8 +10,6 @@ When a squirrel gets into an Edmonton attic, it's usually a small one with a big
 
 Red squirrels also don't take the winter off. Alberta notes that they don't hibernate, which means the scratching in your ceiling doesn't stop when the snow comes. An Edmonton pest control owner put it well on CBC Radio: every month is squirrel season in this city.
 
-Here's how red squirrels use Edmonton houses, what the rules allow, and how I get them out and keep them out.
-
 ## Which squirrels you'll find in Edmonton
 
 **Red squirrels.** These are the ones I deal with most. Alberta says they prefer mature trees that produce pine or spruce cones. They're active in the daytime, they nest mostly in tree cavities, and they store food in the fall to dig up over winter and spring.

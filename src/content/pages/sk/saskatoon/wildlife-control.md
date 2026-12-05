@@ -10,7 +10,7 @@ The South Saskatchewan River cuts Saskatoon in half, and the Meewasin Valley run
 
 Animals that live in the valley don't stay there. They move up into the older neighbourhoods on the banks, like Nutana, Varsity View, City Park and Caswell Hill, where mature trees, back lanes and older houses give them shelter. In newer areas on the edges, open land and storm ponds bring their own visitors.
 
-The City of Saskatoon says raccoons are common in the city and well adapted to urban areas. Skunks den under sheds and decks. Gophers dig up parks and sports fields. Bats use buildings. Here's how I handle wildlife in Saskatoon from inspection to cleanup.
+The City of Saskatoon says raccoons are common in the city and well adapted to urban areas. Skunks den under sheds and decks. Gophers dig up parks and sports fields. Bats use buildings.
 
 ## Which animals cause Saskatoon calls
 

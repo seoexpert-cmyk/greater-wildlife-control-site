@@ -10,8 +10,6 @@ Most skunk calls I get in Orléans start the same way. Someone lets the dog out 
 
 Skunks are everywhere in the Ottawa area, but they're easiest to find where there's open lawn, soft soil and a dark, dry space at ground level. In Orléans that describes a lot of the newer neighbourhoods south of Innes Road, with their back decks, townhouse porches and prefab sheds.
 
-Here's how I read the signs, how we move a skunk out without a spray, and how to close the space so another one doesn't take its place.
-
 ## Why the south end sees so many skunks
 
 Avalon didn't exist until the late 1990s. Since then it, Notting Gate and the subdivisions around Cardinal Creek have filled in a big piece of the east end. Avalon sits between Innes Road, Mer Bleue Road and Wall Road, on land critics at the time called swampy. That doesn't make it a bad place to live. It does mean a lot of yards with damp, easy-digging soil, close to open fields and the Greenbelt.
@@ -56,7 +54,7 @@ That last part gets misread. It means you can close a den. It doesn't mean you s
 
 ## How we get a skunk out
 
-Our [skunk removal service](/services/skunk-removal) page explains the general method. Here's how it works on a typical Orléans deck or porch.
+Our [skunk removal service](/services/skunk-removal) page explains the general method.
 
 ### 1. Find every opening
 

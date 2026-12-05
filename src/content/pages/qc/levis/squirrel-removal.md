@@ -8,7 +8,7 @@ source: "Claude draft"
 
 More than a third of Lévis is forest. That figure surprises people who only know the city from the ferry or Highway 20, but drive the back roads of Saint-Nicolas, Saint-Jean-Chrysostome or Pintendre and you'll see woodlots right behind the newer subdivisions. Squirrels live in those trees, and when the woods end at someone's backyard, the nearest roof becomes part of their territory.
 
-I handle squirrel calls all over Lévis, from century-old houses in Vieux-Lévis and Lauzon to brand-new builds on former farmland. The squirrel and the house both change from one sector to the next, so the plan does too. Here's what I look for and how we solve it.
+I handle squirrel calls all over Lévis, from century-old houses in Vieux-Lévis and Lauzon to brand-new builds on former farmland. The squirrel and the house both change from one sector to the next, so the plan does too.
 
 ## Which squirrels, and why Lévis suits them
 
@@ -48,8 +48,6 @@ Quebec's *Act respecting the conservation and development of wildlife* covers sq
 The province also asks people not to relocate squirrels. A moved squirrel can carry disease and parasites into a new area and has to fight resident squirrels for food. Meanwhile, the empty territory at your house gets claimed by the next squirrel. Provincial guidance on grey squirrels goes as far as calling capture inefficient, even when it's repeated, and recommends exclusion instead.
 
 ## How we get squirrels out of a Lévis house
-
-Here's how our [squirrel removal service](/services/squirrel-removal) works on a typical job.
 
 ### 1. Inspect from the ground up
 

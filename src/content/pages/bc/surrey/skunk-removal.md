@@ -10,8 +10,6 @@ A skunk doesn't want your attic. It wants the dark, dry gap under something: a d
 
 Most people find out they have a skunk the obvious way: the smell under the floor at night, or a dog that comes back from the yard and can't come inside. By then the skunk has often been there a while.
 
-Here's what to look for, what BC's rules say, why the rabies picture in BC is a little different now, and how we move a skunk out without trapping it.
-
 ## Where skunks settle in a Surrey yard
 
 WildSafeBC says skunks prefer dens that another animal has already dug, or existing crevices under porches and buildings. They're not big diggers if they don't have to be. So the question I ask on every Surrey job is: what's already hollow on this lot?

@@ -10,7 +10,7 @@ Cornwall's population grew by almost 23 per cent between 2016 and 2021, and a lo
 
 It isn't. There are no wild opossums on Prince Edward Island. The Virginia opossum, Canada's only marsupial, reaches only southern Ontario, southern Quebec and the southwest corner of British Columbia. It doesn't occur in Atlantic Canada, and nobody ever brought it to the Island.
 
-That doesn't mean you're imagining things. Something is under your deck or in your shed. Here's what it probably is in Cornwall, how to tell, and how we handle it.
+That doesn't mean you're imagining things. Something is under your deck or in your shed.
 
 ## Why PEI has no opossums
 
@@ -59,7 +59,7 @@ We focus on finding where they're living and getting in, removing what's feeding
 
 ## How we handle the animal that's really there
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live. In Cornwall, here's what we do.
+Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live.
 
 ### 1. Identify the animal
 
@@ -92,4 +92,4 @@ We remove droppings and nesting material with protective gear and HEPA filters.
 
 ## Book an inspection in Cornwall
 
-If something is living under your deck or in your shed, we'll tell you honestly what it is and deal with it the right way. We work in Cornwall and across the wider [Greater Charlottetown Area](/pe/greater-charlottetown-area). For the animal you most likely saw, see our [Cornwall raccoon removal](/pe/cornwall/raccoon-removal) page.
+If something is living under your deck or in your shed, we'll tell you plainly what it is and deal with it the right way. We work in Cornwall and across the wider [Greater Charlottetown Area](/pe/greater-charlottetown-area). For the animal you most likely saw, see our [Cornwall raccoon removal](/pe/cornwall/raccoon-removal) page.

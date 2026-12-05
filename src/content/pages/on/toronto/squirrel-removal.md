@@ -10,7 +10,7 @@ Squirrels are early risers. If the noise in your ceiling starts right around fir
 
 Squirrel removal in Toronto is steady work for us because this city is built for them. You've got big old trees on nearly every residential street, houses packed close together, and a lot of rooflines that have been through fifty or a hundred winters. A squirrel can go from a maple branch to your eavestrough in one jump and be chewing on your soffit five minutes later.
 
-I'm going to walk you through how to tell it's squirrels and not something else, where they get in on a typical Toronto house, why baby season changes how we do the job, what removal and cleanup actually involve, and what it tends to cost. No poison, no trapping as the first move. Just getting them out and making sure the house stays closed.
+I'm going to go over how to tell it's squirrels and not something else, where they get in on a typical Toronto house, why baby season changes how we do the job, what removal and cleanup actually involve, and what it tends to cost. No poison, no trapping as the first move. Just getting them out and making sure the house stays closed.
 
 ## So how do you know it's squirrels?
 
@@ -20,7 +20,7 @@ A lot of people only hear squirrels for a few minutes a day, which is why they p
 
 <!-- generic anecdote: confirm or replace with a real job -->
 
-Here's what else to watch and listen for:
+Other things to watch and listen for:
 
 - Fast, light scampering or rolling sounds in the attic or ceiling, mostly in the morning and late afternoon
 - Chirping or squeaking during baby season, roughly February to March and again June to July
@@ -83,7 +83,7 @@ Sometimes the litter is tucked somewhere awkward, like behind a knee wall, deep 
 
 ## How squirrel removal in Toronto works, start to finish
 
-Here's what happens when you call us about squirrels:
+When you call us about squirrels:
 
 1. **The phone call.** We'll ask what the noise sounds like, what time of day you hear it, how old the house is, and whether you've noticed any damage outside. That usually tells us the animal and roughly where it's getting in before we even arrive.
 

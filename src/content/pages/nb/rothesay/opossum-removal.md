@@ -10,7 +10,7 @@ Opossums don't live in Rothesay, or anywhere in New Brunswick. Their range in Ca
 
 So if you've spotted what looked like an opossum, the honest answer is that it was something else. That's not a brush-off. Something is clearly using your yard, deck or garage, and figuring out what it is comes first, because each animal needs a different fix.
 
-In Rothesay, the clues are often right there in the snow, the mud by the shore or the sand in a garden bed. Here's how to read them and what we do once we know.
+In Rothesay, the clues are often right there in the snow, the mud by the shore or the sand in a garden bed.
 
 ## Why opossums aren't part of the picture
 

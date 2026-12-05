@@ -10,7 +10,7 @@ In Martensville, garbage and recycling go out every other week, and green bin co
 
 The other side of pest control here is the countryside. Martensville is ringed by farmland. When the crops come off and the nights get cold, the mice that spent the summer in the fields start heading for warm buildings. A new house on the edge of the city is often the first one they reach.
 
-So most of my pest work in Martensville comes down to two jobs: keeping food away from pests, and keeping pests out of the house. Here's how I approach it.
+So most of my pest work in Martensville comes down to two jobs: keeping food away from pests, and keeping pests out of the house.
 
 ## The pests I deal with in Martensville
 

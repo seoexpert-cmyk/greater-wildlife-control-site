@@ -10,7 +10,7 @@ Saint John is a rocky city. Rockwood Park alone is part of the Stonehammer UNESC
 
 On a hillside city full of old houses, there's no shortage of those. Porches on posts, steps built over open frames, sheds sitting on blocks, and decks on the downhill side of a sloping lot all leave a dry, sheltered gap at ground level. That's where most skunks I'm called about in Saint John are living.
 
-Read on for the signs, the rabies picture for skunks in this province, and our no-trap method for getting one out.
+
 
 ## Where skunks settle in Saint John
 
@@ -47,7 +47,7 @@ A skunk that's out in daylight, stumbling, circling or showing no fear of people
 
 ## How we get skunks out
 
-Our [skunk removal service](/services/skunk-removal) page has the general method. Here's how we do it on Saint John properties.
+Our [skunk removal service](/services/skunk-removal) page has the general method.
 
 ### 1. Find every opening
 

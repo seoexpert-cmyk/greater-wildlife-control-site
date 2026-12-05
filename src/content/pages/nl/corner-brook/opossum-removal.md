@@ -63,7 +63,7 @@ If you use poison bait outdoors, it has to be in a locked, tamper-proof station 
 
 ## How we handle rats and other look-alikes
 
-There's more detail on our [opossum removal service](/services/opossum-removal) page. In Corner Brook, here's what we do.
+There's more detail on our [opossum removal service](/services/opossum-removal) page.
 
 ### 1. Confirm the animal
 

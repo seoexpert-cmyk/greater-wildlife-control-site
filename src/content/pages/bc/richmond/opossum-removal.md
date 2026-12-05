@@ -6,9 +6,9 @@ path: "/bc/richmond/opossum-removal"
 source: "Claude draft"
 ---
 
-Let me be straight about opossums in Richmond. They're possible, but I can't tell you they're common, because I haven't found a source that says so.
+They're possible, but I can't tell you they're common, because I haven't found a source that says so.
 
-Here's what is documented. The province says the Virginia opossum's range in BC includes the Lower Mainland and the Fraser Valley, and lists it as an invasive species under provincial containment. Next door in Delta, police were called to pull a hissing opossum out of a shower in a Ladner home in 2018. Ladner is just across the South Arm from Steveston. On the other hand, the City of Richmond publishes wildlife guides on thirteen subjects, from raccoons and skunks to beavers and barn owls, and none of them is about opossums.
+The province says the Virginia opossum's range in BC includes the Lower Mainland and the Fraser Valley, and lists it as an invasive species under provincial containment. Next door in Delta, police were called to pull a hissing opossum out of a shower in a Ladner home in 2018. Ladner is just across the South Arm from Steveston. On the other hand, the City of Richmond publishes wildlife guides on thirteen subjects, from raccoons and skunks to beavers and barn owls, and none of them is about opossums.
 
 So if you think you've seen one, you may be right. But on most Richmond calls about an "opossum," the animal turns out to be something else. This page covers how to tell, what BC's rules say, and how we handle it either way.
 
@@ -16,7 +16,7 @@ So if you think you've seen one, you may be right. But on most Richmond calls ab
 
 The province's alert describes the Virginia opossum as roughly house-cat sized, with a whitish face, black ears with pale tips, a long, scaly, nearly hairless tail, and black legs with white toes. It's the only marsupial in Canada. Adult males run about 2.7 kilograms and females about 2.1.
 
-Here's what usually gets mistaken for one in Richmond:
+The usual stand-ins in Richmond:
 
 **Norway rats.** A big rat with a long, bare tail, seen at night under a deck or along a ditch bank, is the most common case of mistaken identity. Rats are much smaller than an opossum and move fast. Opossums walk slowly and often freeze.
 

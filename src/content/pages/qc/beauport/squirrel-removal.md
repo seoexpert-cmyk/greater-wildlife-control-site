@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Beauport is bordered by the Laurentians to the north and the St. Lawrence to the south. In between, the borough holds a surprising amount of woodland for a city neighbourhood: a cedar grove off avenue du Bourg-Royal, a wooded strip along the Beauport cliff, and the humid forest of the Boisé du Mélézin. Every one of those patches is squirrel country, and the houses beside them get the calls.
 
-Most of the squirrels I deal with in Beauport attics are red squirrels. They're small, loud and fiercely territorial, and they can get through a gap you'd swear was too small. Here's what draws them in, how to tell they're inside, and how we get them out for good.
+Most of the squirrels I deal with in Beauport attics are red squirrels. They're small, loud and fiercely territorial, and they can get through a gap you'd swear was too small.
 
 ## Why Beauport houses attract squirrels
 
@@ -82,4 +82,4 @@ We remove nests, droppings and food caches, and replace insulation that's been s
 
 ## Book a squirrel inspection
 
-Whether you're near the cedar grove off Bourg-Royal, under the Beauport cliff, or anywhere else in the [Greater Quebec City Area](/qc/greater-quebec-city-area), Greater Wildlife Control will find how squirrels are getting in, move them out humanely and seal the roof so they stay out. Book an inspection and we'll walk you through what we find.
+If you're near the cedar grove off Bourg-Royal, under the Beauport cliff, or anywhere else in the [Greater Quebec City Area](/qc/greater-quebec-city-area), Greater Wildlife Control will find how squirrels are getting in, move them out humanely and seal the roof so they stay out. Book an inspection and we'll go over what we find.

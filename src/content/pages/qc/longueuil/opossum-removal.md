@@ -8,7 +8,7 @@ source: "Claude draft"
 
 A lot of Longueuil residents have never seen an opossum before, so the first call is usually a photo and a question: "What is this?" It's a grey, cat-sized animal with a white face, a pink nose, bare ears and a long naked tail, usually caught on a doorbell camera at 2 a.m. walking along the fence.
 
-That's a Virginia opossum, North America's only marsupial, and it's a fairly recent arrival in this part of Quebec. Here's what to know about them, what the rules say, and how we get one out from under your deck.
+That's a Virginia opossum, North America's only marsupial, and it's a fairly recent arrival in this part of Quebec.
 
 ## How opossums reached Longueuil
 
@@ -77,7 +77,7 @@ Once the space is empty, we close the last gap with galvanized mesh buried into 
 
 ### 5. Remove the attractions
 
-We'll walk you through the food sources in your yard, since an empty den next to a full compost bin won't stay empty for long.
+We'll go over the food sources in your yard, since an empty den next to a full compost bin won't stay empty for long.
 
 ## Keeping opossums away
 

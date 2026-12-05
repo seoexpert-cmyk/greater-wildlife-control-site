@@ -6,7 +6,7 @@ path: "/sk/regina/opossum-removal"
 source: "Claude draft"
 ---
 
-I'll give you the short answer first: there are no wild opossums in Regina. The Virginia opossum is the only opossum in Canada, and The Canadian Encyclopedia places its range in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. That range is creeping north as winters get milder, but it doesn't reach the Prairies.
+There are no wild opossums in Regina. The Virginia opossum is the only opossum in Canada, and The Canadian Encyclopedia places its range in southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. That range is creeping north as winters get milder, but it doesn't reach the Prairies.
 
 People still search for "opossum removal" here, and I understand why. Somebody sees a greyish animal waddle under the deck at night, catches a pale face in the porch light, and the internet suggests an opossum. Often the person grew up in Ontario or the States, where that guess would be a good one.
 

@@ -8,7 +8,7 @@ source: "Claude draft"
 
 Paradise grew from about 21,000 people to almost 23,000 between 2016 and 2021, and the Town describes itself as one of the fastest-growing municipalities in Atlantic Canada. It also has the youngest average-aged population in the province. That growth means new streets cut into woods and fields, around ponds like Octagon Pond, Topsail Pond and Three Island Pond. It also means a lot of families with kids and pets meeting the local wildlife for the first time.
 
-The good news is that Paradise, like the rest of the island of Newfoundland, has no raccoons, no skunks and no groundhogs. The animals that do cause trouble here are red squirrels, bats, foxes, mink and birds, plus the rats and mice found everywhere people live.
+Paradise, like the rest of the island of Newfoundland, has no raccoons, no skunks and no groundhogs. The animals that do cause trouble here are red squirrels, bats, foxes, mink and birds, plus the rats and mice found everywhere people live.
 
 ## Animals that cause calls in Paradise
 

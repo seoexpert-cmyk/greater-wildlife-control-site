@@ -10,8 +10,6 @@ Strathcona County says something on its rodent page that sums up a lot of my cal
 
 So pest control in Sherwood Park starts with getting the identification right. Most of the time it's something native. Sometimes it's mice that have come in from the farmland that wraps around the hamlet. In late summer, it's often wasps. And in fall and spring, it's cluster flies crawling out of the walls.
 
-Here's how to tell what you've got, what the County and province expect, and how we deal with it.
-
 ## Rat, muskrat, pocket gopher or ground squirrel?
 
 **Norway rat.** Not established in Alberta. Long, nearly hairless tail, coarse brown fur, lives around buildings, garbage and feed. Alberta has been rat-free for over 70 years.

@@ -10,7 +10,7 @@ Look at the roof of almost any house built in Vaughan in the last twenty-odd yea
 
 The other half starts with a noise. Quick scratching or scampering above a bedroom ceiling, often early in the day, sometimes a rolling sound like someone dropped a marble. People put up with it for weeks because it only lasts a few minutes at a time. Meanwhile there's a nest getting bigger up there.
 
-I'll walk you through what I'd tell you on a visit: how to be sure it's squirrels, where they're getting into houses here, why the time of year matters, what we actually do, what's left behind in the attic, and roughly what it costs. No poison, and no trapping as the first move.
+I'll go over what I'd tell you on a visit: how to be sure it's squirrels, where they're getting into houses here, why the time of year matters, what we actually do, what's left behind in the attic, and roughly what it costs. No poison, and no trapping as the first move.
 
 ## Squirrel, raccoon or mice?
 
@@ -93,7 +93,7 @@ Weather can shift things. Ice, freezing rain or a heavy snowfall can push roof w
 
 ## Spray foam, mothballs and cage traps
 
-I get why people try these first. Here's what usually happens.
+I get why people try these first.
 
 **Spray foam and caulk.** Squirrels chew through both in no time, and the hole often ends up bigger. Worse, if a squirrel was inside when you sealed it, it'll chew its way out somewhere else, sometimes into the house.
 

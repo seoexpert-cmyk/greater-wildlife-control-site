@@ -53,7 +53,7 @@ Timing matters as well. Red squirrels stay active all winter, and a warm attic b
 
 ## How I get squirrels out
 
-The general approach is on our [squirrel removal service](/services/squirrel-removal) page. In Brandon, here's how it goes.
+The general approach is on our [squirrel removal service](/services/squirrel-removal) page.
 
 ### 1. Inspect the whole house
 
@@ -89,6 +89,5 @@ Squirrels are light and busy in daytime. Raccoons are heavy and active at night.
 ## Book a squirrel inspection in Brandon
 
 A short description of the noise, the time of day you hear it and any hole you've spotted from the ground is enough to get started.
-
 
 If squirrels are in your attic, soffit or garage anywhere in Brandon or the [Greater Brandon Area](/mb/greater-brandon-area), I'll find the entry, deal with any young and seal it in steel. See our [Brandon wildlife removal](/mb/brandon-wildlife-removal) page for everything else we handle.

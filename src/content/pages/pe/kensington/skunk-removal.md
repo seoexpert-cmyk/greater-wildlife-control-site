@@ -10,8 +10,6 @@ In a town surrounded by farmland, skunks are close neighbours. They hunt grubs a
 
 The striped skunk wasn't originally an Island animal. It was brought to Prince Edward Island for fur farming: Island newspapers were talking about skunk ranches as early as 1903. By 1921 the farms had closed and the animals had been released. Kensington has been living with their descendants ever since.
 
-Here's what I look for when a Kensington family thinks there's a skunk on the property, what PEI's rules say, and how we move a skunk out without any spray.
-
 ## Where skunks den around Kensington
 
 Skunks don't climb well and don't chew into walls. They need a ready-made space at ground level, and Kensington has plenty.

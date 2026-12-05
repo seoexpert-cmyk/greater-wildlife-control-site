@@ -10,8 +10,6 @@ Two kinds of mess drive most restoration jobs I do in Longueuil. The first is ba
 
 Both need careful handling anywhere. In Longueuil, 2026 made people more cautious about anything raccoons leave behind, because the region is at the centre of Quebec's raccoon rabies outbreak. Rabies isn't spread by droppings, but the outbreak has people thinking about wildlife health risks, and that's healthy. Other risks in the mess are real.
 
-Here's what restoration involves, what Quebec health authorities say about the risks, and how we put an attic back together.
-
 ## Where the damage usually is
 
 **Older houses in Le Vieux-Longueuil.** Heritage homes near rue Saint-Charles have attics under steep roofs, often with old wood boards, dormers and chimneys. Bats find gaps along the roof edge and chimney, and their guano collects under the roost and along the path to the exit.

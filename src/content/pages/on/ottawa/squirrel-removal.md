@@ -10,8 +10,6 @@ If you grew up somewhere else, the first thing you notice about Ottawa squirrels
 
 In the core, the neighbourhoods where squirrels have the easiest time share two things: tall, mature trees, and houses old enough that the roofline has been patched more than once. Westboro, the Glebe and the streets around the Central Experimental Farm all fit that description.
 
-Here's how to know you've got squirrels, why your house in particular is attractive, when the babies arrive, and how we get them out for good.
-
 ## Is it a squirrel?
 
 Squirrels keep daytime hours. In winter they're most active around midday, when it's warmest. If the noise is at night and heavy, you're more likely dealing with a raccoon, and our [Toronto raccoon removal page](/on/toronto/raccoon-removal) explains that side of things.

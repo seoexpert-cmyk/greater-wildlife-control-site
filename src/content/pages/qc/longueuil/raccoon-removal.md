@@ -58,7 +58,7 @@ Add in the green spaces. Parc Michel-Chartrand covers about 185 hectares in Vieu
 
 ## How we get raccoons out without moving them
 
-You can read more about the general approach on our [raccoon removal service page](/services/raccoon-removal). Here's how it plays out in Longueuil.
+You can read more about the general approach on our [raccoon removal service page](/services/raccoon-removal).
 
 ### 1. Inspect from a safe distance first
 
@@ -97,4 +97,4 @@ If the raccoon is outside and looks sick, call 1-877-346-6763 rather than us. Th
 
 ## Book an inspection in Longueuil
 
-Whether you're in Vieux-Longueuil, Greenfield Park or Saint-Hubert, Greater Wildlife Control's approach is the same. We find every opening, move the raccoon out without moving it away, keep mothers and young together, and seal the house so it stays out. We also work across the rest of the [Greater Montreal Area](/qc/greater-montreal-area), and if you want the basics of how we deal with the same animal in a big Ontario city, our [Toronto raccoon team's page](/on/toronto/raccoon-removal) covers that. For other animals in town, see our [Longueuil wildlife removal](/qc/longueuil-wildlife-removal) overview.
+If you're in Vieux-Longueuil, Greenfield Park or Saint-Hubert, Greater Wildlife Control's approach is the same. We find every opening, move the raccoon out without moving it away, keep mothers and young together, and seal the house so it stays out. We also work across the rest of the [Greater Montreal Area](/qc/greater-montreal-area), and if you want the basics of how we deal with the same animal in a big Ontario city, our [Toronto raccoon team's page](/on/toronto/raccoon-removal) covers that. For other animals in town, see our [Longueuil wildlife removal](/qc/longueuil-wildlife-removal) overview.

@@ -10,8 +10,6 @@ When a raccoon tears a roof vent off in Moncton, the hole doesn't just let anima
 
 We're not a re-roofing company. Our roofing work is focused on one thing: repairing the damage animals do to roofs and rooflines, and making those spots stronger than they were so the animal can't come back.
 
-Here's what that looks like on Moncton houses, from older homes near the downtown rail lands to newer builds on the edge of the city.
-
 ## Why Moncton roofs take a beating
 
 Three local conditions work together.

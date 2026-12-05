@@ -10,8 +10,6 @@ Walk up Mount Tolmie or through the oak meadows on Christmas Hill in the fall an
 
 A typical squirrel removal call in Saanich goes like this. A homeowner hears scratching in the ceiling early in the morning, finds a chewed corner on the roofline, and wonders whether it's a rat. More often than not it's a grey squirrel, and in late winter or spring it may well be a female getting ready to have a litter.
 
-Here's how to tell what you've got, what the rules say about each kind of squirrel, and how we get them out for good.
-
 ## Two squirrels, two sets of rules
 
 Saanich has two squirrels you're likely to see, and the difference matters.

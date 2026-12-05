@@ -8,7 +8,7 @@ source: "Claude draft"
 
 No opossums live in North Sydney. According to the Canadian Encyclopedia, the Virginia opossum's Canadian range covers southern Ontario, southern Quebec and the lower Fraser Valley of British Columbia. Nova Scotia isn't on that list, and Cape Breton Island is further still from the nearest opossum.
 
-But a lot of animals pass through a harbour town, and some of them look odd in the dark. A grey shape under a porch, a long tail disappearing behind the shed, a face caught by a doorbell camera at 2 a.m. These are real animals. The good news is that on Cape Breton, the list of possibilities is short.
+But a lot of animals pass through a harbour town, and some of them look odd in the dark. A grey shape under a porch, a long tail disappearing behind the shed, a face caught by a doorbell camera at 2 a.m. These are real animals. On Cape Breton, the list of possibilities is short.
 
 This page covers what North Sydney residents usually mistake for an opossum, how to tell, and how we deal with the real thing.
 

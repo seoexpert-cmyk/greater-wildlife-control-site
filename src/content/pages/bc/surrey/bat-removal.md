@@ -10,8 +10,6 @@ Bats are the one animal on this list that you can't evict whenever you like. In 
 
 That's worth saying plainly because Surrey is good bat country. The City counts roughly 1,400 kilometres of urban watercourses and more than 1,100 hectares of wetlands and aquatic habitat. Water means insects, and insects mean bats. The BC Community Bat Program has specifically asked Surrey and White Rock residents to report roosts, because bats here are using buildings to roost and raise their young.
 
-So if you see bats streaming out from under your roofline at dusk, here's what's going on, what you're allowed to do, and how we get them out at the right time of year.
-
 ## Why Surrey houses attract bats
 
 Bats need two things: insects to eat and a warm, tight space to roost. Surrey supplies both.
@@ -59,7 +57,7 @@ In practice, in Surrey:
 
 ## How we remove bats safely
 
-Our [bat removal service](/services/bat-removal) page covers the method in more detail. Here's how it works on a Surrey house.
+Our [bat removal service](/services/bat-removal) page covers the method in more detail.
 
 ### 1. Watch the exit and inspect the house
 

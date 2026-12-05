@@ -10,7 +10,7 @@ Richmond roofs have a wildlife problem most cities don't: gulls. The City says g
 
 Then there are the townhouse complexes, with long continuous roofs where one raccoon can walk from unit to unit, and the low-slope roofs on houses and commercial buildings across the city.
 
-We repair animal damage to Richmond roofs and fit guards and deterrents to keep animals off. We're not a general roofing contractor and we don't re-roof. Here's what we do.
+We repair animal damage to Richmond roofs and fit guards and deterrents to keep animals off. We're not a general roofing contractor and we don't re-roof.
 
 ## The roofs that animals like in Richmond
 

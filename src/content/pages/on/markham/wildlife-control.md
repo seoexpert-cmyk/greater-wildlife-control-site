@@ -10,7 +10,7 @@ Markham shares a border with Canada's first national urban park. Rouge National 
 
 That changes how I think about a Markham call. A house near the Rouge, or along one of its tributaries like Bruce Creek at Toogood Pond in Unionville, Berczy Creek or the Milne Dam area, has wildlife neighbours that most suburbs don't. Raccoons, skunks and opossums travel those valleys. Bats feed over the water at dusk. And some of those bats are species that the law protects closely.
 
-So wildlife control in Markham is part removal, part timing and part respect for what's living next door. Here's how we handle it.
+So wildlife control in Markham is part removal, part timing and part respect for what's living next door.
 
 ## What we get called about in Markham
 

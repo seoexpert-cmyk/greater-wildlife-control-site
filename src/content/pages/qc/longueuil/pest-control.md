@@ -10,7 +10,7 @@ Longueuil has banned regular pesticide use across the whole city for years. The 
 
 That's not a handicap for pest control. It's a reason to do it properly. Most pest problems in a house come down to a gap, a damp spot or food left within reach. Fix those and the pests leave or never arrive.
 
-Longueuil's housing gives me a wide range to work with. A house from the early 1800s in Le Vieux-Longueuil, a 1950s bungalow in the old Ville de Jacques-Cartier and a Greenfield Park split-level each have their own weak spots. Here's how we approach them.
+Longueuil's housing gives me a wide range to work with. A house from the early 1800s in Le Vieux-Longueuil, a 1950s bungalow in the old Ville de Jacques-Cartier and a Greenfield Park split-level each have their own weak spots.
 
 ## The pests I see most in Longueuil
 

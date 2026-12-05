@@ -10,7 +10,7 @@ Winnipeg has a lot of old houses. Wolseley alone is described as one of the most
 
 Then there's the climate. Winnipeg's winters are brutal, so mice and other pests push indoors as soon as the cold arrives. Summers are warm enough for big wasp years. And Manitoba doesn't have Alberta's rat-free status.
 
-I work by inspection first, sealing second and targeted treatment last. Here's how that works in Winnipeg.
+I work by inspection first, sealing second and targeted treatment last.
 
 ## Rats in Manitoba
 

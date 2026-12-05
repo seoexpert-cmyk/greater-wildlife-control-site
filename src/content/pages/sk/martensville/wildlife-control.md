@@ -10,7 +10,7 @@ Martensville sits on Highway 12, a short drive north of Saskatoon, with farmland
 
 That mix shapes wildlife control here in a way that's different from Saskatoon. There's no river valley full of mature trees running through town, and no older riverbank neighbourhoods. Instead, animals come in from the fields and use the ponds, ditches and green spaces between new streets. Skunks, ground squirrels, birds and bats make up most of the calls.
 
-I'll keep this honest: Martensville is a small city, and I don't have local counts for any species. Here's what the landscape and the province's information point to, and how I handle each one.
+I'll keep this honest: Martensville is a small city, and I don't have local counts for any species.
 
 ## Which animals cause Martensville calls
 

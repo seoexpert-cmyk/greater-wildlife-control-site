@@ -10,7 +10,7 @@ Now and then a Riverview resident tells me they've got an opossum living under t
 
 The Virginia opossum lives in parts of southern Ontario, southern Quebec and the lower Fraser Valley in British Columbia. It hasn't established itself in New Brunswick or anywhere else in Atlantic Canada. With a bare tail and thin ears, it doesn't cope well with long, cold winters.
 
-In Riverview, the animal people mistake for an opossum is very often a porcupine. Rats, young raccoons and muskrats are other possibilities. Here's how to tell them apart and what we do about each.
+In Riverview, the animal people mistake for an opossum is very often a porcupine. Rats, young raccoons and muskrats are other possibilities.
 
 ## Why it isn't an opossum
 
@@ -92,7 +92,7 @@ Porcupines are slow, but they can do a surprising amount of damage. They're draw
 
 If you see fresh chewing on a shed or deck, look for droppings nearby. Porcupine droppings are pellet-shaped, a bit larger than a deer's, and often found in piles near a den or feeding area. A den under a shed or deck may have a strong smell.
 
-The good news is that porcupines usually move on once their den is closed and the salty items are removed. They aren't aggressive, and they won't chase people or pets. They just need to be given a reason to live somewhere else.
+Porcupines usually move on once their den is closed and the salty items are removed. They aren't aggressive, and they won't chase people or pets. They just need to be given a reason to live somewhere else.
 
 ## Book a Riverview inspection
 

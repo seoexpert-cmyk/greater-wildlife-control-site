@@ -6,7 +6,7 @@ path: "/on/hamilton/opossum-removal"
 source: "Claude draft"
 ---
 
-Let's start with the honest part. Opossums are not a common problem in Hamilton. Raccoons, squirrels and skunks make up most of the wildlife calls in this city, and opossum calls are a small fraction of that. Plenty of people who've lived here all their lives have never seen one.
+Opossums are not a common problem in Hamilton. Raccoons, squirrels and skunks make up most of the wildlife calls in this city, and opossum calls are a small fraction of that. Plenty of people who've lived here all their lives have never seen one.
 
 They are here, though, and the number of sightings has been creeping up. The Virginia opossum is North America's only marsupial, and it has been slowly pushing north into southern Ontario. Toronto's own biodiversity guide calls it a recent, natural arrival. Wildlife operators around the west end of Lake Ontario have described opossums spreading through the Niagara, Hamilton and Toronto area over the past couple of decades. When one does show up in a Hamilton backyard, it's usually under a shed or a deck, and the homeowner's first question is, "What is that?"
 
@@ -81,4 +81,4 @@ More details on the method are on our [opossum removal service](/services/opossu
 
 ## Think you've got an opossum?
 
-They're uncommon here, so it's worth confirming before you do anything. Whether you're in the lower city, on the Mountain or out in Stoney Creek, Ancaster or Dundas, Greater Wildlife Control works across the [Greater Hamilton Area](/on/greater-hamilton-area). We'll identify the animal, protect any young and close the space so nothing moves back in. A photo or a track in the snow is often enough for us to tell you what you've got, so send one over.
+They're uncommon here, so it's worth confirming before you do anything. If you're in the lower city, on the Mountain or out in Stoney Creek, Ancaster or Dundas, Greater Wildlife Control works across the [Greater Hamilton Area](/on/greater-hamilton-area). We'll identify the animal, protect any young and close the space so nothing moves back in. A photo or a track in the snow is often enough for us to tell you what you've got, so send one over.

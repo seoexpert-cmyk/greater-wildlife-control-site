@@ -10,8 +10,6 @@ Bats in New Brunswick have had a terrible run. White-nose syndrome, a fungal dis
 
 That history is why bat removal in Moncton isn't really removal. The bats in your attic may be some of the last of their kind in the area. Our job is to get them out of your living space without harming them, at the right time of year, and make sure they can't come back.
 
-Here's what to look for, what the law says, and how the work is done.
-
 ## Which bats end up in Moncton houses
 
 **Little brown bats** are the classic attic bat. In summer, females gather in warm, dark spaces to give birth and raise their pups. These groups are called maternity colonies, and an attic in an older Moncton house can hold one year after year.
@@ -73,7 +71,7 @@ Once the bats are gone, we remove the devices and seal those last openings. If g
 
 ## If there's one bat loose in the house
 
-A single bat in the kitchen at night is scary, but it's usually a lost animal looking for a way out. Here's what I tell Moncton homeowners on the phone.
+A single bat in the kitchen at night is scary, but it's usually a lost animal looking for a way out.
 
 First, think about whether anyone could have had contact with it. If it was in a room where someone was asleep, or near a small child, don't let it go. It should be caught and tested, and you should call 811.
 

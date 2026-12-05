@@ -10,8 +10,6 @@ Summerside is a harbour city, and harbour cities have a lot of birds. The marina
 
 The ones I get called about are the birds that move into buildings: a starling in a dryer vent, sparrows stuffing grass into a soffit gap, pigeons settling on a ledge above a downtown storefront. Before we touch a nest, though, we need to know which bird it is, because Canadian law treats them very differently.
 
-Here's how bird problems show up in Summerside, what's protected, and how we deal with them.
-
 ## The birds behind most Summerside calls
 
 **European starlings.** Starlings nest in holes, and a house has plenty: dryer vents, bathroom and kitchen exhaust vents, and gaps behind fascia boards. They come back to the same hole year after year, and their nests can block a vent completely.

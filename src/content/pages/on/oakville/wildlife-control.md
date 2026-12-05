@@ -79,7 +79,7 @@ Droppings, nesting material and soiled insulation are removed, and the area is s
 
 ## Before you dig near a creek
 
-If your lot backs onto a creek valley, keep in mind that Conservation Halton's permission is needed for most work in or next to watercourses, valleylands, steep slopes and floodplains, including decks, retaining walls and grading. The Town also requires an engineering permit for grade changes or placing fill. A mesh skirt around an existing deck is a small job, but if a wildlife problem turns into rebuilding a deck or regrading a slope, check with Conservation Halton and the Town first.
+If your lot backs onto a creek valley, note that Conservation Halton's permission is needed for most work in or next to watercourses, valleylands, steep slopes and floodplains, including decks, retaining walls and grading. The Town also requires an engineering permit for grade changes or placing fill. A mesh skirt around an existing deck is a small job, but if a wildlife problem turns into rebuilding a deck or regrading a slope, check with Conservation Halton and the Town first.
 
 ## Frequently asked questions
 

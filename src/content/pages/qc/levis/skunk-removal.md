@@ -8,7 +8,7 @@ source: "Claude draft"
 
 In Lévis, skunk season tends to announce itself in the lawn. You step out one morning in late spring and find the grass dotted with small holes, or a strip of turf rolled back like a carpet. A few days later there's a faint musk near the back step, and then a hole under the deck. By then a skunk has probably settled in for the season.
 
-I see this most in the established residential sectors, places like Saint-Romuald and Charny, where lawns are mature, decks and sheds have been in place for decades, and there's a river nearby. Here's why skunks pick those yards, what the province allows, and how we move one out without trapping a litter underground.
+I see this most in the established residential sectors, places like Saint-Romuald and Charny, where lawns are mature, decks and sheds have been in place for decades, and there's a river nearby.
 
 ## Why skunks settle in Lévis yards
 

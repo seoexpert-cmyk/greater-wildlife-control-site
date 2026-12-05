@@ -10,7 +10,7 @@ When someone in Saskatoon tells me they have a squirrel in the attic, I'm almost
 
 Saskatoon also has plenty of the other "squirrel," the Richardson's ground squirrel that everyone here calls a gopher. Gophers dig in lawns and boulevards. They don't climb into roofs. If the trouble is overhead, it's a tree squirrel.
 
-Red squirrels are small, but they cause more damage per gram than almost anything else I deal with. Here's how they get in, how to tell, and how I get them out for good.
+Red squirrels are small, but they cause more damage per gram than almost anything else I deal with.
 
 ## Why red squirrels like Saskatoon
 

@@ -88,7 +88,7 @@ Whichever animal it turns out to be, the goal is the same: get it out safely, cl
 
 Some Dieppe homes have ornamental ponds or sit beside a stormwater pond. Muskrats may move into these, burrowing into the banks and eating pond plants. If you see one in your pond, the burrow is usually just below the waterline. Lining the bank with mesh or rock can make it much harder for them to dig in.
 
-Keep in mind that a pond also attracts raccoons, which come to hunt frogs and fish. If your pond fish are disappearing overnight and the plants are knocked around, that's more likely a raccoon than a muskrat.
+A pond also attracts raccoons, which come to hunt frogs and fish. If your pond fish are disappearing overnight and the plants are knocked around, that's more likely a raccoon than a muskrat.
 
 ## Book a Dieppe inspection
 

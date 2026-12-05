@@ -10,8 +10,6 @@ Dartmouth's bird problems follow its geography. Near the lakes, it's waterfowl a
 
 The first thing I do on any bird call is figure out which bird it is. That isn't just curiosity. In Canada, most native birds are protected by federal law, while a few introduced species aren't. The species decides whether we can act today or have to wait until the nest is empty.
 
-Here's what nests on and around Dartmouth homes, what the rules are, and how we bird-proof a house for the next season.
-
 ## Which birds cause trouble in Dartmouth
 
 **Starlings and house sparrows in vents.** In newer subdivisions, the most common bird call by far is a nest in a dryer vent, bathroom fan vent or kitchen exhaust. These vents are often plastic louvred covers that a starling can pry open. Once inside, the bird builds a big nest of grass and twigs that can block airflow and become a fire risk in a dryer duct.
@@ -51,7 +49,7 @@ The nest doesn't stay at the opening. Starlings and sparrows push material back 
 
 ## How we remove birds from Dartmouth homes
 
-Our [bird removal service](/services/bird-removal) page covers the general approach. On a Dartmouth house, here's what happens.
+Our [bird removal service](/services/bird-removal) page covers the general approach.
 
 ### 1. Identify the bird and the nest
 

@@ -10,8 +10,6 @@ Half of Burlington is rural. North of Highway 407, the land is mostly farms, con
 
 Groundhogs love that kind of edge. Open fields, fence rows and grassy banks give them room to dig and plenty to eat. When those fields turn into backyards, the groundhogs don't always leave. They just move under the shed.
 
-Here's how groundhogs end up under Burlington homes, when they can and can't be moved, and how to stop them from digging back in.
-
 ## Why groundhogs settle in Burlington yards
 
 Look at Alton Village. Construction there started in 2006 on what had been family farmland between Dundas Street, Walker's Line and No. 1 Sideroad. A groundhog doesn't care whether the grass is a hayfield or a lawn. If there's a deck, a shed or a garden nearby, it has everything it needs.

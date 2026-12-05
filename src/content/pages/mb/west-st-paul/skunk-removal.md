@@ -41,7 +41,7 @@ High water plays a part too. When the Red rises in spring, low land along the ri
 
 ## How I remove skunks
 
-You can read more about our approach on the [skunk removal service](/services/skunk-removal) page. Here's how a West St. Paul job usually goes.
+You can read more about our approach on the [skunk removal service](/services/skunk-removal) page. Paul job usually goes.
 
 ### 1. Confirm it's a skunk
 
