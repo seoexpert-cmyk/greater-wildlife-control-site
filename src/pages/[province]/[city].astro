@@ -54,7 +54,7 @@ const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
 const cityIntro = CITY_INTROS[`/${city.province}/${city.slug}`];
 const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
 const allFaqs = [...articleFaqs, ...brandFaqs];
-const pageImage = PAGE_IMAGES[`/${city.province}/${city.slug}/wildlife-control`];
+const pageImage = PAGE_IMAGES[path] ?? PAGE_IMAGES[`/${city.province}/${city.slug}/wildlife-control`];
 const sectionImages = [
   ...(pageImage ? [pageImage] : []),
   { src: '/images/home/humane-wildlife-removal-process-toronto.webp', alt: `Technician inspecting a roofline entry point during wildlife removal in ${city.name}` },
