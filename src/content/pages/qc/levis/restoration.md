@@ -47,7 +47,7 @@ There's a third place people forget about: the attached garage. On lots that bac
 
 ### 1. Evict and seal first
 
-Our [Lévis wildlife control](/qc/levis/wildlife-control) team handles the animals. For mice, the garage and house get sealed and trapped before cleanup, or the mess just comes back.
+Our [Lévis wildlife control](/qc/levis-wildlife-removal) team handles the animals. For mice, the garage and house get sealed and trapped before cleanup, or the mess just comes back.
 
 ### 2. Contain the work area
 

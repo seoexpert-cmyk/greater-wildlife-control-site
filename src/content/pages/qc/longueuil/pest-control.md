@@ -96,7 +96,7 @@ Once the gaps are sealed, catches usually drop off over the following weeks as t
 
 ### Is it a pest or wildlife?
 
-If it's in the attic and loud, it's probably wildlife. See our [Longueuil wildlife control page](/qc/longueuil/wildlife-control) or [Longueuil squirrel removal](/qc/longueuil/squirrel-removal).
+If it's in the attic and loud, it's probably wildlife. See our [Longueuil wildlife control page](/qc/longueuil-wildlife-removal) or [Longueuil squirrel removal](/qc/longueuil/squirrel-removal).
 
 ### Do you serve the rest of the South Shore?
 

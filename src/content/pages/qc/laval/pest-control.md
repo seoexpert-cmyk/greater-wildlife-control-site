@@ -94,7 +94,7 @@ Not under L-12824, with one exception: ant control on the base of a building. La
 
 ### Do you handle animals too?
 
-Yes. If the noise in the wall turns out to be a squirrel, see our [Laval squirrel removal page](/qc/laval/squirrel-removal) or our [Laval wildlife control](/qc/laval/wildlife-control) overview.
+Yes. If the noise in the wall turns out to be a squirrel, see our [Laval squirrel removal page](/qc/laval/squirrel-removal) or our [Laval wildlife control](/qc/laval-wildlife-removal) overview.
 
 ### Where else do you work?
 

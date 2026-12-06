@@ -45,7 +45,7 @@ The other Laval restoration call is lower down: skunk smell under a raised front
 
 ### 1. Make sure they're gone and sealed out
 
-Restoration comes after exclusion. Our [Laval wildlife control](/qc/laval/wildlife-control) crew confirms the animal is out and the entry points are sealed before we start.
+Restoration comes after exclusion. Our [Laval wildlife control](/qc/laval-wildlife-removal) crew confirms the animal is out and the entry points are sealed before we start.
 
 ### 2. Contain and protect
 

@@ -18,7 +18,7 @@ export async function getStaticPaths() {
   const articles = await getCollection('pages');
   const byPath = new Map(articles.map((a) => [a.data.path, a]));
   return cities.flatMap((city) =>
-    services.map((service) => ({
+    services.filter((service) => service.slug !== 'wildlife-control').map((service) => ({
       params: { province: city.province, city: city.slug, service: service.slug },
       props: { city, service, article: byPath.get(`/${city.province}/${city.slug}/${service.slug}`) },
     })),
@@ -39,7 +39,7 @@ const hub = parentHubOf(city);
 const path = `/${city.province}/${city.slug}/${service.slug}`;
 // Use the article's own hero if it has one, otherwise the city page's hero
 const heroImage = article?.data.hero_image ?? heroFor(city);
-const otherServices = services.filter((s) => s.slug !== service.slug);
+const otherServices = services.filter((s) => s.slug !== service.slug && s.slug !== 'wildlife-control');
 // Side images for article sections (stock site photos, alt text tied to this page).
 const pageImage = PAGE_IMAGES[path];
 const sectionImages = [
@@ -97,7 +97,7 @@ const schema = [
               <a href={`/${city.province}/${city.slug}/${s.slug}`} class="rounded-xl border border-stone-200 bg-white px-4 py-3 text-sm font-semibold text-stone-700 transition hover:border-[#e8732e] hover:text-[#c2561a]">{s.name}</a>
             ))}
           </div>
-          <a href={cityPath(city)} class="mt-6 inline-block text-sm font-semibold text-[#c2561a] hover:underline">{city.name} wildlife removal &rarr;</a>
+          <a href={cityPath(city)} class="mt-6 inline-block text-sm font-semibold text-[#c2561a] hover:underline">Wildlife removal {city.name} &rarr;</a>
         </div>
       </section>
     </>

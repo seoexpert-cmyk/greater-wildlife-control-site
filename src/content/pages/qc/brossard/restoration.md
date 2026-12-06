@@ -92,7 +92,7 @@ Yes, in almost every case. The attic is sealed off from the living space, the he
 
 ### Who handles the animal first?
 
-Our [Brossard wildlife control](/qc/brossard/wildlife-control) team. For squirrel-specific advice, see [squirrel removal in Brossard](/qc/brossard/squirrel-removal).
+Our [Brossard wildlife control](/qc/brossard-wildlife-removal) team. For squirrel-specific advice, see [squirrel removal in Brossard](/qc/brossard/squirrel-removal).
 
 ### Do you work outside Brossard?
 

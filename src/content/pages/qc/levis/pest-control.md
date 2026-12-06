@@ -96,7 +96,7 @@ The provincial Code applies everywhere. Check with the city about local rules be
 
 ### What if it's not mice?
 
-If it's heavier and in the attic, it may be a squirrel. See [Lévis squirrel removal](/qc/levis/squirrel-removal) or our [Lévis wildlife control](/qc/levis/wildlife-control) page.
+If it's heavier and in the attic, it may be a squirrel. See [Lévis squirrel removal](/qc/levis/squirrel-removal) or our [Lévis wildlife control](/qc/levis-wildlife-removal) page.
 
 ### Where do you work?
 

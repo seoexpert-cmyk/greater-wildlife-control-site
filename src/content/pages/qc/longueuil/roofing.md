@@ -41,7 +41,7 @@ We fix wildlife damage on roofs: soffit, fascia, vents, flashing, chimney tops a
 
 ### 1. Clear the animal first
 
-Our [Longueuil wildlife control](/qc/longueuil/wildlife-control) team handles the eviction with one-way doors, timed around young. No hole is sealed with an animal inside.
+Our [Longueuil wildlife control](/qc/longueuil-wildlife-removal) team handles the eviction with one-way doors, timed around young. No hole is sealed with an animal inside.
 
 ### 2. Inspect the whole roof
 

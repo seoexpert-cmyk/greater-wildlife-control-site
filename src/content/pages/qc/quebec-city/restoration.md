@@ -47,7 +47,7 @@ Restoration means removing the mess safely and putting the attic back so it can 
 
 ### 1. Exclusion first
 
-Our [Quebec City wildlife control](/qc/quebec-city/wildlife-control) team evicts the animals and seals the entries. Bats are excluded between fall and spring.
+Our [Quebec City wildlife control](/qc/quebec-city-wildlife-removal) team evicts the animals and seals the entries. Bats are excluded between fall and spring.
 
 ### 2. Contain and protect
 

@@ -95,7 +95,7 @@ We can, but it rarely solves the problem on its own. Mice and insects in a large
 
 ### Is it a mouse or a squirrel in my ceiling?
 
-Mice are quiet and light. Squirrels are louder and busy by day. If it sounds big, see [Brossard squirrel removal](/qc/brossard/squirrel-removal) or our [Brossard wildlife control](/qc/brossard/wildlife-control) page.
+Mice are quiet and light. Squirrels are louder and busy by day. If it sounds big, see [Brossard squirrel removal](/qc/brossard/squirrel-removal) or our [Brossard wildlife control](/qc/brossard-wildlife-removal) page.
 
 ### Do you cover the whole region?
 

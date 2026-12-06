@@ -43,7 +43,7 @@ We don't do full re-roofing. We repair the soffit, fascia, vents, flashing, chim
 
 ### 1. Confirm the roof is empty
 
-Our [Brossard wildlife control](/qc/brossard/wildlife-control) team evicts the animal first, with one-way doors timed around any young.
+Our [Brossard wildlife control](/qc/brossard-wildlife-removal) team evicts the animal first, with one-way doors timed around any young.
 
 ### 2. Inspect the full roof
 

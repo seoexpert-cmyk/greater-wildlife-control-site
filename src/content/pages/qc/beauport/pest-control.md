@@ -94,7 +94,7 @@ Yes, a little. Old wood trim, stone and original windows need materials that sui
 
 ### Are those mice or something bigger in the attic?
 
-If it's busy in the morning and loud, it's likely a red squirrel. See [Beauport squirrel removal](/qc/beauport/squirrel-removal) or our [Beauport wildlife control](/qc/beauport/wildlife-control) page.
+If it's busy in the morning and loud, it's likely a red squirrel. See [Beauport squirrel removal](/qc/beauport/squirrel-removal) or our [Beauport wildlife control](/qc/beauport-wildlife-removal) page.
 
 ### Where do you work?
 

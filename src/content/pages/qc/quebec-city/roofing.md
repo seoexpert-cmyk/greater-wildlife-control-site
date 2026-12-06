@@ -47,7 +47,7 @@ On plexes, I spend most of my time on the back. The front cornice faces the stre
 
 ### 1. Make sure the roof is empty
 
-Our [Quebec City wildlife control](/qc/quebec-city/wildlife-control) team handles eviction first. No opening is closed with an animal or young inside.
+Our [Quebec City wildlife control](/qc/quebec-city-wildlife-removal) team handles eviction first. No opening is closed with an animal or young inside.
 
 ### 2. Inspect all of it
 

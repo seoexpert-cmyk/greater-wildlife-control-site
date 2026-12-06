@@ -1,10 +1,13 @@
 ---
 // ROUTE A: /:province/:city. Hubs (e.g. /on/greater-toronto-area) list their
 // cities; cities list every service available locally.
+import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
+import ArticleSections from '@/components/ArticleSections.astro';
+import PAGE_IMAGES from '@/data/pageImages.json';
 import DynamicHero from '@/components/DynamicHero.jsx';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
-import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema, citySlug, cityPath } from '@/lib/site.js';
+import { cities, services, childCities, parentHubOf, pageTitle, breadcrumbSchema, citySlug, cityPath, extractFaqs, PHONE_DISPLAY, PHONE_TEL } from '@/lib/site.js';
 import { provinceLabel } from '@/lib/formatSlug';
 import { heroFor, serviceImage, faqSchema } from '@/lib/site';
 import BRAND_FAQ from '@/data/cityBrandFaq.json';
@@ -18,18 +21,25 @@ export function getStaticPaths() {
 }
 
 const { city } = Astro.props;
+// The city's general wildlife-control article lives on this page (the old
+// /<prov>/<city>/wildlife-control page 301s here). Its intro is dropped because
+// the city intro above already covers it.
+const cityServices = services.filter((s) => s.slug !== 'wildlife-control');
+const mainArticle = city.isHub ? null : (await getCollection('pages')).find((a) => a.data.path === `/${city.province}/${city.slug}/wildlife-control`);
+const mainBody = mainArticle ? mainArticle.body.replace(/^[\s\S]*?(?=^##\s)/m, '') : '';
+const articleFaqs = mainArticle ? extractFaqs(mainArticle.body) : [];
 const site = Astro.site.origin;
 const prov = provinceLabel(city.province);
 const isHub = city.isHub;
 const children = isHub ? childCities(city) : [];
 const hub = parentHubOf(city);
-const coreTitle = isHub ? `${city.name} Services` : `${city.name} Wildlife Removal`;
+const coreTitle = isHub ? `${city.name} Services` : `Wildlife Removal ${city.name}`;
 const description = PAGE_META[`/${city.province}/${city.slug}`]?.description ?? (isHub
   ? `Wildlife services across the ${city.name}. Pick your city from the list and book a local, experienced technician.`
   : `${city.name} wildlife removal by local, experienced technicians. Humane animal removal and pest control in ${city.name}, ${prov}, with same-day service available.`);
 const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = cityPath(city);
-const heroTitle = isHub ? `${city.name} Services` : `${city.name} Wildlife Removal`;
+const heroTitle = isHub ? `${city.name} Services` : `Wildlife Removal ${city.name}`;
 const heroImage = heroFor(city);
 const heroAlt = isHub ? `Wildlife services across the ${city.name}` : heroTitle;
 const alternates = hasFrench(city)
@@ -38,8 +48,15 @@ const alternates = hasFrench(city)
 const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
 const cityIntro = CITY_INTROS[`/${city.province}/${city.slug}`];
 const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
+const allFaqs = [...articleFaqs, ...brandFaqs];
+const pageImage = PAGE_IMAGES[`/${city.province}/${city.slug}/wildlife-control`];
+const sectionImages = [
+  ...(pageImage ? [pageImage] : []),
+  { src: '/images/home/humane-wildlife-removal-process-toronto.webp', alt: `Technician inspecting a roofline entry point during wildlife removal in ${city.name}` },
+  { src: '/images/home/wildlife-prevention-roof-vent-screening-toronto.webp', alt: `Steel vent screening installed to keep wildlife out of a ${city.name} home` },
+];
 const schema = [
-  ...(brandFaqs.length ? [faqSchema(brandFaqs)] : []),
+  ...(allFaqs.length ? [faqSchema(allFaqs)] : []),
   breadcrumbSchema(site, [['Home', '/'], ...(hub ? [[hub.name, `/${hub.province}/${hub.slug}`]] : []), [city.name, path]]),
 ];
 ---
@@ -65,7 +82,7 @@ const schema = [
               <a href={cityPath(c)} class="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl">
                 <div class="relative aspect-[4/3] overflow-hidden bg-stone-100">
                   {heroFor(c) ? (
-                    <img src={heroFor(c)} alt={`${c.name} Wildlife Removal`} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <img src={heroFor(c)} alt={`Wildlife Removal ${c.name}`} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   ) : (
                   <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-stone-100 to-stone-200">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-stone-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
@@ -74,7 +91,7 @@ const schema = [
                   <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent"></div>
                 </div>
                 <div class="flex flex-1 items-center justify-between p-5">
-                  <span class="font-semibold text-stone-900">{c.name} Wildlife Removal</span>
+                  <span class="font-semibold text-stone-900">Wildlife Removal {c.name}</span>
                   <span class="text-stone-400 transition group-hover:translate-x-1 group-hover:text-emerald-700">&rarr;</span>
                 </div>
               </a>
@@ -89,7 +106,7 @@ const schema = [
         )}
         <h2 class="text-2xl font-bold text-stone-900">Services available in {city.name}</h2>
         <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((s) => (
+          {cityServices.map((s) => (
             <a href={`/${city.province}/${city.slug}/${s.slug}`} class="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl">
               <div class="relative aspect-[4/3] overflow-hidden bg-stone-100">
                 <img width="800" height="400" src={serviceImage(s.slug) ?? heroImage ?? "/default-hero.jpg"} alt={`${s.name} in ${city.name}`} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
@@ -113,6 +130,10 @@ const schema = [
       </>
     )}
   </section>
+
+  {mainBody && (
+    <ArticleSections body={mainBody} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
+  )}
 
   {areaNote && (
     <section class="mx-auto max-w-[72rem] px-6 pb-16">

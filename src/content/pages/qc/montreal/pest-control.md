@@ -87,7 +87,7 @@ Wasps sting when they feel threatened, and a nest inside a wall can be bigger th
 
 Bed bugs don't spread disease, but bites can cause skin reactions and a lot of lost sleep.
 
-If your pest problem turns out to be a squirrel or raccoon in the roof, that's wildlife, not pest control, and different rules apply. See our [Montreal wildlife control page](/qc/montreal/wildlife-control) or the details on [Montreal raccoon removal](/qc/montreal/raccoon-removal).
+If your pest problem turns out to be a squirrel or raccoon in the roof, that's wildlife, not pest control, and different rules apply. See our [Montreal wildlife control page](/qc/montreal-wildlife-removal) or the details on [Montreal raccoon removal](/qc/montreal/raccoon-removal).
 
 ## Frequently asked questions
 

@@ -97,7 +97,7 @@ Not with synthetic pesticides under R.V.Q. 3238. The exception is for carpenter 
 
 ### Is it a mouse or something bigger?
 
-If it's loud and in the attic, it's probably a squirrel or raccoon. See our [Quebec City wildlife control](/qc/quebec-city/wildlife-control) and [squirrel removal in Quebec City](/qc/quebec-city/squirrel-removal) pages.
+If it's loud and in the attic, it's probably a squirrel or raccoon. See our [Quebec City wildlife control](/qc/quebec-city-wildlife-removal) and [squirrel removal in Quebec City](/qc/quebec-city/squirrel-removal) pages.
 
 ### Where do you work?
 

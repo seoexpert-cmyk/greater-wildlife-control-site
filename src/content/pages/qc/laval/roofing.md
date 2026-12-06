@@ -49,7 +49,7 @@ Two weather issues make animal damage worse in Laval.
 
 ### 1. Confirm the animal is out
 
-Sealing an animal in causes more damage than it fixes. Our [Laval wildlife control](/qc/laval/wildlife-control) crew handles the eviction first, with one-way doors and care for any young.
+Sealing an animal in causes more damage than it fixes. Our [Laval wildlife control](/qc/laval-wildlife-removal) crew handles the eviction first, with one-way doors and care for any young.
 
 ### 2. Inspect the whole roofline
 

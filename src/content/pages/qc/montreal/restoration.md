@@ -86,7 +86,7 @@ For a few mouse droppings, yes, if you follow the province's advice to dampen th
 
 ### Do you also handle the animal?
 
-Yes. Our [Montreal wildlife control](/qc/montreal/wildlife-control) crew does the eviction and exclusion first, then restoration follows. For bats, we follow Quebec's seasonal calendar, explained on our [Montreal bat removal page](/qc/montreal/bat-removal).
+Yes. Our [Montreal wildlife control](/qc/montreal-wildlife-removal) crew does the eviction and exclusion first, then restoration follows. For bats, we follow Quebec's seasonal calendar, explained on our [Montreal bat removal page](/qc/montreal/bat-removal).
 
 ### How long does restoration take?
 

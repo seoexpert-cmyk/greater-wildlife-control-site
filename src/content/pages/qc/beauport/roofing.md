@@ -39,7 +39,7 @@ Outside the heritage site, Beauport's newer streets have their own problems, mos
 
 ### 1. Clear the animal first
 
-Our [Beauport wildlife control](/qc/beauport/wildlife-control) team handles eviction, timed around young. Nothing gets sealed in.
+Our [Beauport wildlife control](/qc/beauport-wildlife-removal) team handles eviction, timed around young. Nothing gets sealed in.
 
 ### 2. Inspect and photograph
 

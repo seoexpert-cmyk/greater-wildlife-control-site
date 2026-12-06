@@ -43,7 +43,7 @@ Here's where the damage happens in Lévis, how winter makes it worse, and how we
 
 ### 1. Evict first
 
-Our [Lévis wildlife control](/qc/levis/wildlife-control) team gets the animal out with one-way doors, timed around young.
+Our [Lévis wildlife control](/qc/levis-wildlife-removal) team gets the animal out with one-way doors, timed around young.
 
 ### 2. Inspect the roof and the trees
 

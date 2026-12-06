@@ -49,7 +49,7 @@ The other half of the work is in the borough's oldest houses. Along Avenue Royal
 
 ### 1. Clear the animals first
 
-Our [Beauport wildlife control](/qc/beauport/wildlife-control) team evicts the animals and seals entries. Red squirrels have one litter a year, in April or May, so spring jobs wait until young can leave.
+Our [Beauport wildlife control](/qc/beauport-wildlife-removal) team evicts the animals and seals entries. Red squirrels have one litter a year, in April or May, so spring jobs wait until young can leave.
 
 ### 2. Survey the attic
 
