@@ -28,8 +28,9 @@ export async function getStaticPaths() {
 const { city, service, article } = Astro.props;
 const site = Astro.site.origin;
 const prov = provinceLabel(city.province);
-const coreTitle = article?.data.meta_title ?? `${service.name} in ${city.name}, ${prov}`;
-const h1 = article?.data.title ?? `${service.name} in ${city.name}, ${prov}`;
+// Search-order titles: "<Service> <City>" (e.g. "Raccoon Removal Toronto").
+const coreTitle = `${service.name} ${city.name}`;
+const h1 = coreTitle;
 const description =
   article?.data.meta_description ??
   `Need ${service.name.toLowerCase()} in ${city.name}, ${prov}? Trained local technicians, fast response, and humane, lasting results.`;
