@@ -27,9 +27,9 @@ const children = isHub ? childCities(city) : [];
 const hub = parentHubOf(city);
 const hubIn = HUB_IN[city.slug] ?? `dans la région de ${name}`;
 
-const coreTitle = isHub ? `Contrôle de la faune ${hubIn} | Villes desservies` : `Retrait d'animaux sauvages à ${name}`;
+const coreTitle = isHub ? `Services ${hubIn}` : `Retrait d'animaux sauvages à ${name}`;
 const description = isHub
-  ? `Contrôle de la faune et des parasites ${hubIn}. Choisissez votre ville et réservez un technicien local expérimenté.`
+  ? `Services de contrôle de la faune ${hubIn}. Choisissez votre ville et réservez un technicien local expérimenté.`
   : `Techniciens locaux expérimentés en retrait d'animaux sauvages et en contrôle des parasites à ${name}, QC. Service le jour même offert.`;
 const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = frPath(city);
@@ -47,10 +47,10 @@ const schema = [
 <Base title={title} description={description} schema={schema} image={heroImage} lang="fr" alternates={alternates}>
   <DynamicHero
     eyebrow={isHub ? 'Centre régional' : 'Région desservie'}
-    title={isHub ? `Contrôle de la faune ${hubIn}` : `Retrait d'animaux sauvages à ${name}`}
+    title={isHub ? `Services ${hubIn}` : `Retrait d'animaux sauvages à ${name}`}
     description={description}
     imageSrc={heroImage}
-    imageAlt={isHub ? `Contrôle de la faune ${hubIn}` : `Retrait d'animaux sauvages à ${name}`}
+    imageAlt={isHub ? `Services ${hubIn}` : `Retrait d'animaux sauvages à ${name}`}
     keepCase
   />
 

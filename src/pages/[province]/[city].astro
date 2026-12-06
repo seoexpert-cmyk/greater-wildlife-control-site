@@ -23,13 +23,13 @@ const prov = provinceLabel(city.province);
 const isHub = city.isHub;
 const children = isHub ? childCities(city) : [];
 const hub = parentHubOf(city);
-const coreTitle = isHub ? `${city.name} Wildlife Control | Cities We Serve` : `${city.name} Wildlife Removal`;
+const coreTitle = isHub ? `${city.name} Services` : `${city.name} Wildlife Removal`;
 const description = PAGE_META[`/${city.province}/${city.slug}`]?.description ?? (isHub
-  ? `Wildlife and pest control across the ${city.name}. Explore the cities we serve and book a local, experienced technician.`
+  ? `Wildlife services across the ${city.name}. Pick your city from the list and book a local, experienced technician.`
   : `${city.name} wildlife removal by local, experienced technicians. Humane animal removal and pest control in ${city.name}, ${prov}, with same-day service available.`);
 const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = cityPath(city);
-const heroTitle = isHub ? `Wildlife Services Across the ${city.name}` : `${city.name} Wildlife Removal`;
+const heroTitle = isHub ? `${city.name} Services` : `${city.name} Wildlife Removal`;
 const heroImage = heroFor(city);
 const alternates = hasFrench(city)
   ? [{ hreflang: 'en-CA', href: path }, { hreflang: 'fr-CA', href: frPath(city) }, { hreflang: 'x-default', href: path }]
