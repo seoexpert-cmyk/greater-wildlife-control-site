@@ -1,5 +1,4 @@
 import React from 'react';
-import { Star } from 'lucide-react';
 import LeadForm from '@/components/LeadForm';
 
 // Universal lead capture section. Every page (city, service, localized
@@ -24,11 +23,6 @@ const LeadCaptureForm = ({
   >
     <div className="mx-auto flex max-w-[72rem] flex-col items-start gap-10 lg:flex-row lg:items-center lg:justify-between">
       <div className="max-w-xl">
-        <p className="mb-2 flex items-center gap-1 text-amber-500">
-          {[...Array(5)].map((_, i) => (
-            <Star key={i} className="h-4 w-4 fill-current" />
-          ))}
-        </p>
         <p className="text-xs font-semibold uppercase tracking-wide text-emerald-700">{eyebrow}</p>
         <h2 className="mt-2 text-2xl font-bold text-stone-900">{title}</h2>
         <p className="mt-2 text-stone-600">{description}</p>
