@@ -98,4 +98,4 @@ Possibly. The province describes dampwood termites as about 2.5 cm long and redd
 
 That's a wildlife job. See our [Esquimalt raccoon removal](/bc/esquimalt/raccoon-removal) page.
 
-We serve Esquimalt and the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [pest control service](/services/pest-control).
+We serve Esquimalt and the [Greater Victoria area](/bc/greater-victoria-area).

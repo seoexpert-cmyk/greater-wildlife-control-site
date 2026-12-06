@@ -61,7 +61,7 @@ Because Cape Breton winters are long and wet, a warm attic is especially appeali
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses one-way exclusion.
+Our squirrel removal service uses one-way exclusion.
 
 ### 1. Inspect the whole roofline
 

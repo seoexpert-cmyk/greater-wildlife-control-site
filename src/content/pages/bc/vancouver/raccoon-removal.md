@@ -55,7 +55,7 @@ The bigger risk with raccoons is what they leave behind. Raccoon droppings can c
 
 ## How we get raccoons out of a Vancouver house
 
-There's more on our approach on the [raccoon removal service](/services/raccoon-removal) page. This is how it plays out on a Vancouver job.
+This is how it plays out on a Vancouver job.
 
 ### 1. Walk the roofline in the wet
 

@@ -59,8 +59,6 @@ Timing gives a clue too. Red squirrels are loudest from early morning into the a
 
 ## How we get squirrels out
 
-There's more on our approach on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Go over the whole roof
 
 I check every eave return, dormer, valley, chimney and roof joint, plus outbuildings. On an older Rothesay house, there's rarely just one hole.

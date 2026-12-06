@@ -54,7 +54,7 @@ If the sound is light and quick and happens in the morning, it's probably a squi
 
 ## How we move a raccoon out
 
-There's more detail on how we work on our [raccoon removal service](/services/raccoon-removal) page. On a Dundas job it runs like this.
+On a Dundas job it runs like this.
 
 ### 1. Read the roof
 

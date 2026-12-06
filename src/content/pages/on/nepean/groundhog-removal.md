@@ -51,7 +51,7 @@ So from spring until midsummer, a burrow likely has babies in it. Ontario's guid
 
 ## How we remove groundhogs
 
-Our [groundhog removal service](/services/groundhog-removal) gets the animal out, keeps families together, and makes sure the burrow can't be reused.
+Our groundhog removal service gets the animal out, keeps families together, and makes sure the burrow can't be reused.
 
 ### 1. Map the burrow
 

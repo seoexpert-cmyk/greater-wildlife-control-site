@@ -99,4 +99,4 @@ Small repairs and temporary closures, yes, on safe days. Bigger jobs often wait 
 
 Not the right kind. Steel mesh guards let air through while keeping animals out.
 
-If squirrels caused the damage, see our [Paradise squirrel page](/nl/paradise/squirrel-removal). For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [roofing repair service](/services/roofing) explains the work in general.
+If squirrels caused the damage, see our [Paradise squirrel page](/nl/paradise/squirrel-removal). For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our roofing repair service explains the work in general.

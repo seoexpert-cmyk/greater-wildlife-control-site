@@ -93,4 +93,4 @@ It can make it worse. Disturbed insulation, torn vapour barrier and blocked vent
 
 That depends on your policy, so ask your insurer. We give you photos and a written scope to help.
 
-We do this work across the [greater Calgary area](/ab/greater-calgary-area). More about our approach is on the [restoration service page](/services/restoration).
+We do this work across the [greater Calgary area](/ab/greater-calgary-area).

@@ -1,4 +1,5 @@
 import { UI } from '@/lib/i18n';
+import { serviceUrl } from '@/lib/serviceUrl';
 import React, { useState, useRef, useEffect } from 'react';
 import { Phone, ChevronDown, MapPin, Menu, X } from 'lucide-react';
 
@@ -86,7 +87,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
                 <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-10 px-6 py-10 lg:grid-cols-[minmax(280px,1fr)_2fr]">
                   {/* Services */}
                   <div className="lg:border-r lg:border-stone-200 lg:pr-10">
-                    <a href="/services/wildlife-control" onClick={() => setMegaOpen(false)} className="text-xs font-bold uppercase tracking-widest text-emerald-700 hover:text-emerald-900 transition">Our Services</a>
+                    <a href={serviceUrl('wildlife-control')} onClick={() => setMegaOpen(false)} className="text-xs font-bold uppercase tracking-widest text-emerald-700 hover:text-emerald-900 transition">Our Services</a>
 
                     {/* Row 1 */}
                     <div className="mt-5 grid grid-cols-3 gap-6">
@@ -96,7 +97,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
                         <ul className="space-y-2.5">
                           {[['raccoon-removal', 'Raccoon Removal'], ['squirrel-removal', 'Squirrel Removal'], ['skunk-removal', 'Skunk Removal'], ['bat-removal', 'Bat Removal'], ['bird-removal', 'Bird Removal'], ['opossum-removal', 'Opossum Removal'], ['groundhog-removal', 'Groundhog Removal']].map(([slug, label]) => (
                             <li key={slug}>
-                              <a href={`/services/${slug}`} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
+                              <a href={serviceUrl(slug)} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
                             </li>
                           ))}
                         </ul>
@@ -107,7 +108,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
                         <ul className="space-y-2.5">
                           {[['mouse-control', 'Mouse Control'], ['rat-control', 'Rat Control'], ['wasp-removal', 'Wasp Removal']].map(([slug, label]) => (
                             <li key={slug}>
-                              <a href={`/services/${slug}`} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
+                              <a href={serviceUrl(slug)} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
                             </li>
                           ))}
                         </ul>
@@ -118,7 +119,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
                         <ul className="space-y-2.5">
                           {[['restoration', 'Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
                             <li key={slug}>
-                              <a href={`/services/${slug}`} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
+                              <a href={serviceUrl(slug)} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
                             </li>
                           ))}
                         </ul>
@@ -209,13 +210,13 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
       {/* Mobile panel */}
       {mobileOpen && (
         <div className="max-h-[calc(100dvh-73px)] overflow-y-auto border-t border-stone-200 bg-white px-6 py-6 lg:hidden">
-          <a href="/services/wildlife-control" onClick={() => setMobileOpen(false)} className="text-xs font-bold uppercase tracking-widest text-emerald-700 hover:text-emerald-900 transition">Our Services</a>
+          <a href={serviceUrl('wildlife-control')} onClick={() => setMobileOpen(false)} className="text-xs font-bold uppercase tracking-widest text-emerald-700 hover:text-emerald-900 transition">Our Services</a>
           <div className="mt-4 grid grid-cols-1 gap-6">
             <div>
               <p className="mb-2 text-sm font-bold text-stone-900">Animal Services</p>
               <ul className="space-y-2">
                 {[['raccoon-removal', 'Raccoon Removal'], ['squirrel-removal', 'Squirrel Removal'], ['skunk-removal', 'Skunk Removal'], ['bat-removal', 'Bat Removal'], ['bird-removal', 'Bird Removal'], ['opossum-removal', 'Opossum Removal'], ['groundhog-removal', 'Groundhog Removal']].map(([slug, label]) => (
-                  <li key={slug}><a href={`/services/${slug}`} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
+                  <li key={slug}><a href={serviceUrl(slug)} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
                 ))}
               </ul>
             </div>
@@ -223,7 +224,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
               <p className="mb-2 text-sm font-bold text-stone-900">Pest Control Services</p>
               <ul className="space-y-2">
                 {[['mouse-control', 'Mouse Control'], ['rat-control', 'Rat Control'], ['wasp-removal', 'Wasp Removal']].map(([slug, label]) => (
-                  <li key={slug}><a href={`/services/${slug}`} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
+                  <li key={slug}><a href={serviceUrl(slug)} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
                 ))}
               </ul>
             </div>
@@ -231,7 +232,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
               <p className="mb-2 text-sm font-bold text-stone-900">Additional Services</p>
               <ul className="space-y-2">
                 {[['restoration', 'Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
-                  <li key={slug}><a href={`/services/${slug}`} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
+                  <li key={slug}><a href={serviceUrl(slug)} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
                 ))}
               </ul>
             </div>

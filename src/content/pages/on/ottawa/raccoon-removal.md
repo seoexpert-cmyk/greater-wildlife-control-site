@@ -51,7 +51,7 @@ Raccoon droppings carry a second risk: roundworm eggs that stay infectious for y
 
 ## How we get raccoons out
 
-More detail on the method is on our [raccoon removal service page](/services/raccoon-removal). In a converted Glebe or Sandy Hill house, it usually runs like this.
+In a converted Glebe or Sandy Hill house, it usually runs like this.
 
 ### 1. Walk the whole roof, not just the hole
 

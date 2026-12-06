@@ -97,4 +97,4 @@ Early fall, before you close it up for winter. Seal the gaps, remove food, and s
 
 ### What about bigger animals?
 
-If you're hearing scampering in the attic, see our [Corner Brook squirrel page](/nl/corner-brook/squirrel-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [pest control service](/services/pest-control) explains the approach. For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal).
+If you're hearing scampering in the attic, see our [Corner Brook squirrel page](/nl/corner-brook/squirrel-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our pest control service explains the approach. For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal).

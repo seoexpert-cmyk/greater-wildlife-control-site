@@ -55,8 +55,6 @@ A groundhog living under the shed at the back of the lot isn't always an emergen
 
 ## How we get groundhogs out
 
-Our [groundhog removal service page](/services/groundhog-removal) covers the general process.
-
 ### 1. Find every hole
 
 The first job is a careful walk of the yard to locate the main hole and each back exit. Groundhogs often have two to five entrances. Missing one means the animal just uses that one.

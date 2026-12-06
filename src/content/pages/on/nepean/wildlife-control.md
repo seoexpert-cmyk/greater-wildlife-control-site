@@ -89,7 +89,7 @@ No. Ontario requires release within 1 kilometre and 24 hours, on private land wi
 
 ### Do you cover all of Nepean?
 
-Yes, from Bells Corners to Barrhaven and the rest of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/services/wildlife-control) page explains our methods.
+Yes, from Bells Corners to Barrhaven and the rest of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/on/nepean-wildlife-removal) page explains our methods.
 
 ## Book a Nepean inspection
 

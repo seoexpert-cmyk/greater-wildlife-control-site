@@ -49,8 +49,6 @@ Under Ontario's Fish and Wildlife Conservation Act, a homeowner or someone actin
 
 ## How we get groundhogs out
 
-Our [groundhog removal service](/services/groundhog-removal) page explains more about our approach.
-
 ### 1. Map the burrow
 
 We find every entrance and spyhole, and work out which structure the tunnels run under. Missing a single exit means the groundhog keeps living there.

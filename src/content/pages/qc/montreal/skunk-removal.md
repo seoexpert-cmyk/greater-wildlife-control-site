@@ -58,7 +58,7 @@ In practice the best outcome is simple: the skunk leaves on its own and can't ge
 
 ## How we get a skunk out
 
-Our [skunk removal service](/services/skunk-removal) avoids trapping wherever possible. Here's the usual sequence.
+Our skunk removal service avoids trapping wherever possible. Here's the usual sequence.
 
 ### 1. Find every opening
 

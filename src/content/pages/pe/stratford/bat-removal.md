@@ -57,8 +57,6 @@ If nobody has touched the bat and nobody was asleep in the room, you can trap it
 
 ## How we get bats out
 
-There's more about our method on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Watch and inspect
 
 We watch the house at dusk to see where the bats come out, then check the roofline, siding, trim, vents and attic. We note every gap, used or not.

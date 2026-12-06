@@ -63,7 +63,7 @@ The climate has its own effect. A long winter with deep snow lets voles work uns
 
 ## How we handle diggers and grazers
 
-Our [groundhog removal service](/services/groundhog-removal) page outlines the general approach. In St. John's, it looks like this.
+In St. John's, it looks like this.
 
 ### 1. Identify the animal
 

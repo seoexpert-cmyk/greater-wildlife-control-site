@@ -94,4 +94,4 @@ Only where needed, with targeted methods. Sealing does most of the work.
 
 ### What about gophers?
 
-See our [Warman gopher and groundhog page](/sk/warman/groundhog-removal). For larger animals, visit our [Warman wildlife removal page](/sk/warman-wildlife-removal). We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); more on our [pest control service page](/services/pest-control).
+See our [Warman gopher and groundhog page](/sk/warman/groundhog-removal). For larger animals, visit our [Warman wildlife removal page](/sk/warman-wildlife-removal). We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); more on our pest control service page.

@@ -54,8 +54,6 @@ That shapes when we can work:
 
 ## How we get a skunk out
 
-There's more about our approach on the [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Find the den and every gap
 
 I check under porches, decks, sheds and steps, and look for secondary holes the skunk might use. On older cottages I check the whole perimeter of the foundation, since settling soil can open more than one gap.

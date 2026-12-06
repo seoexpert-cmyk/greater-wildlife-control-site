@@ -57,8 +57,6 @@ Red squirrels are busy during the day, especially in the morning. You'll hear fa
 
 ## How we get squirrels out
 
-There's more about our method on our [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Map the openings
 
 We inspect the roof, eaves, vents, chimney and any outbuildings. On a farm property, squirrels may be moving between the house and a barn.

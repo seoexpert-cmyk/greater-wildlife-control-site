@@ -97,4 +97,4 @@ The Town directs those to the Department of Natural Resources and Energy Develop
 
 ### Do you cover Rothesay and Saint John?
 
-Yes, all of the [Greater Saint John area](/nb/greater-saint-john-area). For more on how we work, see our [wildlife control service page](/services/wildlife-control), or our [Quispamsis squirrel page](/nb/quispamsis/squirrel-removal) if the noise is above the bedroom at dawn.
+Yes, all of the [Greater Saint John area](/nb/greater-saint-john-area). For more on how we work, see our [wildlife control service page](/nb/quispamsis-wildlife-removal), or our [Quispamsis squirrel page](/nb/quispamsis/squirrel-removal) if the noise is above the bedroom at dawn.

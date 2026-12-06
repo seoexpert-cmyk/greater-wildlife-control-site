@@ -99,4 +99,4 @@ Call Strathcona County at 780-464-8080.
 
 Yes. The County notes porcupines are strongly attracted to salt and that trapping won't solve the problem long-term. We block access under decks and sheds and protect wood they keep chewing.
 
-We serve Sherwood Park and the rest of the [greater Edmonton area](/ab/greater-edmonton-area). Our [wildlife control service page](/services/wildlife-control) explains our approach.
+We serve Sherwood Park and the rest of the [greater Edmonton area](/ab/greater-edmonton-area). Our [wildlife control service page](/ab/sherwood-park-wildlife-removal) explains our approach.

@@ -95,4 +95,4 @@ Twice a year is a good habit: in spring before nesting season and in fall before
 
 It's dark, sheltered and usually has gaps at the eaves and ridge. See our [Headingley bat page](/mb/headingley/bat-removal) for how we handle them.
 
-We repair roofs across the [greater Winnipeg area](/mb/greater-winnipeg-area). More on our [roofing service page](/services/roofing).
+We repair roofs across the [greater Winnipeg area](/mb/greater-winnipeg-area).

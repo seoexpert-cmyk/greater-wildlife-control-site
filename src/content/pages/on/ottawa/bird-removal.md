@@ -49,8 +49,6 @@ If you find an injured or orphaned wild bird, don't try to raise it. The Ottawa 
 
 ## How we handle bird removal
 
-Our [bird removal service](/services/bird-removal) page has more detail.
-
 ### 1. Identify the bird and the nest stage
 
 Before anything else, I confirm the species and check whether a nest has eggs or young. That decides what we're allowed to do and when.

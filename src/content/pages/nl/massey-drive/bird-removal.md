@@ -61,7 +61,7 @@ Before anything is moved, the first question is always which bird it is. Most na
 
 ## How we deal with nesting birds
 
-There's more on our general [bird removal service page](/services/bird-removal). In Massey Drive, a typical job looks like this.
+In Massey Drive, a typical job looks like this.
 
 ### 1. Identify the bird
 

@@ -53,8 +53,6 @@ Snow plays its part as well. When drifts pile against a deck skirt or shed all w
 
 ## How we handle a den or a smell
 
-You'll find our general approach on the [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Identify the animal
 
 I look at the den, tracks, droppings and smell, and set a trail camera if needed. A fox den and a rat burrow call for completely different work.

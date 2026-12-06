@@ -49,8 +49,6 @@ On health, the guide says rabies isn't known in eastern grey squirrels in BC, an
 
 ## How we get squirrels out
 
-There's more about our approach on the [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Map the roof
 
 I go over every vent, soffit, gutter line, chimney and roof-to-wall joint, and note which trees and wires give the squirrel access. You get photos of everything.

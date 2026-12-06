@@ -49,7 +49,7 @@ A dog that keeps going back to the same spot is also a clue. It's often telling 
 
 ## How I remove a skunk
 
-Our [skunk removal service](/services/skunk-removal) page covers the method in general. On a Headingley property, it goes like this.
+On a Headingley property, it goes like this.
 
 ### 1. Confirm the den
 

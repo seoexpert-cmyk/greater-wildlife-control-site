@@ -57,7 +57,7 @@ Even though the opossum isn't here, the animals people confuse with it carry the
 
 ## How we handle the animal that's actually there
 
-Our [opossum removal service](/services/opossum-removal) page describes the work we do where opossums live. In Pilot Butte, the steps look like this.
+In Pilot Butte, the steps look like this.
 
 ### 1. Identify the animal
 

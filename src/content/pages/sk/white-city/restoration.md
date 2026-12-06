@@ -96,4 +96,4 @@ Not always. Urine soaks into wood and insulation, so removal and odour treatment
 
 Yes. We access through the hatch or a small opening and patch it after.
 
-We work across the [greater Regina area](/sk/greater-regina-area). See our [restoration service page](/services/restoration) for more.
+We work across the [greater Regina area](/sk/greater-regina-area).

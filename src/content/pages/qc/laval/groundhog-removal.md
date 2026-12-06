@@ -82,4 +82,4 @@ Burrowing under a shed is a ground-floor problem. If the noise is in your roof, 
 
 ## Book a Laval groundhog inspection
 
-Greater Wildlife Control handles groundhogs across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our [groundhog removal service](/services/groundhog-removal) gets the animal out humanely, protects the structure and makes sure the next one doesn't inherit the burrow.
+Greater Wildlife Control handles groundhogs across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our groundhog removal service gets the animal out humanely, protects the structure and makes sure the next one doesn't inherit the burrow.

@@ -87,4 +87,4 @@ We can secure it so animals and snow stay out, then finish the repair when the r
 
 Because the original was never built to keep animals out. A steel guard fixes that for good.
 
-For the animals behind the damage, see our [Moncton raccoon removal page](/nb/moncton/raccoon-removal). The full scope of our roof work is on the [roofing service page](/services/roofing), and we serve all of the [Greater Moncton area](/nb/greater-moncton-area), including our main [Moncton wildlife removal page](/nb/moncton-wildlife-removal).
+For the animals behind the damage, see our [Moncton raccoon removal page](/nb/moncton/raccoon-removal). The full scope of our roof work is on the roofing service page, and we serve all of the [Greater Moncton area](/nb/greater-moncton-area), including our main [Moncton wildlife removal page](/nb/moncton-wildlife-removal).

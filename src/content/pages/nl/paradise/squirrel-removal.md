@@ -53,7 +53,7 @@ Health-wise, red squirrels aren't a rabies concern the way foxes and bats can be
 
 ## How we remove red squirrels in Paradise
 
-Our general process is laid out on the [squirrel removal service](/services/squirrel-removal) page. In Paradise, it usually runs like this.
+In Paradise, it usually runs like this.
 
 ### 1. Inspect the roof, attic and garage
 

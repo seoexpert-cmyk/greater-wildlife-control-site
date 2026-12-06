@@ -59,7 +59,7 @@ Location matters too. Massey Drive points residents to hiking and snowmobile tra
 
 ## How we deal with what's really there
 
-The general method is on our [raccoon removal service page](/services/raccoon-removal). In Massey Drive it runs like this.
+In Massey Drive it runs like this.
 
 ### 1. Identify the animal
 

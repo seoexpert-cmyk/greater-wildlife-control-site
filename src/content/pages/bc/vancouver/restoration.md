@@ -99,4 +99,4 @@ It depends on the size of the attic, the damage, and whether testing is needed f
 
 Then we start with removal. See our [Vancouver raccoon removal](/bc/vancouver/raccoon-removal) page for how that works.
 
-We do attic and crawl space restoration across the [Greater Vancouver area](/bc/greater-vancouver-area). Learn more about our [restoration service](/services/restoration), or book an inspection.
+We do attic and crawl space restoration across the [Greater Vancouver area](/bc/greater-vancouver-area).

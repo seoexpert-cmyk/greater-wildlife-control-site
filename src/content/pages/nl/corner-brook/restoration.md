@@ -95,4 +95,4 @@ Yes, for an attic job. We seal the hatch, keep contaminated material moving stra
 
 ### Where do I start?
 
-Get the animal out first. Our [Corner Brook bat page](/nl/corner-brook/bat-removal) explains bat timing. We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [restoration service](/services/restoration) page explains the work. For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal).
+Get the animal out first. Our [Corner Brook bat page](/nl/corner-brook/bat-removal) explains bat timing. We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our restoration service page explains the work. For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal).

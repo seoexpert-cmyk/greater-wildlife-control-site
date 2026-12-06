@@ -59,8 +59,6 @@ We fit metal vent guards that let air flow but keep birds out, seal soffit gaps,
 
 For woodpeckers, we cover the drumming spot and add visual deterrents to that part of the wall. For pigeons, we use netting or spikes on ledges and in barn rafters.
 
-Our [bird removal service](/services/bird-removal) page has more on each method.
-
 ## Why woodpecker holes need quick repair
 
 A flicker hole is an open door. Starlings move into old woodpecker cavities. So do squirrels, which also chew to widen a gap, as our [Toronto squirrel page](/on/toronto/squirrel-removal) explains. In a wood-sided house, water gets into the hole and starts rot. In stucco, it soaks the foam behind.

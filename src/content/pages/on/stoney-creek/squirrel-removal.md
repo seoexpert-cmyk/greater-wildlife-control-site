@@ -55,7 +55,7 @@ On the legal side, Ontario's rules for wildlife damaging private property apply 
 
 ## How we get squirrels out
 
-We'd rather fix the house than chase the squirrel. You can read more about how this works on our [squirrel exclusion service](/services/squirrel-removal) page.
+We'd rather fix the house than chase the squirrel.
 
 ### 1. Map every hole
 

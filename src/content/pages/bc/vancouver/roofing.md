@@ -91,4 +91,4 @@ No. If your roof is at the end of its life, you need a roofing contractor. What 
 
 Not directly, but moss holds water against the roof edge, and soft, wet wood is what raccoons and rats chew through. Keeping it under control helps.
 
-If the damage came from a raccoon, our [Vancouver raccoon removal](/bc/vancouver/raccoon-removal) page covers the eviction side. For roof repairs across the [Greater Vancouver area](/bc/greater-vancouver-area), see our [roofing service](/services/roofing) or book an inspection through our [Vancouver wildlife removal](/bc/vancouver-wildlife-removal) page.
+If the damage came from a raccoon, our [Vancouver raccoon removal](/bc/vancouver/raccoon-removal) page covers the eviction side. For roof repairs across the [Greater Vancouver area](/bc/greater-vancouver-area), see our roofing service or book an inspection through our [Vancouver wildlife removal](/bc/vancouver-wildlife-removal) page.

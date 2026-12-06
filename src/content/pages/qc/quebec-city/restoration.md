@@ -84,7 +84,7 @@ Usually not. A soaked latrine or a nest against the soffit vents keeps causing d
 
 ### Can you work in winter?
 
-Yes. Attic work isn't affected by snow on the roof, and winter is when many of these problems show up. See our [restoration service](/services/restoration).
+Yes. Attic work isn't affected by snow on the roof, and winter is when many of these problems show up.
 
 ### Which animals cause the most attic damage here?
 

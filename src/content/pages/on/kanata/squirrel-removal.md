@@ -41,7 +41,7 @@ The time of day you hear them tells me a lot. Grey and red squirrels are up and 
 
 ## Getting squirrels out without trapping the young
 
-Grey squirrels in Ontario usually have two litters a year, one in late winter to early spring and one in mid to late summer. The young stay in the nest for several weeks. If I seal a hole in April without checking, there's a good chance I've trapped a litter inside, and the mother will chew a new hole to get back to them. You can find more detail on our [squirrel removal service](/services/squirrel-removal) page.
+Grey squirrels in Ontario usually have two litters a year, one in late winter to early spring and one in mid to late summer. The young stay in the nest for several weeks. If I seal a hole in April without checking, there's a good chance I've trapped a litter inside, and the mother will chew a new hole to get back to them.
 
 ### 1. Identify the species and the entry
 

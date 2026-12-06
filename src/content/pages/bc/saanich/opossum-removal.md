@@ -57,7 +57,7 @@ On health: opossums seldom carry rabies, and the BC Centre for Disease Control p
 
 ## How we handle the animal that's actually there
 
-How we work in general is on our [opossum removal service](/services/opossum-removal) page. In Saanich, it usually turns into a rat or raccoon job.
+In Saanich, it usually turns into a rat or raccoon job.
 
 ### 1. Identify the animal
 

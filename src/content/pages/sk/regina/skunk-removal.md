@@ -84,4 +84,4 @@ Skunks don't fully hibernate, but in a hard Regina cold snap they stay in the de
 
 ## Book a Regina skunk inspection
 
-Whether the den is under a north-end bungalow's shed or a Harbour Landing deck, Greater Wildlife Control will confirm what's there, keep any kits with their mother, and screen the space so it stays empty. We serve the city and surrounding towns through our [Greater Regina Area](/sk/greater-regina-area) service. Learn more about our methods on the [skunk removal service](/services/skunk-removal) page, or see what else we handle on our [Regina wildlife removal](/sk/regina-wildlife-removal) page.
+Whether the den is under a north-end bungalow's shed or a Harbour Landing deck, Greater Wildlife Control will confirm what's there, keep any kits with their mother, and screen the space so it stays empty. We serve the city and surrounding towns through our [Greater Regina Area](/sk/greater-regina-area) service. Learn more about our methods on the skunk removal service page, or see what else we handle on our [Regina wildlife removal](/sk/regina-wildlife-removal) page.

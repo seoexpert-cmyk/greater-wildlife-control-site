@@ -57,7 +57,7 @@ The second is a do-it-yourself trap. A trapped skunk is a frightened skunk, and 
 
 ## How we move a skunk out
 
-Our [skunk removal service](/services/skunk-removal) page has the general method. On a Kensington property, it goes like this.
+On a Kensington property, it goes like this.
 
 ### 1. Confirm it's a skunk
 

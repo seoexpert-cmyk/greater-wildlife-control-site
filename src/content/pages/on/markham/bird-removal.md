@@ -64,7 +64,7 @@ This is the part that makes bird work more than a cleaning job.
 
 ## How we handle bird removal in Markham
 
-The [bird removal service](/services/bird-removal) page explains the full approach. On a typical Markham call:
+On a typical Markham call:
 
 ### 1. Identify the species and check the nest
 

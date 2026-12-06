@@ -100,4 +100,4 @@ No. Deer aren't a building problem, so they're outside our work. The Township's 
 
 There are no established skunks on Vancouver Island. The smell is usually mink or an otter latrine.
 
-We serve Esquimalt and the [Greater Victoria area](/bc/greater-victoria-area). Read about our [wildlife control service](/services/wildlife-control), or visit our [Esquimalt wildlife removal](/bc/esquimalt-wildlife-removal) page.
+We serve Esquimalt and the [Greater Victoria area](/bc/greater-victoria-area). Read about our [wildlife control service](/bc/esquimalt-wildlife-removal), or visit our [Esquimalt wildlife removal](/bc/esquimalt-wildlife-removal) page.

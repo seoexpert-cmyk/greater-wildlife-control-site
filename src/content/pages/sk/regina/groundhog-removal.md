@@ -82,4 +82,4 @@ Empty burrows get packed with soil and tamped down, which makes them harder to r
 
 ## Book a Regina ground squirrel inspection
 
-Whether you back onto a storm channel, a rail line or the edge of the city, Greater Wildlife Control will tell you what's really digging and deal with it without poison, anywhere in the [Greater Regina Area](/sk/greater-regina-area). Our [groundhog removal service](/services/groundhog-removal) explains how we handle true woodchucks where they live. Gophers are ground squirrels, but they're nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal). For everything else, see our [Regina wildlife removal](/sk/regina-wildlife-removal) page.
+Whether you back onto a storm channel, a rail line or the edge of the city, Greater Wildlife Control will tell you what's really digging and deal with it without poison, anywhere in the [Greater Regina Area](/sk/greater-regina-area). Gophers are ground squirrels, but they're nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal). For everything else, see our [Regina wildlife removal](/sk/regina-wildlife-removal) page.

@@ -61,7 +61,7 @@ Red squirrels are noisy in the day, especially in the morning. Noise late at nig
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page explains our approach in more detail. Here's a typical Stratford job.
+Here's a typical Stratford job.
 
 ### 1. Find every way in
 

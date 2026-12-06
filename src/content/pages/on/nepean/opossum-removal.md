@@ -53,7 +53,7 @@ In warmer months, an opossum behaves a lot like a raccoon. It eats almost anythi
 
 ## How we handle an opossum
 
-If it does turn out to be an opossum, our [opossum removal service](/services/opossum-removal) is based on exclusion, with extra care for young.
+If it does turn out to be an opossum, our opossum removal service is based on exclusion, with extra care for young.
 
 ### 1. Confirm the species and the den
 

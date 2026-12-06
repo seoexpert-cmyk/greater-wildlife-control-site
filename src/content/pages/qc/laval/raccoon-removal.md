@@ -63,8 +63,6 @@ That's why we use exclusion. The raccoon leaves on its own, stays in its own ter
 
 ## How we get raccoons out
 
-The method is explained in more detail on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Inspect the whole roofline
 
 I walk the eaves on all four sides, check every hip corner, vent, stack and the chimney, and look under the porch and deck. If there's safe attic access I go in. You get photos of every opening and every weak spot.

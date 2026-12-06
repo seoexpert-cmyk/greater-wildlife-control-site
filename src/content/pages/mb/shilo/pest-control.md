@@ -107,4 +107,4 @@ We can reduce them and protect structures, but on open land new ones move in. Ke
 
 ### Do you deal with skunks and raccoons too?
 
-Yes. See our [Shilo skunk removal page](/mb/shilo/skunk-removal) and [Shilo wildlife removal page](/mb/shilo-wildlife-removal). We work across the [greater Brandon area](/mb/greater-brandon-area); more on our [pest control service page](/services/pest-control).
+Yes. See our [Shilo skunk removal page](/mb/shilo/skunk-removal) and [Shilo wildlife removal page](/mb/shilo-wildlife-removal). We work across the [greater Brandon area](/mb/greater-brandon-area); more on our pest control service page.

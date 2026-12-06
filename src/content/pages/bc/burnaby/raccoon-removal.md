@@ -59,7 +59,7 @@ Rabies is different here than in Ontario. The BC Centre for Disease Control says
 
 ## How we get raccoons out of a Burnaby home
 
-The general method is on our [raccoon removal service](/services/raccoon-removal) page. This is how it runs on a Burnaby job.
+This is how it runs on a Burnaby job.
 
 ### 1. Inspect the whole envelope
 

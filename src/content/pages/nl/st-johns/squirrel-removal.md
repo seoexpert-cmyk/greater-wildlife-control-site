@@ -51,7 +51,7 @@ On the legal side, wildlife on the island is managed under the Wild Life Act by 
 
 ## How we remove red squirrels
 
-There's more detail on our general [squirrel removal service](/services/squirrel-removal) page. In St. John's, the steps look like this.
+In St. John's, the steps look like this.
 
 ### 1. Inspect the whole roofline
 

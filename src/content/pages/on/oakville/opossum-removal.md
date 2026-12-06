@@ -47,7 +47,7 @@ Two things decide when an Oakville opossum can be moved out: whether there are y
 
 ## How we get an opossum out of an Oakville home
 
-Our approach: let the opossum leave under its own steam, then make sure the way back is shut. Our [opossum removal service](/services/opossum-removal) page covers the general method.
+Our approach: let the opossum leave under its own steam, then make sure the way back is shut.
 
 ### 1. Find the den and every gap
 

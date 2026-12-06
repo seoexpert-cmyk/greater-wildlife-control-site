@@ -73,8 +73,6 @@ When the timing is right, a one-way door goes over the main opening and the othe
 
 Once the den is empty, we close it off for good with galvanized steel mesh, buried into the soil and bent outward in an L shape, so a skunk that digs at the edge hits mesh instead of an opening. We fill the old burrow and deodorize if needed.
 
-You can read more about how we handle these jobs on our [skunk removal service](/services/skunk-removal) page.
-
 ## Keeping skunks away
 
 - **Skirt your deck and shed:** Run steel mesh around the bottom, buried about 30 centimetres and bent outward. It's the single most effective fix.

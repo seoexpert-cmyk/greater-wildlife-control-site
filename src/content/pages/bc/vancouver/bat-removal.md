@@ -58,7 +58,7 @@ Bats don't chew. They use gaps that are already there, and a provincial guide sa
 
 ## How we exclude bats in Vancouver
 
-Our [bat removal service](/services/bat-removal) page explains the general method. This is how we time it here.
+This is how we time it here.
 
 ### 1. Inspect and count
 

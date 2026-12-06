@@ -55,7 +55,7 @@ Newer homes in places like Stonebridge, Brighton or Aspen Ridge are tighter when
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page goes into more detail. Here's the process in Saskatoon.
+Here's the process in Saskatoon.
 
 ### 1. Inspect the whole roofline
 

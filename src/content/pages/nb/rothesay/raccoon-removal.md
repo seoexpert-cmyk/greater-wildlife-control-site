@@ -55,8 +55,6 @@ Lighter, faster scampering in the morning points to squirrels instead. Our [Roth
 
 ## How we get raccoons out of Rothesay homes
 
-For the method in general terms, see our [raccoon removal service](/services/raccoon-removal).
-
 ### 1. Inspect every roof section
 
 I go over each chimney, dormer, valley and joint, plus outbuildings and the space under decks and porches. On a big older house, this takes time. You'll get photos and a clear list of every opening.

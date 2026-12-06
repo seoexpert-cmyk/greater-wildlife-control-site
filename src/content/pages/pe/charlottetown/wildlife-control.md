@@ -97,4 +97,4 @@ Spring, when raccoons and squirrels have young in attics, and fall, when animals
 
 ### Do you work outside the city?
 
-Yes. We cover the [Greater Charlottetown area](/pe/greater-charlottetown-area), including Stratford and Cornwall. See our [wildlife control service page](/services/wildlife-control) for more on how we work.
+Yes. We cover the [Greater Charlottetown area](/pe/greater-charlottetown-area), including Stratford and Cornwall. See our [wildlife control service page](/pe/charlottetown-wildlife-removal) for more on how we work.

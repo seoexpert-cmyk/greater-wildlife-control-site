@@ -49,8 +49,6 @@ The City's own advice: leave a bat you find outside alone during the day, since 
 
 ## How we handle bats in a Burnaby home
 
-The general approach is on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Watch the exit
 
 We do a dusk watch to see where the bats come out and roughly how many there are, then inspect the house in daylight for every other gap.

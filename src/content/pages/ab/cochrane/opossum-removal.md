@@ -61,8 +61,6 @@ We use one-way doors, live traps and exclusion. We don't use poison. Foxes, whic
 
 Once the space is empty, we close gaps under decks and sheds with buried mesh and seal openings in outbuildings.
 
-For how we handle real opossums where they live, see our [opossum removal service](/services/opossum-removal) page.
-
 ## Sheds, cabins and acreages
 
 Around Cochrane, outbuildings deserve a close look: a garden shed, a detached garage, a barn or a cabin on an acreage. Those are quiet, they're full of stored things, and nobody checks them every day. That's exactly what packrats and porcupines look for.

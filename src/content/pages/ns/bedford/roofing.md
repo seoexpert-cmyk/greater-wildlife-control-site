@@ -91,4 +91,4 @@ As soon as you can. An open hole lets rain and snowmelt into the attic, and anot
 
 ### What if I have raccoons right now?
 
-Get them out first. Our [Bedford raccoon page](/ns/bedford/raccoon-removal) explains how. We serve the whole [Greater Halifax area](/ns/greater-halifax-area), and our [roofing repair service](/services/roofing) covers the work in general.
+Get them out first. Our [Bedford raccoon page](/ns/bedford/raccoon-removal) explains how. We serve the whole [Greater Halifax area](/ns/greater-halifax-area), and our roofing repair service covers the work in general.

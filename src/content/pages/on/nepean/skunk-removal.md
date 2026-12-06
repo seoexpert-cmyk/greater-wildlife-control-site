@@ -43,7 +43,7 @@ That means from about April through the end of summer, a den under your deck mig
 
 ## How we remove skunks humanely
 
-Our [skunk removal service](/services/skunk-removal) is built around exclusion. The skunk leaves on its own, and we make sure it can't come back.
+Our skunk removal service is built around exclusion. The skunk leaves on its own, and we make sure it can't come back.
 
 ### 1. Confirm the den is active
 

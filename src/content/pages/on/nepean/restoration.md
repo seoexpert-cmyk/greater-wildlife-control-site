@@ -101,7 +101,7 @@ Not over contamination. The smell and the health risks stay.
 
 ### Do you remove the animals too?
 
-Yes, usually as part of the same job. See [Nepean raccoon removal](/on/nepean/raccoon-removal) and [bats in Nepean](/on/nepean/bat-removal), plus our [restoration service](/services/restoration) page.
+Yes, usually as part of the same job. See [Nepean raccoon removal](/on/nepean/raccoon-removal) and [bats in Nepean](/on/nepean/bat-removal), plus our restoration service page.
 
 ## Book a Nepean attic inspection
 

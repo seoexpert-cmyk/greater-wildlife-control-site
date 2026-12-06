@@ -51,8 +51,6 @@ None of that means Surrey skunks carry rabies. It does mean you should never han
 
 ## How we get a skunk out
 
-The approach is the same one on our [skunk removal service](/services/skunk-removal) page: let the skunk leave, then make sure it can't come back.
-
 ### 1. Find every opening
 
 I walk around the deck, shed, steps and foundation and mark every hole and gap. Skunks often have a back exit you won't notice until it's the only one left open.

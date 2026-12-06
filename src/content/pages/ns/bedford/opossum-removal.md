@@ -63,7 +63,7 @@ Instead, keep pets in after dark, bring food bowls inside and keep the green car
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) describes how we work where opossums do live. In Bedford, we deal with whatever is actually there.
+Our opossum removal service describes how we work where opossums do live. In Bedford, we deal with whatever is actually there.
 
 ### 1. Identify the animal
 

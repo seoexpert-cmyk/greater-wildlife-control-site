@@ -98,4 +98,4 @@ If it's busy in the morning and loud, it's likely a red squirrel. See [Beauport 
 
 ### Where do you work?
 
-Throughout the [Greater Quebec City area](/qc/greater-quebec-city-area). Our [pest control service](/services/pest-control) explains the approach.
+Throughout the [Greater Quebec City area](/qc/greater-quebec-city-area).

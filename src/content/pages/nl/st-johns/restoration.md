@@ -91,4 +91,4 @@ Yes. Starlings and sparrows often nest in fan and dryer vent hoods. A blocked fa
 
 ### Where do I start?
 
-Start with the animal. Our [St. John's bat page](/nl/st-johns/bat-removal) explains the timing. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [restoration service](/services/restoration) page explains the work in general.
+Start with the animal. Our [St. John's bat page](/nl/st-johns/bat-removal) explains the timing. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our restoration service page explains the work in general.

@@ -79,7 +79,7 @@ It depends on the policy. We provide dated photos and an itemized scope for your
 
 ### Do you do the removal too?
 
-Yes, usually as one job. See [Burlington raccoon removal](/on/burlington/raccoon-removal) and [bats in Burlington](/on/burlington/bat-removal), and our [restoration service](/services/restoration) page.
+Yes, usually as one job. See [Burlington raccoon removal](/on/burlington/raccoon-removal) and [bats in Burlington](/on/burlington/bat-removal), and our restoration service page.
 
 ## Get your attic back to normal
 

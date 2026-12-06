@@ -90,4 +90,4 @@ We remove droppings and soiled insulation, sanitize the area and replace insulat
 
 ## Book a Calgary raccoon inspection
 
-From Bowness to Riverbend, and anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll confirm what's getting in, move it out without separating a mother from her kits, and close the gap with steel. See how our [raccoon removal service](/services/raccoon-removal) works, then book an inspection.
+From Bowness to Riverbend, and anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll confirm what's getting in, move it out without separating a mother from her kits, and close the gap with steel.

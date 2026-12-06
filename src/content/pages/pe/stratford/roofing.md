@@ -93,4 +93,4 @@ Galvanized and stainless guards are made for exterior exposure and hold up far b
 
 No. We repair wildlife damage and prevent it. If the shingles themselves are worn out or storm-damaged across the roof, that's a job for a roofer, and we'll say so plainly.
 
-If squirrels are the culprit, see our [Stratford squirrel removal page](/pe/stratford/squirrel-removal). Our [roofing service page](/services/roofing) covers the full scope, and we serve the whole [Greater Charlottetown area](/pe/greater-charlottetown-area) from our [Stratford wildlife removal](/pe/stratford-wildlife-removal) page.
+If squirrels are the culprit, see our [Stratford squirrel removal page](/pe/stratford/squirrel-removal). Our roofing service page covers the full scope, and we serve the whole [Greater Charlottetown area](/pe/greater-charlottetown-area) from our [Stratford wildlife removal](/pe/stratford-wildlife-removal) page.

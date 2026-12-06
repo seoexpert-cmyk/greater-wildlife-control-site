@@ -53,7 +53,7 @@ Outbuildings are the third piece. A shop with a stack of lumber, a bag of seed a
 
 ## How I get squirrels out
 
-The general process is on our [squirrel removal service](/services/squirrel-removal) page. This is how I handle it on a Headingley home or shop.
+This is how I handle it on a Headingley home or shop.
 
 ### 1. Find every opening
 

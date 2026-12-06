@@ -99,4 +99,4 @@ Halton Region asks for carts to be out by 7 a.m. and no earlier than 5 p.m. the 
 
 Yes. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page walks through an attic eviction in detail, and you can see our other [Greater Toronto Area](/on/greater-toronto-area) cities too.
 
-Learn more about our [wildlife control service](/services/wildlife-control).
+Learn more about our [wildlife control service](/on/oakville-wildlife-removal).

@@ -93,4 +93,4 @@ If squirrels or raccoons chewed wiring, yes. We'll point out any damaged wires w
 
 A small cleanup can take a day. A full attic removal and re-insulation on a large home can take several days.
 
-Read more about our [restoration service](/services/restoration) or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
+Read more about our restoration service or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).

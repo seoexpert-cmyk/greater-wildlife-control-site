@@ -55,7 +55,7 @@ Ontario's rule about releasing raccoons within a kilometre doesn't apply here. N
 
 ## How we remove raccoons from Bedford homes
 
-Our [raccoon removal service](/services/raccoon-removal) explains the method in general terms. In Bedford, the work goes like this.
+In Bedford, the work goes like this.
 
 ### 1. Inspect from the roof down
 

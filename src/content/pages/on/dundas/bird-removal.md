@@ -49,8 +49,6 @@ If you hear twittering in a chimney in summer, call before you cap it, clean it,
 
 ## How we handle bird problems
 
-There's more about this on our [bird removal service](/services/bird-removal) page.
-
 ### 1. Identify the species
 
 Before anything else, I confirm what bird is nesting and whether there are eggs or young. That decides what we're allowed to do.

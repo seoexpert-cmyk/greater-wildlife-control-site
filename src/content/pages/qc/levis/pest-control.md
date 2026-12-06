@@ -100,4 +100,4 @@ If it's heavier and in the attic, it may be a squirrel. See [Lévis squirrel rem
 
 ### Where do you work?
 
-Across the [Greater Quebec City area](/qc/greater-quebec-city-area). See our [pest control service](/services/pest-control).
+Across the [Greater Quebec City area](/qc/greater-quebec-city-area).

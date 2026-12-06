@@ -89,4 +89,4 @@ Only the animal side: chewed vents, torn soffit, damaged fascia and the guards t
 
 Because the route is still there. A branch over the roof, a utility line or an unguarded vent brings the next squirrel straight back. Trimming trees and guarding every vent, not just the one that was used, breaks the pattern.
 
-If raccoons are on your roof, our [St. Albert raccoon page](/ab/st-albert/raccoon-removal) explains how we get them out. We work across the [greater Edmonton area](/ab/greater-edmonton-area), and our [roofing service page](/services/roofing) has more.
+If raccoons are on your roof, our [St. Albert raccoon page](/ab/st-albert/raccoon-removal) explains how we get them out. We work across the [greater Edmonton area](/ab/greater-edmonton-area), and our roofing service page has more.

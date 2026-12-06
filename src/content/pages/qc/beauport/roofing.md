@@ -82,7 +82,7 @@ We close the opening temporarily right away, with a removable cover that doesn't
 
 ### Do you re-roof?
 
-No. We repair and guard against wildlife damage. See our [roofing service](/services/roofing).
+No. We repair and guard against wildlife damage.
 
 ### Which animal causes most of the damage?
 

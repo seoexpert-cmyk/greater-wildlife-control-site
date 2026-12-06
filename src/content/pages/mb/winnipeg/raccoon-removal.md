@@ -55,8 +55,6 @@ Raccoon problems come with real health questions, and Manitoba has its own rules
 
 ## How we get raccoons out
 
-The method is the same on every house, and you can read the overview on our [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Walk the roof and the trees
 
 I look at every vent, stack, dormer and soffit corner, then at the trees. If a raccoon is getting up on an elm limb, I'll find rub marks on the bark. I photograph each opening so you can see what I see.

@@ -57,7 +57,7 @@ Each of these animals leaves its own clues, and none of them are hard to read on
 
 ## How we handle the animal that's really there
 
-Our [opossum removal service](/services/opossum-removal) page explains how we work where opossums do live. In White City, the job is about the real culprit.
+In White City, the job is about the real culprit.
 
 ### 1. Identify the species
 

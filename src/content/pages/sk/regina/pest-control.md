@@ -95,4 +95,4 @@ The City handles nests on City property. Nests on private property are up to the
 
 ### Do you only deal with insects and rodents?
 
-No. For bigger animals, see our [Regina wildlife removal page](/sk/regina-wildlife-removal). We serve the whole [greater Regina area](/sk/greater-regina-area). Read more about our [pest control service](/services/pest-control).
+No. For bigger animals, see our [Regina wildlife removal page](/sk/regina-wildlife-removal). We serve the whole [greater Regina area](/sk/greater-regina-area).

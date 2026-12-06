@@ -97,7 +97,7 @@ No. If your roof is at the end of its life, we'll tell you. We fix and prevent w
 
 Torn and pulled material points to raccoons, and neat chewing to squirrels. See [Kanata squirrel removal](/on/kanata/squirrel-removal) and [Kanata raccoon removal](/on/kanata/raccoon-removal).
 
-Our [roofing service](/services/roofing) page covers the general approach, and we work across the [Greater Ottawa Area](/on/greater-ottawa-area).
+Our roofing service page covers the general approach, and we work across the [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book a roof inspection
 

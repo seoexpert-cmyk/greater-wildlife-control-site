@@ -87,4 +87,4 @@ Yes. Swallows are covered by the federal Migratory Birds Convention Act, so an a
 
 Often, yes. Squirrels and raccoons that flatten insulation or block soffit vents let heat reach the roof, which melts snow that refreezes at the eaves. Fixing the roof edge and the attic together gives the best result.
 
-Our [Sherwood Park bird removal page](/ab/sherwood-park/bird-removal) explains which birds are protected. If squirrels are the issue, see our [Sherwood Park squirrel page](/ab/sherwood-park/squirrel-removal). Sherwood Park is part of our [greater Edmonton area](/ab/greater-edmonton-area) service, and our [roofing work](/services/roofing) is described in full on its own page.
+Our [Sherwood Park bird removal page](/ab/sherwood-park/bird-removal) explains which birds are protected. If squirrels are the issue, see our [Sherwood Park squirrel page](/ab/sherwood-park/squirrel-removal). Sherwood Park is part of our [greater Edmonton area](/ab/greater-edmonton-area) service, and our roofing work is described in full on its own page.

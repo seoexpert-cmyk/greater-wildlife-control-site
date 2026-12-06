@@ -95,4 +95,4 @@ No. Book a tree service for branch work; we make the roof animal-proof.
 
 Plastic vents are soft and the attic behind them is warm. A steel guard ends it. See our [West St. Paul squirrel page](/mb/west-st-paul/squirrel-removal).
 
-We serve the [greater Winnipeg area](/mb/greater-winnipeg-area). More on our [roofing service page](/services/roofing).
+We serve the [greater Winnipeg area](/mb/greater-winnipeg-area).

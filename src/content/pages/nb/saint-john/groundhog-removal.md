@@ -53,8 +53,6 @@ On the legal side, groundhogs are covered by New Brunswick's Fish and Wildlife A
 
 ## How we get groundhogs out
 
-Our [groundhog removal service page](/services/groundhog-removal) has the general version.
-
 ### 1. Map the burrow
 
 I find the main entrance and every escape hole. A groundhog burrow can have several, and missing one means the animal just uses it. I also check how close the tunnels run to the foundation, posts or wall.

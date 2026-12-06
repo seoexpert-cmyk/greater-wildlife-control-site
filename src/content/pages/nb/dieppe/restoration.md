@@ -89,4 +89,4 @@ It fades, but soil and wood under a long-used den can hold it for months, especi
 
 ### What if the animal is still there?
 
-Start with our [Dieppe raccoon page](/nb/dieppe/raccoon-removal) or the [Dieppe wildlife removal page](/nb/dieppe-wildlife-removal). Our [restoration service](/services/restoration) has more on the full process, and we cover the whole [Greater Moncton area](/nb/greater-moncton-area).
+Start with our [Dieppe raccoon page](/nb/dieppe/raccoon-removal) or the [Dieppe wildlife removal page](/nb/dieppe-wildlife-removal). Our restoration service has more on the full process, and we cover the whole [Greater Moncton area](/nb/greater-moncton-area).

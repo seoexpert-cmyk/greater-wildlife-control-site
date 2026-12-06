@@ -95,4 +95,4 @@ If a bat is flying in a room, close interior doors, open a window and let it lea
 
 ### Do you work across the Avalon?
 
-We cover the [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/services/wildlife-control) page explains the approach in general.
+We cover the [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/nl/st-johns-wildlife-removal) page explains the approach in general.

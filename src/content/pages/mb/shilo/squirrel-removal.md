@@ -64,8 +64,6 @@ Sheds and garages are another target. A red squirrel will often fill a corner of
 
 ## How I remove squirrels on private property
 
-Our [squirrel removal service](/services/squirrel-removal) page has the general approach.
-
 ### 1. Inspect
 
 I check the roofline, vents, soffits, chimney and outbuildings and find every gap, not just the active one.

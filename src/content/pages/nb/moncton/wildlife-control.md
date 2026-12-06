@@ -77,7 +77,7 @@ Once the animal is out, we close the entry with heavy-gauge steel mesh, metal fl
 
 ### 5. Clean up
 
-Droppings, nesting material and soiled insulation come out with HEPA vacuums and protective gear. If the damage is bigger than spot cleanup, our [restoration service](/services/restoration) covers insulation removal and sanitising.
+Droppings, nesting material and soiled insulation come out with HEPA vacuums and protective gear. If the damage is bigger than spot cleanup, our [restoration service](/nb/moncton/restoration) covers insulation removal and sanitising.
 
 ## Keeping wildlife off Moncton properties
 
@@ -101,4 +101,4 @@ We prefer exclusion. Trapping is regulated provincially, moved animals often die
 
 ### Do you work in Dieppe and Riverview too?
 
-Yes. We cover the whole [Greater Moncton area](/nb/greater-moncton-area). More on how we work is on our [wildlife control service page](/services/wildlife-control), and if squirrels are the issue, see the [Moncton squirrel page](/nb/moncton/squirrel-removal).
+Yes. We cover the whole [Greater Moncton area](/nb/greater-moncton-area). More on how we work is on our [wildlife control service page](/nb/moncton-wildlife-removal), and if squirrels are the issue, see the [Moncton squirrel page](/nb/moncton/squirrel-removal).

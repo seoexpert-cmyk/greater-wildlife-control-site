@@ -59,7 +59,7 @@ Starlings, house sparrows and rock pigeons, all introduced species, fall outside
 
 ## How we remove birds from Sackville homes
 
-Our [bird removal service](/services/bird-removal) uses the same principles everywhere. In Sackville, the work usually looks like this.
+Our bird removal service uses the same principles everywhere. In Sackville, the work usually looks like this.
 
 ### 1. Identify the bird
 

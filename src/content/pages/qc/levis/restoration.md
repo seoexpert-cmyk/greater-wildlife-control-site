@@ -84,7 +84,7 @@ If it's stained, matted down, full of droppings or smells when you open the hatc
 
 ### Can you restore the insulation over my garage?
 
-Yes. Nests there are common, and a cold, soiled floor under a bedroom is worth fixing. See our [restoration service](/services/restoration).
+Yes. Nests there are common, and a cold, soiled floor under a bedroom is worth fixing.
 
 ### What about bats in an older house?
 

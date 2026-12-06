@@ -83,4 +83,4 @@ Only on City property or the right-of-way. On private property it's up to the ow
 
 ### Do you handle larger animals too?
 
-Yes. Our [Moncton wildlife removal page](/nb/moncton-wildlife-removal) covers the bigger animals, and if the scratching in your ceiling sounds bigger than a mouse, read up on [squirrels in Moncton attics](/nb/moncton/squirrel-removal). Our general approach to insects and rodents is on the [pest control service page](/services/pest-control). We work across the [Greater Moncton area](/nb/greater-moncton-area).
+Yes. Our [Moncton wildlife removal page](/nb/moncton-wildlife-removal) covers the bigger animals, and if the scratching in your ceiling sounds bigger than a mouse, read up on [squirrels in Moncton attics](/nb/moncton/squirrel-removal). We work across the [Greater Moncton area](/nb/greater-moncton-area).

@@ -57,8 +57,6 @@ Newer homes get bats too, usually through ridge vents, gable vents or gaps at so
 
 ## How we get bats out
 
-There's more detail on our [bat removal service page](/services/bat-removal).
-
 ### 1. Watch at dusk and inspect
 
 I watch the house at sunset to see exactly where bats are leaving, then go over the whole roofline and attic for other gaps. On an older house, that's a lot of trim to check.

@@ -54,8 +54,6 @@ That last part gets misread. It means you can close a den. It doesn't mean you s
 
 ## How we get a skunk out
 
-Our [skunk removal service](/services/skunk-removal) page explains the general method.
-
 ### 1. Find every opening
 
 I walk the full perimeter of the deck, porch or shed, looking for holes, gaps under boards and loose lattice. Skunks often have one main hole and a backup.

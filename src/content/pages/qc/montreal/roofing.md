@@ -88,4 +88,4 @@ Raccoons and squirrels, by a wide margin. See our [Montreal squirrel removal](/q
 
 ### Where do you work?
 
-Across the island and the [Greater Montreal area](/qc/greater-montreal-area). Our [roofing service page](/services/roofing) has the general details.
+Across the island and the [Greater Montreal area](/qc/greater-montreal-area).

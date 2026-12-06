@@ -57,7 +57,7 @@ We don't use trapping and relocation as our main method. A mother taken away in 
 
 ## How we remove raccoons from Sydney homes
 
-Our [raccoon removal service](/services/raccoon-removal) describes the approach in general. In Sydney, it goes like this.
+Our raccoon removal service describes the approach in general. In Sydney, it goes like this.
 
 ### 1. Inspect the house
 

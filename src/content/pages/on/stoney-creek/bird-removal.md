@@ -59,8 +59,6 @@ If the noise is in the attic instead and it's heavier, with running and rolling,
 
 One thing we never do is simply screen over a vent with a nest still inside. Any eggs or nestlings left behind die in the duct, the smell works its way into the house, and if the bird is a protected species, sealing in an active nest breaks the federal rules above. So every job starts with looking before closing.
 
-There's more about how we work on our [bird control service](/services/bird-removal) page.
-
 ### 1. Identify the bird and check the nest
 
 The species decides everything. I look at the bird, the nest and the location. If it's a protected bird with eggs or young, we wait and schedule the work for after they've left.

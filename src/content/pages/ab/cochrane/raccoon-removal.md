@@ -63,8 +63,6 @@ Alberta says a 4 to 6 inch hole is enough for a raccoon. We cover roof and gable
 
 We remove latrines and soiled insulation in protective gear, then bag and dispose of it.
 
-You can read more about each step on our [raccoon removal service](/services/raccoon-removal) page.
-
 ## Bear country rules help with raccoons too
 
 Cochrane residents already follow rules that many cities don't. The Town asks people to put waste, recycling and organics carts out on the morning of collection day, not the night before, and to take down bird feeders from April 1 to November 30. Those rules are there for bears. In 2016, two grizzlies wandered through Rolling Range Estates in southwest Cochrane, getting into garages, bird feeders, chicken coops and garbage and compost bins.

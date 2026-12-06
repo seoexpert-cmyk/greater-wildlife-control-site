@@ -97,4 +97,4 @@ It depends on your policy. Many exclude damage caused by animals. We provide pho
 
 Cleanup removes the smell that marks the spot, and sealing removes the way in. Our [Burnaby raccoon removal](/bc/burnaby/raccoon-removal) page explains how we keep them out.
 
-We restore attics and crawl spaces across the [Greater Vancouver area](/bc/greater-vancouver-area). See our [restoration service](/services/restoration) for more, or book an inspection.
+We restore attics and crawl spaces across the [Greater Vancouver area](/bc/greater-vancouver-area).

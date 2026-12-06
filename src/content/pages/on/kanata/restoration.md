@@ -93,7 +93,7 @@ A small squirrel cleanup can be a day. A full attic with heavy contamination, ne
 
 ### Can you do the removal too?
 
-Yes. See [Kanata squirrel removal](/on/kanata/squirrel-removal) and [bats in Kanata](/on/kanata/bat-removal), and our [restoration service](/services/restoration) page.
+Yes. See [Kanata squirrel removal](/on/kanata/squirrel-removal) and [bats in Kanata](/on/kanata/bat-removal), and our restoration service page.
 
 ## Book a Kanata attic inspection
 

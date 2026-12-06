@@ -91,4 +91,4 @@ Yes. They fit over existing vents without disturbing the shingles.
 
 It's sheltered, warm and often has a flap that sticks open. A steel guard ends it.
 
-For bats specifically, see our [Martensville bat removal page](/sk/martensville/bat-removal). We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); our [roofing service page](/services/roofing) has more.
+For bats specifically, see our [Martensville bat removal page](/sk/martensville/bat-removal). We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); our roofing service page has more.

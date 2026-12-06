@@ -53,7 +53,7 @@ Garages, sheds and carports add more sheltered corners. A garage door left partl
 
 ## How we remove birds and protect your home
 
-The general method is on our [bird removal service](/services/bird-removal) page. In Mount Pearl, we work through these steps.
+In Mount Pearl, we work through these steps.
 
 ### 1. Identify the species
 

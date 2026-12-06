@@ -102,4 +102,4 @@ Manitoba lists the TIP line, 1-800-782-0076.
 
 ### Do you cover the rest of the area?
 
-Yes, across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [wildlife control service page](/services/wildlife-control).
+Yes, across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [wildlife control service page](/mb/headingley-wildlife-removal).

@@ -87,7 +87,7 @@ The City collects green bins weekly and asks you to set them out by 7 a.m., lock
 
 ### Do you cover the suburbs?
 
-Yes, all of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/services/wildlife-control) page has more on how we work.
+Yes, all of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/on/ottawa-wildlife-removal) page has more on how we work.
 
 ## Book an Ottawa inspection
 

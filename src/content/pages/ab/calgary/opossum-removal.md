@@ -74,4 +74,4 @@ If a porcupine has been chewing on a tree, we can wrap the trunk with a smooth m
 
 ## Book a Calgary wildlife inspection
 
-If something's living under your deck in Calgary or anywhere in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you plainly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains our approach where opossums do live. For the animals we usually find here, see our [skunk removal in Calgary](/ab/calgary/skunk-removal) page, or [our Toronto raccoon work](/on/toronto/raccoon-removal) for a city where raccoons are everywhere.
+If something's living under your deck in Calgary or anywhere in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you plainly what it is and deal with it the right way. For the animals we usually find here, see our [skunk removal in Calgary](/ab/calgary/skunk-removal) page, or [our Toronto raccoon work](/on/toronto/raccoon-removal) for a city where raccoons are everywhere.

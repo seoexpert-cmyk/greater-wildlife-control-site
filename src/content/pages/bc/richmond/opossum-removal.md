@@ -59,7 +59,7 @@ That doesn't make an opossum safe to grab. It has a lot of sharp teeth and will 
 
 ## How we handle an opossum
 
-There's an overview on our [opossum removal service](/services/opossum-removal) page. On a Richmond call, the work goes like this.
+On a Richmond call, the work goes like this.
 
 ### 1. Identify the animal
 

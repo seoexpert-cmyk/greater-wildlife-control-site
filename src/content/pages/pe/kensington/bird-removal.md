@@ -65,7 +65,7 @@ Houses are less fussy. A dryer vent can be cleared and guarded any day of the ye
 
 ## Our process for nesting birds
 
-The full approach is on our [bird removal service](/services/bird-removal) page. On a Kensington property, the steps are these.
+On a Kensington property, the steps are these.
 
 ### 1. Name the species
 

@@ -85,7 +85,7 @@ Only after the contaminated material is out and the area is sanitized. Covering 
 
 ### Do you also remove the animal?
 
-Yes. See [skunks in Stoney Creek](/on/stoney-creek/skunk-removal) and [Stoney Creek raccoon removal](/on/stoney-creek/raccoon-removal), and our [restoration service](/services/restoration) page.
+Yes. See [skunks in Stoney Creek](/on/stoney-creek/skunk-removal) and [Stoney Creek raccoon removal](/on/stoney-creek/raccoon-removal), and our restoration service page.
 
 ## Book a Stoney Creek inspection
 

@@ -84,4 +84,4 @@ We check the door and the soil around it over several days. Once nothing is movi
 
 ## Fresh dirt at the bottom of the wall? Book a visit
 
-If you've spotted a burrow in your slope, under the pool deck or behind a retaining wall, call Greater Wildlife Control. We'll find every opening, pick the right time, walk the groundhog out and screen the structure so it doesn't come back. We work across Oakville and the rest of the [Greater Toronto Area](/on/greater-toronto-area). Read more about our [groundhog removal service](/services/groundhog-removal), or see the other animals we handle on our [Oakville wildlife removal page](/on/oakville-wildlife-removal).
+If you've spotted a burrow in your slope, under the pool deck or behind a retaining wall, call Greater Wildlife Control. We'll find every opening, pick the right time, walk the groundhog out and screen the structure so it doesn't come back. We work across Oakville and the rest of the [Greater Toronto Area](/on/greater-toronto-area). Read more about our groundhog removal service, or see the other animals we handle on our [Oakville wildlife removal page](/on/oakville-wildlife-removal).

@@ -94,4 +94,4 @@ As the weather cools, mice move toward warmth. Sealing gaps before fall is the b
 
 Mice are quiet and constant, usually inside walls. Heavier noises at dawn suggest squirrels. Our [Mississauga squirrel removal](/on/mississauga/squirrel-removal) page and our [Toronto squirrel guide](/on/toronto/squirrel-removal) explain the difference.
 
-See our wider [pest control service](/services/pest-control) and the other communities we serve across the [GTA](/on/greater-toronto-area).
+See our wider pest control service and the other communities we serve across the [GTA](/on/greater-toronto-area).

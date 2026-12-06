@@ -67,7 +67,7 @@ If you want to help us identify the animal before we arrive, a little homework g
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) explains how we work where opossums live. In Sydney, we deal with what's actually there.
+In Sydney, we deal with what's actually there.
 
 ### 1. Identify it
 

@@ -61,7 +61,7 @@ In newer suburbs, rats are less tied to old buildings but still find shelter und
 
 ## How we handle what's actually there
 
-The process in general is on our [opossum removal service](/services/opossum-removal) page. In St. John's, it starts with identification.
+In St. John's, it starts with identification.
 
 ### 1. Confirm the animal
 

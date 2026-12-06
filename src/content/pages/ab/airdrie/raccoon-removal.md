@@ -63,8 +63,6 @@ The province notes an opening of 4 to 6 inches is enough for a raccoon. We cover
 
 If there's a latrine or soiled insulation, we remove it in protective gear and bag it, so roundworm eggs aren't left behind in your attic or on your deck.
 
-Our [raccoon removal service](/services/raccoon-removal) page has more on each step.
-
 ## Why an Airdrie raccoon problem looks different
 
 In Ontario, raccoons pull apart old roofs on houses built a century ago. Our [Toronto raccoon team](/on/toronto/raccoon-removal) sees that every week. Airdrie is a newer city. Most of what it has was built in the last few decades, and many neighbourhoods are still going up. That changes where an animal gets in.

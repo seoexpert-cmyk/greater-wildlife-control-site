@@ -71,7 +71,7 @@ And if the animal is behaving strangely, such as wandering in daylight, stumblin
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) explains how we work where opossums live. In Glace Bay, we deal with the animal that's actually there.
+In Glace Bay, we deal with the animal that's actually there.
 
 ### 1. Identify it
 

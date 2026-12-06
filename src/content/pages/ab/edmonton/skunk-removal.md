@@ -78,4 +78,4 @@ If there was a spray, I treat the area with an enzyme-based neutralizer. Masking
 
 ## Book an Edmonton skunk inspection
 
-From Summerside to the ravine edges in the river valley, and anywhere else in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find the den, work around any kits and screen it so a new skunk can't move in next year. Read how our [skunk removal service](/services/skunk-removal) works, or see the rest of what we do in [Edmonton](/ab/edmonton-wildlife-removal). If you're hearing scratching in the roof rather than under the deck, compare it with the signs on our [Toronto raccoon page](/on/toronto/raccoon-removal).
+From Summerside to the ravine edges in the river valley, and anywhere else in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find the den, work around any kits and screen it so a new skunk can't move in next year. Read how our skunk removal service works, or see the rest of what we do in [Edmonton](/ab/edmonton-wildlife-removal). If you're hearing scratching in the roof rather than under the deck, compare it with the signs on our [Toronto raccoon page](/on/toronto/raccoon-removal).

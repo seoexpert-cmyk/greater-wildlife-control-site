@@ -97,4 +97,4 @@ Not raccoons or skunks while the ban is in effect, and Brossard doesn't recommen
 
 ### Where do you work around Brossard?
 
-Across the South Shore and the [Greater Montreal area](/qc/greater-montreal-area). More about our [wildlife control service](/services/wildlife-control) is on its own page.
+Across the South Shore and the [Greater Montreal area](/qc/greater-montreal-area). More about our [wildlife control service](/qc/brossard-wildlife-removal) is on its own page.

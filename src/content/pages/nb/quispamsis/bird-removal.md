@@ -43,8 +43,6 @@ The tricky part is the law. Several of the birds that cause trouble on Quispamsi
 
 ## How we deal with birds on Quispamsis homes
 
-More detail is on our [bird removal service page](/services/bird-removal).
-
 ### 1. Identify the bird and the nest
 
 I start by working out which bird it is and whether there's an active nest. That decides what we're allowed to do and when.

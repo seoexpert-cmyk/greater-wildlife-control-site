@@ -66,8 +66,6 @@ Rabies is a different story here than in Ontario. The BC Centre for Disease Cont
 
 ## How we remove raccoons from Surrey homes
 
-Our [raccoon removal service](/services/raccoon-removal) page covers the method in general.
-
 ### 1. Find the creek, then the hole
 
 I walk the yard first. Where does the raccoon come from? A creek, a hedge line, a neighbour's deck? Then I go over the roof, vents, flashing, soffits and crawl space. You get photos of every opening, used or not.

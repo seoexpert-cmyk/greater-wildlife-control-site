@@ -98,4 +98,4 @@ Mice are light and steady. Squirrels are louder and busiest at dawn and late aft
 
 No. Ontario's cosmetic pesticide ban limits lawn treatments, and we focus on pests affecting the house.
 
-Learn more about our [pest control service](/services/pest-control) or see the other communities we serve across the [GTA](/on/greater-toronto-area).
+Learn more about our pest control service or see the other communities we serve across the [GTA](/on/greater-toronto-area).

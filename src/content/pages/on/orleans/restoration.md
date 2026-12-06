@@ -99,7 +99,7 @@ Some policies do. We provide dated photos and an itemized scope for your insurer
 
 ### Do you remove the animals too?
 
-Yes, usually as part of the same job. See [Orléans raccoon removal](/on/orleans/raccoon-removal) and [Orléans squirrel removal](/on/orleans/squirrel-removal), and our [restoration service](/services/restoration) page.
+Yes, usually as part of the same job. See [Orléans raccoon removal](/on/orleans/raccoon-removal) and [Orléans squirrel removal](/on/orleans/squirrel-removal), and our restoration service page.
 
 ## Book an Orléans attic inspection
 

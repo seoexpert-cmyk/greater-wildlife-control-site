@@ -87,4 +87,4 @@ Yes. Temporary steel guards on cracked vents and soffit corners keep animals out
 
 Starlings and sparrows reuse good nest sites. Our [Regina bird removal page](/sk/regina/bird-removal) explains how we clear and guard them.
 
-We repair roofs across the [greater Regina area](/sk/greater-regina-area). See our [roofing service page](/services/roofing) for more.
+We repair roofs across the [greater Regina area](/sk/greater-regina-area).

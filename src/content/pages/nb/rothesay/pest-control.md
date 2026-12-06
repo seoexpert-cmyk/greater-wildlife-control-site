@@ -95,4 +95,4 @@ Both, in the right order. We seal first wherever we can, then treat what's left 
 
 ### Do you handle wildlife too?
 
-Yes. See our [Rothesay wildlife removal page](/nb/rothesay-wildlife-removal) and our [Rothesay squirrel page](/nb/rothesay/squirrel-removal). The full approach is on the [pest control service page](/services/pest-control), and we work across the [Greater Saint John area](/nb/greater-saint-john-area).
+Yes. See our [Rothesay wildlife removal page](/nb/rothesay-wildlife-removal) and our [Rothesay squirrel page](/nb/rothesay/squirrel-removal). The full approach is on the pest control service page, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).

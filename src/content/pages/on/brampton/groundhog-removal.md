@@ -95,4 +95,4 @@ A box trap on the lawn often catches a skunk instead. A trapped groundhog must b
 
 ## Book a groundhog inspection in Brampton
 
-From Heart Lake and Springdale to Bramalea, Fletcher's Meadow and the yards along the West Humber, Greater Wildlife Control handles groundhogs across Brampton and the rest of the [Greater Toronto Area](/on/greater-toronto-area). We'll find every hole, time the job around the young, and screen your deck or shed so the next one stays out. You can read more about our approach on the [groundhog removal service](/services/groundhog-removal) page, or book an inspection and we'll walk the yard with you.
+From Heart Lake and Springdale to Bramalea, Fletcher's Meadow and the yards along the West Humber, Greater Wildlife Control handles groundhogs across Brampton and the rest of the [Greater Toronto Area](/on/greater-toronto-area). We'll find every hole, time the job around the young, and screen your deck or shed so the next one stays out.

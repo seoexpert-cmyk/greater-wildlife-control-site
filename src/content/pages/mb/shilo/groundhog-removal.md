@@ -55,7 +55,7 @@ It also means animals shouldn't be moved into the park or the protected land aro
 
 ## How I handle burrows on private property
 
-Our [groundhog removal service](/services/groundhog-removal) page outlines the approach. On sandy ground near Shilo, the steps look like this.
+On sandy ground near Shilo, the steps look like this.
 
 ### 1. Identify the digger
 

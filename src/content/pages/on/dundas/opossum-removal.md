@@ -51,8 +51,6 @@ Because a mother may be carrying young in her pouch or on her back, she often ta
 
 ## How we move an opossum out
 
-There's more detail on our [opossum removal service](/services/opossum-removal) page.
-
 ### 1. Confirm the animal
 
 We start by making sure it's an opossum and not a raccoon, skunk or rat. Tracks, droppings and what we see at the opening all help.

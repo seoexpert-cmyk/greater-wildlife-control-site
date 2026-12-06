@@ -51,8 +51,6 @@ The sound is the giveaway. Raccoons are heavy, so you'll hear thudding and dragg
 
 ## How we get raccoons out
 
-There's more detail on our [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Walk the whole house
 
 I go around the outside first: roof, vents, chimney, dormers, every porch roof and addition, and the base of the deck. Then I check the attic if it's safe to get into. You get photos of each opening and anything I find inside.

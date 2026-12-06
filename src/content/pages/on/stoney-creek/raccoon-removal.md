@@ -66,7 +66,7 @@ Hauling a raccoon out to the countryside isn't legal, and around here it's exact
 
 ## Our humane removal process
 
-We do every Stoney Creek raccoon job in the same order. You can read more about it on our [raccoon eviction service page](/services/raccoon-removal).
+We do every Stoney Creek raccoon job in the same order.
 
 ### 1. Full roof and outbuilding inspection
 

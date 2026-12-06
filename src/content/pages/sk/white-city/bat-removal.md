@@ -60,7 +60,7 @@ The province also requires a bat eviction permit from the Ministry of Environmen
 
 ## How we clear bats from a White City home
 
-Our [bat removal service](/services/bat-removal) page has more detail. Here's the sequence we use.
+Here's the sequence we use.
 
 ### 1. Inspect and do a dusk watch
 

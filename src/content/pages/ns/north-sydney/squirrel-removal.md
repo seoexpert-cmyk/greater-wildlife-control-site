@@ -65,7 +65,7 @@ Sheds and workshops are often where it starts. Red squirrels like to stash cones
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses one-way exclusion. On a North Sydney home, it goes like this.
+Our squirrel removal service uses one-way exclusion. On a North Sydney home, it goes like this.
 
 ### 1. Inspect the roofline
 

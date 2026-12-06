@@ -92,4 +92,4 @@ No. Saskatchewan allows one-way exits only in May and September, with a free per
 
 ### Do you cover Martensville and Warman?
 
-Yes, and the rest of the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [wildlife control service page](/services/wildlife-control) for more.
+Yes, and the rest of the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [wildlife control service page](/sk/saskatoon-wildlife-removal) for more.

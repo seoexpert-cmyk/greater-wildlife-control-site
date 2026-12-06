@@ -45,7 +45,7 @@ The province says skunks rest by day in underground burrows, often ones dug by g
 
 ## How we remove skunks
 
-The general method is on our [skunk removal service](/services/skunk-removal) page. On the peninsula, we follow these steps.
+On the peninsula, we follow these steps.
 
 ### 1. Find every opening
 

@@ -93,4 +93,4 @@ No. Foxes aren't classed as nuisance animals on PEI, and the Province advises le
 
 ### Do you cover Charlottetown and Stratford?
 
-Yes, the whole [Greater Charlottetown area](/pe/greater-charlottetown-area). More on our approach is on the [wildlife control service page](/services/wildlife-control), and for skunks under the deck, see our [Cornwall skunk page](/pe/cornwall/skunk-removal).
+Yes, the whole [Greater Charlottetown area](/pe/greater-charlottetown-area). More on our approach is on the [wildlife control service page](/pe/cornwall-wildlife-removal), and for skunks under the deck, see our [Cornwall skunk page](/pe/cornwall/skunk-removal).

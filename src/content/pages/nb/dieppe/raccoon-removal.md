@@ -45,8 +45,6 @@ People are often surprised that a newer house can have a raccoon problem. They a
 
 ## Our raccoon removal process in Dieppe
 
-There's an overview on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Inspect the roof and garage
 
 I check every roof vent, the soffit corners, the joint where the garage roof meets the main wall, plumbing stacks and the chimney if there is one. Then I look inside the attic. You get photos of each opening.

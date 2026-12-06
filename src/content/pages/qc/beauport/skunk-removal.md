@@ -47,7 +47,7 @@ In parts of Estrie, Montérégie and Centre-du-Québec around the rabies outbrea
 
 ## How we remove a skunk
 
-You'll find more detail on our [skunk removal service](/services/skunk-removal) page. On a Beauport property, the job usually goes like this.
+On a Beauport property, the job usually goes like this.
 
 ### 1. Find the den and every side hole
 

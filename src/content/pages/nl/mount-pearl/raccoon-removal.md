@@ -59,7 +59,7 @@ Raccoon rabies and raccoon roundworm, which drive so much of the advice on mainl
 
 ## How we handle what's really there
 
-The full method is on our [raccoon removal service](/services/raccoon-removal) page. In Mount Pearl, it looks like this.
+In Mount Pearl, it looks like this.
 
 ### 1. Find out what it is
 

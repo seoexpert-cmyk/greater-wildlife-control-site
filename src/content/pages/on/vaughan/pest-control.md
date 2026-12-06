@@ -104,4 +104,4 @@ No. Rats follow food and shelter, and those are often on a neighbouring lot, alo
 
 No. Ontario's cosmetic pesticide ban limits lawn treatments. We focus on pests that affect the building.
 
-Learn more about our [pest control service](/services/pest-control) or see the other communities we cover across the [GTA](/on/greater-toronto-area).
+Learn more about our pest control service or see the other communities we cover across the [GTA](/on/greater-toronto-area).

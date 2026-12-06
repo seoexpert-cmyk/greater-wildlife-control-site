@@ -41,7 +41,7 @@ Bats choose warm, sheltered spots. In summer that might be the attic over a sout
 
 ## My bat exclusion process
 
-There's an overview of how we work on the [bat removal service](/services/bat-removal) page. Paul.
+Paul.
 
 ### 1. Do a dusk watch
 

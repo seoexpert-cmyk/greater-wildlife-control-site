@@ -99,4 +99,4 @@ No. Once the skunk is excluded and contaminated soil and bedding are removed and
 
 ### Do you also remove the animals?
 
-Yes. See our [Kensington raccoon page](/pe/kensington/raccoon-removal) or [Kensington pest control](/pe/kensington/pest-control). Our [restoration service](/services/restoration) explains the full process, and we work across the [Greater Summerside area](/pe/greater-summerside-area).
+Yes. See our [Kensington raccoon page](/pe/kensington/raccoon-removal) or [Kensington pest control](/pe/kensington/pest-control). Our restoration service explains the full process, and we work across the [Greater Summerside area](/pe/greater-summerside-area).

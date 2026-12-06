@@ -101,4 +101,4 @@ If it's loud and in the attic, it's probably a squirrel or raccoon. See our [Que
 
 ### Where do you work?
 
-Across the [Greater Quebec City area](/qc/greater-quebec-city-area). Our [pest control service](/services/pest-control) explains the approach.
+Across the [Greater Quebec City area](/qc/greater-quebec-city-area).

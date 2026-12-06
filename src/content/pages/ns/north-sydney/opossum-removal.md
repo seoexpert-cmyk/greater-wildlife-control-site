@@ -67,7 +67,7 @@ Port towns have one more quirk: lots of activity at night. Ferry traffic, trucks
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) explains how we work where opossums live. In North Sydney, we deal with the animal that's actually there.
+In North Sydney, we deal with the animal that's actually there.
 
 ### 1. Identify it
 

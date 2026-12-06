@@ -91,4 +91,4 @@ No. The province says there are no skunks on Cape Breton Island.
 
 ### Do you work in Dominion, Reserve Mines and nearby?
 
-Yes, we cover the whole [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/services/wildlife-control) page explains the approach. For the town overview, see [Glace Bay wildlife removal](/ns/glace-bay-wildlife-removal).
+Yes, we cover the whole [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/ns/glace-bay-wildlife-removal) page explains the approach. For the town overview, see [Glace Bay wildlife removal](/ns/glace-bay-wildlife-removal).

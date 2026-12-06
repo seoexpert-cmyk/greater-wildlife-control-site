@@ -59,8 +59,6 @@ Nova Scotia doesn't use Ontario's 1 km release rule. Release rules here are the 
 
 ## How we remove raccoons in Sackville
 
-Our [raccoon removal service](/services/raccoon-removal) page covers the method in general.
-
 ### 1. Check the whole house
 
 We inspect the roof, soffit, vents, chimney, deck and crawlspace, and look inside the attic where there's safe access. You get photos of what we find.

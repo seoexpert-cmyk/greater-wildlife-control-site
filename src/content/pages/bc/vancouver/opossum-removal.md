@@ -57,8 +57,6 @@ Rabies isn't a realistic worry. Opossums rarely get it, and the BC Centre for Di
 
 ## How we get an opossum out
 
-The [opossum removal service](/services/opossum-removal) page covers our approach in general.
-
 ### 1. Confirm the animal and find the den
 
 We identify the animal from tracks, photos or a camera, then find every opening around the deck, shed or crawl space.

@@ -106,4 +106,4 @@ It depends on the size of the attic and how much material has to come out. A sma
 
 Yes. Older homes get extra checks for vermiculite and old wiring before we start.
 
-We work across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [restoration service page](/services/restoration).
+We work across the [greater Winnipeg area](/mb/greater-winnipeg-area).

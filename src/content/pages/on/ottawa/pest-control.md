@@ -94,7 +94,7 @@ You can call 3-1-1 to report a property standards issue on another private prope
 
 ### Do you work outside the core?
 
-Yes. We cover all of [Ottawa](/on/ottawa-wildlife-removal) and the [Greater Ottawa Area](/on/greater-ottawa-area). Details of the method are on our [pest control service](/services/pest-control) page.
+Yes. We cover all of [Ottawa](/on/ottawa-wildlife-removal) and the [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book an Ottawa pest inspection
 

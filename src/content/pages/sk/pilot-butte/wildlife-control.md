@@ -92,4 +92,4 @@ Yes. Regina has older neighbourhoods with mature elms and fox squirrels. Pilot B
 
 ### Do you cover nearby towns?
 
-Yes, across the [greater Regina area](/sk/greater-regina-area). Read more about our [wildlife control service](/services/wildlife-control).
+Yes, across the [greater Regina area](/sk/greater-regina-area). Read more about our [wildlife control service](/sk/pilot-butte-wildlife-removal).

@@ -51,8 +51,6 @@ Droppings are the main health issue. Dried pigeon and starling droppings can har
 
 ## How we handle birds in Esquimalt
 
-Our [bird removal service](/services/bird-removal) page explains the basics; this is how they apply in Esquimalt.
-
 ### 1. Identify the bird and check the nest
 
 First we work out the species and look for eggs or chicks. That decides what's allowed and when.

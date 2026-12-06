@@ -102,4 +102,4 @@ The gap under a panel is dry, sheltered and hard for predators to reach. Clip-on
 
 We repair small areas of animal damage. Large membrane failures need a roofing contractor, and we'll tell you if that's what we see.
 
-Pigeons or gulls on the roof? See our [Richmond bird removal](/bc/richmond/bird-removal) page. We repair animal damage to roofs across the [Greater Vancouver area](/bc/greater-vancouver-area); read more about our [roofing service](/services/roofing).
+Pigeons or gulls on the roof? See our [Richmond bird removal](/bc/richmond/bird-removal) page. We repair animal damage to roofs across the [Greater Vancouver area](/bc/greater-vancouver-area); read more about our roofing service.

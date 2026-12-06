@@ -43,7 +43,7 @@ Ontario's rules let a property owner or their agent deal with a wild animal dama
 
 ## How we get groundhogs out
 
-Groundhogs hibernate from roughly late fall until the end of winter, deep in their burrow. They mate soon after they come out in spring, and the young are born about a month later. The young stay in the burrow until early summer. So timing matters. More on our methods is on our [groundhog removal service](/services/groundhog-removal) page.
+Groundhogs hibernate from roughly late fall until the end of winter, deep in their burrow. They mate soon after they come out in spring, and the young are born about a month later. The young stay in the burrow until early summer. So timing matters.
 
 Fall is the other tricky time. Groundhogs spend late summer eating heavily to build up fat, and by fall they're settling into the burrow where they'll hibernate. An eviction has to happen while they're still active and coming out to feed. Once a groundhog has gone dormant under your deck, a one-way door does nothing, and the job waits until spring.
 

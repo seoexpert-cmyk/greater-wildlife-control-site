@@ -61,8 +61,6 @@ Groundhogs are active during the day, so you'll often see them. Other signs incl
 
 ## How we evict a groundhog
 
-You can read more about our approach on our [groundhog removal service](/services/groundhog-removal) page.
-
 ### 1. Find all the openings
 
 We walk the yard, the foundation and the area around sheds and decks, and find the main hole and every spyhole. Missing one is the most common reason a groundhog comes back.

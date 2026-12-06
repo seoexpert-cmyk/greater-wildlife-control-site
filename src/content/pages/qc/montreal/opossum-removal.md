@@ -58,7 +58,7 @@ Like other wildlife, opossums fall under Quebec's Act respecting the conservatio
 
 ## How we move an opossum out
 
-Our [opossum removal service](/services/opossum-removal) uses exclusion, not trapping and relocation.
+Our opossum removal service uses exclusion, not trapping and relocation.
 
 ### 1. Confirm the animal
 

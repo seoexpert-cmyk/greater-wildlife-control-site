@@ -97,4 +97,4 @@ Yes. Retail, office and industrial buildings get the same inspection and a writt
 
 ### Do you cover Moncton and Riverview?
 
-Yes, the whole [Greater Moncton area](/nb/greater-moncton-area). Our [wildlife control service page](/services/wildlife-control) explains how we work, and if you're hearing scratching at dawn, our [Dieppe squirrel page](/nb/dieppe/squirrel-removal) can help you tell who it is.
+Yes, the whole [Greater Moncton area](/nb/greater-moncton-area). Our [wildlife control service page](/nb/dieppe-wildlife-removal) explains how we work, and if you're hearing scratching at dawn, our [Dieppe squirrel page](/nb/dieppe/squirrel-removal) can help you tell who it is.

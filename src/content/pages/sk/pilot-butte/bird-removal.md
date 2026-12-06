@@ -57,7 +57,7 @@ Bird work is where the rules really matter, so it's worth spelling out.
 
 ## How we deal with problem birds
 
-Our [bird removal service](/services/bird-removal) page has more on the method. On a Pilot Butte home it runs like this.
+On a Pilot Butte home it runs like this.
 
 ### 1. Identify the bird and the timing
 

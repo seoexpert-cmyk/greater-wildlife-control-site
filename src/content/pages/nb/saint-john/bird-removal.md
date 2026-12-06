@@ -47,8 +47,6 @@ This is the most important part of any bird job.
 
 ## How we handle birds in Saint John buildings
 
-More on our approach is on our [bird removal service page](/services/bird-removal).
-
 ### 1. Identify the bird and check the nest
 
 Before anything else, I find out what bird it is and whether a nest is active. That tells me what the law allows and when. A starling nest in a vent can be removed in May. A gull nest on the same roof can't be touched until it's empty.

@@ -90,7 +90,7 @@ If the gaps stay open, yes. Once the sunny walls and soffits are sealed, numbers
 
 ### Do you cover Winona and Upper Stoney Creek?
 
-Yes, all of [Stoney Creek](/on/stoney-creek-wildlife-removal) and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). The [pest control service](/services/pest-control) page lays out our method step by step.
+Yes, all of [Stoney Creek](/on/stoney-creek-wildlife-removal) and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a Stoney Creek pest inspection
 

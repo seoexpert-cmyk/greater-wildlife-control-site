@@ -86,4 +86,4 @@ We remove droppings and soiled insulation, disinfect the area and replace insula
 
 ## Book a raccoon inspection
 
-If a raccoon has moved into your house, we'll confirm it, get it out without stranding any kits, and seal the opening so it stays out. See how our [raccoon removal service](/services/raccoon-removal) works, or visit our [St. Albert wildlife page](/ab/st-albert-wildlife-removal) for the other animals we handle in the city. We also work throughout the [Greater Edmonton Area](/ab/greater-edmonton-area).
+If a raccoon has moved into your house, we'll confirm it, get it out without stranding any kits, and seal the opening so it stays out. Albert wildlife page](/ab/st-albert-wildlife-removal) for the other animals we handle in the city. We also work throughout the [Greater Edmonton Area](/ab/greater-edmonton-area).

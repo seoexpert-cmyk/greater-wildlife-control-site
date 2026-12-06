@@ -63,8 +63,6 @@ If the animal is digging in your yard, our approach is about burrows and lawns. 
 
 ## How we remove squirrels from Warman homes
 
-Our [squirrel removal service](/services/squirrel-removal) page covers the overall method.
-
 ### 1. Inspect the whole house
 
 We check the roof, vents, soffits, chimney and garage, and look in the attic for nests, caches and wiring damage.

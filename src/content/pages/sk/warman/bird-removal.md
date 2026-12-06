@@ -61,7 +61,7 @@ The timing matters as much as the place. Most nesting happens from spring into m
 
 ## How we remove birds in Warman
 
-Our [bird removal service](/services/bird-removal) page explains our process in more detail. In Warman it goes like this.
+In Warman it goes like this.
 
 ### 1. Identify the species
 

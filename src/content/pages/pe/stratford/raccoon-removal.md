@@ -49,7 +49,7 @@ Raccoons are heavy, so the noise is a thump and a drag rather than a light patte
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page has more detail. In Stratford, this is the usual order.
+In Stratford, this is the usual order.
 
 ### 1. Inspect the house and yard
 

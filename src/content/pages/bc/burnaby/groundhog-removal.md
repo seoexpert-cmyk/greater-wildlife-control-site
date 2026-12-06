@@ -59,7 +59,7 @@ Rabies isn't a concern with any of these diggers in the usual sense. The BC Cent
 
 ## How we handle burrowing animals in Burnaby
 
-Our [groundhog removal service](/services/groundhog-removal) page explains the burrow work we do where groundhogs really live. In Burnaby, the same skills go to different animals.
+In Burnaby, the same skills go to different animals.
 
 ### 1. Identify the animal
 

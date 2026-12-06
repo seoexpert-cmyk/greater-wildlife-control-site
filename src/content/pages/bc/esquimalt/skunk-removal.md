@@ -49,7 +49,7 @@ On health: the BC Centre for Disease Control lists bats as BC's only known rabie
 
 ## How we get them out from under a deck or boathouse
 
-Our [skunk removal service](/services/skunk-removal) page covers our general approach. On the Esquimalt shore, it looks like this.
+On the Esquimalt shore, it looks like this.
 
 ### 1. Figure out who's there
 

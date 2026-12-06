@@ -85,4 +85,4 @@ Strong, and it soaks into wood and insulation. Removing the nest and treating th
 
 For a small spot, follow Alberta's bleach method and never sweep or vacuum. For a full attic, call us or Health Link at 811 for advice.
 
-We restore attics across the [greater Calgary area](/ab/greater-calgary-area), Cochrane included. See our [restoration service page](/services/restoration) for more.
+We restore attics across the [greater Calgary area](/ab/greater-calgary-area), Cochrane included.

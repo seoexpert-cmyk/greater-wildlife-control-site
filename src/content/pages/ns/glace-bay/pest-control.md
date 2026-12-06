@@ -93,4 +93,4 @@ Because the gaps they used are still open. Trapping clears this year's mice, but
 
 ### What about bigger animals?
 
-If you're hearing heavier noises, see our [Glace Bay squirrel page](/ns/glace-bay/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our [pest control service](/services/pest-control) explains our approach. For the town overview, see [Glace Bay wildlife removal](/ns/glace-bay-wildlife-removal).
+If you're hearing heavier noises, see our [Glace Bay squirrel page](/ns/glace-bay/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our pest control service explains our approach. For the town overview, see [Glace Bay wildlife removal](/ns/glace-bay-wildlife-removal).

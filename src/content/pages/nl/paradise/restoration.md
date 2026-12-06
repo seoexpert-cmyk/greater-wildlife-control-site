@@ -93,4 +93,4 @@ That depends on your warranty, and we can't speak to it. We can document what we
 
 ### Where do I start?
 
-Start with the animal. Our [Paradise bird removal page](/nl/paradise/bird-removal) covers vent nesters. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [restoration service](/services/restoration) page explains the work in general. For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal).
+Start with the animal. Our [Paradise bird removal page](/nl/paradise/bird-removal) covers vent nesters. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our restoration service page explains the work in general. For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal).

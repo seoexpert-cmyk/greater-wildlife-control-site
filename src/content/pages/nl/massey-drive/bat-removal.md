@@ -59,8 +59,6 @@ If it lands and stays put, put on thick gloves, cover it with a container, slide
 
 ## How we exclude bats in Massey Drive
 
-Our general [bat removal service](/services/bat-removal) page has more detail.
-
 ### 1. Inspect at dusk
 
 I inspect the house and any outbuildings, then watch at sunset to see where the bats leave and roughly how many there are.

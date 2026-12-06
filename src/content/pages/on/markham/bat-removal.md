@@ -57,7 +57,7 @@ This is the section that changes how the job is done in Markham.
 
 ## How we get bats out of a Markham home
 
-Every bat job follows the same order. The [bat exclusion service](/services/bat-removal) page has the general method.
+Every bat job follows the same order.
 
 ### 1. Inspect the whole envelope
 

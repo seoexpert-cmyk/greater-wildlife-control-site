@@ -93,4 +93,4 @@ Where animals have torn it, yes. A damaged attic vapour barrier lets warm, moist
 
 ### Is the animal still there?
 
-Start with our [Stratford skunk page](/pe/stratford/skunk-removal) or our [Stratford raccoon page](/pe/stratford/raccoon-removal). The steps are laid out on our [restoration service page](/services/restoration), and we serve all of the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Start with our [Stratford skunk page](/pe/stratford/skunk-removal) or our [Stratford raccoon page](/pe/stratford/raccoon-removal). The steps are laid out on our restoration service page, and we serve all of the [Greater Charlottetown area](/pe/greater-charlottetown-area).

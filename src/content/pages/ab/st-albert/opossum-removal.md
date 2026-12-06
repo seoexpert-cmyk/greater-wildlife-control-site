@@ -88,4 +88,4 @@ For porcupines, we wrap vulnerable trees and help you store salty and leather it
 
 ## Let us identify it
 
-You won't need opossum removal in St. Albert, but you may need help with whatever was actually under your deck. We'll find out what it is and deal with it humanely. Learn about our [opossum removal service](/services/opossum-removal) and how it works where opossums really live, see the full list of animals we handle on our [St. Albert wildlife page](/ab/st-albert-wildlife-removal), or browse our coverage across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+You won't need opossum removal in St. Albert, but you may need help with whatever was actually under your deck. We'll find out what it is and deal with it humanely. Albert wildlife page](/ab/st-albert-wildlife-removal), or browse our coverage across the [Greater Edmonton Area](/ab/greater-edmonton-area).

@@ -57,8 +57,6 @@ A raccoon that's found an easy roof often comes back season after season. If you
 
 ## How we remove raccoons in Riverview
 
-The overall method is on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Check the whole roof and chimney
 
 On a bungalow or split-level, I can usually inspect the whole roof quickly. I look at every vent, soffit corner, roof joint and the chimney, and then check the attic.

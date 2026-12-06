@@ -55,7 +55,7 @@ Starlings in particular push out native cavity-nesting birds, so keeping them ou
 
 ## How I handle a bird problem
 
-There's more about our approach on the [bird removal service](/services/bird-removal) page. On a Headingley property, the steps look like this.
+On a Headingley property, the steps look like this.
 
 ### 1. Identify the bird
 

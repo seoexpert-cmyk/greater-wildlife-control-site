@@ -39,7 +39,7 @@ That difference is why I want to know which squirrel you have before anyone sets
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page explains the approach in general. In Halifax we follow these steps.
+In Halifax we follow these steps.
 
 ### 1. Identify the squirrel
 

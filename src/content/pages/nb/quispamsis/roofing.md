@@ -97,4 +97,4 @@ No. We repair wildlife damage and prevent it. If the roof covering itself is wor
 
 Not usually, but don't leave it long. Starlings and squirrels find fresh holes quickly, and it's easier to patch an empty hole than to evict a nest.
 
-If birds are nesting in your vents, see our [Quispamsis bird removal page](/nb/quispamsis/bird-removal). The full scope of our roof work is on the [roofing service page](/services/roofing), and we work across the [Greater Saint John area](/nb/greater-saint-john-area).
+If birds are nesting in your vents, see our [Quispamsis bird removal page](/nb/quispamsis/bird-removal). The full scope of our roof work is on the roofing service page, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).

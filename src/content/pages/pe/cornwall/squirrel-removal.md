@@ -65,7 +65,7 @@ Knowing the season helps us plan. A fall job is usually about one or two squirre
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page has more detail. In Cornwall, the job usually goes like this.
+In Cornwall, the job usually goes like this.
 
 ### 1. Find every opening
 

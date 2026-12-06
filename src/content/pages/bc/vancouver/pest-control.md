@@ -92,4 +92,4 @@ Often, yes. They nest in wood that's moist or rotting. In a rainy city like this
 
 Yes. If the noise in your attic turns out to be a squirrel and not a rat, our [Vancouver squirrel removal](/bc/vancouver/squirrel-removal) team takes over.
 
-We serve homes and businesses across the [Greater Vancouver area](/bc/greater-vancouver-area). Read more about our [pest control service](/services/pest-control), or call to book an inspection.
+We serve homes and businesses across the [Greater Vancouver area](/bc/greater-vancouver-area).

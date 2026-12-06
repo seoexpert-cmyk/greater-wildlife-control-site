@@ -57,7 +57,7 @@ If one won't go, put on thick gloves, cover it with a container, slip cardboard 
 
 ## How we exclude bats in Paradise
 
-There's more about the method on our [bat removal service](/services/bat-removal) page. In Paradise, the steps are these.
+In Paradise, the steps are these.
 
 ### 1. Survey the house
 

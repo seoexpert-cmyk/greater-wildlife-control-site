@@ -59,7 +59,7 @@ Most of these come from good intentions, but they make the job harder or break t
 
 ## How we get birds out
 
-More detail is on our [bird removal service](/services/bird-removal) page. This is the usual order.
+This is the usual order.
 
 ### 1. Identify the bird
 

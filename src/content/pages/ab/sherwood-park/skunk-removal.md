@@ -76,4 +76,4 @@ We clear out bedding and treat the area with an enzyme-based odour neutralizer. 
 
 ## When to call us
 
-If a skunk is just wandering through, you probably don't need anyone. If it's living under your house, deck or shed, or you've got a smell coming through the floor, call us. We'll handle it without traps where we can and close the space so it stays closed. Find out more about [our skunk removal service](/services/skunk-removal), or see everything we cover on our [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal). We also work across the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area).
+If a skunk is just wandering through, you probably don't need anyone. If it's living under your house, deck or shed, or you've got a smell coming through the floor, call us. We'll handle it without traps where we can and close the space so it stays closed. Find out more about our skunk removal service, or see everything we cover on our [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal). We also work across the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area).

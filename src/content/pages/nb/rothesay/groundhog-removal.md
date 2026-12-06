@@ -59,8 +59,6 @@ A groundhog has one more trick worth knowing. Its burrow usually has a main entr
 
 ## How we get groundhogs out
 
-The general approach is on our [groundhog removal service page](/services/groundhog-removal).
-
 ### 1. Locate every entrance
 
 I find the main burrow and every escape hole. Behind a stone wall, that can mean checking gaps between the stones as well as the ground.

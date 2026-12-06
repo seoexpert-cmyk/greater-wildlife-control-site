@@ -57,7 +57,7 @@ Crows and other birds will also follow a skunk's digging the next morning, picki
 
 ## How we remove a skunk
 
-Our [skunk removal service](/services/skunk-removal) uses the same approach across the region. In Sackville, it looks like this.
+Our skunk removal service uses the same approach across the region. In Sackville, it looks like this.
 
 ### 1. Locate the den
 

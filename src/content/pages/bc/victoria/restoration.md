@@ -99,4 +99,4 @@ The City says normal maintenance and repairs on designated buildings are at the 
 
 That's why proofing is part of the job. Our [Victoria bird removal](/bc/victoria/bird-removal) page covers deterrents in more detail.
 
-For raccoons in an older house, see our [Victoria raccoon removal](/bc/victoria/raccoon-removal) page. We restore homes and buildings across the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [restoration service](/services/restoration).
+For raccoons in an older house, see our [Victoria raccoon removal](/bc/victoria/raccoon-removal) page. We restore homes and buildings across the [Greater Victoria area](/bc/greater-victoria-area).

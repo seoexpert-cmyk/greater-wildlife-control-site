@@ -1,5 +1,6 @@
 ---
 import Base from '@/layouts/Base.astro';
+import { serviceUrl } from '@/lib/serviceUrl';
 import HomeHero from '@/components/HomeHero.jsx';
 import ContentSection from '@/components/ContentSection.jsx';
 import home from '@/data/homepage.json';
@@ -135,7 +136,7 @@ const faqSchema = {
       <h2 class="text-2xl font-bold text-stone-900">Our core services</h2>
       <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((s) => (
-          <a href={`/services/${s.slug}`} class="group flex flex-col justify-between rounded-2xl border border-stone-200 bg-stone-50 p-5 transition hover:border-emerald-300 hover:shadow-md">
+          <a href={serviceUrl(s.slug)} class="group flex flex-col justify-between rounded-2xl border border-stone-200 bg-stone-50 p-5 transition hover:border-emerald-300 hover:shadow-md">
             <div>
               {s.category && <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700">{s.category}</p>}
               <p class="mt-1 text-lg font-semibold text-stone-900">{s.name}</p>

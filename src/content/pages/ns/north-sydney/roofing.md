@@ -99,4 +99,4 @@ Small repairs and temporary closures, yes, on safe days. Steep, icy roofs are da
 
 No. We fix animal damage and add protection. For full replacement, call a roofer.
 
-If squirrels are the problem, see our [North Sydney squirrel page](/ns/north-sydney/squirrel-removal). For the town overview, see [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal). We serve the [Greater Sydney area](/ns/greater-sydney-area), and our [roofing repair service](/services/roofing) covers the work in general.
+If squirrels are the problem, see our [North Sydney squirrel page](/ns/north-sydney/squirrel-removal). For the town overview, see [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal). We serve the [Greater Sydney area](/ns/greater-sydney-area), and our roofing repair service covers the work in general.

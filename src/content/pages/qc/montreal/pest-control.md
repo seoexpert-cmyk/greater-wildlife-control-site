@@ -101,4 +101,4 @@ The city puts the responsibility on the landlord to hire an exterminator once a 
 
 ### Do you serve the rest of the region?
 
-Yes. Our [pest control service](/services/pest-control) covers the [Greater Montreal area](/qc/greater-montreal-area), including Laval and the South Shore.
+Yes. Our pest control service covers the [Greater Montreal area](/qc/greater-montreal-area), including Laval and the South Shore.

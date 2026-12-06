@@ -57,8 +57,6 @@ At the main exit, we install a one-way device. Bats leave at night to feed and c
 
 Once the bats are gone, we remove the devices and seal the last openings. We then clean droppings from the attic, with respirators and protective gear.
 
-Our [bat removal service](/services/bat-removal) page explains each method in detail.
-
 ## If a bat gets into your living space
 
 It happens most often in late summer, when young bats are learning to fly. Close interior doors to keep the bat in one room, open a window, turn off the lights and give it time to leave.

@@ -55,7 +55,7 @@ Pigeon and starling droppings aren't just ugly. Dried droppings can carry fungi 
 
 ## How we handle a bird problem
 
-Our [bird removal service](/services/bird-removal) starts with the species and the season.
+Our bird removal service starts with the species and the season.
 
 ### 1. Identify the bird and check the calendar
 

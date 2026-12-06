@@ -84,7 +84,7 @@ A small squirrel cleanup can be a day. A full raccoon attic with a big latrine, 
 
 ### Is this connected to the removal work?
 
-Yes. We usually do eviction, sealing and restoration as one job. See [raccoons in Hamilton](/on/hamilton/raccoon-removal) and [Hamilton bat removal](/on/hamilton/bat-removal) for that side of it, and our [restoration service](/services/restoration) page for the general approach.
+Yes. We usually do eviction, sealing and restoration as one job. See [raccoons in Hamilton](/on/hamilton/raccoon-removal) and [Hamilton bat removal](/on/hamilton/bat-removal) for that side of it, and our restoration service page for the general approach.
 
 ## Get the attic back
 

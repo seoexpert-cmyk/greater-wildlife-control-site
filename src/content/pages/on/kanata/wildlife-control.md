@@ -85,7 +85,7 @@ No. Ontario's rule is release within 1 kilometre and 24 hours. Eviction and seal
 
 ### Do you cover Stittsville and the rest of the west end?
 
-Yes. We cover all of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/services/wildlife-control) page has more on our methods.
+Yes. We cover all of the [Greater Ottawa Area](/on/greater-ottawa-area). Our [wildlife control service](/on/kanata-wildlife-removal) page has more on our methods.
 
 ## Book a Kanata inspection
 

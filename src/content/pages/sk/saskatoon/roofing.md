@@ -95,4 +95,4 @@ A proper cap with spark-arrestor screening is designed for working chimneys. We 
 
 They don't usually tear roofs, but they nest in vents and block them. Our [Saskatoon bird removal page](/sk/saskatoon/bird-removal) explains how we deal with them.
 
-We serve the [greater Saskatoon area](/sk/greater-saskatoon-area). Read more on our [roofing service page](/services/roofing).
+We serve the [greater Saskatoon area](/sk/greater-saskatoon-area).

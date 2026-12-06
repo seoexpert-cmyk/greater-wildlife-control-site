@@ -65,7 +65,7 @@ When in doubt, call us before you set any trap. A wrong guess can mean catching 
 
 ## How we handle the real animal
 
-Our [skunk removal service](/services/skunk-removal) covers our method where skunks live. In North Sydney, we deal with what's really there.
+In North Sydney, we deal with what's really there.
 
 ### 1. Find the source
 

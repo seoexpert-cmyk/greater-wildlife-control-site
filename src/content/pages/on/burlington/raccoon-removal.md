@@ -64,7 +64,7 @@ The second risk is raccoon roundworm. Raccoons use a single spot as a latrine, a
 
 ## Our raccoon removal process
 
-You can read the broader version on our [raccoon removal service page](/services/raccoon-removal). In Burlington it looks like this.
+In Burlington it looks like this.
 
 ### 1. Inspect the house top to bottom
 

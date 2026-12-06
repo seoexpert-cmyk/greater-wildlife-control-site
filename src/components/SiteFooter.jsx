@@ -1,4 +1,5 @@
 import React from 'react';
+import { serviceUrl } from '@/lib/serviceUrl';
 import CITIES from '@/data/cities.json';
 import SERVICES from '@/data/services.json';
 import { humanizeSlug, provinceLabel } from '@/lib/formatSlug';
@@ -36,7 +37,7 @@ const SiteFooter = () => {
                             {services.map((s) => (
                                 <li key={s.id}>
                                     <a
-                                        href={`/services/${s.service_slug}`}
+                                        href={serviceUrl(s.service_slug)}
                                         className="text-sm transition hover:text-emerald-400"
                                     >
                                         {humanizeSlug(s.service_slug)}

@@ -87,4 +87,4 @@ Yes, if the traps are enclosed and placed properly. That's how we set them.
 
 ### What if the noise is in the ceiling?
 
-That may not be a pest at all. Our [Dartmouth squirrel removal page](/ns/dartmouth/squirrel-removal) helps you tell the difference. We work across the [Greater Halifax area](/ns/greater-halifax-area), and our general [pest control service](/services/pest-control) page has more on our approach. For an overview of the city, see [Dartmouth wildlife removal](/ns/dartmouth-wildlife-removal).
+That may not be a pest at all. Our [Dartmouth squirrel removal page](/ns/dartmouth/squirrel-removal) helps you tell the difference. We work across the [Greater Halifax area](/ns/greater-halifax-area), and our general pest control service page has more on our approach. For an overview of the city, see [Dartmouth wildlife removal](/ns/dartmouth-wildlife-removal).

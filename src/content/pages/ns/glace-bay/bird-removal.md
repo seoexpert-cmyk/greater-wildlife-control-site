@@ -59,7 +59,7 @@ If you're not sure what you're looking at, a short video of the birds coming and
 
 ## How we remove birds
 
-Our [bird removal service](/services/bird-removal) uses the same principles everywhere. In Glace Bay, the work looks like this.
+Our bird removal service uses the same principles everywhere. In Glace Bay, the work looks like this.
 
 ### 1. Identify the bird
 

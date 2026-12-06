@@ -55,8 +55,6 @@ On the legal side, raccoons in Saskatchewan fall under The Wildlife Act, 1998, a
 
 ## How we get raccoons out of a Pilot Butte home
 
-The full approach is on our [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Walk the roof and the yard
 
 I check every vent, roof joint, soffit corner and stack, then the deck, steps, garage and any shed. On a newer house the problem is often a single weak vent. On an older lot with outbuildings, there may be a den outside as well as inside.

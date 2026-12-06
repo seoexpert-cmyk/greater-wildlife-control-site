@@ -89,4 +89,4 @@ It depends on the size of the attic and how bad it is. A small, easy-access atti
 
 ### Where do I start if I still hear animals?
 
-Start with removal. Our [Halifax bat page](/ns/halifax/bat-removal) explains seasonal timing for bats. We serve the whole [Halifax region](/ns/greater-halifax-area), and you can read about our general [restoration service](/services/restoration) or the overview on our [Halifax wildlife removal page](/ns/halifax-wildlife-removal).
+Start with removal. Our [Halifax bat page](/ns/halifax/bat-removal) explains seasonal timing for bats. We serve the whole [Halifax region](/ns/greater-halifax-area), and you can read about our general restoration service or the overview on our [Halifax wildlife removal page](/ns/halifax-wildlife-removal).

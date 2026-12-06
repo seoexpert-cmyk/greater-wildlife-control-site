@@ -93,4 +93,4 @@ The City's River Valley, Forestry and Environmental Services office identifies i
 
 Report it right away by calling 311 in Edmonton, or 310-FARM for the province.
 
-We work across the [greater Edmonton area](/ab/greater-edmonton-area). Read more on our [pest control service page](/services/pest-control).
+We work across the [greater Edmonton area](/ab/greater-edmonton-area).

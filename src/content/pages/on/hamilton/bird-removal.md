@@ -63,8 +63,6 @@ Vents get steel guards or hardware cloth covers, not plastic netting, which bird
 
 Dryer vent guards can collect lint. We show you how to check them, and we come back if birds try a new spot.
 
-Our [bird control service](/services/bird-removal) page explains the guards and deterrents in more detail.
-
 ## Keeping birds off your building
 
 - **Fit steel vent guards:** Cover every dryer, bath and kitchen vent with a steel guard made for vents. Clean lint off dryer guards regularly.

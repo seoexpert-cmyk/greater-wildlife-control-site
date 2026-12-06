@@ -67,8 +67,6 @@ Once the extra holes are closed, a one-way door goes over the main entrance. The
 
 We fill the burrow and install galvanized steel mesh along the base of the shed, deck or wall, buried into the ground and bent outward in an L shape. A groundhog that tries to dig back in hits mesh instead of soil.
 
-Our [groundhog removal service](/services/groundhog-removal) page has more on how we time and set up these jobs.
-
 ## Keeping groundhogs out
 
 - **Skirt every low structure:** Sheds, decks, porches and steps get buried steel mesh bent outward at the bottom. It's the fix that lasts.

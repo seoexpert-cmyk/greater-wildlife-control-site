@@ -95,4 +95,4 @@ We match profiles and colours as closely as we can. New shingles on an older roo
 
 Yes. An uncapped chimney is an open invitation to raccoons and birds. A proper steel cap is one of the simplest fixes on an older house.
 
-Learn more about our [roofing repair service](/services/roofing) or see the other communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our roofing repair service or see the other communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).

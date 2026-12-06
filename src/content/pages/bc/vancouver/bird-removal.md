@@ -53,7 +53,7 @@ When we clean out a nest or a pigeon roost, we wet the material down first, wear
 
 ## How we handle a bird job
 
-Our [bird removal service](/services/bird-removal) page covers the general method. Here's the Vancouver order of operations.
+Here's the Vancouver order of operations.
 
 ### 1. Identify the bird and the nest stage
 

@@ -57,7 +57,7 @@ This is the part I want every Martensville homeowner to read before they try any
 
 ## How we remove raccoons humanely
 
-The [raccoon removal service](/services/raccoon-removal) page covers our general method. In Martensville it usually goes like this.
+In Martensville it usually goes like this.
 
 ### 1. Walk the whole house
 

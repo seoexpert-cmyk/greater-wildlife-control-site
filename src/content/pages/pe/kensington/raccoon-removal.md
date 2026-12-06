@@ -47,7 +47,7 @@ You'll usually hear a raccoon before you see one. The footsteps are heavy, and t
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page lays out the method. In Kensington, a typical job goes like this.
+In Kensington, a typical job goes like this.
 
 ### 1. Inspect the house and outbuildings
 

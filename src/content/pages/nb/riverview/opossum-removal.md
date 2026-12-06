@@ -55,8 +55,6 @@ If you're dealing with a porcupine, be patient. They aren't fast, and they don't
 
 ## How we handle the real animal
 
-Our [opossum removal service page](/services/opossum-removal) covers the general approach.
-
 ### 1. Identify the animal
 
 We check tracks, droppings, chew marks, quills and burrows. A trail camera can confirm the animal within a night or two.

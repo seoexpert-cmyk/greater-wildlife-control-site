@@ -55,7 +55,7 @@ None of these animals is rare in the region, and none of them needs an exotic ex
 
 ## How we handle the real animal
 
-You can read our general approach on our [opossum removal service page](/services/opossum-removal). Here, it always starts with an identification.
+Here, it always starts with an identification.
 
 ### 1. Identify the animal
 

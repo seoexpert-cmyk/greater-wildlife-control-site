@@ -49,8 +49,6 @@ Guano carries its own risk. Dried droppings break into dust that you shouldn't b
 
 ## How we exclude bats from a Victoria house
 
-The [bat removal service](/services/bat-removal) page covers our general approach.
-
 ### 1. Watch the flyout
 
 We start at dusk and count bats leaving the house so we know exactly where they're getting out and roughly how many there are.

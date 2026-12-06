@@ -100,4 +100,4 @@ Yes. We work with property managers and boards to inspect, exclude and seal entr
 
 Yes, the approach is the same across the region. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page shows what an attic eviction looks like in detail, and you can see all the cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
 
-Learn more about our approach on the [wildlife control service](/services/wildlife-control) page.
+Learn more about our approach on the [wildlife control service](/on/mississauga-wildlife-removal) page.

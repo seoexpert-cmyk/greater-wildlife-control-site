@@ -47,8 +47,6 @@ Groundhogs are generally shy and will run for their burrow when they see you. Th
 
 ## How we move a groundhog out
 
-Our [groundhog removal service page](/services/groundhog-removal) gives the general process.
-
 ### 1. Map the burrow
 
 We find every entrance, including back exits hidden in brush. If we miss one, the groundhog will simply use it.

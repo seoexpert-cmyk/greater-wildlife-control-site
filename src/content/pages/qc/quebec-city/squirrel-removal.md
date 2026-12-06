@@ -86,4 +86,4 @@ Under Quebec's Act respecting the conservation and development of wildlife, sect
 
 Don't block a hole until you know the attic is empty, or you could trap squirrels, or their young, inside your walls.
 
-We handle squirrels in Vieux-Québec, Montcalm, Sainte-Foy and across the [Greater Quebec City Area](/qc/greater-quebec-city-area). You can read more about our [squirrel removal service](/services/squirrel-removal). Book an inspection, and we'll walk the roofline with you and show you what we find.
+We handle squirrels in Vieux-Québec, Montcalm, Sainte-Foy and across the [Greater Quebec City Area](/qc/greater-quebec-city-area). Book an inspection, and we'll walk the roofline with you and show you what we find.

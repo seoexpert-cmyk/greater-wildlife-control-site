@@ -76,4 +76,4 @@ We remove droppings and soiled insulation in proper protective gear, following t
 
 ## Book a bat inspection in Sherwood Park
 
-Bat jobs are all about timing, so the earlier in the year you call, the better. We'll confirm what's in the attic, tell you what the rules allow right now, and plan an exclusion that keeps the colony safe and your house closed. See how our [bat removal service](/services/bat-removal) works, or read about wildlife control across the [Greater Edmonton Area](/ab/greater-edmonton-area). If you're hearing bigger, heavier noises up there, our [Toronto raccoon page](/on/toronto/raccoon-removal) explains how those sound by comparison.
+Bat jobs are all about timing, so the earlier in the year you call, the better. We'll confirm what's in the attic, tell you what the rules allow right now, and plan an exclusion that keeps the colony safe and your house closed. See how our bat removal service works, or read about wildlife control across the [Greater Edmonton Area](/ab/greater-edmonton-area). If you're hearing bigger, heavier noises up there, our [Toronto raccoon page](/on/toronto/raccoon-removal) explains how those sound by comparison.

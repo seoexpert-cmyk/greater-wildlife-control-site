@@ -65,7 +65,7 @@ The one exception to watch is the big brown bat. Because it can hibernate in hou
 
 ## How we handle a bat colony
 
-More detail is on our [bat removal service page](/services/bat-removal). On a Longueuil house it goes like this.
+On a Longueuil house it goes like this.
 
 ### 1. Summer survey
 

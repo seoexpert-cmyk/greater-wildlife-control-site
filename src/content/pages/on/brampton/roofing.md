@@ -102,4 +102,4 @@ Soft spots, ceiling stains or daylight in the attic are the usual signs. We conf
 
 Heavy thumping at night is usually raccoons. Fast scratching at dawn and in the late afternoon is usually squirrels. Our [Brampton squirrel removal](/on/brampton/squirrel-removal) page and our [Toronto raccoon removal](/on/toronto/raccoon-removal) page explain more.
 
-Learn more about our [roofing repair service](/services/roofing), or see the other cities we serve in the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our roofing repair service, or see the other cities we serve in the [Greater Toronto Area](/on/greater-toronto-area).

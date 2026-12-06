@@ -65,7 +65,7 @@ If the colony is on Town land, call the Town of Pilot Butte at 306-781-4547.
 
 ## How we handle a gopher colony
 
-There's more about our approach to true woodchucks on our [groundhog removal service](/services/groundhog-removal) page. In Pilot Butte, the job usually looks like this.
+In Pilot Butte, the job usually looks like this.
 
 ### 1. Identify the digger
 

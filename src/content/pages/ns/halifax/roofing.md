@@ -88,4 +88,4 @@ Yes. An unused chimney is one of the easiest ways for a raccoon to get in, and a
 
 In a heritage district, check with the city first. Like-for-like repairs are usually exempt, but rules are specific to each district.
 
-If raccoons are the reason you're reading this, see our [raccoon removal page for Halifax](/ns/halifax/raccoon-removal). We work across [Greater Halifax](/ns/greater-halifax-area), and our general [roofing repair service](/services/roofing) explains the work in more detail.
+If raccoons are the reason you're reading this, see our [raccoon removal page for Halifax](/ns/halifax/raccoon-removal). We work across [Greater Halifax](/ns/greater-halifax-area), and our general roofing repair service explains the work in more detail.

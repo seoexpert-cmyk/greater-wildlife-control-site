@@ -103,4 +103,4 @@ I haven't seen local numbers. Rats are present in southern Manitoba and their po
 
 ### Do you deal with skunks under the deck?
 
-Yes. See our [Brandon skunk removal page](/mb/brandon/skunk-removal). We work across the [greater Brandon area](/mb/greater-brandon-area); more on our [pest control service page](/services/pest-control).
+Yes. See our [Brandon skunk removal page](/mb/brandon/skunk-removal). We work across the [greater Brandon area](/mb/greater-brandon-area); more on our pest control service page.

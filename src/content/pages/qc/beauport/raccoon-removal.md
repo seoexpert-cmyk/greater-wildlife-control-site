@@ -55,7 +55,7 @@ In the municipalities around the rabies outbreaks, moving live raccoons is now b
 
 ## Our eviction process, step by step
 
-Every job under our [raccoon removal service](/services/raccoon-removal) runs in the same sequence.
+Every job under our raccoon removal service runs in the same sequence.
 
 ### 1. Walk the roof and the chimney
 

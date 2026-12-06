@@ -41,8 +41,6 @@ Timing matters too. Female skunks look for a den in late winter and early spring
 
 ## How we get skunks out
 
-The general process is on our [skunk removal service page](/services/skunk-removal).
-
 ### 1. Walk the whole perimeter
 
 I go all the way around the porch, veranda, deck or shed and look for every opening, along with tracks, hair and fresh digging. On a big porch, there are often several weak spots in the skirting.

@@ -61,8 +61,6 @@ The evidence left behind is much easier to read than a glimpse in the dark. Drop
 
 ## How we handle what's actually there
 
-The general steps are on our [opossum removal service page](/services/opossum-removal), but in Moncton, the job always starts with working out what the animal is.
-
 ### 1. Identify the animal
 
 I look at the entry hole, droppings, tracks, chewing and nesting material. A trail camera can settle it in a night or two.

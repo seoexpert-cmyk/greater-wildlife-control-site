@@ -51,7 +51,7 @@ After an animal is removed, the province recommends closing its burrow so anothe
 
 ## How we get a groundhog out
 
-You can read more about our approach on the [groundhog removal service](/services/groundhog-removal) page. In Beauport, the job usually looks like this.
+In Beauport, the job usually looks like this.
 
 ### 1. Map the burrow
 

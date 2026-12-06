@@ -57,7 +57,7 @@ Opossums also don't hibernate, which is part of why the Prairie winter is so har
 
 ## How we handle the animal you actually have
 
-Our [opossum removal service](/services/opossum-removal) page explains how we treat opossums where they do live. In Martensville, the process is about identifying the real animal and using the right method for it.
+In Martensville, the process is about identifying the real animal and using the right method for it.
 
 ### 1. Identify the animal
 

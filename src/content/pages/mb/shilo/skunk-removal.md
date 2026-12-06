@@ -51,7 +51,7 @@ Their calendar is predictable. Mating happens in late winter, February into Marc
 
 ## How I remove skunks on private property
 
-Our [skunk removal service](/services/skunk-removal) page explains our method in general. On a private home near Shilo, it goes like this.
+On a private home near Shilo, it goes like this.
 
 ### 1. Confirm it's a skunk
 

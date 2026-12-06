@@ -96,4 +96,4 @@ Not necessarily. The regional bat guide notes many colonies can stay safely. We 
 
 The Saanich bat guide says to seek medical attention and call Island Health.
 
-For bats in your house, see our [Saanich bat removal](/bc/saanich/bat-removal) page first. We restore homes and outbuildings across the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [restoration service](/services/restoration).
+For bats in your house, see our [Saanich bat removal](/bc/saanich/bat-removal) page first. We restore homes and outbuildings across the [Greater Victoria area](/bc/greater-victoria-area).

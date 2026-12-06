@@ -91,4 +91,4 @@ The City's wildlife trapping service covers skunks and raccoons. For rats and mi
 
 ### Do you handle wildlife too?
 
-Yes. See our [Charlottetown wildlife removal page](/pe/charlottetown-wildlife-removal) and our [Charlottetown squirrel page](/pe/charlottetown/squirrel-removal). Our [pest control service page](/services/pest-control) explains our approach, and we cover the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Yes. See our [Charlottetown wildlife removal page](/pe/charlottetown-wildlife-removal) and our [Charlottetown squirrel page](/pe/charlottetown/squirrel-removal). Our pest control service page explains our approach, and we cover the [Greater Charlottetown area](/pe/greater-charlottetown-area).

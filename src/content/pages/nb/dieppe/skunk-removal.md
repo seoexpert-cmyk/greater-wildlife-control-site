@@ -44,8 +44,6 @@ Skunks can carry rabies. In New Brunswick, the raccoon strain has crossed from M
 
 ## How we deal with a skunk in Dieppe
 
-You can find the general steps on our [skunk removal service page](/services/skunk-removal).
-
 ### 1. Locate the den
 
 I look under decks, sheds, steps and along the foundation to find the hole. I also check for a second exit. Loosely blocking the hole with soil or newspaper overnight tells us whether it's in use.

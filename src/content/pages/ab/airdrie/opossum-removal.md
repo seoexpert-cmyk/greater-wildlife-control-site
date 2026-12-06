@@ -61,8 +61,6 @@ We use one-way doors and live traps, not poison. Poison puts pets and the hawks 
 
 Once the space is empty, we close it off with buried hardware cloth so nothing else moves in.
 
-You can see how we handle the real thing where it lives on our [opossum removal service](/services/opossum-removal) page.
-
 ## Why your deck is the attraction
 
 Whatever the animal turns out to be, the reason it chose your yard is usually the same. A low deck, an open shed floor or a gap under the steps gives it a dry, safe place to rest. Airdrie's newer neighbourhoods have a lot of low decks and sheds. When we screen those spaces, we're solving the problem for every animal, not just the one you saw.

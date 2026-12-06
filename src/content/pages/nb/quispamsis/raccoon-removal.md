@@ -51,8 +51,6 @@ The big tell is weight. A raccoon is heavy and you'll hear it. If what you're he
 
 ## How we get raccoons out
 
-There's a general overview on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Inspect the roof, garage and deck
 
 I check every vent, the ridge, soffits, chimney, garage door trim and the space under the deck. I also look at which trees touch the roof. You'll get photos of every opening.

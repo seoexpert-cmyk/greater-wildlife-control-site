@@ -84,4 +84,4 @@ If you're not sure whether the noise in your wall is a bird or a small mammal, o
 
 ## Book a visit
 
-We handle birds on flat roofs, cornices and vents across Quebec City, from Limoilou and Montcalm to Vieux-Québec and Sainte-Foy, and throughout the [Greater Quebec City Area](/qc/greater-quebec-city-area). Our [bird removal service](/services/bird-removal) page has more on the methods we use. Book a visit and we'll tell you which birds you're dealing with, what the rules allow, and how to keep them off.
+We handle birds on flat roofs, cornices and vents across Quebec City, from Limoilou and Montcalm to Vieux-Québec and Sainte-Foy, and throughout the [Greater Quebec City Area](/qc/greater-quebec-city-area). Book a visit and we'll tell you which birds you're dealing with, what the rules allow, and how to keep them off.

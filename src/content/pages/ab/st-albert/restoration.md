@@ -89,4 +89,4 @@ Talk to your vet. The U of A biologist studying local raccoons has said roundwor
 
 Usually. The bedding, droppings and soaked material have to come out first, then we treat the wood and soil with an odour neutralizer. Musk can linger for months if the source stays.
 
-We restore attics and crawlspaces across the [greater Edmonton area](/ab/greater-edmonton-area). See our [restoration service page](/services/restoration) for more.
+We restore attics and crawlspaces across the [greater Edmonton area](/ab/greater-edmonton-area).

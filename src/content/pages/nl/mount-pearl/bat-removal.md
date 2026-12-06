@@ -57,8 +57,6 @@ Additions and garages create some of the best roost spots. Where a garage roof o
 
 ## How we exclude bats from Mount Pearl homes
 
-Our [bat removal service](/services/bat-removal) page covers the general method.
-
 ### 1. Inspect and watch the exit
 
 I look over the whole house for gaps and do a dusk watch to see where the bats leave and how many there are.

@@ -93,7 +93,7 @@ Some policies cover part of it and some exclude animal damage entirely. Call you
 
 If water can get in, it shouldn't wait, especially on the Mountain, where the roof carries more snow.
 
-For the animal side, see [Stoney Creek squirrel removal](/on/stoney-creek/squirrel-removal) and [birds in Stoney Creek](/on/stoney-creek/bird-removal). More on the method is on our [roofing service](/services/roofing) page, and we cover the full [Greater Hamilton Area](/on/greater-hamilton-area).
+For the animal side, see [Stoney Creek squirrel removal](/on/stoney-creek/squirrel-removal) and [birds in Stoney Creek](/on/stoney-creek/bird-removal). More on the method is on our roofing service page, and we cover the full [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a roof inspection
 

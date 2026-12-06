@@ -87,7 +87,7 @@ Not without checking for chimney swifts first, and possibly checking heritage ru
 
 Torn and pulled material points to raccoons, and neat chewed edges to squirrels. See [birds and chimney swifts in Ottawa](/on/ottawa/bird-removal) and [Ottawa raccoon removal](/on/ottawa/raccoon-removal).
 
-You'll find our method on the [roofing service](/services/roofing) page. We work throughout the [Greater Ottawa Area](/on/greater-ottawa-area).
+We work throughout the [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book a roof inspection
 

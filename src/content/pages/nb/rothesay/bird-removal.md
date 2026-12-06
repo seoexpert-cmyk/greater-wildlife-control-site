@@ -75,7 +75,7 @@ If you hear swifts, the right move is to leave them be until they've migrated. T
 4. **Time the work.** If the nest is protected and active, we come back once it's empty. If a nest is still being built and there's nothing in it, it can come out right away.
 5. **Remove the nest.** By hand from the vent hood, and then through the duct. For dryer vents, we clear the full run back to the dryer so there's no packed lint or grass left inside.
 6. **Clean up.** Droppings and old nest material are bagged, the area is cleaned and treated, and we wear respirators while doing it.
-7. **Bird-proof.** This is the part that actually ends the problem. You can read more about how we handle [bird removal and bird-proofing](/services/bird-removal) in general.
+7. **Bird-proof.** This is the part that actually ends the problem.
 
 ## Bird-proofing that holds up
 

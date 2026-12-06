@@ -96,4 +96,4 @@ Our [Brossard wildlife control](/qc/brossard-wildlife-removal) team. For squirre
 
 ### Do you work outside Brossard?
 
-Yes, across the [Greater Montreal area](/qc/greater-montreal-area). Read more about our [restoration service](/services/restoration).
+Yes, across the [Greater Montreal area](/qc/greater-montreal-area).

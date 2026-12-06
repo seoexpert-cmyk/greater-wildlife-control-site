@@ -53,7 +53,7 @@ Skunks don't truly hibernate, either. In a cold Island winter they sleep through
 
 ## How we move skunks out
 
-There's more about our method on our [skunk removal service](/services/skunk-removal) page. In Cornwall, the steps look like this.
+In Cornwall, the steps look like this.
 
 ### 1. Confirm what's there
 

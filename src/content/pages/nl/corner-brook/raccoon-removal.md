@@ -58,7 +58,7 @@ Wildlife on the island is managed under the provincial Wild Life Act by the Depa
 
 ## How we deal with what's really there
 
-Our [raccoon removal service page](/services/raccoon-removal) explains the general approach. In Corner Brook it works out like this.
+In Corner Brook it works out like this.
 
 ### 1. Name the animal
 

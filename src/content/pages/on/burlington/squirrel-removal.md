@@ -41,7 +41,7 @@ So before we close anything, I check for a nest and listen for young. If they're
 
 ## How we remove squirrels
 
-The general version is on our [squirrel removal service](/services/squirrel-removal) page. On a Burlington home it goes like this.
+On a Burlington home it goes like this.
 
 ### 1. Walk the whole roofline
 

@@ -52,7 +52,7 @@ On the legal side, Quebec's *Act respecting the conservation and development of 
 
 ## How we handle "the opossum"
 
-Our [opossum removal service](/services/opossum-removal) is set up for real opossums, but the first step here is always working out what's actually there.
+Our opossum removal service is set up for real opossums, but the first step here is always working out what's actually there.
 
 ### 1. Identify the animal
 

@@ -95,4 +95,4 @@ Where an animal came through drywall or a ceiling panel, or urine stained it, we
 
 Some policies cover part of it, many don't. Call your insurer before work starts. We give you dated photos and an itemised description either way.
 
-Read about our full [restoration service](/services/restoration), or see the other cities we cover across the [Greater Toronto Area](/on/greater-toronto-area).
+Read about our full restoration service, or see the other cities we cover across the [Greater Toronto Area](/on/greater-toronto-area).

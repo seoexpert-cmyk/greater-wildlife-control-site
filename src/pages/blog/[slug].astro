@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { serviceUrl } from '@/lib/serviceUrl';
 import Base from '@/layouts/Base.astro';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
 import { services, breadcrumbSchema, extractFaqs, faqSchema, PHONE_DISPLAY, PHONE_TEL, BRAND } from '@/lib/site.js';
@@ -103,7 +104,7 @@ const schema = [
             <h3 class="mb-4 text-sm font-bold uppercase tracking-widest text-emerald-700">Our Services</h3>
             <ul class="space-y-1.5">
               {services.map((s) => (
-                <li><a href={`/services/${s.slug}`} class="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-stone-700 transition hover:bg-emerald-50 hover:text-emerald-700">› {s.name}</a></li>
+                <li><a href={serviceUrl(s.slug)} class="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-stone-700 transition hover:bg-emerald-50 hover:text-emerald-700">› {s.name}</a></li>
               ))}
             </ul>
           </div>

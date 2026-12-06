@@ -49,7 +49,7 @@ They keep an odd schedule. Males surface in March, females about two weeks later
 
 ## How I deal with burrowing animals
 
-The general approach is on our [groundhog removal service](/services/groundhog-removal) page. In West St. Paul, the steps are:
+In West St. Paul, the steps are:
 
 ### 1. Identify the animal
 

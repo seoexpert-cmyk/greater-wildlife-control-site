@@ -90,4 +90,4 @@ Yes. Our [Montreal wildlife control](/qc/montreal-wildlife-removal) crew does th
 
 ### How long does restoration take?
 
-It depends on the size of the space and the access. We'll give you a clear plan after the inspection. Find out more about our [restoration service](/services/restoration) or the rest of the [Greater Montreal area](/qc/greater-montreal-area) we cover.
+It depends on the size of the space and the access. We'll give you a clear plan after the inspection. Find out more about our restoration service or the rest of the [Greater Montreal area](/qc/greater-montreal-area) we cover.

@@ -84,4 +84,4 @@ We fill and compact the old burrows. Then we help you make the yard less invitin
 
 ## Book a Calgary ground squirrel inspection
 
-Whether you back onto Nose Hill, live in a newer community near the city's edge, or are anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you what's actually digging and deal with it without poison. Our [groundhog removal service](/services/groundhog-removal) describes how we handle the real thing where it lives. Gophers are ground squirrels, but they're very different from the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).
+Whether you back onto Nose Hill, live in a newer community near the city's edge, or are anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll tell you what's actually digging and deal with it without poison. Our groundhog removal service describes how we handle the real thing where it lives. Gophers are ground squirrels, but they're very different from the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).

@@ -61,7 +61,7 @@ The province's homeowner page sums it up: the best time to get bats out of a bui
 
 ## How we do a bat exclusion
 
-You can read more on our [bat removal service page](/services/bat-removal). In Brossard the process runs like this.
+In Brossard the process runs like this.
 
 ### 1. Watch and inspect
 

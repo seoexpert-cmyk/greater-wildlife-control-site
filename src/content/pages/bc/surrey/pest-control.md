@@ -92,4 +92,4 @@ New homes still have gaps around utilities, vents and garage doors. Construction
 
 Mice are quiet scratchers. Heavier daytime running is usually a squirrel. See our [Surrey squirrel removal](/bc/surrey/squirrel-removal) page if that sounds familiar.
 
-We serve Surrey and the wider [Greater Vancouver area](/bc/greater-vancouver-area). Read more about our [pest control service](/services/pest-control), or visit our [Surrey wildlife removal](/bc/surrey-wildlife-removal) page.
+We serve Surrey and the wider [Greater Vancouver area](/bc/greater-vancouver-area). Read more about our pest control service, or visit our [Surrey wildlife removal](/bc/surrey-wildlife-removal) page.

@@ -59,7 +59,7 @@ For your health:
 
 ## How we remove raccoons in Brossard
 
-Our general approach is on the [raccoon removal service page](/services/raccoon-removal). In Brossard it looks like this.
+In Brossard it looks like this.
 
 ### 1. Inspect the roof and attic
 

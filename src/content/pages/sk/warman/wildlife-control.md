@@ -98,4 +98,4 @@ New houses have low decks, fresh soil that's easy to dig, and plastic vents that
 
 ### Do you work in the RM around Warman?
 
-Yes, across the [greater Saskatoon area](/sk/greater-saskatoon-area). Read more on our [wildlife control service page](/services/wildlife-control).
+Yes, across the [greater Saskatoon area](/sk/greater-saskatoon-area). Read more on our [wildlife control service page](/sk/warman-wildlife-removal).

@@ -43,8 +43,6 @@ A note on do-it-yourself methods: flooding a burrow, pouring things down it or s
 
 ## How we remove groundhogs in Riverview
 
-You can see the general steps on our [groundhog removal service page](/services/groundhog-removal).
-
 ### 1. Find every hole
 
 We walk the yard and the surrounding area to find the main burrow and all the escape holes. On a slope, these can be spread out.

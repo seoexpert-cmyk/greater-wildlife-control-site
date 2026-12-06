@@ -97,4 +97,4 @@ Yes. Attic and cavity work is done from inside, and any exterior repairs are pla
 
 ### What if the animal is still inside?
 
-Start with our [Charlottetown raccoon page](/pe/charlottetown/raccoon-removal) or [Charlottetown bat page](/pe/charlottetown/bat-removal). Our [restoration service](/services/restoration) explains the full process, and we work across the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Start with our [Charlottetown raccoon page](/pe/charlottetown/raccoon-removal) or [Charlottetown bat page](/pe/charlottetown/bat-removal). Our restoration service explains the full process, and we work across the [Greater Charlottetown area](/pe/greater-charlottetown-area).

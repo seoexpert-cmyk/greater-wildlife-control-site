@@ -95,4 +95,4 @@ If you're also hearing daytime scratching and chewing, that's more likely a squi
 
 ## Book an inspection
 
-We handle bats in Vieux-Québec, Montcalm, Limoilou, Sainte-Foy and the rest of the [Greater Quebec City Area](/qc/greater-quebec-city-area). Read more about our [bat removal service](/services/bat-removal), or see our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) for other animals. Book an inspection and we'll set a plan that fits the season.
+We handle bats in Vieux-Québec, Montcalm, Limoilou, Sainte-Foy and the rest of the [Greater Quebec City Area](/qc/greater-quebec-city-area). Read more about our bat removal service, or see our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) for other animals. Book an inspection and we'll set a plan that fits the season.

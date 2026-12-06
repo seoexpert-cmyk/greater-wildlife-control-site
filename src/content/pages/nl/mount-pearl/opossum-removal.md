@@ -63,7 +63,7 @@ Season matters too. Rodents look for warmth and food indoors as the weather cool
 
 ## How we handle the real animal
 
-Our general method is on the [opossum removal service](/services/opossum-removal) page. In Mount Pearl, it looks like this.
+In Mount Pearl, it looks like this.
 
 ### 1. Identify it
 

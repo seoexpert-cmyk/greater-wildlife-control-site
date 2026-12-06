@@ -55,7 +55,7 @@ Instead, keep pets in after dark, bring food bowls inside and make sure the gree
 
 ## How we handle it
 
-Our [opossum removal service](/services/opossum-removal) page describes how we work in the parts of Canada where opossums do live. In Dartmouth, we deal with whatever is actually there.
+In Dartmouth, we deal with whatever is actually there.
 
 ### 1. Identify the animal
 

@@ -91,4 +91,4 @@ Often, yes. They prefer wet wood, so finding them is a reason to look for a leak
 
 ### What if it's not insects?
 
-If the noise is bigger, like scampering in the attic, see our [Bedford squirrel removal page](/ns/bedford/squirrel-removal). We cover the whole [Greater Halifax area](/ns/greater-halifax-area), and our [pest control service](/services/pest-control) page explains our approach. For the city overview, see [Bedford wildlife removal](/ns/bedford-wildlife-removal).
+If the noise is bigger, like scampering in the attic, see our [Bedford squirrel removal page](/ns/bedford/squirrel-removal). We cover the whole [Greater Halifax area](/ns/greater-halifax-area), and our pest control service page explains our approach. For the city overview, see [Bedford wildlife removal](/ns/bedford-wildlife-removal).

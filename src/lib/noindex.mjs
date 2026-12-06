@@ -9,7 +9,6 @@ import path from 'node:path';
 const root = path.join(process.cwd(), 'src');
 const cities = JSON.parse(fs.readFileSync(path.join(root, 'data/cities.json'), 'utf8'));
 const services = JSON.parse(fs.readFileSync(path.join(root, 'data/services.json'), 'utf8'));
-import { EXTRA_SERVICE_SLUGS } from './extraServices.mjs';
 
 const hasArticle = (urlPath) => fs.existsSync(path.join(root, 'content/pages', `${urlPath}.md`));
 
@@ -23,10 +22,6 @@ export function noindexPaths() {
       const p = `/${c.province}/${c.slug}/${s.slug}`;
       if (!hasArticle(p)) cache.add(p);
     }
-  }
-  for (const slug of [...services.map((s) => s.slug), ...EXTRA_SERVICE_SLUGS]) {
-    const p = `/services/${slug}`;
-    if (slug !== 'wildlife-control' && !hasArticle(p)) cache.add(p);
   }
   return cache;
 }

@@ -99,4 +99,4 @@ Scratching or chirping in the flue in spring, a strong smell near the fireplace 
 
 ### Should I deal with the animal first?
 
-Always. See our [Sackville raccoon removal page](/ns/sackville/raccoon-removal), or start with the overview on our [Sackville wildlife removal page](/ns/sackville-wildlife-removal). Cleaning an attic while an animal can still get back in only gives it a fresh nest. We cover all of [Greater Halifax](/ns/greater-halifax-area), and our general [restoration service](/services/restoration) has more detail.
+Always. See our [Sackville raccoon removal page](/ns/sackville/raccoon-removal), or start with the overview on our [Sackville wildlife removal page](/ns/sackville-wildlife-removal). Cleaning an attic while an animal can still get back in only gives it a fresh nest. We cover all of [Greater Halifax](/ns/greater-halifax-area), and our general restoration service has more detail.

@@ -53,7 +53,7 @@ That timing shapes everything. From May into early summer, a skunk under your de
 
 ## How we get skunks out
 
-Our general approach is on the [skunk removal service](/services/skunk-removal) page. In Martensville, it usually looks like this.
+In Martensville, it usually looks like this.
 
 ### 1. Confirm what's there
 

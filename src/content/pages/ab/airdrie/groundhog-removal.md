@@ -71,8 +71,6 @@ We bury mesh under patios, sheds and the edges of driveways and walkways, and li
 
 We fill and pack the old holes, then help you make the yard less appealing to the next colony.
 
-Our [groundhog removal service](/services/groundhog-removal) page explains how we handle real groundhogs where they live.
-
 ## Making your yard less inviting to gophers
 
 If your home backs onto farmland or a field waiting for the next phase of construction, you're next to a gopher reservoir. Even after we clear your yard, young gophers spread out in summer looking for new ground, and an open, freshly sodded lawn looks perfect to them. That's why barriers and yard changes matter as much as removal here.

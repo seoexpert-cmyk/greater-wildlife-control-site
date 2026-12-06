@@ -63,7 +63,7 @@ The simplest defence is timing. Close up outbuildings and net the rafters in ear
 
 ## How we deal with problem birds
 
-You'll find more on our [bird removal service](/services/bird-removal) page. On a White City house, it usually looks like this.
+On a White City house, it usually looks like this.
 
 ### 1. Confirm the species and nest status
 

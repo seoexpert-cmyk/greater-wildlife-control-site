@@ -95,4 +95,4 @@ Not from a maternity roost. Alberta protects roosting bats from June 1 to Septem
 
 ### Do you work outside the city?
 
-Yes. We cover the [greater Calgary area](/ab/greater-calgary-area), and you can read about our approach on the main [wildlife control service page](/services/wildlife-control).
+Yes. We cover the [greater Calgary area](/ab/greater-calgary-area), and you can read about our approach on the main [wildlife control service page](/ab/calgary-wildlife-removal).

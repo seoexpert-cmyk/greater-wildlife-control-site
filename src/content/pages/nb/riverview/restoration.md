@@ -95,4 +95,4 @@ It fades with time, but contaminated soil and wood can hold it for months. Remov
 
 ### Do I need to get the animal out first?
 
-Yes. Start with our [Riverview raccoon page](/nb/riverview/raccoon-removal) or [Riverview wildlife removal](/nb/riverview-wildlife-removal). The [restoration service page](/services/restoration) walks through each stage, and we take jobs anywhere in the [Greater Moncton area](/nb/greater-moncton-area).
+Yes. Start with our [Riverview raccoon page](/nb/riverview/raccoon-removal) or [Riverview wildlife removal](/nb/riverview-wildlife-removal). The restoration service page walks through each stage, and we take jobs anywhere in the [Greater Moncton area](/nb/greater-moncton-area).

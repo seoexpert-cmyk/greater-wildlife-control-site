@@ -105,4 +105,4 @@ Yes. Emerald Park is outside the town, in the RM of Edenwold, and we serve both.
 
 ### What about gophers in my yard?
 
-See our [White City gopher and groundhog page](/sk/white-city/groundhog-removal). For larger animals, our [White City wildlife removal page](/sk/white-city-wildlife-removal) has more. We cover the whole [greater Regina area](/sk/greater-regina-area); details are on the [pest control service page](/services/pest-control).
+See our [White City gopher and groundhog page](/sk/white-city/groundhog-removal). For larger animals, our [White City wildlife removal page](/sk/white-city-wildlife-removal) has more. We cover the whole [greater Regina area](/sk/greater-regina-area); details are on the pest control service page.

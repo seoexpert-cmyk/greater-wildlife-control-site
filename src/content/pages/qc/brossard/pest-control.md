@@ -99,4 +99,4 @@ Mice are quiet and light. Squirrels are louder and busy by day. If it sounds big
 
 ### Do you cover the whole region?
 
-Yes, the [Greater Montreal area](/qc/greater-montreal-area). Our [pest control service](/services/pest-control) has more about the approach.
+Yes, the [Greater Montreal area](/qc/greater-montreal-area).

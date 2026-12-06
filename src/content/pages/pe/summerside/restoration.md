@@ -93,4 +93,4 @@ Press one with a stick. Bat droppings crumble into a shiny, dusty powder; mouse 
 
 ### What if the animals are still inside?
 
-Start with our [Summerside bat page](/pe/summerside/bat-removal) or our [Summerside bird page](/pe/summerside/bird-removal). See the [restoration service page](/services/restoration) for each step; we work all through the [Greater Summerside area](/pe/greater-summerside-area).
+Start with our [Summerside bat page](/pe/summerside/bat-removal) or our [Summerside bird page](/pe/summerside/bird-removal). See the restoration service page for each step; we work all through the [Greater Summerside area](/pe/greater-summerside-area).

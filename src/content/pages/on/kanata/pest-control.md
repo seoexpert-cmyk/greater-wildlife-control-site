@@ -99,7 +99,7 @@ Seal your side well, document what you're seeing, and call 3-1-1 to report a pro
 
 ### Do you also handle raccoons?
 
-Yes. If the noise is heavy and at night, see [Kanata raccoon removal](/on/kanata/raccoon-removal). We cover all of the [Greater Ottawa Area](/on/greater-ottawa-area), and our [pest control service](/services/pest-control) page explains the approach.
+Yes. If the noise is heavy and at night, see [Kanata raccoon removal](/on/kanata/raccoon-removal). We cover all of the [Greater Ottawa Area](/on/greater-ottawa-area), and our pest control service page explains the approach.
 
 ## Book a Kanata pest inspection
 

@@ -94,4 +94,4 @@ Only what's contaminated. Often it's a section around the entry point.
 
 Small amounts, yes, following the province's hantavirus precautions. Larger messes are safer left to us.
 
-We work across the [greater Regina area](/sk/greater-regina-area). See our [restoration service page](/services/restoration) for more, and our [Pilot Butte bird removal page](/sk/pilot-butte/bird-removal) if birds were the cause.
+We work across the [greater Regina area](/sk/greater-regina-area). See our restoration service page for more, and our [Pilot Butte bird removal page](/sk/pilot-butte/bird-removal) if birds were the cause.

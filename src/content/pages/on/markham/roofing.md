@@ -88,4 +88,4 @@ Raccoons are heavy and active at night. Squirrels are busiest at dawn and late a
 
 No. We repair animal damage and wildlife-proof the roof. If a full replacement is needed, we'll tell you.
 
-Learn more about our [roofing repair service](/services/roofing) or see the communities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our roofing repair service or see the communities we serve across the [Greater Toronto Area](/on/greater-toronto-area).

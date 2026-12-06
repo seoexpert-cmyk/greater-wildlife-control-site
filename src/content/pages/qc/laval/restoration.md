@@ -78,7 +78,7 @@ Not always. If the soiling is local, we remove the contaminated area plus a marg
 
 ### Can you fix the ice dam problem at the same time?
 
-We can fix the part the animals caused: restoring insulation, baffles and soffit airflow. Learn more on our [restoration service](/services/restoration) page.
+We can fix the part the animals caused: restoring insulation, baffles and soffit airflow.
 
 ### How long until the smell is gone?
 

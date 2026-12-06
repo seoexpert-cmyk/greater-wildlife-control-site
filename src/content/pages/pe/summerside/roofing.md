@@ -103,4 +103,4 @@ Once in spring and once after any major storm. Look at gables, trim, vents and t
 
 No. We repair wildlife damage and prevent it.
 
-If raccoons are climbing your porch, see our [Summerside raccoon removal page](/pe/summerside/raccoon-removal). The full scope of our roof work is on the [roofing service page](/services/roofing), and we serve the whole [Greater Summerside area](/pe/greater-summerside-area).
+If raccoons are climbing your porch, see our [Summerside raccoon removal page](/pe/summerside/raccoon-removal). The full scope of our roof work is on the roofing service page, and we serve the whole [Greater Summerside area](/pe/greater-summerside-area).

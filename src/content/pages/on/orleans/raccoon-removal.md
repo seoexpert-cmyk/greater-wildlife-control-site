@@ -57,8 +57,6 @@ The other health risk is raccoon roundworm. Its eggs sit in latrine droppings an
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page covers the method in general.
-
 ### 1. Find every opening
 
 I go over the whole roof: vents, stacks, the chimney, soffit corners, and the joint where the garage roof meets the house. Then I look in the attic if it's safe to get to. You get photos of each hole and any weak spot that's close to becoming one.

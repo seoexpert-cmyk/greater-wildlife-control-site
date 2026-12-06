@@ -56,7 +56,7 @@ So between roughly May and early July, I usually confirm there's a litter and pl
 
 ## How we get skunks out
 
-The details of our approach are on the [skunk removal service](/services/skunk-removal) page. Here's the Longueuil version.
+Here's the Longueuil version.
 
 ### 1. Find the den and any second exit
 

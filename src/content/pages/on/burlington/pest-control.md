@@ -92,7 +92,7 @@ No. That falls under the cosmetic ban. If skunks are digging up grubs, that's a 
 
 Only with their permission. We can, however, make your house and yard far less inviting.
 
-We cover all of [Burlington](/on/burlington-wildlife-removal) and the [Greater Hamilton Area](/on/greater-hamilton-area). Our [pest control service](/services/pest-control) page explains the approach in more detail.
+We cover all of [Burlington](/on/burlington-wildlife-removal) and the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a Burlington pest inspection
 

@@ -95,4 +95,4 @@ We work on commercial and institutional buildings as well as homes. For larger b
 
 ### Do you cover Kensington too?
 
-Yes, the whole [Greater Summerside area](/pe/greater-summerside-area). Our [wildlife control service page](/services/wildlife-control) explains the method in more detail.
+Yes, the whole [Greater Summerside area](/pe/greater-summerside-area). Our [wildlife control service page](/pe/summerside-wildlife-removal) explains the method in more detail.

@@ -95,4 +95,4 @@ Alberta lets a landowner trap a skunk, but live skunks can't be possessed, so ch
 
 Porcupines aren't under Fish and Wildlife's jurisdiction, so it's up to you. Block access under the deck, store salty items like tools, boots and leather indoors, and wrap the trunks of favourite trees with metal flashing. We can do the blocking and screening for you.
 
-We serve Cochrane and the rest of the [greater Calgary area](/ab/greater-calgary-area). Our [wildlife control service page](/services/wildlife-control) explains our full approach.
+We serve Cochrane and the rest of the [greater Calgary area](/ab/greater-calgary-area). Our [wildlife control service page](/ab/cochrane-wildlife-removal) explains our full approach.

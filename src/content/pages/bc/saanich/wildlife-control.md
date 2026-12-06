@@ -98,4 +98,4 @@ The live-trapping exemption in BC's regulation doesn't apply to eastern cottonta
 
 No. Deer are a garden and road issue, not a building one, and feeding them is prohibited under Saanich's bylaw.
 
-We work across Saanich and the [Greater Victoria area](/bc/greater-victoria-area). Read more about our [wildlife control service](/services/wildlife-control), or see our [Saanich bat removal](/bc/saanich/bat-removal) page.
+We work across Saanich and the [Greater Victoria area](/bc/greater-victoria-area). Read more about our [wildlife control service](/bc/saanich-wildlife-removal), or see our [Saanich bat removal](/bc/saanich/bat-removal) page.

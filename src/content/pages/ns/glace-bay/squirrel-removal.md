@@ -59,7 +59,7 @@ One more Glace Bay habit worth mentioning: sheds. Many lots have older sheds and
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses one-way exclusion. In Glace Bay, it works like this.
+Our squirrel removal service uses one-way exclusion. In Glace Bay, it works like this.
 
 ### 1. Inspect the whole roofline
 

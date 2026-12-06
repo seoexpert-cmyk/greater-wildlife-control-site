@@ -69,7 +69,7 @@ If you're not sure, a simple test helps. Loosely fill the hole with crumpled new
 
 ## How we handle the real digger
 
-Our [groundhog removal service](/services/groundhog-removal) describes our approach where groundhogs live. In Sydney, we deal with what's actually digging.
+Our groundhog removal service describes our approach where groundhogs live. In Sydney, we deal with what's actually digging.
 
 ### 1. Identify the animal
 

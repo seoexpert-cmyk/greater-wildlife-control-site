@@ -55,7 +55,7 @@ That also sets the calendar. Exclusion never happens while pups are still flight
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion.
+Our bat removal service uses one-way exclusion.
 
 ### 1. Inspect and watch the exits
 

@@ -91,4 +91,4 @@ They can carry raccoon roundworm, which is a bigger concern than rabies here. Do
 
 Don't touch it with bare hands. If anyone was bitten, scratched or woke up with a bat in the room, call Health Link at 811. Then call us to find how it got in.
 
-We serve St. Albert and the [greater Edmonton area](/ab/greater-edmonton-area). Our [wildlife control service page](/services/wildlife-control) has more about how we work.
+We serve St. Albert and the [greater Edmonton area](/ab/greater-edmonton-area). Our [wildlife control service page](/ab/st-albert-wildlife-removal) has more about how we work.

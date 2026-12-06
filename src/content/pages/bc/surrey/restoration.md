@@ -98,4 +98,4 @@ Bird mites stay behind when nestlings leave and look for a new host. Cleaning ou
 
 Yes. Opossums don't dig their own dens, so they move into spaces under decks and sheds. See our [Surrey opossum removal](/bc/surrey/opossum-removal) page for how we get them out.
 
-Birds in your vents? Start with our [Surrey bird removal](/bc/surrey/bird-removal) page. We restore homes across the [Greater Vancouver area](/bc/greater-vancouver-area). Learn more about our [restoration service](/services/restoration).
+Birds in your vents? Start with our [Surrey bird removal](/bc/surrey/bird-removal) page. We restore homes across the [Greater Vancouver area](/bc/greater-vancouver-area).

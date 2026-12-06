@@ -61,8 +61,6 @@ Dryer and fan vents get metal guards designed for each vent type so air still fl
 
 For flicker damage, we patch the holes and add deterrents in the area the bird has been drumming, so it doesn't come back to the same wall. For pigeons, we add bird spikes or netting on ledges and solar panels.
 
-You can read more about each method on our [bird removal service](/services/bird-removal) page.
-
 ## Why flicker damage needs quick attention
 
 A flicker hole in stucco isn't just cosmetic. Once the bird is through the hard outer coat, it's into the foam behind it. A hole that's left over the winter lets moisture in, and an open cavity can become a nest site for starlings the following spring. Other animals use the same holes too. Squirrels love a ready-made opening, as our [Toronto squirrel page](/on/toronto/squirrel-removal) describes.

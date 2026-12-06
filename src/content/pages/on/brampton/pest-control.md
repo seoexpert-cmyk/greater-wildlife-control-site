@@ -94,4 +94,4 @@ On semis, townhouses and zero lot line homes, pests often move between houses. W
 
 No. Ontario's cosmetic pesticide ban limits lawn treatments. We focus on pests that affect the house itself.
 
-Learn more about our [pest control service](/services/pest-control), or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our pest control service, or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).

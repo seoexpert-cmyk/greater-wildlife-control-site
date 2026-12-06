@@ -103,4 +103,4 @@ Yes, without replacing the ridge vent.
 
 The flap is light and the duct is warm and sheltered. See our [Warman bird removal page](/sk/warman/bird-removal) for how we clear and guard it.
 
-We serve the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [roofing service page](/services/roofing) for more.
+We serve the [greater Saskatoon area](/sk/greater-saskatoon-area).

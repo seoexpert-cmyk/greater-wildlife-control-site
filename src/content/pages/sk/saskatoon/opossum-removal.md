@@ -51,7 +51,7 @@ Where you live in Saskatoon changes the odds. In the river neighbourhoods, like 
 
 ## How I handle the animal that's really there
 
-Our [opossum removal service](/services/opossum-removal) page explains the general approach. In Saskatoon, it goes like this.
+In Saskatoon, it goes like this.
 
 ### 1. Identify it
 

@@ -94,4 +94,4 @@ Nests on private property are generally the owner's responsibility. Call 311 if 
 
 ### Do you handle larger animals?
 
-Yes. See our [Winnipeg wildlife removal page](/mb/winnipeg-wildlife-removal) and, for skunks under the deck, our [Winnipeg skunk page](/mb/winnipeg/skunk-removal). We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our [pest control service page](/services/pest-control).
+Yes. See our [Winnipeg wildlife removal page](/mb/winnipeg-wildlife-removal) and, for skunks under the deck, our [Winnipeg skunk page](/mb/winnipeg/skunk-removal). We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our pest control service page.

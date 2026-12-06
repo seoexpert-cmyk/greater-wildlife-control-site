@@ -94,4 +94,4 @@ Don't chase it or try to grab it. Close interior doors, open the nearest outside
 
 ## An opossum under the porch? Let's sort out if it's staying
 
-Call Greater Wildlife Control and tell us where you're seeing it and what time of year it is. If it's just passing through, we'll say so and help you make the yard less inviting. If it's settled in, we'll check for young, walk it out and close the space for good. We cover the whole city and the wider [Greater Toronto Area](/on/greater-toronto-area). See how our [opossum removal service](/services/opossum-removal) works, or browse everything else we do on our [Toronto wildlife removal page](/on/toronto-wildlife-removal).
+Call Greater Wildlife Control and tell us where you're seeing it and what time of year it is. If it's just passing through, we'll say so and help you make the yard less inviting. If it's settled in, we'll check for young, walk it out and close the space for good. We cover the whole city and the wider [Greater Toronto Area](/on/greater-toronto-area). See how our opossum removal service works, or browse everything else we do on our [Toronto wildlife removal page](/on/toronto-wildlife-removal).

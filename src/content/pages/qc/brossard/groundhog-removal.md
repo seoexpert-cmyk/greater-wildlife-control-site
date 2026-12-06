@@ -47,7 +47,7 @@ Groundhogs aren't part of Quebec's 2026 movement ban, which covers raccoons, str
 
 ## How we remove groundhogs
 
-The general approach is on our [groundhog removal service page](/services/groundhog-removal). In Brossard it goes like this.
+In Brossard it goes like this.
 
 ### 1. Find every entrance
 

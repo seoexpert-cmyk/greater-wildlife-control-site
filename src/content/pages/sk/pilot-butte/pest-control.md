@@ -100,4 +100,4 @@ The program covers Town land like ditches, parks and buffers, not private yards.
 
 ### Do you handle bigger animals too?
 
-Yes. See our [Pilot Butte wildlife removal page](/sk/pilot-butte-wildlife-removal). We work across the [greater Regina area](/sk/greater-regina-area), and more is on our [pest control service page](/services/pest-control).
+Yes. See our [Pilot Butte wildlife removal page](/sk/pilot-butte-wildlife-removal). We work across the [greater Regina area](/sk/greater-regina-area), and more is on our pest control service page.

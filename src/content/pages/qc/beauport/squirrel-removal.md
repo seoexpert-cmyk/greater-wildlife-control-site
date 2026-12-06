@@ -51,7 +51,7 @@ Quebec City also has a rule of its own: feeding squirrels is prohibited in the c
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) is built around getting every squirrel out before anything is sealed. Here's the order we work in.
+Our squirrel removal service is built around getting every squirrel out before anything is sealed. Here's the order we work in.
 
 ### 1. Find every opening
 

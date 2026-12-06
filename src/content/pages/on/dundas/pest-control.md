@@ -102,7 +102,7 @@ No. Cosmetic outdoor use is banned in Ontario, and it doesn't fix pests in the h
 
 ### Do you cover other parts of Hamilton?
 
-Yes. We work throughout [Dundas](/on/dundas-wildlife-removal) and the [Greater Hamilton Area](/on/greater-hamilton-area). Our [pest control service](/services/pest-control) page explains the approach.
+Yes. We work throughout [Dundas](/on/dundas-wildlife-removal) and the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a Dundas pest inspection
 

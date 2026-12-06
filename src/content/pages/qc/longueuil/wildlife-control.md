@@ -87,4 +87,4 @@ Yes. Rabies spreads through bites and scratches, not by having an animal in the 
 
 ### Do you handle bats too?
 
-Yes, following Quebec's seasonal calendar. See [bat removal in Longueuil](/qc/longueuil/bat-removal), our [wildlife control service](/services/wildlife-control), and the rest of the [Greater Montreal area](/qc/greater-montreal-area) we cover.
+Yes, following Quebec's seasonal calendar. See [bat removal in Longueuil](/qc/longueuil/bat-removal), our [wildlife control service](/qc/longueuil-wildlife-removal), and the rest of the [Greater Montreal area](/qc/greater-montreal-area) we cover.

@@ -59,7 +59,7 @@ Rats deserve a mention here. A barn colony grows quickly, and rats chew through 
 
 ## What we do once we know the animal
 
-Where opossums really do live, our [opossum removal service](/services/opossum-removal) page covers how we handle them. In Kensington, the plan is built around the animal we find.
+In Kensington, the plan is built around the animal we find.
 
 ### 1. Read the evidence
 

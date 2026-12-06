@@ -58,8 +58,6 @@ Add in the green spaces. Parc Michel-Chartrand covers about 185 hectares in Vieu
 
 ## How we get raccoons out without moving them
 
-You can read more about the general approach on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Inspect from a safe distance first
 
 Before anyone goes into an attic, I want to know whether the animal is acting normally. A raccoon that's out in daylight, staggering or unafraid gets reported to the province instead of handled. Then I walk the roofline, check the chimney, vents and soffits, and photograph every opening for you.

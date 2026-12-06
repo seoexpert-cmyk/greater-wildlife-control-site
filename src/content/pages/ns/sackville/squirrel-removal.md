@@ -55,7 +55,7 @@ Garages and sheds deserve a look too. Red squirrels often start in a shed or det
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) uses a consistent method.
+Our squirrel removal service uses a consistent method.
 
 ### 1. Inspect the roofline
 

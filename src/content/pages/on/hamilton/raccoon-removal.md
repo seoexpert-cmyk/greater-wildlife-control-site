@@ -53,8 +53,6 @@ Those droppings can carry the eggs of raccoon roundworm, *Baylisascaris procyoni
 
 ## How we get raccoons out humanely
 
-We follow the same order everywhere, and there's more about it on our [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Inspect everything
 
 I walk the whole roofline: vents, plumbing stacks, chimney, soffit corners, eavestroughs and every joint where an addition meets the main house. Then I go into the attic if there's safe access. You get photos of each opening and of what's inside. On an older lower-city house it's normal to find the main hole plus a couple of soft spots the raccoon hasn't opened yet.

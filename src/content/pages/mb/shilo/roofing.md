@@ -107,4 +107,4 @@ Stay on the ground. Look along the eaves and rakes for shingles that are lifted 
 
 Only where animals have damaged them or where they're part of an entry point. We don't replace whole roofs.
 
-We serve the [greater Brandon area](/mb/greater-brandon-area). More on our [roofing service page](/services/roofing).
+We serve the [greater Brandon area](/mb/greater-brandon-area).

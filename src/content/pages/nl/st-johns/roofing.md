@@ -92,4 +92,4 @@ We can install deterrents before nesting season. Active nests can't be disturbed
 
 Small repairs and temporary closures, yes, on safe days. Bigger jobs wait for better weather.
 
-If squirrels caused the damage, our [St. John's squirrel page](/nl/st-johns/squirrel-removal) explains removal. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [roofing repair service](/services/roofing) explains the work in general. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal).
+If squirrels caused the damage, our [St. John's squirrel page](/nl/st-johns/squirrel-removal) explains removal. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our roofing repair service explains the work in general. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal).

@@ -63,7 +63,7 @@ Instead, keep pets inside at night, bring in pet food and keep the green cart li
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) explains how we work where opossums do live. In Sackville, we deal with the animal that's actually there.
+In Sackville, we deal with the animal that's actually there.
 
 ### 1. Identify it
 

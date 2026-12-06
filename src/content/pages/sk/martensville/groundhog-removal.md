@@ -59,7 +59,7 @@ Then they go back down early. The province says adult males start hibernating fr
 
 ## How we deal with ground squirrels in Martensville
 
-Our [groundhog removal service](/services/groundhog-removal) page outlines our general method. For ground squirrels, it looks like this.
+For ground squirrels, it looks like this.
 
 ### 1. Confirm the animal
 

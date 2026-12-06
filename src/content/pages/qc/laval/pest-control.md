@@ -98,4 +98,4 @@ Yes. If the noise in the wall turns out to be a squirrel, see our [Laval squirre
 
 ### Where else do you work?
 
-Throughout the [Greater Montreal area](/qc/greater-montreal-area). Our [pest control service](/services/pest-control) page has more.
+Throughout the [Greater Montreal area](/qc/greater-montreal-area).

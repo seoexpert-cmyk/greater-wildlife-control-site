@@ -189,6 +189,36 @@
 /sk/warman/wildlife-control /sk/warman-wildlife-removal 301
 /sk/white-city/wildlife-control /sk/white-city-wildlife-removal 301
 
+# Generic /services/<slug> pages removed (6 Dec 2026): 301 to the Toronto page.
+/services/wildlife-control /on/toronto-wildlife-removal 301
+/services/wildlife-control-greater-wildlife-control /on/toronto-wildlife-removal 301
+/services/raccoon-removal /on/toronto/raccoon-removal 301
+/services/raccoon-removal-greater-wildlife-control /on/toronto/raccoon-removal 301
+/services/squirrel-removal /on/toronto/squirrel-removal 301
+/services/squirrel-removal-greater-wildlife-control /on/toronto/squirrel-removal 301
+/services/skunk-removal /on/toronto/skunk-removal 301
+/services/skunk-removal-greater-wildlife-control /on/toronto/skunk-removal 301
+/services/bird-removal /on/toronto/bird-removal 301
+/services/bird-removal-greater-wildlife-control /on/toronto/bird-removal 301
+/services/bat-removal /on/toronto/bat-removal 301
+/services/bat-removal-greater-wildlife-control /on/toronto/bat-removal 301
+/services/opossum-removal /on/toronto/opossum-removal 301
+/services/opossum-removal-greater-wildlife-control /on/toronto/opossum-removal 301
+/services/groundhog-removal /on/toronto/groundhog-removal 301
+/services/groundhog-removal-greater-wildlife-control /on/toronto/groundhog-removal 301
+/services/pest-control /on/toronto/pest-control 301
+/services/pest-control-greater-wildlife-control /on/toronto/pest-control 301
+/services/restoration /on/toronto/restoration 301
+/services/restoration-greater-wildlife-control /on/toronto/restoration 301
+/services/roofing /on/toronto/roofing 301
+/services/roofing-greater-wildlife-control /on/toronto/roofing 301
+/services/mouse-control /on/toronto/pest-control 301
+/services/mouse-control-greater-wildlife-control /on/toronto/pest-control 301
+/services/rat-control /on/toronto/pest-control 301
+/services/rat-control-greater-wildlife-control /on/toronto/pest-control 301
+/services/wasp-removal /on/toronto/pest-control 301
+/services/wasp-removal-greater-wildlife-control /on/toronto/pest-control 301
+
 # Old hub sub-pages (/on/greater-toronto/<service>) -> new hub URL.
 /ab/greater-calgary/* /ab/greater-calgary-area/:splat 301
 /ab/greater-edmonton/* /ab/greater-edmonton-area/:splat 301

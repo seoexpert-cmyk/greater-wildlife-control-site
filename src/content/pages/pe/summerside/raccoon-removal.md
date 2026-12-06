@@ -51,7 +51,7 @@ Raccoons are big animals, and they sound like it. You'll hear heavy footsteps an
 
 ## Our raccoon removal process in Summerside
 
-You'll find the general approach on our [raccoon removal service](/services/raccoon-removal) page. This is how it plays out on a Summerside house.
+This is how it plays out on a Summerside house.
 
 ### 1. Inspect the roofline and the yard
 

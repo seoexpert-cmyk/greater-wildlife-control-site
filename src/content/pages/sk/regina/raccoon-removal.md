@@ -43,7 +43,7 @@ On the law: raccoons are managed under Saskatchewan's Wildlife Act, 1998. The Wi
 
 ## How we get raccoons out
 
-Our general approach is laid out on the [raccoon removal service](/services/raccoon-removal) page. On a Regina job it looks like this.
+On a Regina job it looks like this.
 
 ### 1. Confirm the animal and walk the house
 

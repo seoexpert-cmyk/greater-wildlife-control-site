@@ -52,8 +52,6 @@ Detached garages off back lanes are another favourite. They're quiet, they often
 
 ## How I remove raccoons in Brandon
 
-Our [raccoon removal service](/services/raccoon-removal) page explains the general method.
-
 ### 1. Inspect top to bottom
 
 I check the roofline, chimney, soffits, vents, porch roofs, deck and any garage, and find every opening, not just the obvious one.

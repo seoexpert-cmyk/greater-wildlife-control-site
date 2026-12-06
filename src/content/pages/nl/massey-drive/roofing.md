@@ -97,4 +97,4 @@ Ideally, yes. A squirrel turned away from one vent tries the next one on the roo
 
 Not directly, but the gaps they open at the eaves do.
 
-If squirrels caused the damage, see our [Massey Drive squirrel page](/nl/massey-drive/squirrel-removal). For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [roofing repair service](/services/roofing) explains the work in general.
+If squirrels caused the damage, see our [Massey Drive squirrel page](/nl/massey-drive/squirrel-removal). For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our roofing repair service explains the work in general.

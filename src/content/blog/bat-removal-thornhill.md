@@ -40,7 +40,7 @@ The bats don't get hurt, and they find a new roost outside. Some homeowners put 
 
 ## After the bats are gone
 
-A colony that's been in an attic for years can leave a lot of guano in the insulation. The dust can carry the fungus that causes histoplasmosis, so this isn't a job for a shop vacuum. We remove the soiled insulation with HEPA equipment, treat the area and put in new insulation. See our [restoration service](/services/restoration) for what that involves.
+A colony that's been in an attic for years can leave a lot of guano in the insulation. The dust can carry the fungus that causes histoplasmosis, so this isn't a job for a shop vacuum. We remove the soiled insulation with HEPA equipment, treat the area and put in new insulation. See our [restoration service](/on/toronto/restoration) for what that involves.
 
 ## Where we work
 

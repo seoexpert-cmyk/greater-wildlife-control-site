@@ -51,7 +51,7 @@ Houses near Rockwood Park, the river and the Irving Nature Park are close to the
 
 ## How we get bats out
 
-There's more on our methods on our [bat removal service page](/services/bat-removal). In Saint John, it works like this.
+In Saint John, it works like this.
 
 ### 1. Find the roost and the exits
 

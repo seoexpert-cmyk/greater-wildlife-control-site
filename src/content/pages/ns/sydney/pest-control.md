@@ -91,4 +91,4 @@ Food attracts them. Following CBRM's cart tips, keeping it away from steps and w
 
 ### What if I hear something bigger?
 
-That may be a raccoon or squirrel. See our [Sydney squirrel page](/ns/sydney/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our [pest control service](/services/pest-control) explains the approach. For the city overview, visit [Sydney wildlife removal](/ns/sydney-wildlife-removal).
+That may be a raccoon or squirrel. See our [Sydney squirrel page](/ns/sydney/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our pest control service explains the approach. For the city overview, visit [Sydney wildlife removal](/ns/sydney-wildlife-removal).

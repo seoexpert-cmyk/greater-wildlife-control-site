@@ -67,7 +67,7 @@ Keep pets away from any den you find in the meantime.
 
 ## How we handle the real animal
 
-Our [skunk removal service](/services/skunk-removal) explains how we work where skunks live. In Glace Bay, we handle the animal that's actually there.
+In Glace Bay, we handle the animal that's actually there.
 
 ### 1. Find the source
 

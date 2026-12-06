@@ -53,7 +53,7 @@ By late spring, a mother under a deck has young with her, and we hold off until 
 
 ## How we move a skunk out
 
-You'll find our general method on the [skunk removal service](/services/skunk-removal) page. On a Summerside lot it looks like this.
+On a Summerside lot it looks like this.
 
 ### 1. Confirm the animal and the den
 

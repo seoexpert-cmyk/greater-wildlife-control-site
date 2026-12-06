@@ -53,8 +53,6 @@ The type of house affects where we look. In a bungalow, the colony is usually in
 
 ## How we remove bats from Riverview homes
 
-The general process is on our [bat removal service page](/services/bat-removal).
-
 ### 1. Find the colony and the entries
 
 We watch the house at dusk to see where bats exit, then inspect the roof, siding, soffits, vents and attic. We also look at how a bat might have got into the living space, such as gaps around attic hatches, pot lights or pipes.

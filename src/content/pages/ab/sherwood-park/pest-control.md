@@ -87,4 +87,4 @@ No. Alberta has no moles. Mounds with plugged holes are pocket gophers.
 
 Usually in fall, when the weather turns cold and nearby fields are harvested.
 
-We serve Sherwood Park and the [greater Edmonton area](/ab/greater-edmonton-area). Our [pest control service page](/services/pest-control) explains the method in more detail.
+We serve Sherwood Park and the [greater Edmonton area](/ab/greater-edmonton-area).

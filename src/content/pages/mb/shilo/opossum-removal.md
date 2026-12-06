@@ -61,7 +61,7 @@ If you're in base housing and see damage to the building, the Housing Services C
 
 ## How I handle it on private property
 
-Our [opossum removal service](/services/opossum-removal) page describes how we deal with opossums in the parts of Canada where they live. Near Shilo, it works like this.
+Near Shilo, it works like this.
 
 ### 1. Identify the animal
 

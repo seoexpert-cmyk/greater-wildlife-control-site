@@ -59,7 +59,7 @@ Gardeners notice it most. Raised beds and vegetable plots are popular in Mount P
 
 ## How we handle diggers and grazers
 
-The general approach is on our [groundhog removal service](/services/groundhog-removal) page. In Mount Pearl, it goes like this.
+In Mount Pearl, it goes like this.
 
 ### 1. Identify the animal
 

@@ -96,4 +96,4 @@ Yes. Saskatoon's river valley and mature trees bring more raccoons and tree squi
 
 ### Do you cover Warman too?
 
-Yes, and the rest of the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [wildlife control service page](/services/wildlife-control).
+Yes, and the rest of the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [wildlife control service page](/sk/martensville-wildlife-removal).

@@ -59,7 +59,7 @@ If you find a burrow under the shed in early summer, the safest assumption is a 
 
 ## Our groundhog eviction process
 
-We move groundhogs out with one-way doors and buried mesh instead of trapping. You can read about the general method on our [groundhog removal service page](/services/groundhog-removal).
+We move groundhogs out with one-way doors and buried mesh instead of trapping.
 
 ### 1. Map the burrow
 

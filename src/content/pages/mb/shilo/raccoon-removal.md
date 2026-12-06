@@ -53,7 +53,7 @@ Winter doesn't end the problem. Raccoons don't truly hibernate, but in deep cold
 
 ## How I remove raccoons on private property
 
-Our [raccoon removal service](/services/raccoon-removal) page has the general method. On a private home in the Shilo area, it goes like this.
+On a private home in the Shilo area, it goes like this.
 
 ### 1. Inspect
 

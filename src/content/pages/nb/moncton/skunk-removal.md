@@ -46,8 +46,6 @@ Skunks and raccoons are both rabies carriers in eastern North America. In New Br
 
 ## How we get a skunk out from under your deck
 
-You can read the general steps on our [skunk removal service page](/services/skunk-removal).
-
 ### 1. Find the den and any other openings
 
 I walk the full edge of the deck, shed, porch or addition and mark every hole and gap. Skunks often have a main entrance and a back door. I also check whether the hole is active by loosely filling it with soil or straw and seeing whether it's pushed open the next morning.

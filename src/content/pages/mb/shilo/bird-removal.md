@@ -55,8 +55,6 @@ There's a good reason to keep starlings out beyond the mess. Starlings compete w
 
 ## How I handle birds on private property
 
-Our [bird removal service](/services/bird-removal) page has more on the method.
-
 ### 1. Identify the species
 
 Is it a starling or a swallow? The adults, the shape and material of the nest and the eggs answer that, and the answer sets the schedule.

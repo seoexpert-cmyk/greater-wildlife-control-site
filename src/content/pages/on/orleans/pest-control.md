@@ -94,7 +94,7 @@ We'll seal your property and document what we find. For the other property, call
 
 ### Do you cover all of Orléans?
 
-Yes, all of [Orléans](/on/orleans-wildlife-removal) and the [Greater Ottawa Area](/on/greater-ottawa-area). See our [pest control service](/services/pest-control) page for how the work is done.
+Yes, all of [Orléans](/on/orleans-wildlife-removal) and the [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book an Orléans pest inspection
 

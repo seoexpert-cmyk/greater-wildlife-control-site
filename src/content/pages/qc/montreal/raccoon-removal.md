@@ -65,7 +65,7 @@ So we don't drive raccoons across the bridge. We evict them on site and close th
 
 ## How we get a raccoon out
 
-Our [raccoon removal service](/services/raccoon-removal) follows the same order on every job.
+Our raccoon removal service follows the same order on every job.
 
 ### 1. Walk the roof and the row
 

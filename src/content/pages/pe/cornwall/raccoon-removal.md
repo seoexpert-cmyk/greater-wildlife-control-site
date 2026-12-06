@@ -51,8 +51,6 @@ The sound is usually the first clue: heavy thumps and a dragging noise overhead,
 
 ## How we get raccoons out
 
-Our [raccoon removal service](/services/raccoon-removal) page explains our approach in more detail.
-
 ### 1. Inspect inside and out
 
 We check the roof, vents, chimney, soffits and every addition, plus the deck, shed and garage. Then we go into the attic if it's safe. You get photos of each opening.

@@ -91,4 +91,4 @@ The province says only the bat strain has turned up in Nova Scotia so far. It's 
 
 Soon. Animals widen openings, foul insulation and invite others. Wet weather off the Atlantic then gets in through the same hole.
 
-Halifax is one part of the area we cover across [Greater Halifax](/ns/greater-halifax-area). For an overview of the city, see our [Halifax wildlife removal page](/ns/halifax-wildlife-removal), and for how the service works anywhere, see [wildlife control](/services/wildlife-control).
+Halifax is one part of the area we cover across [Greater Halifax](/ns/greater-halifax-area). For an overview of the city, see our [Halifax wildlife removal page](/ns/halifax-wildlife-removal), and for how the service works anywhere, see [wildlife control](/ns/halifax-wildlife-removal).

@@ -102,4 +102,4 @@ Yes. We cover the whole island. For the wider area, see our [Greater Montreal se
 
 ### What's the difference between this and your animal pages?
 
-This is the general [wildlife control service](/services/wildlife-control). Each animal page, like the one for [squirrels in Montreal](/qc/montreal/squirrel-removal), goes into that species in detail.
+This is the general [wildlife control service](/qc/montreal-wildlife-removal). Each animal page, like the one for [squirrels in Montreal](/qc/montreal/squirrel-removal), goes into that species in detail.

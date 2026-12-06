@@ -55,7 +55,7 @@ Opossums seldom catch rabies, and in any case bats are BC's only known reservoir
 
 ## How we handle what's actually there
 
-Our general approach is on the [opossum removal service](/services/opossum-removal) page. In Esquimalt, that approach usually goes to work on rats or raccoons.
+In Esquimalt, that approach usually goes to work on rats or raccoons.
 
 ### 1. Identify the animal
 

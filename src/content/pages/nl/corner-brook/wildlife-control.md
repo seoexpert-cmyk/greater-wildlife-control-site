@@ -97,4 +97,4 @@ Stay inside, bring in feeders and secure garbage, and report it to the province'
 
 ### Do you cover nearby communities?
 
-Yes, the whole [Greater Corner Brook area](/nl/greater-corner-brook-area). Our [wildlife control service](/services/wildlife-control) page explains how we work.
+Yes, the whole [Greater Corner Brook area](/nl/greater-corner-brook-area). Our [wildlife control service](/nl/corner-brook-wildlife-removal) page explains how we work.

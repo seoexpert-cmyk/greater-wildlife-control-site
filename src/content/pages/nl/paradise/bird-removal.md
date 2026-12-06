@@ -53,7 +53,7 @@ Feeders deserve a word too. A busy feeder on a deck draws starlings and sparrows
 
 ## How we remove birds and protect your home
 
-Our general method is on the [bird removal service](/services/bird-removal) page. In Paradise, these are the steps.
+In Paradise, these are the steps.
 
 ### 1. Identify the species
 

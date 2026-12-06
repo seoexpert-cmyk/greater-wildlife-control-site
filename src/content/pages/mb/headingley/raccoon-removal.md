@@ -45,8 +45,6 @@ Food is the other draw. Pet food left in a garage, bird seed, a compost pile, sw
 
 ## How I remove raccoons from a Headingley property
 
-You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Walk every building
 
 I check the house and every outbuilding, not just the one with the noise. Raccoons often use more than one building, and an unchecked shed is where the next problem starts.

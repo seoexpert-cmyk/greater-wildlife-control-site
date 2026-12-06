@@ -47,7 +47,7 @@ It also shapes timing. We don't exclude bats during the summer maternity season,
 
 ## How we remove bats from Bedford homes
 
-Our [bat removal service](/services/bat-removal) explains the general method. In Bedford, a job goes like this.
+In Bedford, a job goes like this.
 
 ### 1. Inspect and watch
 

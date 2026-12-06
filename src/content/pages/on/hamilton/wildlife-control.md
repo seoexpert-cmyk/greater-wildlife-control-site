@@ -98,7 +98,7 @@ An animal in a living space, or a bat in a bedroom, is. Close the door, keep peo
 
 ### Do you work in Ancaster, Stoney Creek and the rest of the city?
 
-Yes. We cover the whole city and the [Greater Hamilton Area](/on/greater-hamilton-area). Our general [wildlife control service](/services/wildlife-control) page has more on how we work.
+Yes. We cover the whole city and the [Greater Hamilton Area](/on/greater-hamilton-area). Our general [wildlife control service](/on/hamilton-wildlife-removal) page has more on how we work.
 
 ## Book a Hamilton inspection
 

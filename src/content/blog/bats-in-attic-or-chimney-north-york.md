@@ -42,4 +42,4 @@ That doesn't mean doing nothing until then. In June and July we can inspect, fin
 
 ## Getting them out
 
-Our [Toronto bat removal page](/on/toronto/bat-removal) explains how we run an exclusion step by step, from the first inspection to the final seal. If the attic needs cleaning afterward, our [restoration service](/services/restoration) handles insulation removal and replacement. For everything else we do across North York and the rest of the city, see [Toronto wildlife removal](/on/toronto-wildlife-removal).
+Our [Toronto bat removal page](/on/toronto/bat-removal) explains how we run an exclusion step by step, from the first inspection to the final seal. If the attic needs cleaning afterward, our [restoration service](/on/toronto/restoration) handles insulation removal and replacement. For everything else we do across North York and the rest of the city, see [Toronto wildlife removal](/on/toronto-wildlife-removal).

@@ -55,7 +55,7 @@ Most bats are healthy, but bats are one of the animals that carry rabies in Mani
 
 ## How we exclude bats legally
 
-There's more on our general method on the [bat removal service](/services/bat-removal) page. On a Winnipeg house, this is the order.
+On a Winnipeg house, this is the order.
 
 ### 1. Watch the house at dusk
 

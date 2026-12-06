@@ -53,8 +53,6 @@ Squirrels aren't a major disease concern for most homeowners, but the damage the
 
 ## Our process for Dundas homes
 
-You can read more about the general approach on our [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Full roof and attic inspection
 
 I check soffits, fascia, roof vents, plumbing stacks, gable vents, dormer corners and the chimney. On an older house I also look at where trim meets brick, since that's where decades of paint and caulk give way. Every opening gets photographed.

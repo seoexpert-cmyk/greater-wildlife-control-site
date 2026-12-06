@@ -94,4 +94,4 @@ Once it's empty, we close the burrow and put in an L-shaped barrier of galvanize
 
 ## Got a hole by the shed? Let's take a look
 
-If there's fresh dirt beside the shed or a groundhog watching you from the garden, book an inspection with Greater Wildlife Control. We'll plan around the season, walk it out without trapping and bury the mesh so it can't dig back in. We work across the city and the wider [Greater Toronto Area](/on/greater-toronto-area). You can read about our [groundhog removal service](/services/groundhog-removal) or see the other animals we handle on our [Toronto wildlife page](/on/toronto-wildlife-removal).
+If there's fresh dirt beside the shed or a groundhog watching you from the garden, book an inspection with Greater Wildlife Control. We'll plan around the season, walk it out without trapping and bury the mesh so it can't dig back in. We work across the city and the wider [Greater Toronto Area](/on/greater-toronto-area). You can read about our groundhog removal service or see the other animals we handle on our [Toronto wildlife page](/on/toronto-wildlife-removal).

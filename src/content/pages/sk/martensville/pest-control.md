@@ -103,4 +103,4 @@ It's a personal choice, but it keeps food scraps in a closed, collected cart ins
 
 ### What about gophers in the park behind me?
 
-See our [Martensville gopher and groundhog page](/sk/martensville/groundhog-removal). For larger animals, our [Martensville wildlife removal page](/sk/martensville-wildlife-removal) can help. We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); more on our [pest control service page](/services/pest-control).
+See our [Martensville gopher and groundhog page](/sk/martensville/groundhog-removal). For larger animals, our [Martensville wildlife removal page](/sk/martensville-wildlife-removal) can help. We serve the [greater Saskatoon area](/sk/greater-saskatoon-area); more on our pest control service page.

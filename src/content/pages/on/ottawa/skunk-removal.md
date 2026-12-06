@@ -49,8 +49,6 @@ Spray isn't dangerous the way rabies is, but it's miserable. It can reach about 
 
 ## How we move a skunk out
 
-More about our method is on the [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Find every opening
 
 I walk the full perimeter of the deck, porch, steps and shed and mark every gap. Skunks often have a back exit you won't see from the yard.

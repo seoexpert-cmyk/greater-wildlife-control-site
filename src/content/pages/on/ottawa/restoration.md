@@ -89,7 +89,7 @@ Some policies cover part of the cleanup and repairs, some don't. We give you dat
 
 ### Do you also remove the animals?
 
-Yes, usually as one job. See [bats in Ottawa homes](/on/ottawa/bat-removal) and [Ottawa squirrel removal](/on/ottawa/squirrel-removal), and our [restoration service](/services/restoration) page.
+Yes, usually as one job. See [bats in Ottawa homes](/on/ottawa/bat-removal) and [Ottawa squirrel removal](/on/ottawa/squirrel-removal), and our restoration service page.
 
 ## Book an Ottawa attic inspection
 

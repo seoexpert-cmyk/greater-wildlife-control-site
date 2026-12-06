@@ -57,8 +57,6 @@ In practice, in Surrey:
 
 ## How we remove bats safely
 
-Our [bat removal service](/services/bat-removal) page covers the method in more detail.
-
 ### 1. Watch the exit and inspect the house
 
 We watch the house at dusk to see exactly where the bats come out and roughly how many there are. Then we check the roofline, vents, siding and attic for every gap. The province says bats can fit through a dime-sized hole, so we look closely.

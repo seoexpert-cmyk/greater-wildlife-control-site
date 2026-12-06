@@ -53,7 +53,7 @@ These animals don't share one rule, so it matters which one you have.
 
 ## How we handle burrowing animals
 
-There's more on our [groundhog removal service](/services/groundhog-removal) page. In Richmond, the steps look like this.
+In Richmond, the steps look like this.
 
 ### 1. Identify the digger
 

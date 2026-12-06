@@ -57,7 +57,7 @@ If a protected bird has built on your porch or under your deck, the simplest ans
 
 ## How we deal with nesting birds
 
-Our [bird removal service](/services/bird-removal) page lays out our general method. In Summerside, the steps look like this.
+In Summerside, the steps look like this.
 
 ### 1. Identify the bird
 

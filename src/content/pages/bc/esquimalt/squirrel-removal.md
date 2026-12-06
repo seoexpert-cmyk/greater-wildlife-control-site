@@ -47,8 +47,6 @@ Grey squirrels can also pass a parapoxvirus to native squirrels, according to th
 
 ## How we get squirrels out of an Esquimalt attic
 
-More detail on our approach is on the [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Inspect the whole roofline
 
 I look at every vent, corner, chimney, gutter line, dormer and wire entry. Squirrels often have a main entry and a second hole, and in older houses there are usually soft spots they haven't opened yet.

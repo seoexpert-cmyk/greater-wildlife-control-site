@@ -69,7 +69,7 @@ Over time, that can lead to sinking shed floors, leaning deck posts, cracked pat
 
 ## How we get a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) follows the same method across the region. In Sackville, it goes like this.
+Our groundhog removal service follows the same method across the region. In Sackville, it goes like this.
 
 ### 1. Find every entrance
 

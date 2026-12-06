@@ -82,4 +82,4 @@ We pull out bedding, treat the den area with an enzyme odour neutralizer and mak
 
 ## Call us before you seal the deck
 
-If a skunk has made a home under your house, deck or shed, we'll confirm it, wait out any kits, and close it up for good. Read more about [how we handle skunk removal](/services/skunk-removal), see what else we take care of on our [St. Albert wildlife page](/ab/st-albert-wildlife-removal), or check our service area across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+If a skunk has made a home under your house, deck or shed, we'll confirm it, wait out any kits, and close it up for good. Albert wildlife page](/ab/st-albert-wildlife-removal), or check our service area across the [Greater Edmonton Area](/ab/greater-edmonton-area).

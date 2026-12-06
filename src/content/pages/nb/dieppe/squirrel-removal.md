@@ -47,7 +47,7 @@ Red squirrels don't pose a large disease risk, but they do damage. They chew wir
 
 ## How we get squirrels out
 
-Our [squirrel removal service page](/services/squirrel-removal) has the general approach. For Dieppe homes, the work goes like this.
+For Dieppe homes, the work goes like this.
 
 ### 1. Inspect the roof from end to end
 

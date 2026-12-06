@@ -47,7 +47,7 @@ Farm properties deserve their own look. Richmond still has a large farming area,
 
 ## How we exclude bats
 
-There's an overview on our [bat removal service](/services/bat-removal) page. For bats, the order matters even more than for other animals.
+For bats, the order matters even more than for other animals.
 
 ### 1. Watch them leave
 

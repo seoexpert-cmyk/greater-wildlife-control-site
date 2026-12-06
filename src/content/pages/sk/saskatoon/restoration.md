@@ -98,4 +98,4 @@ Usually right after the rebuild is finished. Odour may take a little longer to f
 
 Yes. We coordinate with owners and tenants on access.
 
-We work across the [greater Saskatoon area](/sk/greater-saskatoon-area). For squirrel damage specifically, see our [Saskatoon squirrel page](/sk/saskatoon/squirrel-removal), and for more on what we do, our [restoration service page](/services/restoration).
+We work across the [greater Saskatoon area](/sk/greater-saskatoon-area). For squirrel damage specifically, see our [Saskatoon squirrel page](/sk/saskatoon/squirrel-removal), and for more on what we do, our restoration service page.

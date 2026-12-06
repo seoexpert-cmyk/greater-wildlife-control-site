@@ -97,7 +97,7 @@ No. We fix wildlife damage and prevent it. If the roof needs replacing, we'll sa
 
 Chewed edges mean squirrels. Nest material in a vent means birds. See [Nepean squirrel removal](/on/nepean/squirrel-removal) and [birds in Nepean vents](/on/nepean/bird-removal).
 
-Our [roofing service](/services/roofing) page explains our general approach, and we cover the whole [Greater Ottawa Area](/on/greater-ottawa-area).
+Our roofing service page explains our general approach, and we cover the whole [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book a roof inspection
 

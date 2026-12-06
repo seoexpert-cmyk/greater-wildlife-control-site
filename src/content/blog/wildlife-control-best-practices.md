@@ -14,7 +14,7 @@ March to June is when raccoons, squirrels and skunks look for a place to have th
 - Walk around the house and look up. Check soffit corners, roof vents, the plumbing stack and the spot where a lower roof meets a wall.
 - Check that the chimney has a cap, and that the cap is fastened down.
 - Look along the base of the deck, shed and front steps for fresh digging.
-- If you hear noise in the attic now, don't block the hole. There may be young inside. See our [raccoon removal](/services/raccoon-removal) and [squirrel removal](/services/squirrel-removal) pages for how that's handled.
+- If you hear noise in the attic now, don't block the hole. There may be young inside. See our [raccoon removal](/on/toronto/raccoon-removal) and [squirrel removal](/on/toronto/squirrel-removal) pages for how that's handled.
 
 ![Steel vent screening installed on a roof to keep wildlife out](/images/home/wildlife-prevention-roof-vent-screening-toronto.webp)
 
@@ -22,7 +22,7 @@ March to June is when raccoons, squirrels and skunks look for a place to have th
 
 Bats raise their young in attics from June to mid-August, and the pups can't fly until late summer. Skunk kits start following their mothers out at night around July.
 
-- If you find small droppings piled under the roofline, or a bat in the house, read our [bat removal](/services/bat-removal) page before sealing anything.
+- If you find small droppings piled under the roofline, or a bat in the house, read our [bat removal](/on/toronto/bat-removal) page before sealing anything.
 - If a bat was in a room where someone was asleep, call your local public health unit.
 - Keep pet food indoors and pick up fallen fruit.
 
@@ -32,7 +32,7 @@ September and October are the best time for repairs. Most young animals are inde
 
 - Replace plastic vent covers with steel guards. Squirrels chew through plastic easily.
 - Trim branches back so they're at least a couple of metres from the roof.
-- If you've had animals in the attic, have the insulation checked. Droppings and urine soak into it. Our [restoration service](/services/restoration) covers cleanup.
+- If you've had animals in the attic, have the insulation checked. Droppings and urine soak into it. Our [restoration service](/on/toronto/restoration) covers cleanup.
 - Have a barrier dug in around a deck or shed if anything denned there over the summer.
 
 ## Winter: watch and listen
@@ -52,4 +52,4 @@ Squirrels stay active all winter and often move into attics in the first cold sn
 
 ## When to call someone
 
-Call us if an animal is inside the house (attic, walls, chimney or crawlspace), if you think there are young involved, if an animal seems sick or unafraid, or if a do-it-yourself fix hasn't worked. Our [wildlife control service](/services/wildlife-control) explains what an inspection covers, or you can [contact us](/contact) directly.
+Call us if an animal is inside the house (attic, walls, chimney or crawlspace), if you think there are young involved, if an animal seems sick or unafraid, or if a do-it-yourself fix hasn't worked. Our [wildlife control service](/on/toronto-wildlife-removal) explains what an inspection covers, or you can [contact us](/contact) directly.

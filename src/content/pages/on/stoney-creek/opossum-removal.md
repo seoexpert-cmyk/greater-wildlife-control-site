@@ -53,7 +53,7 @@ Opossums are scavengers. The Canadian Encyclopedia describes them eating insects
 
 ## How we deal with an opossum
 
-There's more on our [opossum removal service](/services/opossum-removal) page. This is how it goes in Stoney Creek.
+This is how it goes in Stoney Creek.
 
 ### 1. Confirm the animal
 

@@ -95,4 +95,4 @@ Keep dogs on a leash at night until the skunk is gone. A sprayed dog is the most
 
 ### Do you serve all of Sackville?
 
-Yes, Lower and Middle Sackville and the rest of the [Greater Halifax area](/ns/greater-halifax-area). Our [wildlife control service](/services/wildlife-control) page explains the approach in general.
+Yes, Lower and Middle Sackville and the rest of the [Greater Halifax area](/ns/greater-halifax-area). Our [wildlife control service](/ns/sackville-wildlife-removal) page explains the approach in general.

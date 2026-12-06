@@ -78,4 +78,4 @@ We clear out bedding and droppings, treat raccoon latrines properly, and deodori
 
 ## Book a Winnipeg wildlife inspection
 
-If something is living under your deck anywhere in Winnipeg or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), we'll tell you plainly what it is and deal with it the right way. Our [opossum removal service](/services/opossum-removal) explains how we handle opossums where they do live. For the animals we usually find here, see our [Winnipeg skunk removal](/mb/winnipeg/skunk-removal) page.
+If something is living under your deck anywhere in Winnipeg or the [Greater Winnipeg Area](/mb/greater-winnipeg-area), we'll tell you plainly what it is and deal with it the right way. For the animals we usually find here, see our [Winnipeg skunk removal](/mb/winnipeg/skunk-removal) page.

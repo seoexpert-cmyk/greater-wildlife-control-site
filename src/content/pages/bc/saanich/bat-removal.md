@@ -45,8 +45,6 @@ Guano is the other concern. Droppings build up in an attic over years and can ha
 
 ## How we handle bats in a Saanich home
 
-Our general approach is on the [bat removal service](/services/bat-removal) page.
-
 ### 1. Watch the exit at dusk
 
 I look over the house for gaps, then watch at sunset to see exactly where the bats come out and roughly how many there are. Bats can use gaps you'd never notice, so the evening watch matters more than the walk-around.

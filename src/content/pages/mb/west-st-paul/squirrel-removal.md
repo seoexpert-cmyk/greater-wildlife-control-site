@@ -58,7 +58,7 @@ Spring is when I see the most new damage. Mother squirrels look for a safe, warm
 
 ## How I remove squirrels
 
-There's a general overview on our [squirrel removal service](/services/squirrel-removal) page. In West St. Paul, this is the process.
+In West St. Paul, this is the process.
 
 ### 1. Inspect the roof and trees
 

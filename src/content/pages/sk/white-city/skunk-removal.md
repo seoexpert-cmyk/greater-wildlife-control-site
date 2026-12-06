@@ -47,8 +47,6 @@ Skunks are mostly active from dusk to dawn. The City of Saskatoon notes they may
 
 ## How we get a skunk out
 
-There's more detail on our [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Map the den
 
 I check every structure on the lot, from the deck to the shed to the garage, and mark each hole. Skunks often dig a second exit, and it needs to be found before anything gets sealed.

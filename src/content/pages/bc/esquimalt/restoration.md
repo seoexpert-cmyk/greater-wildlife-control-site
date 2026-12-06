@@ -100,4 +100,4 @@ Usually not. We contain each work area and schedule around residents. For large 
 
 Yes, where we can reach it safely. Boathouses are a favourite otter den.
 
-If the animal is still there, see our [Esquimalt raccoon removal](/bc/esquimalt/raccoon-removal) page first. We restore homes and rental buildings across the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [restoration service](/services/restoration).
+If the animal is still there, see our [Esquimalt raccoon removal](/bc/esquimalt/raccoon-removal) page first. We restore homes and rental buildings across the [Greater Victoria area](/bc/greater-victoria-area).

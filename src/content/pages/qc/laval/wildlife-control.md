@@ -88,7 +88,7 @@ Not in the usual sense. Quebec strongly discourages relocation. Exclusion gets t
 
 ### Do you also work in Montreal and the South Shore?
 
-Yes. See our [Greater Montreal area page](/qc/greater-montreal-area) for where we work and our [wildlife control service](/services/wildlife-control) for how it works everywhere.
+Yes. See our [Greater Montreal area page](/qc/greater-montreal-area) for where we work and our [wildlife control service](/qc/laval-wildlife-removal) for how it works everywhere.
 
 ### What if it's a skunk under the porch?
 

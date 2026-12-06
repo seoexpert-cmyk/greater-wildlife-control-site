@@ -61,7 +61,7 @@ On the practical side, muskrat burrows deserve care. A tunnel running under a la
 
 ## How we handle the real animal
 
-Our general approach is on the [opossum removal service](/services/opossum-removal) page. In Paradise, it works like this.
+In Paradise, it works like this.
 
 ### 1. Identify the animal
 

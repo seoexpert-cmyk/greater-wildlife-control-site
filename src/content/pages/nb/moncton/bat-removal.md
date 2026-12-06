@@ -47,8 +47,6 @@ Moncton also has good feeding ground. Bats hunt insects over water and open grou
 
 ## How we get bats out of Moncton homes
 
-You can read the general steps on our [bat removal service page](/services/bat-removal).
-
 ### 1. Watch and inspect
 
 I do an exit watch at dusk to see exactly where bats leave the building, then inspect the whole exterior and attic for every gap. Bats often use more than one entry, and the less obvious ones matter.

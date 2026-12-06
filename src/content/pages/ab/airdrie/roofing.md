@@ -89,4 +89,4 @@ Starlings and sparrows return to nest sites year after year. Until the vent is p
 
 Not between June 1 and September 1, when Alberta protects roosting bats. We can inspect, fix other parts of the roof, and come back once the young can fly to fit exclusion devices and seal the gap for good.
 
-We repair roofs across the [greater Calgary area](/ab/greater-calgary-area), and more on what we do is on our [roofing service page](/services/roofing). For more about Airdrie, visit our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal).
+We repair roofs across the [greater Calgary area](/ab/greater-calgary-area), and more on what we do is on our roofing service page. For more about Airdrie, visit our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal).

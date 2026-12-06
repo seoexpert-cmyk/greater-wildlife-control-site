@@ -104,4 +104,4 @@ Rodent bait should only go in locked, tamper-resistant stations, and Manitoba la
 
 ### What about gophers?
 
-See our [Headingley gopher and groundhog page](/mb/headingley/groundhog-removal). For larger animals, our [Headingley wildlife removal page](/mb/headingley-wildlife-removal) can help. We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our [pest control service page](/services/pest-control).
+See our [Headingley gopher and groundhog page](/mb/headingley/groundhog-removal). For larger animals, our [Headingley wildlife removal page](/mb/headingley-wildlife-removal) can help. We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our pest control service page.

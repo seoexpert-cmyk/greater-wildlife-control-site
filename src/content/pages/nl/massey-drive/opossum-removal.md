@@ -65,8 +65,6 @@ Snow helps you sort them out. Rat tracks show small hind feet with five toes and
 
 ## How we handle rats and their look-alikes
 
-There's more about our approach on the [opossum removal service](/services/opossum-removal) page.
-
 ### 1. Confirm the animal
 
 We look at burrows, droppings, tracks and chew marks, and use a trail camera if needed.

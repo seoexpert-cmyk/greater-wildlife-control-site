@@ -53,8 +53,6 @@ On the house itself, the trouble spots are predictable:
 
 ## How we get raccoons out
 
-There's more detail on our [raccoon removal service](/services/raccoon-removal) page, but here's the order of work in Saskatoon.
-
 ### 1. Inspect the house and the outbuildings
 
 I go over the roofline, chimney, vents, soffits and every addition joint, then the garage and any sheds. On a lane-access lot in Nutana or City Park the garage is often where it started. You get photos of each opening.

@@ -37,7 +37,7 @@ They also soak insulation with urine and pack it down with nests. The damage add
 
 ## Getting squirrels out of a Nepean house
 
-Our [squirrel removal service](/services/squirrel-removal) uses exclusion: get them out through a one-way door, seal the house, and leave them nothing to come back to.
+Our squirrel removal service uses exclusion: get them out through a one-way door, seal the house, and leave them nothing to come back to.
 
 ### 1. Inspect the whole roofline, or the whole row
 

@@ -55,7 +55,7 @@ Timing is everything with a groundhog job. Get it wrong and you either trap babi
 
 ## How we evict a groundhog in Markham
 
-We use eviction and dig-proofing rather than trapping. The [groundhog removal service page](/services/groundhog-removal) covers the general method. On a Markham property it goes like this.
+We use eviction and dig-proofing rather than trapping. On a Markham property it goes like this.
 
 ### 1. Find every hole
 

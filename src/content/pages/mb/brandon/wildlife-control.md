@@ -103,4 +103,4 @@ With one-way doors, it leaves on its own and finds another spot. That's why seal
 
 Yes. Attic cleanup and insulation are covered on our restoration pages.
 
-We work across the [greater Brandon area](/mb/greater-brandon-area). For animal-by-animal help, see our [Brandon wildlife removal page](/mb/brandon-wildlife-removal), and for the full service, our [wildlife control service page](/services/wildlife-control).
+We work across the [greater Brandon area](/mb/greater-brandon-area). For animal-by-animal help, see our [Brandon wildlife removal page](/mb/brandon-wildlife-removal), and for the full service, our [wildlife control service page](/mb/brandon-wildlife-removal).

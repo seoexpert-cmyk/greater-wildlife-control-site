@@ -99,4 +99,4 @@ Early. A nest in June is small. By late August it can hold thousands of wasps.
 
 ### Do you handle wildlife as well?
 
-Yes. Our [Riverview wildlife removal page](/nb/riverview-wildlife-removal) covers raccoons, skunks and more, and our [Riverview squirrel page](/nb/riverview/squirrel-removal) covers attic squirrels. Read about our [pest control service](/services/pest-control), and note that we serve the whole [Greater Moncton area](/nb/greater-moncton-area).
+Yes. Our [Riverview wildlife removal page](/nb/riverview-wildlife-removal) covers raccoons, skunks and more, and our [Riverview squirrel page](/nb/riverview/squirrel-removal) covers attic squirrels. Read about our pest control service, and note that we serve the whole [Greater Moncton area](/nb/greater-moncton-area).

@@ -86,4 +86,4 @@ We remove nesting material and soiled insulation, check for chewed wires, and co
 
 ## Book a Calgary squirrel inspection
 
-If you're under the big trees of an older street or in a newer cul-de-sac, we'll find the hole, get the squirrels out with the young kept safe, and seal it with steel. Learn more about our [squirrel removal service](/services/squirrel-removal), or see the rest of the [Greater Calgary Area](/ab/greater-calgary-area) we cover.
+If you're under the big trees of an older street or in a newer cul-de-sac, we'll find the hole, get the squirrels out with the young kept safe, and seal it with steel. Learn more about our squirrel removal service, or see the rest of the [Greater Calgary Area](/ab/greater-calgary-area) we cover.

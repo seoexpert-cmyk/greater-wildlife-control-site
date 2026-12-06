@@ -57,7 +57,7 @@ Three quick tests rule out a groundhog. If you only see the animal after dark, i
 
 ## Our approach on a Kensington property
 
-Our [groundhog removal service](/services/groundhog-removal) page describes groundhog work where groundhogs do live. Here, we adapt it to the animal on your land.
+Here, we adapt it to the animal on your land.
 
 ### 1. Pin down the species
 

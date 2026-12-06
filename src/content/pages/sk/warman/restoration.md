@@ -101,4 +101,4 @@ The cleanup itself usually takes a day or two, depending on the attic. The wait 
 
 The province recommends bat houses when roosts are removed. It gives the colony somewhere to go.
 
-We work across the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [restoration service page](/services/restoration) for more.
+We work across the [greater Saskatoon area](/sk/greater-saskatoon-area).

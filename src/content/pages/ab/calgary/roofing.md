@@ -83,4 +83,4 @@ Hail cracks plastic vents and splits soffit, which gives squirrels an easy start
 
 A warm chinook melts snow and attic frost quickly. Water then finds any gap an animal or a hailstone opened, and it often shows up as a ceiling stain days later.
 
-We repair roofs across the [greater Calgary area](/ab/greater-calgary-area). See our [roofing service page](/services/roofing) for more on what we do.
+We repair roofs across the [greater Calgary area](/ab/greater-calgary-area).

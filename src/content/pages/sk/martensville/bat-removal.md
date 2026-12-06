@@ -55,7 +55,7 @@ Older buildings around town and on nearby farms give bats even more choice, with
 
 ## How we remove bats from Martensville homes
 
-The [bat removal service](/services/bat-removal) page covers our approach in general. Here's the order we follow here.
+Here's the order we follow here.
 
 ### 1. Inspect and watch the exit
 

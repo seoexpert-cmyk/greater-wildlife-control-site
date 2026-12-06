@@ -54,7 +54,7 @@ Legally, all of these animals except rats are covered by Quebec's *Act respectin
 
 ## How we deal with "the opossum"
 
-Our [opossum removal service](/services/opossum-removal) applies to real opossums. In Lévis, the first job is figuring out what's actually there.
+Our opossum removal service applies to real opossums. In Lévis, the first job is figuring out what's actually there.
 
 ### 1. Identify the culprit
 

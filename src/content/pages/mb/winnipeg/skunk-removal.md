@@ -59,7 +59,7 @@ This is the part of the job that's different on the Prairies.
 
 ## How we remove a skunk
 
-You'll find a summary of our approach on our [skunk removal service](/services/skunk-removal) page. On a Winnipeg property it goes like this.
+On a Winnipeg property it goes like this.
 
 ### 1. Confirm the den and the animal
 

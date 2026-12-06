@@ -76,7 +76,7 @@ Spring melt tests every repair. We check that water and animals are both staying
 
 ### Do you re-roof?
 
-No. We repair and reinforce what animals damage. See our [roofing service](/services/roofing).
+No. We repair and reinforce what animals damage.
 
 ### Will the repair damage my metal roof?
 

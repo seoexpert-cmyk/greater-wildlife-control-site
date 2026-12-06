@@ -86,4 +86,4 @@ We pull out nesting material, remove soiled insulation where needed and deodoriz
 
 ## Book a Laval squirrel inspection
 
-From the maples of Bois Papineau to the riverside streets of Laval-Ouest, squirrels are part of life on Île Jésus. They just don't belong in your attic. Our [squirrel removal service](/services/squirrel-removal) covers Laval and the whole [Greater Montreal Area](/qc/greater-montreal-area). Call us and we'll find the hole, move them out humanely and close it for good.
+From the maples of Bois Papineau to the riverside streets of Laval-Ouest, squirrels are part of life on Île Jésus. They just don't belong in your attic. Our squirrel removal service covers Laval and the whole [Greater Montreal Area](/qc/greater-montreal-area). Call us and we'll find the hole, move them out humanely and close it for good.

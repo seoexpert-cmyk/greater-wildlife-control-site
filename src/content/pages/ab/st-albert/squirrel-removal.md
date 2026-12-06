@@ -78,4 +78,4 @@ We take out nests, cone stashes and droppings, and replace damaged insulation. W
 
 ## Get your attic back
 
-Whichever squirrel is keeping you up, we'll find the way in, get them out humanely and close the gap for good. Learn more about [our squirrel removal service](/services/squirrel-removal) or see the full list of animals we handle on our [St. Albert wildlife page](/ab/st-albert-wildlife-removal). We cover the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area) too. If you're curious how the bigger grey squirrels behave in an older city out east, our [Toronto squirrel page](/on/toronto/squirrel-removal) has the details.
+Whichever squirrel is keeping you up, we'll find the way in, get them out humanely and close the gap for good. Albert wildlife page](/ab/st-albert-wildlife-removal). We cover the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area) too. If you're curious how the bigger grey squirrels behave in an older city out east, our [Toronto squirrel page](/on/toronto/squirrel-removal) has the details.

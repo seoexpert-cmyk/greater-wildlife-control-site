@@ -51,7 +51,7 @@ Squirrels aren't a major rabies concern in the way skunks are, but a cornered on
 
 ## How we get squirrels out
 
-There's more about our methods on the [squirrel removal service](/services/squirrel-removal) page. In Regina, a job usually goes like this.
+In Regina, a job usually goes like this.
 
 ### 1. Find every hole
 

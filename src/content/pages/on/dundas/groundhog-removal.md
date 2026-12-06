@@ -52,8 +52,6 @@ That gives us a clear schedule:
 
 ## How we evict a groundhog
 
-There's more on how we work on our [groundhog removal service](/services/groundhog-removal) page.
-
 ### 1. Map the burrow
 
 I find every entrance, including the hidden ones, and figure out where the tunnel runs relative to your shed, deck or foundation.

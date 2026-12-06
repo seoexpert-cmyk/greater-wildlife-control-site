@@ -57,8 +57,6 @@ In practice, that means we can't harm the bats, and we have to time the work car
 
 ## How we exclude bats
 
-The [bat removal service](/services/bat-removal) page explains our method in general.
-
 ### 1. Watch the house at dusk
 
 We inspect in daylight, then watch at sunset to see exactly where the bats leave. On a lakeside house, I also check outbuildings.

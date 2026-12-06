@@ -65,7 +65,7 @@ Keep children away from active burrows and avoid driving heavy equipment over th
 
 ## How we get a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) uses the same method across the region. In Bedford, it looks like this.
+Our groundhog removal service uses the same method across the region. In Bedford, it looks like this.
 
 ### 1. Map the burrow
 

@@ -85,4 +85,4 @@ Not when they're sized properly. They're built to let air through while keeping 
 
 No. If a roof needs replacing, we'll say so and focus on the wildlife damage and prevention.
 
-If something is still living in the attic, see our [Dieppe squirrel removal page](/nb/dieppe/squirrel-removal). The full scope of what we do is on the [roofing service page](/services/roofing), and we work across the [Greater Moncton area](/nb/greater-moncton-area).
+If something is still living in the attic, see our [Dieppe squirrel removal page](/nb/dieppe/squirrel-removal). The full scope of what we do is on the roofing service page, and we work across the [Greater Moncton area](/nb/greater-moncton-area).

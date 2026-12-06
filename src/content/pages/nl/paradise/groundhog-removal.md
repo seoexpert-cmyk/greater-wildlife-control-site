@@ -63,7 +63,7 @@ Gardens are the hardest hit. Paradise has a young population and a lot of famili
 
 ## How we protect Paradise yards
 
-Our general approach is on the [groundhog removal service](/services/groundhog-removal) page. In Paradise, the work runs like this.
+In Paradise, the work runs like this.
 
 ### 1. Identify the animal
 

@@ -96,4 +96,4 @@ Call the Town at 306-781-2355 to ask what it offers. We handle animals on privat
 
 ### Do you cover Emerald Park?
 
-Yes, and the rest of the [greater Regina area](/sk/greater-regina-area). See our [wildlife control service page](/services/wildlife-control) for more.
+Yes, and the rest of the [greater Regina area](/sk/greater-regina-area). See our [wildlife control service page](/sk/white-city-wildlife-removal) for more.

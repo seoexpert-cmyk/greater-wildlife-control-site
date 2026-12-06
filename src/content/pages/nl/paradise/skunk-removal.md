@@ -61,7 +61,7 @@ The Town's waste by-law also asks owners to clean up right away any garbage scat
 
 ## How we deal with the source and the smell
 
-The general method is on our [skunk removal service](/services/skunk-removal) page. In Paradise, it goes like this.
+In Paradise, it goes like this.
 
 ### 1. Trace the smell
 

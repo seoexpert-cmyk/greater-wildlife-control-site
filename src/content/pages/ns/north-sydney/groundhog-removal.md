@@ -65,7 +65,7 @@ Don't seal a hole permanently until you know what it is and that nothing is left
 
 ## How we handle the real digger
 
-Our [groundhog removal service](/services/groundhog-removal) describes our approach where groundhogs live. In North Sydney, we deal with what's actually digging.
+Our groundhog removal service describes our approach where groundhogs live. In North Sydney, we deal with what's actually digging.
 
 ### 1. Identify the animal
 

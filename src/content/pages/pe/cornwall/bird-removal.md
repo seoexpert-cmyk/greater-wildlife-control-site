@@ -61,7 +61,7 @@ Swallows in particular eat huge numbers of flying insects, and many farm familie
 
 ## How we deal with nesting birds
 
-There's more detail on our [bird removal service](/services/bird-removal) page. In Cornwall, the steps are:
+In Cornwall, the steps are:
 
 ### 1. Identify the bird
 

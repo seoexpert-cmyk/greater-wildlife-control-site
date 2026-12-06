@@ -61,8 +61,6 @@ Don't forget the outbuildings. Detached garages, sheds and boathouses near the r
 
 ## How we get bats out
 
-More on our methods is on our [bat removal service page](/services/bat-removal).
-
 ### 1. Watch and inspect
 
 I do an evening watch to see exactly where the bats leave. Then I inspect the house for every possible gap. Bats will move to another opening if you miss one.

@@ -53,7 +53,7 @@ Three introduced species aren't covered by the federal act: European starlings, 
 
 ## How we remove birds from Bedford homes
 
-Our [bird removal service](/services/bird-removal) explains our general approach. In Bedford, a job follows these steps.
+In Bedford, a job follows these steps.
 
 ### 1. Identify the bird
 

@@ -89,4 +89,4 @@ Keep garbage and pet food away from steps and doors, as a provincial biologist a
 
 ### Do you cover the rest of CBRM?
 
-Yes. We work across the [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/services/wildlife-control) page explains the approach in general.
+Yes. We work across the [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/ns/sydney-wildlife-removal) page explains the approach in general.

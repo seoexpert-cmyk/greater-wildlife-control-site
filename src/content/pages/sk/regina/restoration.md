@@ -100,4 +100,4 @@ It varies by policy. We document the damage with photos either way.
 
 It depends on the size of the attic and how much has to come out. A small, partial cleanup around one entry point can take a day. A full removal and reinsulation of an older attic with layered insulation takes longer, and testing for vermiculite can add wait time before we start.
 
-We work across the [greater Regina area](/sk/greater-regina-area). See our [restoration service page](/services/restoration), and if raccoons were the cause, our [Regina raccoon page](/sk/regina/raccoon-removal).
+We work across the [greater Regina area](/sk/greater-regina-area). See our restoration service page, and if raccoons were the cause, our [Regina raccoon page](/sk/regina/raccoon-removal).

@@ -95,4 +95,4 @@ Often only part of it. We remove what's contaminated and replace it, rather than
 
 ### Should I deal with the animal first?
 
-Yes. See our [Dartmouth raccoon page](/ns/dartmouth/raccoon-removal) for how we get them out. We serve all of [Greater Halifax](/ns/greater-halifax-area), and our [restoration service](/services/restoration) page covers the work in general.
+Yes. See our [Dartmouth raccoon page](/ns/dartmouth/raccoon-removal) for how we get them out. We serve all of [Greater Halifax](/ns/greater-halifax-area), and our restoration service page covers the work in general.

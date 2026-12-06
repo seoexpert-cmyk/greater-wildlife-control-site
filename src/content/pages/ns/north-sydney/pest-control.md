@@ -95,4 +95,4 @@ Not on its own. Bait without sealing just makes room for the next rats, and loos
 
 ### Do you handle bigger animals?
 
-Yes. If you're hearing heavier noises in the attic, see our [North Sydney squirrel page](/ns/north-sydney/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our [pest control service](/services/pest-control) explains our approach. For the town overview, visit [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal).
+Yes. If you're hearing heavier noises in the attic, see our [North Sydney squirrel page](/ns/north-sydney/squirrel-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), and our pest control service explains our approach. For the town overview, visit [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal).

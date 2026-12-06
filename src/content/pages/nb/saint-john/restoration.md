@@ -97,4 +97,4 @@ In attached houses, it can. Odour, rodents and insects travel through shared spa
 
 ### What if the animal is still there?
 
-Start with our [Saint John raccoon page](/nb/saint-john/raccoon-removal) or our [Saint John squirrel page](/nb/saint-john/squirrel-removal). Our [restoration service](/services/restoration) explains the process, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).
+Start with our [Saint John raccoon page](/nb/saint-john/raccoon-removal) or our [Saint John squirrel page](/nb/saint-john/squirrel-removal). Our restoration service explains the process, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).

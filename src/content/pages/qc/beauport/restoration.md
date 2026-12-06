@@ -90,4 +90,4 @@ Rarely. Most attics can be cleaned from the hatch, working out to the edges with
 
 ### Who handles the squirrels?
 
-Our wildlife team does. See [Beauport squirrel removal](/qc/beauport/squirrel-removal) and our [restoration service](/services/restoration). We work across the [Greater Quebec City area](/qc/greater-quebec-city-area).
+Our wildlife team does. See [Beauport squirrel removal](/qc/beauport/squirrel-removal) and our restoration service. We work across the [Greater Quebec City area](/qc/greater-quebec-city-area).

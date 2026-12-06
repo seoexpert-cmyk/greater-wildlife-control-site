@@ -80,4 +80,4 @@ We fill the burrow and cover it with heavy wire mesh buried at least 30 centimet
 
 ## Get the digger sorted out
 
-We'll tell you whether you've got a woodchuck, a pocket gopher or ground squirrels, explain what you're allowed to do, and close the space so it stays closed. Find out more about [our groundhog removal service](/services/groundhog-removal), check our [St. Albert wildlife page](/ab/st-albert-wildlife-removal), or see the other communities we serve across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+We'll tell you whether you've got a woodchuck, a pocket gopher or ground squirrels, explain what you're allowed to do, and close the space so it stays closed. Albert wildlife page](/ab/st-albert-wildlife-removal), or see the other communities we serve across the [Greater Edmonton Area](/ab/greater-edmonton-area).

@@ -49,7 +49,7 @@ Under the Wildlife Act's Designation and Exemption Regulation, striped and spott
 
 ## How we evict a skunk
 
-The [skunk removal service](/services/skunk-removal) page has an overview. Here's the order on a Richmond job.
+Here's the order on a Richmond job.
 
 ### 1. Find the den and read the season
 

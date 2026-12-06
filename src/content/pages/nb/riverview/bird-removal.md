@@ -45,8 +45,6 @@ If a woodpecker is drilling because there are insects in the siding, chasing the
 
 ## How we deal with bird problems
 
-The general process is on our [bird removal service page](/services/bird-removal).
-
 ### 1. Identify the bird and the cause
 
 Is it a woodpecker drumming, a woodpecker drilling for insects, or starlings nesting in an old hole? Each one needs a different approach.

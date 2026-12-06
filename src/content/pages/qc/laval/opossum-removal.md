@@ -78,4 +78,4 @@ After we confirm it's gone, we close off the shed, deck or porch with buried gal
 
 ## Book a Laval inspection
 
-Whether it's a rare opossum under your shed or a groundhog that looks like one in the dark, Greater Wildlife Control will tell you what you've got and deal with it humanely. We serve Laval and the rest of the [Greater Montreal Area](/qc/greater-montreal-area). Learn more about our [opossum removal service](/services/opossum-removal).
+Whether it's a rare opossum under your shed or a groundhog that looks like one in the dark, Greater Wildlife Control will tell you what you've got and deal with it humanely. We serve Laval and the rest of the [Greater Montreal Area](/qc/greater-montreal-area).

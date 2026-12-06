@@ -95,4 +95,4 @@ Not completely without cleanup. Urine soaks into insulation, wood and soil, and 
 
 Not without a plan for moisture. Screen them with heavy mesh instead. Closing vents in Richmond's damp ground can trap humidity under the house.
 
-Animals still under the house? Our [Richmond skunk removal](/bc/richmond/skunk-removal) and [Richmond raccoon removal](/bc/richmond/raccoon-removal) pages explain how we get them out first. We restore homes across the [Greater Vancouver area](/bc/greater-vancouver-area). See our [restoration service](/services/restoration) for details.
+Animals still under the house? Our [Richmond skunk removal](/bc/richmond/skunk-removal) and [Richmond raccoon removal](/bc/richmond/raccoon-removal) pages explain how we get them out first. We restore homes across the [Greater Vancouver area](/bc/greater-vancouver-area).

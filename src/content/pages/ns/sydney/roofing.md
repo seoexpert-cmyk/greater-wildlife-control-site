@@ -98,4 +98,4 @@ Small repairs and temporary closures, yes, on milder days. Larger repairs that i
 
 No. We repair animal damage and add protection. For full replacement, you'll need a roofer.
 
-If squirrels are the culprit, see our [Sydney squirrel removal page](/ns/sydney/squirrel-removal). We work across the [Greater Sydney area](/ns/greater-sydney-area), and our [roofing repair service](/services/roofing) covers the work in general. For the city overview, see [Sydney wildlife removal](/ns/sydney-wildlife-removal).
+If squirrels are the culprit, see our [Sydney squirrel removal page](/ns/sydney/squirrel-removal). We work across the [Greater Sydney area](/ns/greater-sydney-area), and our roofing repair service covers the work in general. For the city overview, see [Sydney wildlife removal](/ns/sydney-wildlife-removal).

@@ -45,7 +45,7 @@ Not every torn-up lawn in Dartmouth is skunk damage. Skunks dig small, neat, con
 
 ## How we remove a skunk
 
-Our [skunk removal service](/services/skunk-removal) page covers the general method. On a Dartmouth property, it goes like this.
+On a Dartmouth property, it goes like this.
 
 ### 1. Check every side of the deck and shed
 

@@ -84,4 +84,4 @@ For flickers, swallows and robins, we focus on making the spot unattractive befo
 
 ## Talk to us about your bird problem
 
-We'll tell you which bird you have, what the law allows, and when we can act. Then we'll clean up and close the gaps so you're not dealing with the same nest next year. Read more about [our approach to bird removal](/services/bird-removal), see the rest of what we handle on our [St. Albert wildlife page](/ab/st-albert-wildlife-removal), or check our service area across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+We'll tell you which bird you have, what the law allows, and when we can act. Then we'll clean up and close the gaps so you're not dealing with the same nest next year. Albert wildlife page](/ab/st-albert-wildlife-removal), or check our service area across the [Greater Edmonton Area](/ab/greater-edmonton-area).

@@ -92,7 +92,7 @@ Not for cosmetic reasons, and not as a first step. Outdoor work is mostly sealin
 
 Mice in a sealed house usually drop off within a couple of weeks. Rats and carpenter ants can take longer because the cause has to be fixed too.
 
-We work across the city and the [Greater Hamilton Area](/on/greater-hamilton-area). Read more about how we work on the [pest control service](/services/pest-control) page.
+We work across the city and the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a Hamilton pest inspection
 

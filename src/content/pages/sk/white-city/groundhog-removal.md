@@ -63,7 +63,7 @@ Older lots aren't immune, especially those with big open lawns, but there the co
 
 ## How we deal with a gopher colony
 
-Our [groundhog removal service](/services/groundhog-removal) page covers true groundhogs where they live. For White City gophers, the job looks like this.
+For White City gophers, the job looks like this.
 
 ### 1. Confirm the species
 

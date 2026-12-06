@@ -43,7 +43,7 @@ What that means in practice: you can't harm or kill these bats, and you need to 
 
 ## How we get bats out of Halifax homes
 
-Our [bat removal service](/services/bat-removal) page describes the general process. In Halifax, timing drives every step.
+In Halifax, timing drives every step.
 
 ### 1. Inspect the house at dusk
 

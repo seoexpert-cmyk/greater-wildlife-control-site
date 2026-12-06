@@ -84,4 +84,4 @@ Most of what flies around Regina is welcome. The goal is to keep birds out of ve
 
 ## Book a Regina bird inspection
 
-Whether it's starlings in a Lakeview soffit, pigeons on a downtown ledge or geese on a flat roof near Wascana Lake, Greater Wildlife Control will identify the bird, follow the federal rules on nests, and fit guards that keep birds out. We cover the whole [Greater Regina Area](/sk/greater-regina-area). See how we approach bird jobs on our [bird removal service](/services/bird-removal) page, and visit our [Regina wildlife removal](/sk/regina-wildlife-removal) page for other animals.
+Whether it's starlings in a Lakeview soffit, pigeons on a downtown ledge or geese on a flat roof near Wascana Lake, Greater Wildlife Control will identify the bird, follow the federal rules on nests, and fit guards that keep birds out. We cover the whole [Greater Regina Area](/sk/greater-regina-area). See how we approach bird jobs on our bird removal service page, and visit our [Regina wildlife removal](/sk/regina-wildlife-removal) page for other animals.

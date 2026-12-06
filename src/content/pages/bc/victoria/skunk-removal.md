@@ -45,7 +45,7 @@ The animals that are here carry their own risks. Raccoon droppings can contain r
 
 ## How we deal with otters and other animals under a Victoria house
 
-The [skunk removal service](/services/skunk-removal) page covers how we handle skunks in cities that have them. In Victoria, the same humane method works for the animals that actually turn up.
+In Victoria, the same humane method works for the animals that actually turn up.
 
 ### 1. Identify the animal
 

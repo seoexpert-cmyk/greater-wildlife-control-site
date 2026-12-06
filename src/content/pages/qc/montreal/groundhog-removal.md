@@ -53,7 +53,7 @@ Groundhogs aren't a main rabies species in Quebec, but any mammal can carry it. 
 
 ## How we move a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) relies on exclusion. The groundhog leaves on its own and the burrow is closed behind it.
+Our groundhog removal service relies on exclusion. The groundhog leaves on its own and the burrow is closed behind it.
 
 ### 1. Map the burrow
 

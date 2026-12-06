@@ -59,7 +59,7 @@ As for health: rat droppings and urine can spread disease, and the City says rat
 
 ## How we handle diggers in Surrey
 
-Our [groundhog removal service](/services/groundhog-removal) page describes the burrow work we do in groundhog country. In Surrey we use the same skills on different animals.
+In Surrey we use the same skills on different animals.
 
 ### 1. Identify the animal
 

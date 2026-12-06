@@ -59,7 +59,7 @@ The serious safety issue is the dryer vent. A vent packed with nesting material 
 
 ## How we handle birds in Surrey
 
-Our [bird removal service](/services/bird-removal) page covers the full range of what we do. On a Surrey job, the order looks like this.
+On a Surrey job, the order looks like this.
 
 ### 1. Identify the bird and the nest stage
 

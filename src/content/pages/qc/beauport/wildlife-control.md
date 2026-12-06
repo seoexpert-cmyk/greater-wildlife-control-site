@@ -97,4 +97,4 @@ Yes. We plan entry-point repairs to match the house, since the Beauport heritage
 
 ### Where else do you work?
 
-Across the [Greater Quebec City area](/qc/greater-quebec-city-area). See our [wildlife control service](/services/wildlife-control) for more.
+Across the [Greater Quebec City area](/qc/greater-quebec-city-area). See our [wildlife control service](/qc/beauport-wildlife-removal) for more.

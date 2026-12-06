@@ -53,7 +53,7 @@ It's worth knowing what a groundhog looks like, so you can rule it out. It's a h
 
 ## How we handle a digging problem
 
-Our [groundhog removal service](/services/groundhog-removal) page explains how we deal with groundhogs where they do live. In Charlottetown, the steps look like this.
+In Charlottetown, the steps look like this.
 
 ### 1. Identify the digger
 

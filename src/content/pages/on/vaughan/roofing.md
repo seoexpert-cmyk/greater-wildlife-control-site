@@ -100,4 +100,4 @@ Raccoons are heavy and active at night. Squirrels are lighter and busiest at daw
 
 Yes. On a steep or complicated roof, damage at a valley or behind a dormer may not be visible from the ground. That's why we check from the attic as well.
 
-Learn more about our [roofing repair service](/services/roofing) or see the other communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our roofing repair service or see the other communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).

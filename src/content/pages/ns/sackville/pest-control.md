@@ -97,4 +97,4 @@ Wait until the nest is dead, after a few hard frosts, then seal it. Sealing earl
 
 ### What if the noise is in the attic?
 
-That may be something bigger. Our [Sackville squirrel page](/ns/sackville/squirrel-removal) can help. We cover all of [Greater Halifax](/ns/greater-halifax-area), and our [pest control service](/services/pest-control) explains the approach. For the community overview, see [Sackville wildlife removal](/ns/sackville-wildlife-removal).
+That may be something bigger. Our [Sackville squirrel page](/ns/sackville/squirrel-removal) can help. We cover all of [Greater Halifax](/ns/greater-halifax-area), and our pest control service explains the approach. For the community overview, see [Sackville wildlife removal](/ns/sackville-wildlife-removal).

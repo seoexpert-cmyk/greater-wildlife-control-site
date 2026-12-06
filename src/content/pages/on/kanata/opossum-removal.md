@@ -43,7 +43,7 @@ Opossums are protected under Ontario's wildlife law like other native mammals. A
 
 ## How we handle an opossum
 
-Opossums breed from as early as January, and litters can arrive as late as September. A female may raise one or two litters a year. The newborns crawl into her pouch and stay there about two months. After that, they ride on her back until they're independent around three months old. So a female from late winter through early fall may be carrying young. You can read about the full process on our [opossum removal service](/services/opossum-removal) page.
+Opossums breed from as early as January, and litters can arrive as late as September. A female may raise one or two litters a year. The newborns crawl into her pouch and stay there about two months. After that, they ride on her back until they're independent around three months old. So a female from late winter through early fall may be carrying young.
 
 ### 1. Confirm the animal
 

@@ -71,7 +71,7 @@ Fish plants and offshore fleet servicing were part of North Sydney's economy unt
 
 ## How we remove birds
 
-Our [bird removal service](/services/bird-removal) follows the same principles everywhere. In North Sydney, it goes like this.
+Our bird removal service follows the same principles everywhere. In North Sydney, it goes like this.
 
 ### 1. Identify the bird
 

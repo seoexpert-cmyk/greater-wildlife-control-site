@@ -74,8 +74,6 @@ On the main exits, we install one-way devices. Bats leave at dusk to feed and ca
 
 Once the colony is out, the exits come off and those gaps are sealed. Then we remove guano and replace soiled insulation where needed.
 
-You can read more about the equipment and process on our [bat removal service](/services/bat-removal) page.
-
 ## Keeping bats out
 
 - **Check the house in early spring:** Before bats return in April, look for gaps at the fascia, soffit, gable vents and chimney flashing.

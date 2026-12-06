@@ -59,7 +59,7 @@ The Species at Risk Act applies too, though it rarely comes up for a building ne
 
 ## How we deal with nesting birds
 
-Read more about our general approach on the [bird removal service page](/services/bird-removal). In Corner Brook, a bird job runs like this.
+In Corner Brook, a bird job runs like this.
 
 ### 1. Identify the species
 

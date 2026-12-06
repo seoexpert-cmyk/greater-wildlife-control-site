@@ -92,4 +92,4 @@ The District of Saanich says outbreaks have been found in the region. They nest 
 
 Rats are mostly active at night, squirrels by day. If it's busy in the morning, see our [Victoria squirrel removal](/bc/victoria/squirrel-removal) page.
 
-We serve Victoria and the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [pest control service](/services/pest-control), or visit our [Victoria wildlife removal](/bc/victoria-wildlife-removal) page.
+We serve Victoria and the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our pest control service, or visit our [Victoria wildlife removal](/bc/victoria-wildlife-removal) page.

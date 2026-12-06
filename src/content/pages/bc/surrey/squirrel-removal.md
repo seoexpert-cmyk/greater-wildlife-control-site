@@ -55,8 +55,6 @@ The legal side is simple once you know the species:
 
 ## How we get squirrels out
 
-The method we use is the same one described on our [squirrel removal service](/services/squirrel-removal) page, adjusted for Surrey roofs.
-
 ### 1. Identify the squirrel and find the entry
 
 I watch the roof and check the soffits, vents, chimney and roof-to-wall joints. If I can see the squirrel, I can tell you whether it's a grey or a Douglas. Then I mark every entry, used or not, and photograph each one.

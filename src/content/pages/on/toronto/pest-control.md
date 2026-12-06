@@ -94,4 +94,4 @@ Because the gap is still open. Trapping removes the mice you have. Sealing stops
 
 No. Ontario's cosmetic pesticide ban limits lawn treatments, and lawn ants rarely affect a house. We focus on ants that are nesting in the building.
 
-Explore our wider [pest control service](/services/pest-control), our [Toronto wildlife removal](/on/toronto-wildlife-removal) page, or the rest of our coverage across the [GTA](/on/greater-toronto-area).
+Explore our wider pest control service, our [Toronto wildlife removal](/on/toronto-wildlife-removal) page, or the rest of our coverage across the [GTA](/on/greater-toronto-area).

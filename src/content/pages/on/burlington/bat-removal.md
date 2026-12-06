@@ -64,8 +64,6 @@ If you call us in July, we'll inspect, map the entry points and plan, but the ac
 
 ## Our bat removal process
 
-There's more on how we approach bats on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Inspect and watch the exit
 
 We go over the whole exterior and the attic, and often watch the house at dusk to see where the bats are coming out.

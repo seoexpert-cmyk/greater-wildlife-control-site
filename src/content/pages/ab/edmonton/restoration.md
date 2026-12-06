@@ -95,4 +95,4 @@ It helps a lot. Proper insulation and ventilation are the main defence, though r
 
 Health Canada runs an information line about vermiculite insulation at 1-800-443-0395. If testing finds asbestos, removal is specialized work, and we'll schedule the rest of the attic restoration around it.
 
-If raccoons caused the damage, see our [Edmonton raccoon page](/ab/edmonton/raccoon-removal). We work across the [greater Edmonton area](/ab/greater-edmonton-area), and you can read more on our [restoration service page](/services/restoration).
+If raccoons caused the damage, see our [Edmonton raccoon page](/ab/edmonton/raccoon-removal). We work across the [greater Edmonton area](/ab/greater-edmonton-area), and you can read more on our restoration service page.

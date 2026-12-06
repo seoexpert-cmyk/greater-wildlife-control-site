@@ -55,8 +55,6 @@ In practice, a caged skunk is a spray risk for whoever carries it, and the BC SP
 
 ## How we evict a skunk
 
-Our [skunk removal service](/services/skunk-removal) page has the general approach.
-
 ### 1. Find the den and check the season
 
 I locate every opening around the deck, porch or crawl space. WildSafeBC says skunks breed in late winter to early spring and give birth in early May, with litters of four to seven. From May through summer, I assume kits are present until I can show otherwise.

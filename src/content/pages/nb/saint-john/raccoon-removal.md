@@ -55,8 +55,6 @@ So the risk here is low, but it isn't zero, and it's the reason no one should be
 
 ## How we get raccoons out of Saint John homes
 
-The general process is on our [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Walk the row, not just the house
 
 I check your roof and as much of the attached row as I can safely see: back roofs, cornices, chimneys, the lane side and every place where an addition meets the brick. On attached buildings it's common for the way in to be on a neighbour's section. You'll get photos of what I find, and I'll tell you plainly if the fix needs a neighbour's cooperation.

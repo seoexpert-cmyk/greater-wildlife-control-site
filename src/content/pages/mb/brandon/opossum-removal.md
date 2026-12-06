@@ -59,8 +59,6 @@ If you're curious about what lives along the river, the Riverbank Discovery Cent
 
 ## How I handle it
 
-Our [opossum removal service](/services/opossum-removal) page describes how we work with opossums where they do live.
-
 ### 1. Identify the animal
 
 I look at droppings, tracks, burrows and damage, and use a trail camera if needed.

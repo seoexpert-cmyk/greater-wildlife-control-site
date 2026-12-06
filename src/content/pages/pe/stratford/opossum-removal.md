@@ -57,8 +57,6 @@ A raccoon climbs, so the problem may extend to the roof and attic. A skunk stays
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live.
-
 ### 1. Confirm the species
 
 We check tracks, droppings, damage and the den, and use a trail camera if we need to. You'll know exactly what you're dealing with, and we'll show you the photos so you can see it for yourself.

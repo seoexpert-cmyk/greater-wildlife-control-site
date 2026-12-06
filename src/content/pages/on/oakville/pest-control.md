@@ -102,4 +102,4 @@ Mice move toward warmth when the weather cools. Sealing gaps before fall keeps t
 
 Mice are light and steady, usually in walls. Squirrels are louder and busiest at dawn and late afternoon. Our [Oakville squirrel removal](/on/oakville/squirrel-removal) page and the [Toronto squirrel guide](/on/toronto/squirrel-removal) explain the difference.
 
-Learn more about our [pest control service](/services/pest-control) or see the other communities we serve across the [GTA](/on/greater-toronto-area).
+Learn more about our pest control service or see the other communities we serve across the [GTA](/on/greater-toronto-area).

@@ -59,7 +59,7 @@ Homes close to the marsh and woods at Fullerton's Creek, or near the river shore
 
 ## How we deal with nesting birds
 
-More detail is on our [bird removal service](/services/bird-removal) page. Here's the usual sequence in Stratford.
+Here's the usual sequence in Stratford.
 
 ### 1. Identify the species
 

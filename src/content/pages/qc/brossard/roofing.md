@@ -78,7 +78,7 @@ Winter repairs are possible on soffit and vents, but if an animal is wintering i
 
 ### Do you re-roof houses?
 
-No. Our roof work is limited to what animals break, and making it stronger afterward. Our [roofing service](/services/roofing) explains the scope.
+No. Our roof work is limited to what animals break, and making it stronger afterward.
 
 ### Will the guards look out of place?
 

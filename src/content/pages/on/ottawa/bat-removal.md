@@ -67,8 +67,6 @@ Work that could affect a species at risk can also need provincial authorization,
 
 ## How we get bats out
 
-Our [bat removal service](/services/bat-removal) page has more on the method.
-
 ### 1. Inspect and watch the exit
 
 I go over the roof, chimney, flashing and soffits, and then watch the house at dusk to see where the bats actually leave. Often there are several exit points.

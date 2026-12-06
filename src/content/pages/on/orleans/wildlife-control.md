@@ -95,7 +95,7 @@ Ontario's data didn't show raccoon-variant cases in 2024 or 2025, but it's activ
 
 ### Do you cover the whole east end?
 
-Yes, plus the rest of the [Greater Ottawa Area](/on/greater-ottawa-area). How we work is set out on the [wildlife control service](/services/wildlife-control) page.
+Yes, plus the rest of the [Greater Ottawa Area](/on/greater-ottawa-area). How we work is set out on the [wildlife control service](/on/orleans-wildlife-removal) page.
 
 ## Book an Orléans inspection
 

@@ -85,4 +85,4 @@ We'll give you photos and a written scope so you can take it up with your builde
 
 Not always. A small colony may leave only a modest pile of guano. But it still needs careful removal with a respirator, and the entry has to be sealed after the bats leave in fall.
 
-We do restoration work across the [greater Calgary area](/ab/greater-calgary-area). Learn more on our [restoration service page](/services/restoration).
+We do restoration work across the [greater Calgary area](/ab/greater-calgary-area).

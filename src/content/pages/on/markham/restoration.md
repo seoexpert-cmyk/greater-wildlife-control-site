@@ -93,4 +93,4 @@ Usually, yes. The attic is sealed off from the living space, and the work happen
 
 The steps are the same, but older homes with plaster ceilings need more care. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page covers how we approach older attics in the city.
 
-Read more about our [restoration service](/services/restoration) or see the communities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
+Read more about our restoration service or see the communities we serve across the [Greater Toronto Area](/on/greater-toronto-area).

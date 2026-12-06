@@ -99,4 +99,4 @@ Newer roofs often have plastic vents and light soffit material. A squirrel can c
 
 Usually no. Pruning back the limbs that reach the roof does the job, and a mature tree does a lot for a house. Check with an arborist for anything big.
 
-For squirrels in your roof, our [Burnaby squirrel removal](/bc/burnaby/squirrel-removal) page explains how we get them out first. We repair animal damage to roofs across the [Greater Vancouver area](/bc/greater-vancouver-area). See our [roofing service](/services/roofing) to learn more.
+For squirrels in your roof, our [Burnaby squirrel removal](/bc/burnaby/squirrel-removal) page explains how we get them out first. We repair animal damage to roofs across the [Greater Vancouver area](/bc/greater-vancouver-area).

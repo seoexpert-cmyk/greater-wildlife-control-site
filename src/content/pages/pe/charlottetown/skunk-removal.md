@@ -43,8 +43,6 @@ A skunk doesn't climb into attics the way a raccoon does. It wants a dry, dark s
 
 ## How we move a skunk out
 
-There's more about our approach on our [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Confirm the den and the animal
 
 We look for tracks, a den hole and pits in the lawn. If there's doubt, a light dusting of flour at the entrance or a trail camera shows what's using it. Sometimes it turns out to be a raccoon, and the plan changes.

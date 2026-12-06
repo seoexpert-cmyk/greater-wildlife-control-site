@@ -89,4 +89,4 @@ We can inspect and repair other areas, but we can't seal a bat roost between Jun
 
 Yes. In Calgary, flickers have drilled holes in hard-coat stucco over foam, apparently drawn by the hollow sound, which they use when drumming to attract mates. Wood siding and trim near Cochrane's aspen and spruce get the same treatment. We patch the holes and add deterrents once nesting is done.
 
-We repair roofs across the [greater Calgary area](/ab/greater-calgary-area), including Cochrane. See our [roofing service page](/services/roofing) for more.
+We repair roofs across the [greater Calgary area](/ab/greater-calgary-area), including Cochrane.

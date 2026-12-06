@@ -101,4 +101,4 @@ No. We repair animal damage and wildlife-proof the roof. If the whole roof needs
 
 Heavy noise at night usually means raccoons. Fast scratching at dawn and late afternoon usually means squirrels. Our [Oakville squirrel removal](/on/oakville/squirrel-removal) page and our [Toronto raccoon removal](/on/toronto/raccoon-removal) page explain the signs.
 
-Learn more about our [roofing repair service](/services/roofing) or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
+Learn more about our roofing repair service or see the other cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).

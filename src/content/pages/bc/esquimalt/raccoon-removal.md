@@ -47,8 +47,6 @@ Rabies is less of a worry here than in eastern Canada. The BC Centre for Disease
 
 ## How we get raccoons out of an Esquimalt building
 
-You can read about our general method on the [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Inspect roof, walls and crawl space
 
 I start with the roof: chimney, vents, dormers and the seams where later additions were joined to the original structure. On older homes I also check the crawl space and foundation vents. On a low-rise I look at the flat roof, parapets and balcony soffits.

@@ -86,4 +86,4 @@ So please don't handle a raccoon, alive or dead. If you or a pet is bitten or sc
 
 Don't block the hole yourself, because you could trap a mother away from her young or shut one inside. Note when you hear the noise and which unit it's over, and take photos from the laneway if you can.
 
-We handle raccoons across Quebec City, from Vieux-Limoilou, Lairet and Maizerets up to Sainte-Foy, and throughout the [Greater Quebec City Area](/qc/greater-quebec-city-area). For more on how we work, see our [raccoon removal service](/services/raccoon-removal), or check our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) for the other animals we handle. Book an inspection and we'll show you exactly where they're getting in.
+We handle raccoons across Quebec City, from Vieux-Limoilou, Lairet and Maizerets up to Sainte-Foy, and throughout the [Greater Quebec City Area](/qc/greater-quebec-city-area). For more on how we work, see our raccoon removal service, or check our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) for the other animals we handle. Book an inspection and we'll show you exactly where they're getting in.

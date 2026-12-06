@@ -56,7 +56,7 @@ If you can, get a photo or a trail-camera clip. It saves time for everyone. If t
 
 ## How we remove an opossum
 
-Our [opossum removal service](/services/opossum-removal) page covers the general method. In Orléans, I add one step at the start.
+In Orléans, I add one step at the start.
 
 ### 1. Confirm the species
 

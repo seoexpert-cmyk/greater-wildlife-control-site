@@ -51,7 +51,7 @@ On health: bats are the province's only known rabies reservoir, according to the
 
 ## How we handle the real culprit
 
-There's more on our general approach on the [skunk removal service](/services/skunk-removal) page. On the Island, the same steps work on whatever's actually there.
+On the Island, the same steps work on whatever's actually there.
 
 ### 1. Identify the animal
 

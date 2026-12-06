@@ -53,7 +53,7 @@ Droppings are the other concern. Dried bird droppings, especially where pigeons 
 
 ## How we deal with problem birds
 
-You can read how we approach this across all our cities on our [bird removal service](/services/bird-removal) page. On a Winnipeg house, the steps look like this.
+On a Winnipeg house, the steps look like this.
 
 ### 1. Identify the bird
 

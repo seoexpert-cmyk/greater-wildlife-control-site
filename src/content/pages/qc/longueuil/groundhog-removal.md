@@ -51,7 +51,7 @@ The Province also notes that groundhogs have benefited from people clearing fore
 
 ## How we get groundhogs out
 
-Our general approach is on the [groundhog removal service](/services/groundhog-removal) page. In Longueuil, a job usually goes like this.
+In Longueuil, a job usually goes like this.
 
 ### 1. Map every entrance
 

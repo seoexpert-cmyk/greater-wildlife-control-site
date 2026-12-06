@@ -57,7 +57,7 @@ Trapping is rarely the answer on a house job anyway. Catching the adult does not
 
 ## How we remove raccoons from North Sydney homes
 
-Our [raccoon removal service](/services/raccoon-removal) covers the general approach. In North Sydney, the work goes like this.
+In North Sydney, the work goes like this.
 
 ### 1. Inspect the house and outbuildings
 

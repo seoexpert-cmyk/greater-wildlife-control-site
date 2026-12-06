@@ -92,4 +92,4 @@ No, though both point to damp wood. Carpenter ants are large black ants that tun
 
 That's a wildlife job. Our [Richmond raccoon removal](/bc/richmond/raccoon-removal) page explains how we handle it.
 
-We provide pest control across the [Greater Vancouver area](/bc/greater-vancouver-area). Read more about our [pest control service](/services/pest-control).
+We provide pest control across the [Greater Vancouver area](/bc/greater-vancouver-area).

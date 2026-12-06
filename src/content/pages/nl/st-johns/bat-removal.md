@@ -61,7 +61,7 @@ A bat inside once is a nuisance. Bats inside several times in one summer usually
 
 ## How we exclude bats
 
-Our general approach is on the [bat removal service](/services/bat-removal) page. In St. John's, it runs like this.
+In St. John's, it runs like this.
 
 ### 1. Inspect and count
 

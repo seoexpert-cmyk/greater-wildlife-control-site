@@ -95,4 +95,4 @@ Late summer and early fall, after kits and nestlings have left and before squirr
 
 See our [Winnipeg bird removal page](/mb/winnipeg/bird-removal) for how we clear and guard them.
 
-We repair roofs across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [roofing service page](/services/roofing).
+We repair roofs across the [greater Winnipeg area](/mb/greater-winnipeg-area).

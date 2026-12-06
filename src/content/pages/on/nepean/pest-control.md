@@ -92,7 +92,7 @@ We'd steer you away from it. Rodents that eat poison can die inside walls, and p
 
 ### Do you cover Barrhaven, Bells Corners and Centrepointe?
 
-Yes, all of Nepean and the [Greater Ottawa Area](/on/greater-ottawa-area). Our [pest control service](/services/pest-control) page explains our approach.
+Yes, all of Nepean and the [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book a Nepean pest inspection
 

@@ -49,8 +49,6 @@ Bat removal is the most tightly timed job we do. Three of Ontario's bat species 
 
 ## How we exclude bats
 
-There's more detail on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Inspect from roof to foundation
 
 I check every gable, soffit, chimney, roof vent and siding joint. On older Dundas houses I pay close attention to trim, flashing and where additions meet the original walls. Bats can use a gap of about five millimetres, so the inspection is slow and detailed.

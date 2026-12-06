@@ -85,4 +85,4 @@ We remove guano and contaminated insulation using respirators and HEPA vacuums, 
 
 ## Book a Laval bat inspection
 
-Greater Wildlife Control handles bat exclusions across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our [bat removal service](/services/bat-removal) is built around Quebec's timing rules so the colony leaves safely and your home stays sealed.
+Greater Wildlife Control handles bat exclusions across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our bat removal service is built around Quebec's timing rules so the colony leaves safely and your home stays sealed.

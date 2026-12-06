@@ -63,7 +63,7 @@ Timing is the best clue you have. Damage that shows up all at once as the snow m
 
 ## How we deal with the real culprit
 
-Our general [groundhog removal service](/services/groundhog-removal) page describes the approach. In Corner Brook it looks like this.
+In Corner Brook it looks like this.
 
 ### 1. Identify the animal
 

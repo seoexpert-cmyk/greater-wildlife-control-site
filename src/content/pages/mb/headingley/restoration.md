@@ -102,4 +102,4 @@ Usually as soon as the ceiling is rebuilt. Odour can take a little longer to fad
 
 Yes, for animal cleanup and sealing. We focus on the areas animals used.
 
-We work across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [restoration service page](/services/restoration) for more.
+We work across the [greater Winnipeg area](/mb/greater-winnipeg-area).

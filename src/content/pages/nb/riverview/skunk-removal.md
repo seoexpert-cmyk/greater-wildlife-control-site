@@ -50,8 +50,6 @@ One thing to avoid is blocking the den hole yourself before you know the skunk i
 
 ## How we get skunks out
 
-The general steps are on our [skunk removal service page](/services/skunk-removal).
-
 ### 1. Inspect the base of the house
 
 We check the base of every addition, sunroom, porch, deck and shed. We also look at crawlspace vents and access hatches, which skunks sometimes push open.

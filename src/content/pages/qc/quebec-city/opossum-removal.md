@@ -84,4 +84,4 @@ If anyone is bitten or scratched by a wild animal, wash the wound and call Info-
 
 ## Book an inspection
 
-If you think you've seen an opossum anywhere in Quebec City or the [Greater Quebec City Area](/qc/greater-quebec-city-area), we'll come out and tell you what it actually is. Our [opossum removal service](/services/opossum-removal) page explains how we handle them where they do live, and our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) covers the animals you're more likely to have here.
+If you think you've seen an opossum anywhere in Quebec City or the [Greater Quebec City Area](/qc/greater-quebec-city-area), we'll come out and tell you what it actually is. Our opossum removal service page explains how we handle them where they do live, and our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) covers the animals you're more likely to have here.

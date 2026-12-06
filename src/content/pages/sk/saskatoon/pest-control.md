@@ -90,4 +90,4 @@ No. They live differently and need different approaches.
 
 ### Do you also handle larger animals?
 
-Yes. See our [Saskatoon wildlife removal page](/sk/saskatoon-wildlife-removal). We serve the whole [greater Saskatoon area](/sk/greater-saskatoon-area), and more is on our [pest control service page](/services/pest-control).
+Yes. See our [Saskatoon wildlife removal page](/sk/saskatoon-wildlife-removal). We serve the whole [greater Saskatoon area](/sk/greater-saskatoon-area), and more is on our pest control service page.

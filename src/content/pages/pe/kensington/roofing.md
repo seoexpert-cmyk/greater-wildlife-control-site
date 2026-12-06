@@ -101,4 +101,4 @@ Often, yes. A gap at the top of a barn or shed door lets animals into the same l
 
 No. We repair wildlife damage and prevent it.
 
-If raccoons have been on your roof, see our [Kensington raccoon removal page](/pe/kensington/raccoon-removal). Our [roofing service page](/services/roofing) covers the full scope, and we serve the [Greater Summerside area](/pe/greater-summerside-area) from our [Kensington wildlife removal](/pe/kensington-wildlife-removal) page.
+If raccoons have been on your roof, see our [Kensington raccoon removal page](/pe/kensington/raccoon-removal). Our roofing service page covers the full scope, and we serve the [Greater Summerside area](/pe/greater-summerside-area) from our [Kensington wildlife removal](/pe/kensington-wildlife-removal) page.

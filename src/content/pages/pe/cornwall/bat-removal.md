@@ -51,7 +51,7 @@ In houses and barns, the bats we find are usually little brown bats, gathered in
 
 ## How we get bats out
 
-Our [bat removal service](/services/bat-removal) page has more detail. In Cornwall, the steps are:
+In Cornwall, the steps are:
 
 ### 1. Find the roost and the exits
 

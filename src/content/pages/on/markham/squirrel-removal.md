@@ -49,8 +49,6 @@ The young are born blind and naked. They start making short trips out at around 
 
 ## How we get squirrels out of a Markham house
 
-Our [squirrel removal service](/services/squirrel-removal) page goes deeper, but this is the order we follow.
-
 ### 1. Find every entry and every weak spot
 
 I go over the entire roof: soffit corners, fascia, roof vents, ridge vents, plumbing stacks, gables and chimney. On a townhouse I look along the row. You get photos.

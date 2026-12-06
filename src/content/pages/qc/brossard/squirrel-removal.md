@@ -51,8 +51,6 @@ There's also a fire risk. Squirrels chew wiring in attics, and nests made of ins
 
 ## How we get squirrels out
 
-The overall method is on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Find every entry
 
 I go around the whole roofline and into the attic if it's safe. On an older house there's often one main hole and two or three spots that have been chewed but not opened. You get photos of each one.

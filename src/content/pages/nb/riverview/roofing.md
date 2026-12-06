@@ -89,4 +89,4 @@ We can secure a chimney top in winter if the roof is safe. Masonry work waits fo
 
 No. We repair animal damage and prevent it from happening again.
 
-If an animal is still inside, see our [Riverview raccoon removal page](/nb/riverview/raccoon-removal). More on our roof work is on the [roofing service page](/services/roofing), and we serve the whole [Greater Moncton area](/nb/greater-moncton-area).
+If an animal is still inside, see our [Riverview raccoon removal page](/nb/riverview/raccoon-removal). More on our roof work is on the roofing service page, and we serve the whole [Greater Moncton area](/nb/greater-moncton-area).

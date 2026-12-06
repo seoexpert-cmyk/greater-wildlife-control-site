@@ -46,4 +46,4 @@ In spring and early summer, assume there are young until you know otherwise. Lis
 - Pick up fallen fruit and birdseed
 - Screen a new deck while it's being built. It's far cheaper than adding it later.
 
-If you have a raccoon under your deck now, [contact us](/contact) or see our [raccoon removal service](/services/raccoon-removal). In Toronto, our [Toronto raccoon removal](/on/toronto/raccoon-removal) page covers the local rules and timing.
+If you have a raccoon under your deck now, [contact us](/contact) or see our [raccoon removal service](/on/toronto/raccoon-removal). In Toronto, our [Toronto raccoon removal](/on/toronto/raccoon-removal) page covers the local rules and timing.

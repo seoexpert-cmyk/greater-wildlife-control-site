@@ -95,4 +95,4 @@ Gulls are protected. We prevent nesting before the season starts rather than rem
 
 ### Do you cover Sydney Mines and the rest of CBRM?
 
-Yes. We work across the [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/services/wildlife-control) page explains how we work.
+Yes. We work across the [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/ns/north-sydney-wildlife-removal) page explains how we work.

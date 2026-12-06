@@ -82,4 +82,4 @@ We remove droppings, nesting material and contaminated insulation with protectiv
 
 ## Book an inspection in Charlottetown
 
-If something is living under your deck or getting into your bins, we'll tell you plainly what it is and handle it properly. We work across the [Greater Charlottetown Area](/pe/greater-charlottetown-area). Our [opossum removal service](/services/opossum-removal) page explains how we handle opossums where they do live. For the animal you most likely have, see our [raccoon removal page for Charlottetown](/pe/charlottetown/raccoon-removal).
+If something is living under your deck or getting into your bins, we'll tell you plainly what it is and handle it properly. We work across the [Greater Charlottetown Area](/pe/greater-charlottetown-area). For the animal you most likely have, see our [raccoon removal page for Charlottetown](/pe/charlottetown/raccoon-removal).

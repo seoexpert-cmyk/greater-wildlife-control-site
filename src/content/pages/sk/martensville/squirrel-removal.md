@@ -55,8 +55,6 @@ Red squirrels are good climbers and very good chewers. Rodent teeth never stop g
 
 ## Our removal process
 
-Our approach is laid out on the main [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Find every opening
 
 I go over the roof, vents, soffits and garage, and I check the attic for nests, food caches and chewed wiring.

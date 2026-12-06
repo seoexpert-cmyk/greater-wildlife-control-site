@@ -95,4 +95,4 @@ Yes, once the soaked material is removed and the surfaces are treated. A smell t
 
 ### Where do I start?
 
-Start with the animal. Our [Massey Drive bat page](/nl/massey-drive/bat-removal) explains bat timing. For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [restoration service](/services/restoration) page explains the work in general.
+Start with the animal. Our [Massey Drive bat page](/nl/massey-drive/bat-removal) explains bat timing. For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our restoration service page explains the work in general.

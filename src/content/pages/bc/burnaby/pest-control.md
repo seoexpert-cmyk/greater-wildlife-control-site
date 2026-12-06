@@ -92,4 +92,4 @@ No. Spraying a lawn won't touch an ant nest in a stump, and Burnaby and BC both 
 
 Then it's a wildlife job. See our [Burnaby squirrel removal](/bc/burnaby/squirrel-removal) page.
 
-Burnaby is part of the [Greater Vancouver area](/bc/greater-vancouver-area) we cover. Learn more about our [pest control service](/services/pest-control), or start with our [Burnaby wildlife removal](/bc/burnaby-wildlife-removal) page.
+Burnaby is part of the [Greater Vancouver area](/bc/greater-vancouver-area) we cover. Learn more about our pest control service, or start with our [Burnaby wildlife removal](/bc/burnaby-wildlife-removal) page.

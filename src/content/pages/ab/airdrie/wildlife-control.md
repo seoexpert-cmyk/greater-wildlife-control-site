@@ -85,4 +85,4 @@ Your neighbourhood was likely grassland or farmland not long ago. Ground squirre
 
 Usually, yes. They're protected in summer, and leaving them alone is the law. If a bat gets inside the living space, keep it contained and call us or 811.
 
-We cover the [greater Calgary area](/ab/greater-calgary-area), including Airdrie, and our [wildlife control service page](/services/wildlife-control) explains our general approach.
+We cover the [greater Calgary area](/ab/greater-calgary-area), including Airdrie, and our [wildlife control service page](/ab/airdrie-wildlife-removal) explains our general approach.

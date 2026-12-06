@@ -51,7 +51,7 @@ One practical note for garages: in the suburban sectors, I often find raccoons i
 
 ## How we evict a raccoon
 
-Every job follows our [raccoon removal service](/services/raccoon-removal) process.
+Every job follows our raccoon removal service process.
 
 ### 1. Find all the ways in
 

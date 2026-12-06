@@ -86,4 +86,4 @@ Usually not. The work area is sealed off and the heating system is shut down whi
 
 ### What about the bats themselves?
 
-They're handled by our wildlife team first. See [Longueuil bat removal](/qc/longueuil/bat-removal) for the timing rules, our [restoration service](/services/restoration), and our coverage across the [Greater Montreal area](/qc/greater-montreal-area).
+They're handled by our wildlife team first. See [Longueuil bat removal](/qc/longueuil/bat-removal) for the timing rules, our restoration service, and our coverage across the [Greater Montreal area](/qc/greater-montreal-area).

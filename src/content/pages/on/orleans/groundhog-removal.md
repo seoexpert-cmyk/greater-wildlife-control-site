@@ -47,7 +47,7 @@ On safety, groundhogs are mammals and can carry rabies, though it's uncommon. Do
 
 ## How we move a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) page covers the method. On an Orléans property, here's the order.
+On an Orléans property, here's the order.
 
 ### 1. Map the burrow
 

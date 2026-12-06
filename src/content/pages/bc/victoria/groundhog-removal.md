@@ -53,7 +53,7 @@ Rabbits also cause real damage in gardens. In a city that values its Garry oak m
 
 ## How we deal with burrowing animals in Victoria
 
-The [groundhog removal service](/services/groundhog-removal) page explains how we handle groundhogs where they live. In Victoria, we use the same burrow-exclusion approach on the animals that are really here.
+In Victoria, we use the same burrow-exclusion approach on the animals that are really here.
 
 ### 1. Identify the animal
 

@@ -55,7 +55,7 @@ If you're bitten or scratched, wash the wound and call Info-Santé 811. Squirrel
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) follows the same order on every house.
+Our squirrel removal service follows the same order on every house.
 
 ### 1. Find every opening
 

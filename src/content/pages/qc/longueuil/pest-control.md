@@ -100,4 +100,4 @@ If it's in the attic and loud, it's probably wildlife. See our [Longueuil wildli
 
 ### Do you serve the rest of the South Shore?
 
-Yes. Our [pest control service](/services/pest-control) covers the whole [Greater Montreal area](/qc/greater-montreal-area).
+Yes. Our pest control service covers the whole [Greater Montreal area](/qc/greater-montreal-area).

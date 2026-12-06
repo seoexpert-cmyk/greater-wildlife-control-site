@@ -55,7 +55,7 @@ If it settles on a curtain and stays put, and you're sure there's been no contac
 
 ## Our exclusion process
 
-The general method is on our [bat removal service](/services/bat-removal) page. On a Summerside house it runs like this.
+On a Summerside house it runs like this.
 
 ### 1. Count them out at dusk
 

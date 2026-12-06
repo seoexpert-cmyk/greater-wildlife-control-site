@@ -33,7 +33,7 @@ Smell isn't always the first clue. A skunk that hasn't been bothered doesn't spr
 
 ## How we get skunks out
 
-Skunks mate in late winter, usually around February and March. Babies are born in late spring, and they stay in the den for several weeks before they start following their mother on night trips. So from about May through the summer, any skunk under a Kanata deck might be a mother with a litter. More on our methods is on our [skunk removal service](/services/skunk-removal) page.
+Skunks mate in late winter, usually around February and March. Babies are born in late spring, and they stay in the den for several weeks before they start following their mother on night trips. So from about May through the summer, any skunk under a Kanata deck might be a mother with a litter.
 
 ### 1. Find every opening
 

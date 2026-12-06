@@ -53,7 +53,7 @@ Rabies isn't a concern with rats or opossums in BC. The BC Centre for Disease Co
 
 ## How we deal with rats in a Victoria home
 
-The [opossum removal service](/services/opossum-removal) page explains how we handle opossums in cities that have them. In Victoria, the job is almost always rats.
+In Victoria, the job is almost always rats.
 
 ### 1. Inspect inside and out
 

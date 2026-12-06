@@ -92,4 +92,4 @@ Not usually. Bats can't safely be excluded in winter, and Saskatchewan sets May 
 
 ### Do you work outside the city?
 
-Yes. We cover the whole [greater Regina area](/sk/greater-regina-area), including Pilot Butte and White City. More on our approach is on the [wildlife control service page](/services/wildlife-control).
+Yes. We cover the whole [greater Regina area](/sk/greater-regina-area), including Pilot Butte and White City. More on our approach is on the [wildlife control service page](/sk/regina-wildlife-removal).

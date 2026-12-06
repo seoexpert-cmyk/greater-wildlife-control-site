@@ -82,4 +82,4 @@ On ledges and beams where pigeons roost, I install spikes, netting or slope cove
 
 ## Book an Edmonton bird inspection
 
-From vent nests in Mill Woods to pigeons on a downtown balcony, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll identify the bird, follow the rules that apply to it and close the opening for good. If the bird is protected and nesting, I'll tell you plainly that the right move is to wait, and plan the work for after the young have flown. Read more about our [bird removal service](/services/bird-removal), or see everything we handle across [Edmonton](/ab/edmonton-wildlife-removal).
+From vent nests in Mill Woods to pigeons on a downtown balcony, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll identify the bird, follow the rules that apply to it and close the opening for good. If the bird is protected and nesting, I'll tell you plainly that the right move is to wait, and plan the work for after the young have flown. Read more about our bird removal service, or see everything we handle across [Edmonton](/ab/edmonton-wildlife-removal).

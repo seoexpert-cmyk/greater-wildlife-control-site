@@ -35,8 +35,6 @@ Saanich gets rats in sheds and under houses, and grey squirrels in attics. A rac
 
 ## How we get raccoons out of a Saanich house
 
-You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Inspect the whole property
 
 I walk the roofline, look at vents, chimneys, dormers and every joint where an addition meets the main house, and then check the crawl space, deck and outbuildings. On a rural lot I look at the barn and coops too, because a raccoon living in the shed will keep testing the house.

@@ -51,7 +51,7 @@ Health matters too. Bird droppings and old nests can carry fungi and bacteria, a
 
 ## How we remove birds and close the opening
 
-The general method is on our [bird removal service](/services/bird-removal) page. In St. John's, it goes like this.
+In St. John's, it goes like this.
 
 ### 1. Identify the bird
 

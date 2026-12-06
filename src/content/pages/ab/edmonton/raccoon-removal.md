@@ -86,4 +86,4 @@ Droppings, nesting and soiled insulation come out, the area is treated, and insu
 
 ## Book an Edmonton raccoon inspection
 
-If you're in MacEwan, near the top of Whitemud Ravine, or anywhere else across the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you plainly what's getting in before anything else happens. If it is a raccoon, our [raccoon removal service](/services/raccoon-removal) covers the full exclusion. For the other animals we handle around the city, see our [Edmonton wildlife removal](/ab/edmonton-wildlife-removal) page.
+If you're in MacEwan, near the top of Whitemud Ravine, or anywhere else across the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you plainly what's getting in before anything else happens. For the other animals we handle around the city, see our [Edmonton wildlife removal](/ab/edmonton-wildlife-removal) page.

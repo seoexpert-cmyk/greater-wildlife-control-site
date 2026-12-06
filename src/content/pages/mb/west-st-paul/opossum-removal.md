@@ -51,7 +51,7 @@ Muskrat damage tends to show up as a slumping section of bank, a soft spot in th
 
 ## How I handle it
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with real opossums elsewhere in Canada. Paul.
+Paul.
 
 ### 1. Identify the animal
 

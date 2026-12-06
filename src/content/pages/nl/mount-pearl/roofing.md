@@ -100,4 +100,4 @@ Not a proper steel one. Squirrels can chew plastic, thin aluminum and wood easil
 
 No. We repair animal damage and add protection.
 
-If squirrels caused the damage, see our [Mount Pearl squirrel page](/nl/mount-pearl/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [roofing repair service](/services/roofing) explains the work in general. For the city overview, visit [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).
+If squirrels caused the damage, see our [Mount Pearl squirrel page](/nl/mount-pearl/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our roofing repair service explains the work in general. For the city overview, visit [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).

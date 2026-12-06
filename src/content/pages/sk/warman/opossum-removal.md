@@ -57,7 +57,7 @@ Opossums don't hibernate, and those bare ears and that bare tail make them prone
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) page describes how we handle opossums where they actually live. In Warman, we focus on whatever animal you really have.
+In Warman, we focus on whatever animal you really have.
 
 ### 1. Work out what it is
 

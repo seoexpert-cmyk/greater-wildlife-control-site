@@ -51,7 +51,7 @@ Red squirrels keep daytime hours. You'll hear quick running, scratching and the 
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page covers the method in general. This is how it works on a Summerside house.
+This is how it works on a Summerside house.
 
 ### 1. Find every gap
 

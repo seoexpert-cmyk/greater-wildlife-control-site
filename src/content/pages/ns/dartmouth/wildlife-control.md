@@ -85,4 +85,4 @@ Not necessarily. Bats feed over open water. But if you see them leaving your roo
 
 ### Do you serve the rest of HRM?
 
-Yes, we cover the whole [Greater Halifax area](/ns/greater-halifax-area). Our [wildlife control service](/services/wildlife-control) page explains the approach in general terms.
+Yes, we cover the whole [Greater Halifax area](/ns/greater-halifax-area). Our [wildlife control service](/ns/dartmouth-wildlife-removal) page explains the approach in general terms.

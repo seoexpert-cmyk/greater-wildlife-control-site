@@ -59,8 +59,6 @@ We focus on finding where they're living and getting in, removing what's feeding
 
 ## How we handle the animal that's really there
 
-Our [opossum removal service](/services/opossum-removal) page explains how we deal with opossums where they actually live.
-
 ### 1. Identify the animal
 
 We check tracks, droppings, damage and dens, and set a trail camera if needed. You'll know exactly what's on your property, and you'll see the evidence for yourself.

@@ -51,7 +51,7 @@ Their year follows a set pattern. Bats return to summer roosts in spring, and li
 
 ## How I exclude bats from private homes
 
-Our [bat removal service](/services/bat-removal) page lays out the method. Near Shilo, it goes like this.
+Near Shilo, it goes like this.
 
 ### 1. Count them out
 

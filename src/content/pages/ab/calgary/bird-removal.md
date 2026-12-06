@@ -76,4 +76,4 @@ Droppings and old nesting material come out, and we sanitize the surfaces so mit
 
 ## Book a Calgary bird inspection
 
-Whether it's a flicker drilling your stucco in the northwest or starlings in a vent in a southeast bungalow, we'll identify the bird, follow the law that covers it, and seal things up. Find out more about our [bird removal service](/services/bird-removal), or see where we work across the [Greater Calgary Area](/ab/greater-calgary-area). If the scratching is in the attic rather than a vent, it may be a squirrel instead. Our [Toronto squirrel page](/on/toronto/squirrel-removal) describes what one sounds like.
+Whether it's a flicker drilling your stucco in the northwest or starlings in a vent in a southeast bungalow, we'll identify the bird, follow the law that covers it, and seal things up. Find out more about our bird removal service, or see where we work across the [Greater Calgary Area](/ab/greater-calgary-area). If the scratching is in the attic rather than a vent, it may be a squirrel instead. Our [Toronto squirrel page](/on/toronto/squirrel-removal) describes what one sounds like.

@@ -82,4 +82,4 @@ Nesting material, cone debris and droppings come out. I repair or replace chewed
 
 ## Book an Edmonton squirrel inspection
 
-From character homes in Strathcona to the tree-lined streets of Glenora and the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find the hole, get the squirrel out the one-way door and seal the house with steel. Read how our [squirrel removal service](/services/squirrel-removal) works. If you're curious how different a grey squirrel city can be, our [Toronto squirrel page](/on/toronto/squirrel-removal) covers the other side of the country.
+From character homes in Strathcona to the tree-lined streets of Glenora and the rest of the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll find the hole, get the squirrel out the one-way door and seal the house with steel. If you're curious how different a grey squirrel city can be, our [Toronto squirrel page](/on/toronto/squirrel-removal) covers the other side of the country.

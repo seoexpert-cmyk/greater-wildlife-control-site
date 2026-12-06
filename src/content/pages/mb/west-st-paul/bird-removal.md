@@ -47,7 +47,7 @@ Each of those has its own rules. Before any nest comes down, the bird needs to b
 
 ## How I deal with nuisance birds
 
-Our [bird removal service](/services/bird-removal) page has more on the method. In West St. Paul, it usually goes like this.
+In West St. Paul, it usually goes like this.
 
 ### 1. Identify the species
 

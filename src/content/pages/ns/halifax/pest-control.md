@@ -83,4 +83,4 @@ We can find the nests, change the conditions that favour them and treat where th
 
 ### Do you handle larger animals too?
 
-Yes. If the noise in the ceiling sounds bigger than a mouse, our [Halifax squirrel page](/ns/halifax/squirrel-removal) can help you tell the difference. We cover [the Greater Halifax area](/ns/greater-halifax-area), and our general approach is on the [pest control service page](/services/pest-control).
+Yes. If the noise in the ceiling sounds bigger than a mouse, our [Halifax squirrel page](/ns/halifax/squirrel-removal) can help you tell the difference. We cover [the Greater Halifax area](/ns/greater-halifax-area), and our general approach is on the pest control service page.

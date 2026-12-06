@@ -89,4 +89,4 @@ The City asks residents in bag-collection areas to cover their garbage with a bl
 
 ### Do you serve Rothesay and Quispamsis?
 
-Yes, the whole [Greater Saint John area](/nb/greater-saint-john-area). More on our approach is on the [wildlife control service page](/services/wildlife-control), and our main [Saint John wildlife removal page](/nb/saint-john-wildlife-removal) has more on each animal.
+Yes, the whole [Greater Saint John area](/nb/greater-saint-john-area). More on our approach is on the [wildlife control service page](/nb/saint-john-wildlife-removal), and our main [Saint John wildlife removal page](/nb/saint-john-wildlife-removal) has more on each animal.

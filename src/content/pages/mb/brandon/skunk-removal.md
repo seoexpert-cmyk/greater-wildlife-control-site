@@ -41,8 +41,6 @@ Back lanes are part of the picture. A lane gives a skunk a quiet route between y
 
 ## How I remove skunks in Brandon
 
-Our [skunk removal service](/services/skunk-removal) page has the general method.
-
 ### 1. Confirm the den
 
 I check the hole, tracks, smell and nearby digging, and often set a camera or a light patch of soil across the entrance to see what's using it.

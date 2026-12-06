@@ -58,7 +58,7 @@ So from late May into early July, I treat any den under a porch or deck as a nur
 
 ## How we get skunks out from under a structure
 
-You'll find the general approach on our [skunk removal service page](/services/skunk-removal). In Brossard the steps look like this.
+In Brossard the steps look like this.
 
 ### 1. Find the den and every way in
 

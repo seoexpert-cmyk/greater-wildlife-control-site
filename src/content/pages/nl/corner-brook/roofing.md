@@ -98,4 +98,4 @@ If your house is a registered heritage structure, check before changing material
 
 Not usually. It becomes a problem when heat leaks through damaged insulation and creates ice dams, or when it sits against a gap.
 
-If squirrels caused the damage, see our [Corner Brook squirrel page](/nl/corner-brook/squirrel-removal). For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [roofing repair service](/services/roofing) explains the work in general.
+If squirrels caused the damage, see our [Corner Brook squirrel page](/nl/corner-brook/squirrel-removal). For the city overview, see [Corner Brook wildlife removal](/nl/corner-brook-wildlife-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our roofing repair service explains the work in general.

@@ -91,4 +91,4 @@ Not if animals used it. Insulation with droppings or urine in it should come out
 
 ### Where do I start?
 
-Get the animal out first. Our [Sydney raccoon removal page](/ns/sydney/raccoon-removal) covers how. We work across the [Greater Sydney area](/ns/greater-sydney-area), and our [restoration service](/services/restoration) page explains the work in general.
+Get the animal out first. Our [Sydney raccoon removal page](/ns/sydney/raccoon-removal) covers how. We work across the [Greater Sydney area](/ns/greater-sydney-area), and our restoration service page explains the work in general.

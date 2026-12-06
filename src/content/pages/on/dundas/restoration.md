@@ -84,7 +84,7 @@ We take care to avoid it, working from the framing, and we tell you up front if 
 
 ### Do you also do the removal?
 
-Yes, usually as one job. See [bats in Dundas](/on/dundas/bat-removal) and [Dundas squirrel removal](/on/dundas/squirrel-removal), plus our [restoration service](/services/restoration) page.
+Yes, usually as one job. See [bats in Dundas](/on/dundas/bat-removal) and [Dundas squirrel removal](/on/dundas/squirrel-removal), plus our restoration service page.
 
 ## Book a Dundas attic inspection
 

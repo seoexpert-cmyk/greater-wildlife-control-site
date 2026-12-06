@@ -59,8 +59,6 @@ Legally, squirrels are wildlife under New Brunswick's Fish and Wildlife Act, whi
 
 ## How we get squirrels out
 
-The general version is on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Inspect top to bottom
 
 I go over the roof, soffits, vents, chimneys and cornices, and into the attic where it's safe. I'm looking for the main hole, every secondary gap, and signs of a nest or young. On older wood-frame homes, I almost always find more than one opening.

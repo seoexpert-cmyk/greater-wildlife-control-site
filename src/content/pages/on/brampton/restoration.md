@@ -91,4 +91,4 @@ In most cases, yes. Removing the contaminated material and treating the wood tak
 
 It depends on your policy. Call your insurer before the work starts. We provide photos and a written description of what we found and what we did.
 
-Read more about our [restoration service](/services/restoration), or see other cities we serve in the [Greater Toronto Area](/on/greater-toronto-area).
+Read more about our restoration service, or see other cities we serve in the [Greater Toronto Area](/on/greater-toronto-area).

@@ -55,7 +55,7 @@ The entry hole helps as well. A flying squirrel can use a smaller opening than a
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) page explains the method in general. In Dartmouth, we work through these steps.
+In Dartmouth, we work through these steps.
 
 ### 1. Confirm the species
 

@@ -49,7 +49,7 @@ A bat bite can be tiny and may not even be felt. That matters most when a bat is
 
 ## How we get bats out of a Nepean home
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion. No bats are trapped, poisoned or handled unless absolutely necessary.
+Our bat removal service uses one-way exclusion. No bats are trapped, poisoned or handled unless absolutely necessary.
 
 ### 1. Find every gap
 

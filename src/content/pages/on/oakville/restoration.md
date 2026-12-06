@@ -97,4 +97,4 @@ It depends on your policy. Call your insurer before work starts. We provide phot
 
 We confirm it before cleanup, using one-way doors and monitoring. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page explains how that works.
 
-Read more about our [restoration service](/services/restoration) or see other cities in the [Greater Toronto Area](/on/greater-toronto-area).
+Read more about our restoration service or see other cities in the [Greater Toronto Area](/on/greater-toronto-area).

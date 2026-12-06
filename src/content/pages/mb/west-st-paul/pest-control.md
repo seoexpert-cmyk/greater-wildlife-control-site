@@ -98,4 +98,4 @@ Small amounts, wet down with disinfectant and with gloves and a mask. Larger mes
 
 ### What about gophers in my yard?
 
-See our [West St. Paul gopher and groundhog page](/mb/west-st-paul/groundhog-removal). For larger animals, visit our [West St. Paul wildlife removal page](/mb/west-st-paul-wildlife-removal). We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our [pest control service page](/services/pest-control).
+See our [West St. Paul gopher and groundhog page](/mb/west-st-paul/groundhog-removal). For larger animals, visit our [West St. Paul wildlife removal page](/mb/west-st-paul-wildlife-removal). We serve the [greater Winnipeg area](/mb/greater-winnipeg-area); more on our pest control service page.

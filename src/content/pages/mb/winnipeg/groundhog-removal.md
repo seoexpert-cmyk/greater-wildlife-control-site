@@ -47,8 +47,6 @@ A woodchuck burrow is also more than a hole. There's a main entrance, one or mor
 
 ## How we deal with a woodchuck
 
-There's more on our general approach on the [groundhog removal service](/services/groundhog-removal) page.
-
 ### 1. Confirm the animal
 
 I measure the holes, look for spyholes, check tracks and droppings, and set a trail camera if needed. If it turns out to be ground squirrels or a skunk, the plan changes.

@@ -91,7 +91,7 @@ Halton asks for carts at the curb by 7 a.m., and no earlier than 5 p.m. the even
 
 ### Do you cover the rest of the area?
 
-Yes. We cover Burlington and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). Our [wildlife control service](/services/wildlife-control) page explains our methods in more detail.
+Yes. We cover Burlington and the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). Our [wildlife control service](/on/burlington-wildlife-removal) page explains our methods in more detail.
 
 ## Book a Burlington inspection
 

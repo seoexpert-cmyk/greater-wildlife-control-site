@@ -101,4 +101,4 @@ Usually, yes. Replacing flattened, soiled insulation with an even, full layer, a
 
 ### Is the animal still there?
 
-If so, start with our [Rothesay raccoon page](/nb/rothesay/raccoon-removal) or our [Rothesay squirrel page](/nb/rothesay/squirrel-removal). Our [restoration service](/services/restoration) explains the full process, and we serve the whole [Greater Saint John area](/nb/greater-saint-john-area).
+If so, start with our [Rothesay raccoon page](/nb/rothesay/raccoon-removal) or our [Rothesay squirrel page](/nb/rothesay/squirrel-removal). Our restoration service explains the full process, and we serve the whole [Greater Saint John area](/nb/greater-saint-john-area).

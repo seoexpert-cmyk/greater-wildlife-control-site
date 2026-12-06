@@ -86,4 +86,4 @@ Practical advice:
 
 Don't block a hole until you know nothing is inside. Note where the hole is, take a photo, and keep your dog on a leash in the yard at night until we've been out.
 
-We work in Sainte-Foy, the other bungalow suburbs and across the [Greater Quebec City Area](/qc/greater-quebec-city-area). See our [skunk removal service](/services/skunk-removal) for more on how we handle dens, or our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) if you're dealing with another animal. Book an inspection and we'll find the den, wait out any litter, and close it for good.
+We work in Sainte-Foy, the other bungalow suburbs and across the [Greater Quebec City Area](/qc/greater-quebec-city-area). See our skunk removal service for more on how we handle dens, or our [Quebec City wildlife removal page](/qc/quebec-city-wildlife-removal) if you're dealing with another animal. Book an inspection and we'll find the den, wait out any litter, and close it for good.

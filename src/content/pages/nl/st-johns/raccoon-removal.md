@@ -60,7 +60,7 @@ Wildlife on the island is managed under Newfoundland and Labrador's Wild Life Ac
 
 ## How we deal with what's actually there
 
-You can read about our approach in general on the [raccoon removal service page](/services/raccoon-removal). In St. John's, it goes like this.
+In St. John's, it goes like this.
 
 ### 1. Identify the animal first
 

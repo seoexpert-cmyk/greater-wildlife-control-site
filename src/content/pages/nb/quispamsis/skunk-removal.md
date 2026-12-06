@@ -53,8 +53,6 @@ For the smell, the old tomato juice remedy doesn't work well. Many vets suggest 
 
 ## How we get skunks out
 
-The general approach is on our [skunk removal service page](/services/skunk-removal).
-
 ### 1. Inspect the deck or shed
 
 I check all sides of the structure for entrances, tracks and digging. Skunks often have a back exit you won't notice from the yard.

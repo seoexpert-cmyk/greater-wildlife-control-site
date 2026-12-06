@@ -91,4 +91,4 @@ In attached or closely built houses, they can. Sealing your own foundation and b
 
 ### Do you handle larger animals?
 
-Yes. See our [Saint John wildlife removal page](/nb/saint-john-wildlife-removal) and our [Saint John raccoon page](/nb/saint-john/raccoon-removal) for raccoons in bags and attics. Our [pest control service page](/services/pest-control) has the full approach, and we cover the [Greater Saint John area](/nb/greater-saint-john-area).
+Yes. See our [Saint John wildlife removal page](/nb/saint-john-wildlife-removal) and our [Saint John raccoon page](/nb/saint-john/raccoon-removal) for raccoons in bags and attics. Our pest control service page has the full approach, and we cover the [Greater Saint John area](/nb/greater-saint-john-area).

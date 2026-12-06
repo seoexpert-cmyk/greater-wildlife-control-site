@@ -55,8 +55,6 @@ If the bat lands and doesn't leave, and nobody has touched it or slept in the ro
 
 ## How we get bats out
 
-More detail is on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Find the roost and the exits
 
 We watch the house at dusk to see where bats leave, then inspect the roofline, chimney, trim, siding and attic. On an older house, there's usually one main exit and several smaller gaps.

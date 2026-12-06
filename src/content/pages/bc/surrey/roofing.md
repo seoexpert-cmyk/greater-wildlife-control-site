@@ -95,4 +95,4 @@ They sit low and can be painted to match the roof, and they're far less noticeab
 
 Yes. We fit clip-on mesh around the panel edges to stop pigeons and squirrels getting under them, without drilling into the panels.
 
-For the eviction side, see our [Surrey squirrel removal](/bc/surrey/squirrel-removal) page. Our roof crews cover Surrey and the rest of the [Greater Vancouver area](/bc/greater-vancouver-area). Read more about our [roofing service](/services/roofing).
+For the eviction side, see our [Surrey squirrel removal](/bc/surrey/squirrel-removal) page. Our roof crews cover Surrey and the rest of the [Greater Vancouver area](/bc/greater-vancouver-area).

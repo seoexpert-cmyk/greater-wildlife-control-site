@@ -49,7 +49,7 @@ On the health side, built-up bird droppings can carry fungi that cause illness i
 
 ## How we handle bird removal
 
-You can find more detail on our [bird removal service](/services/bird-removal) page. In Burlington, the steps usually look like this.
+In Burlington, the steps usually look like this.
 
 ### 1. Identify the species
 

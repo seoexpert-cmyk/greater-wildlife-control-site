@@ -85,7 +85,7 @@ Older houses near Battlefield Park and the escarpment have more trees and older 
 
 ### Do you cover all of Stoney Creek?
 
-Yes, from the lake to Upper Stoney Creek and out to Winona, plus the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). The [wildlife control service](/services/wildlife-control) page goes into our process in more depth.
+Yes, from the lake to Upper Stoney Creek and out to Winona, plus the rest of the [Greater Hamilton Area](/on/greater-hamilton-area). The [wildlife control service](/on/stoney-creek-wildlife-removal) page goes into our process in more depth.
 
 ## Book a Stoney Creek inspection
 

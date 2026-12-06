@@ -52,7 +52,7 @@ Most importantly, timing matters. Little brown bats give birth from mid-June to 
 
 ## How we get bats out
 
-Our [bat removal service](/services/bat-removal) follows the seasonal calendar in Quebec's bat guidance.
+Our bat removal service follows the seasonal calendar in Quebec's bat guidance.
 
 ### 1. Watch and count, May to August
 

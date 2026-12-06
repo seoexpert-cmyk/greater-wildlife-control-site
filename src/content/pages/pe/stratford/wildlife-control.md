@@ -95,4 +95,4 @@ That service is for Charlottetown residents only.
 
 ### Do you cover the rest of the area?
 
-Yes, the whole [Greater Charlottetown area](/pe/greater-charlottetown-area). More on our approach is on the [wildlife control service page](/services/wildlife-control).
+Yes, the whole [Greater Charlottetown area](/pe/greater-charlottetown-area). More on our approach is on the [wildlife control service page](/pe/stratford-wildlife-removal).

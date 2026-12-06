@@ -95,4 +95,4 @@ Low-profile spikes and fine netting are hard to see from the street, and they pr
 
 Plastic vents are soft and the attic behind them is warm. A steel guard ends it.
 
-We serve the [greater Brandon area](/mb/greater-brandon-area). More on our [roofing service page](/services/roofing).
+We serve the [greater Brandon area](/mb/greater-brandon-area).

@@ -76,4 +76,4 @@ We remove guano and soiled insulation with the right protective gear, sanitize, 
 
 ## Book a Calgary bat inspection
 
-From Bowness and Montgomery on the Bow to the Elbow valley neighbourhoods and the streets around Fish Creek, and everywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll plan an exclusion that keeps you and the bats safe and on the right side of Alberta law. See how our [bat removal service](/services/bat-removal) works. If the noise in your attic is in the morning rather than at dusk, it may be a squirrel. Our [Toronto squirrel page](/on/toronto/squirrel-removal) explains the difference.
+From Bowness and Montgomery on the Bow to the Elbow valley neighbourhoods and the streets around Fish Creek, and everywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll plan an exclusion that keeps you and the bats safe and on the right side of Alberta law. If the noise in your attic is in the morning rather than at dusk, it may be a squirrel. Our [Toronto squirrel page](/on/toronto/squirrel-removal) explains the difference.

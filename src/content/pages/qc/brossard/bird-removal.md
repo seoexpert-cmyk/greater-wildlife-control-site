@@ -53,7 +53,7 @@ If you need to clean droppings yourself, wet them down first so they don't becom
 
 ## How we deal with birds
 
-The full process is on our [bird removal service page](/services/bird-removal). In Brossard it usually goes like this.
+In Brossard it usually goes like this.
 
 ### 1. Identify the bird and check the nest
 

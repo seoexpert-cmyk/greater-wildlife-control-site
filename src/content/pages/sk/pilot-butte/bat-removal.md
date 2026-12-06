@@ -58,7 +58,7 @@ You also need a bat eviction permit from the Ministry of Environment. The provin
 
 ## How we remove bats from a Pilot Butte home
 
-More detail is on our [bat removal service](/services/bat-removal) page. Here's the sequence.
+Here's the sequence.
 
 ### 1. Inspect and watch the exit
 

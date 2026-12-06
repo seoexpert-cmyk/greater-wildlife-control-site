@@ -91,4 +91,4 @@ They develop in soil with earthworms, so homes near fields and big lawns often s
 
 ### Do you handle wildlife?
 
-Yes. See our [Kensington wildlife removal page](/pe/kensington-wildlife-removal) and our [Kensington squirrel page](/pe/kensington/squirrel-removal). The full approach is on the [pest control service page](/services/pest-control), and we cover the [Greater Summerside area](/pe/greater-summerside-area).
+Yes. See our [Kensington wildlife removal page](/pe/kensington-wildlife-removal) and our [Kensington squirrel page](/pe/kensington/squirrel-removal). The full approach is on the pest control service page, and we cover the [Greater Summerside area](/pe/greater-summerside-area).

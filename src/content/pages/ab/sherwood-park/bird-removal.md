@@ -78,4 +78,4 @@ For flickers and swallows, we focus on repairs and deterrents outside the nestin
 
 ## Call us for bird control done right
 
-We'll tell you what species you've got, what you're allowed to do about it, and when. Then we'll clean up and close the gaps so the problem doesn't repeat each spring. Read more about our [bird removal service](/services/bird-removal), see the full list of animals we handle on the [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal), or browse our coverage across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+We'll tell you what species you've got, what you're allowed to do about it, and when. Then we'll clean up and close the gaps so the problem doesn't repeat each spring. Read more about our bird removal service, see the full list of animals we handle on the [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal), or browse our coverage across the [Greater Edmonton Area](/ab/greater-edmonton-area).

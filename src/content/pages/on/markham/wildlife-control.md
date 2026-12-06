@@ -106,4 +106,4 @@ We work with property managers and condo boards on larger sites, where the job i
 
 Yes. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page shows the same approach in older city homes. See all the cities we serve across the [Greater Toronto Area](/on/greater-toronto-area).
 
-Learn more about our [wildlife control service](/services/wildlife-control).
+Learn more about our [wildlife control service](/on/markham-wildlife-removal).

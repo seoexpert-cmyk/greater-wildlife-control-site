@@ -89,7 +89,7 @@ We get as close as we can. On an older roof, a small colour difference usually f
 
 Sometimes. It depends on your property's status and the district plan. We'll flag anything that might need one.
 
-For the animal side, see [chimney swifts and birds in Dundas](/on/dundas/bird-removal) and [Dundas raccoon removal](/on/dundas/raccoon-removal). Our [roofing service](/services/roofing) page covers the general approach, and we work across the [Greater Hamilton Area](/on/greater-hamilton-area).
+For the animal side, see [chimney swifts and birds in Dundas](/on/dundas/bird-removal) and [Dundas raccoon removal](/on/dundas/raccoon-removal). Our roofing service page covers the general approach, and we work across the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a roof inspection
 

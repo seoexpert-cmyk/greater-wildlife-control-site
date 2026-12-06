@@ -93,4 +93,4 @@ Listen for chirping or scratching near the bathroom or kitchen fan in spring, wa
 
 No. We repair wildlife damage and prevent it.
 
-For birds in vents, see our [Cornwall bird removal page](/pe/cornwall/bird-removal). Our [roofing service page](/services/roofing) covers the full scope, and we serve the whole [Greater Charlottetown area](/pe/greater-charlottetown-area).
+For birds in vents, see our [Cornwall bird removal page](/pe/cornwall/bird-removal). Our roofing service page covers the full scope, and we serve the whole [Greater Charlottetown area](/pe/greater-charlottetown-area).

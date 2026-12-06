@@ -108,4 +108,4 @@ Opossums aren't found on the Prairies. I haven't confirmed groundhogs in West St
 
 ### Do you serve the whole area?
 
-Yes. We work across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [wildlife control service page](/services/wildlife-control).
+Yes. We work across the [greater Winnipeg area](/mb/greater-winnipeg-area). See our [wildlife control service page](/mb/west-st-paul-wildlife-removal).

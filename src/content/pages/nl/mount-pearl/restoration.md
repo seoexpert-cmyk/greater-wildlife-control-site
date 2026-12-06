@@ -97,4 +97,4 @@ Usually only where it's contaminated. Squirrel damage is often concentrated near
 
 ### Where do I start?
 
-Get the animal out first. Our [Mount Pearl bat page](/nl/mount-pearl/bat-removal) explains bat timing. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [restoration service](/services/restoration) page explains the work. For the city overview, see [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).
+Get the animal out first. Our [Mount Pearl bat page](/nl/mount-pearl/bat-removal) explains bat timing. We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our restoration service page explains the work. For the city overview, see [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).

@@ -99,4 +99,4 @@ It looks like light, pebbly granules, often grey-brown or gold, sometimes sold u
 
 Manitoba Hydro says turbine and powered vents generally aren't recommended in this climate. Balanced soffit and ridge venting works better.
 
-We restore attics across the [greater Winnipeg area](/mb/greater-winnipeg-area). More on our [restoration service page](/services/restoration).
+We restore attics across the [greater Winnipeg area](/mb/greater-winnipeg-area).

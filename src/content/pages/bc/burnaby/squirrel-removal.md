@@ -55,8 +55,6 @@ Squirrels aren't a rabies concern in BC. The BC Centre for Disease Control says 
 
 ## How we get squirrels out
 
-There's more about our approach on the [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Identify the squirrel and the entry
 
 We confirm it's a grey and not a Douglas, then find the main hole and every other gap along the roofline, vents, chimney and garage.

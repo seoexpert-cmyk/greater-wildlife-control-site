@@ -57,7 +57,7 @@ Add compost, a brown bin, fallen fruit and a bird feeder, and you have a full me
 
 ## How we get an opossum out
 
-Our general method is on the [opossum removal service](/services/opossum-removal) page. In Longueuil it looks like this.
+In Longueuil it looks like this.
 
 ### 1. Confirm the species and the den
 

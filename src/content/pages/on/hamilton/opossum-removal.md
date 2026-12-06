@@ -70,8 +70,6 @@ The other gaps are closed first. After that, we fit a one-way door to the openin
 
 Once the den is empty, we close it with galvanized steel mesh buried into the soil and bent outward in an L shape along the base of the shed, deck or porch. That stops the next animal, opossum or otherwise, from moving into the same spot.
 
-More details on the method are on our [opossum removal service](/services/opossum-removal) page.
-
 ## Keeping opossums out of your yard
 
 - **Skirt sheds and decks:** Steel mesh, buried and bent outward, along the bottom of every low structure.

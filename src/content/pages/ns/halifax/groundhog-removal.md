@@ -61,7 +61,7 @@ Collapsing ground is the more common risk. Don't drive a lawn tractor or set hea
 
 ## How we get a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) page outlines the general approach. In Halifax, the steps look like this.
+In Halifax, the steps look like this.
 
 ### 1. Map the burrow
 

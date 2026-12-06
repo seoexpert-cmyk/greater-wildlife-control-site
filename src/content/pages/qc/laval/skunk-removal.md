@@ -80,4 +80,4 @@ If the noise you're hearing is in the roof rather than under the porch, it's pro
 
 ## Book a Laval skunk inspection
 
-Greater Wildlife Control handles skunks under porches, decks and sheds across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our [skunk removal service](/services/skunk-removal) is built around getting the family out humanely and making sure the next one can't dig back in.
+Greater Wildlife Control handles skunks under porches, decks and sheds across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our skunk removal service is built around getting the family out humanely and making sure the next one can't dig back in.

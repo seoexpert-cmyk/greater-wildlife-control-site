@@ -97,4 +97,4 @@ Removing bats from a building in Saskatchewan needs a free provincial permit, an
 
 A sheltered, warm vent is a great nest site, and sparrows and starlings come back to good sites.
 
-For larger animals, see our [Pilot Butte wildlife removal page](/sk/pilot-butte-wildlife-removal). We serve the [greater Regina area](/sk/greater-regina-area); our [roofing service page](/services/roofing) has more detail.
+For larger animals, see our [Pilot Butte wildlife removal page](/sk/pilot-butte-wildlife-removal). We serve the [greater Regina area](/sk/greater-regina-area); our roofing service page has more detail.

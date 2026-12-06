@@ -53,8 +53,6 @@ White-nose syndrome hits during hibernation, so every bat that makes it through 
 
 ## How I exclude bats
 
-The general method is on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Watch the exit
 
 I do an evening watch to see where the bats leave and how many there are. That tells me which gaps are active.

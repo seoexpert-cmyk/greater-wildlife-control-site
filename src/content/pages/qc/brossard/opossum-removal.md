@@ -52,7 +52,7 @@ A few other points:
 
 ## How we remove an opossum
 
-Our [opossum removal service page](/services/opossum-removal) covers the general approach. In Brossard it looks like this.
+In Brossard it looks like this.
 
 ### 1. Confirm the animal
 

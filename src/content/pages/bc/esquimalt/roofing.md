@@ -97,4 +97,4 @@ Once a year is a good habit, ideally in early spring before gulls nest and squir
 
 No. We repair animal damage. If the membrane needs replacing, you'll need a roofing contractor.
 
-Gulls or pigeons on the roof? See our [Esquimalt bird removal](/bc/esquimalt/bird-removal) page. Esquimalt is one of the communities we cover in the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [roofing service](/services/roofing).
+Gulls or pigeons on the roof? See our [Esquimalt bird removal](/bc/esquimalt/bird-removal) page. Esquimalt is one of the communities we cover in the [Greater Victoria area](/bc/greater-victoria-area).

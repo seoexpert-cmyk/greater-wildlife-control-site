@@ -111,4 +111,4 @@ I haven't confirmed that woodchucks live around Shilo, so I won't say they do. H
 
 Skunks usually avoid people. Keep children and pets away from the den, don't corner the animal, and call if it seems sick or active in daytime.
 
-We work across the [greater Brandon area](/mb/greater-brandon-area). For animal-by-animal help, see our [Shilo wildlife removal page](/mb/shilo-wildlife-removal), and for the full service, our [wildlife control service page](/services/wildlife-control).
+We work across the [greater Brandon area](/mb/greater-brandon-area). For animal-by-animal help, see our [Shilo wildlife removal page](/mb/shilo-wildlife-removal), and for the full service, our [wildlife control service page](/mb/shilo-wildlife-removal).

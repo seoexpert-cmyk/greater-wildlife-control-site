@@ -53,7 +53,7 @@ Each animal also carries a different risk. A raccoon in the attic means roundwor
 
 ## Our process for the animal you really have
 
-Where opossums are part of the landscape, our [opossum removal service](/services/opossum-removal) page explains how we handle them. In Summerside, the process is built around whatever we actually find.
+In Summerside, the process is built around whatever we actually find.
 
 ### 1. Name the animal
 

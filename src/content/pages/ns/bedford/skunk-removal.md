@@ -45,7 +45,7 @@ The province says skunks den in burrows, often ones dug by groundhogs, or they e
 
 ## How we remove skunks
 
-Our [skunk removal service](/services/skunk-removal) uses the same method across the region, built around not cornering the animal.
+Our skunk removal service uses the same method across the region, built around not cornering the animal.
 
 ### 1. Find the den and the active entrance
 

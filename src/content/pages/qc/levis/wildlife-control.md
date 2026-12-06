@@ -94,4 +94,4 @@ For raccoons and skunks, the regional risk is rated low, and the 2026 outbreak i
 
 ### Do you work on both sides of the river?
 
-Yes. We cover the [Greater Quebec City area](/qc/greater-quebec-city-area), including Lévis, Beauport and Quebec City. See our [wildlife control service](/services/wildlife-control).
+Yes. We cover the [Greater Quebec City area](/qc/greater-quebec-city-area), including Lévis, Beauport and Quebec City. See our [wildlife control service](/qc/levis-wildlife-removal).

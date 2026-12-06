@@ -78,7 +78,7 @@ A lasting repair has three parts. First, sound wood underneath, so fasteners hav
 
 ### Do you replace roofs?
 
-No. We repair and reinforce animal damage. See our [roofing service](/services/roofing).
+No. We repair and reinforce animal damage.
 
 ### Do I have to cut down the trees?
 

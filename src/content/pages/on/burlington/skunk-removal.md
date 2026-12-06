@@ -39,8 +39,6 @@ By late summer, the young can travel with their mother, so a one-way door can mo
 
 Skunks are actually easy to handle if you don't surprise them. A skunk can spray about six metres and is accurate to about three, and the smell can carry almost a kilometre. So we don't chase, poke or flush them.
 
-More detail is on our [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Find every way under
 
 I check the full perimeter of the deck, porch, shed or addition. Skunks often have a main hole and a second exit. I also look for signs of young and talk to you about what you've seen and when.

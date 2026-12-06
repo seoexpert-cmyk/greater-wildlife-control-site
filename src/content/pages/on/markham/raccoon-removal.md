@@ -47,8 +47,6 @@ This is the section I'd ask you to read even if you skip the rest.
 
 ## Our eviction process in Markham
 
-More detail on our approach is on the [raccoon removal service page](/services/raccoon-removal).
-
 ### 1. Inspect the roof and attic
 
 I check every vent, stack, chimney, valley and soffit corner, plus garage roofs and any additions. Inside the attic I look for the latrine, the nest, and signs of kits. You get photos of every opening.

@@ -59,8 +59,6 @@ That's also why the spring melt brings so many calls. A fox that started digging
 
 ## How we deal with dens and odours
 
-You can read our general approach on the [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Find out what it is
 
 I check the den or hole, tracks, droppings and the smell, and set up a camera if needed.

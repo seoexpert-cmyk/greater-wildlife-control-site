@@ -51,7 +51,7 @@ On the legal side, raccoons fall under Saskatchewan's Wildlife Act, 1998, and th
 
 ## How we get raccoons out
 
-The general method is on our [raccoon removal service](/services/raccoon-removal) page. In White City, a job goes like this.
+In White City, a job goes like this.
 
 ### 1. Inspect the whole property
 

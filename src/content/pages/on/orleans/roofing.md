@@ -97,7 +97,7 @@ Trimming helps prevent the next problem, but an open hole still needs to be clos
 
 Ripped, pulled-back material usually means raccoons. Clean gnaw marks usually mean squirrels. See [Orléans squirrel removal](/on/orleans/squirrel-removal) and [birds in Orléans](/on/orleans/bird-removal).
 
-Our [wildlife roof repair service](/services/roofing) page has the details, and our crews cover the whole [Greater Ottawa Area](/on/greater-ottawa-area).
+Our wildlife roof repair service page has the details, and our crews cover the whole [Greater Ottawa Area](/on/greater-ottawa-area).
 
 ## Book a roof inspection
 

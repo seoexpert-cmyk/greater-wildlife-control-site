@@ -51,7 +51,7 @@ Timing is critical. We don't exclude bats while pups are too young to fly, usual
 
 ## How we exclude bats from Sydney homes
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion. On a Sydney house, it works like this.
+Our bat removal service uses one-way exclusion. On a Sydney house, it works like this.
 
 ### 1. Inspect and watch
 

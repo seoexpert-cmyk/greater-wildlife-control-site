@@ -99,4 +99,4 @@ European rabbits aren't protected the way native wildlife is, so options are wid
 
 Contact the City. Beavers are protected furbearers and the dikes are City infrastructure.
 
-We work across Richmond and the rest of the [Greater Vancouver area](/bc/greater-vancouver-area). Learn how our [wildlife control service](/services/wildlife-control) works, or visit our [Richmond wildlife removal](/bc/richmond-wildlife-removal) page.
+We work across Richmond and the rest of the [Greater Vancouver area](/bc/greater-vancouver-area). Learn how our [wildlife control service](/bc/richmond-wildlife-removal) works, or visit our [Richmond wildlife removal](/bc/richmond-wildlife-removal) page.

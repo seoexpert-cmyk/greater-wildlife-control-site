@@ -37,7 +37,7 @@ Raccoons are big, and you can hear it. A squirrel scurries. A raccoon walks, dra
 
 ## How we get raccoons out of a Nepean home
 
-Our [raccoon removal service](/services/raccoon-removal) follows the same order on every job. What changes from house to house is where the weak spots are.
+Our raccoon removal service follows the same order on every job. What changes from house to house is where the weak spots are.
 
 ### 1. Walk the roof and the attic
 

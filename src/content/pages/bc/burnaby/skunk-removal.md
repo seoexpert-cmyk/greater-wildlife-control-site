@@ -51,7 +51,7 @@ The BC SPCA doesn't recommend trapping a skunk once it has moved in. We agree. E
 
 ## How we evict a Burnaby skunk
 
-The general approach is on our [skunk removal service](/services/skunk-removal) page. On a Burnaby job, it goes like this.
+On a Burnaby job, it goes like this.
 
 ### 1. Find every opening
 

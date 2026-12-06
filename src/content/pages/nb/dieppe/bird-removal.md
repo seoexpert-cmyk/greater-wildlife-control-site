@@ -47,8 +47,6 @@ European starlings, house sparrows and rock pigeons are not protected under that
 
 ## How we handle bird problems
 
-The steps are outlined on our [bird removal service page](/services/bird-removal).
-
 ### 1. Identify the species
 
 I check the nest, the birds and the location. That tells us what's legally allowed and when.

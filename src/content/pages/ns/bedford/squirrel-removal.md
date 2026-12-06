@@ -41,7 +41,7 @@ If the noise is heavy, slow and mostly in the middle of the night, it's more lik
 
 ## How we get squirrels out
 
-Our general [squirrel removal service](/services/squirrel-removal) uses the same approach everywhere, but the timing changes here because of Nova Scotia's two litter seasons.
+Our general squirrel removal service uses the same approach everywhere, but the timing changes here because of Nova Scotia's two litter seasons.
 
 ### 1. Find every opening
 

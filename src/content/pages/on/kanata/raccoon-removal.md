@@ -33,7 +33,7 @@ The weight gives it away. A raccoon in the attic sounds like someone dragging a 
 
 ## How we get raccoons out humanely
 
-Raccoons in Ontario mate in late winter. The kits are born in spring after about nine weeks, and they stay in the den for roughly two months before they can follow their mother. So from spring through summer, I assume any raccoon in a Kanata attic is a mother until I've checked. You can read more about how we handle this on our [raccoon removal service page](/services/raccoon-removal).
+Raccoons in Ontario mate in late winter. The kits are born in spring after about nine weeks, and they stay in the den for roughly two months before they can follow their mother. So from spring through summer, I assume any raccoon in a Kanata attic is a mother until I've checked.
 
 ### 1. Walk the roof and the yard
 

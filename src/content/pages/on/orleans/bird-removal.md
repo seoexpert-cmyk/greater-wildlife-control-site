@@ -53,7 +53,7 @@ If you find a sick or injured wild bird, or birds in your soffit, vents, chimney
 
 ## How we handle a bird problem
 
-Our [bird removal service](/services/bird-removal) page describes the general approach. On an Orléans home, it usually goes in this order.
+On an Orléans home, it usually goes in this order.
 
 ### 1. Identify the bird
 

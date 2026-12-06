@@ -51,8 +51,6 @@ On the legal side, the island's wildlife is managed under the provincial Wild Li
 
 ## How we remove red squirrels in Corner Brook
 
-The basics are on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Walk the roofline
 
 I check every soffit run, vent, chimney, plumbing stack and roof joint, and I look hard at the eaves where ice and snow have done their damage.

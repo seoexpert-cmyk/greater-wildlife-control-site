@@ -63,8 +63,6 @@ On the legal side, wildlife on the island is managed under the provincial Wild L
 
 ## How we remove red squirrels in Massey Drive
 
-There's more on our general [squirrel removal service](/services/squirrel-removal).
-
 ### 1. Inspect the house and outbuildings
 
 I check the roofline, vents, stacks and gable ends, plus sheds and garages, especially those near the trees.

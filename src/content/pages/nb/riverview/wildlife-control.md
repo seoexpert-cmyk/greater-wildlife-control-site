@@ -89,4 +89,4 @@ Get a skirt of buried mesh around your deck and shed, put a cap on your chimney 
 
 ### Do you work in Moncton and Dieppe too?
 
-Yes, all of the [Greater Moncton area](/nb/greater-moncton-area). For the full approach, see our [wildlife control service page](/services/wildlife-control), and for odour problems under the deck, our [Riverview skunk page](/nb/riverview/skunk-removal).
+Yes, all of the [Greater Moncton area](/nb/greater-moncton-area). For the full approach, see our [wildlife control service page](/nb/riverview-wildlife-removal), and for odour problems under the deck, our [Riverview skunk page](/nb/riverview/skunk-removal).

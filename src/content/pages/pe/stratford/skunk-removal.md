@@ -47,7 +47,7 @@ That's useful to know, because it explains why there's no "natural" balance here
 
 ## How we move a skunk out
 
-There's more on our [skunk removal service](/services/skunk-removal) page. In Stratford, the work usually goes like this.
+In Stratford, the work usually goes like this.
 
 ### 1. Make sure it's a skunk
 

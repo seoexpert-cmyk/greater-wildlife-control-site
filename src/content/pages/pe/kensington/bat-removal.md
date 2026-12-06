@@ -57,8 +57,6 @@ So in a barn we start by asking what really needs protecting. Often it's a feed 
 
 ## Getting bats out of a Kensington house or barn
 
-You can read more about our method on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Watch at sunset
 
 We stand outside at dusk to see where the bats exit and roughly how many there are, then check the house and any outbuildings up close.

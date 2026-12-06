@@ -45,8 +45,6 @@ Before anything is removed, the bird needs to be identified. Federal law decides
 
 ## How I handle birds in Brandon
 
-There's more about our approach on the [bird removal service](/services/bird-removal) page.
-
 ### 1. Identify the bird
 
 Species comes first. A look at the adults, the nest material and any eggs tells me which rules apply and whether the job can start that day.

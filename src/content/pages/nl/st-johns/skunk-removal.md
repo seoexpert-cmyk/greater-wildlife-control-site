@@ -53,7 +53,7 @@ If anyone is bitten, wash the wound well with soap and water and get medical adv
 
 ## How we deal with the smell and its source
 
-Our [skunk removal service](/services/skunk-removal) page explains the method in general. John's.
+John's.
 
 ### 1. Find the source
 

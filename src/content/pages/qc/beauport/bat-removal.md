@@ -47,8 +47,6 @@ Winter brings its own exception. A bat that shows up in January is very likely a
 
 ## How we exclude bats
 
-You can read more on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Survey the house at dusk
 
 We watch the house as the light fades to see where the bats leave, and we inspect the roofline and attic for droppings and stains. That tells us where the colony is and roughly how big it is.

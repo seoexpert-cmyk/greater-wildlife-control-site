@@ -80,4 +80,4 @@ If what you're hearing in the roof sounds bigger than a bird and starts at sunri
 
 ## Book a Laval bird inspection
 
-Greater Wildlife Control handles birds in vents, walls, chimneys and roofs across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our [bird removal service](/services/bird-removal) starts with finding out which bird you have, so the solution is both effective and legal.
+Greater Wildlife Control handles birds in vents, walls, chimneys and roofs across Laval and the [Greater Montreal Area](/qc/greater-montreal-area). Our bird removal service starts with finding out which bird you have, so the solution is both effective and legal.

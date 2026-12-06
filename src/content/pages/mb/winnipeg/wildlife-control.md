@@ -98,4 +98,4 @@ Manitoba lists the TIP line at 1-800-782-0076 for sick, injured or aggressive ra
 
 ### Do you work outside the city?
 
-Yes. We cover the [greater Winnipeg area](/mb/greater-winnipeg-area), including Headingley and West St. Paul. See our [wildlife control service page](/services/wildlife-control).
+Yes. We cover the [greater Winnipeg area](/mb/greater-winnipeg-area), including Headingley and West St. Paul. See our [wildlife control service page](/mb/winnipeg-wildlife-removal).

@@ -98,4 +98,4 @@ No. Poisons are banned for wildlife under Vaughan's by-law, and they create more
 
 Wildlife control covers every animal and every entry point on the property. Our [Vaughan squirrel removal](/on/vaughan/squirrel-removal) page and the [Toronto raccoon removal](/on/toronto/raccoon-removal) page go deeper into individual species.
 
-Read about our wider [wildlife control service](/services/wildlife-control) or see all the communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).
+Read about our wider [wildlife control service](/on/vaughan-wildlife-removal) or see all the communities we serve in the [Greater Toronto Area](/on/greater-toronto-area).

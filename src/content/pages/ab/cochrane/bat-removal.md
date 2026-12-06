@@ -61,8 +61,6 @@ A one-way exit on the main gap lets bats fly out to feed but not back in. No bat
 
 Once the bats are out, we remove the devices, seal the last openings, and clean droppings from the attic with respirators and protective equipment.
 
-See our [bat removal service](/services/bat-removal) page for more detail on each method.
-
 ## When a bat is in the house
 
 In late summer, young bats sometimes end up inside. If a bat is flying in a room, close the interior doors, open a window, turn the lights off and give it time.

@@ -99,4 +99,4 @@ It depends entirely on your policy, and we can't promise anything. What we can d
 
 ### Where do I start?
 
-Get the animal out first. See our [North Sydney raccoon page](/ns/north-sydney/raccoon-removal). We cover the [Greater Sydney area](/ns/greater-sydney-area), and our [restoration service](/services/restoration) page explains the work. For the town overview, visit [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal).
+Get the animal out first. See our [North Sydney raccoon page](/ns/north-sydney/raccoon-removal). We cover the [Greater Sydney area](/ns/greater-sydney-area), and our restoration service page explains the work. For the town overview, visit [North Sydney wildlife removal](/ns/north-sydney-wildlife-removal).

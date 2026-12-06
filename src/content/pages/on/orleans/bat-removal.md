@@ -44,8 +44,6 @@ Bat droppings that build up in an attic can also grow a fungus that causes histo
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) page describes the method.
-
 ### 1. Watch and identify
 
 We inspect the house and, when it helps, do a dusk watch to see exactly where the bats come out. We work out which species is present, because that decides what's allowed and when.

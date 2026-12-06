@@ -86,7 +86,7 @@ Once we know the animal is out, usually within the same visit or the next one. I
 
 The damage pattern tells us. Torn and pulled pieces point to raccoons. Neat gnawed edges point to squirrels. See [Burlington squirrel removal](/on/burlington/squirrel-removal) and [birds in Burlington vents](/on/burlington/bird-removal).
 
-Our [roofing service](/services/roofing) page covers our general approach, and we work across the [Greater Hamilton Area](/on/greater-hamilton-area).
+Our roofing service page covers our general approach, and we work across the [Greater Hamilton Area](/on/greater-hamilton-area).
 
 ## Book a roof inspection
 

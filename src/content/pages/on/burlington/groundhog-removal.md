@@ -43,7 +43,7 @@ That calendar sets the timing:
 
 ## Our groundhog removal process
 
-The general approach is on our [groundhog removal service](/services/groundhog-removal) page. In Burlington, the steps are usually these.
+In Burlington, the steps are usually these.
 
 ### 1. Map the burrow
 

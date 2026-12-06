@@ -65,7 +65,7 @@ On health, squirrels aren't a rabies concern here. BC's rabies reservoir is bats
 
 ## How we get squirrels out
 
-More detail is on our [squirrel removal service](/services/squirrel-removal) page. Here's the Vancouver version.
+Here's the Vancouver version.
 
 ### 1. Find every opening
 

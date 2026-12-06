@@ -99,4 +99,4 @@ Urine soaks into wood, drywall and old insulation. Humidity brings the odour bac
 
 It looks like small, light, grey-brown or gold pebbles. If you see it, leave it alone. We'll check before any work starts.
 
-We work across the [greater Brandon area](/mb/greater-brandon-area). See our [restoration service page](/services/restoration).
+We work across the [greater Brandon area](/mb/greater-brandon-area).

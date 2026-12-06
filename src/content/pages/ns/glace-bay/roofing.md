@@ -98,4 +98,4 @@ Small repairs and temporary closures can happen on mild winter days. Bigger shin
 
 Yes, if it's not in use. It's one of the most common raccoon entries in older Glace Bay homes.
 
-If squirrels are behind the damage, see our [Glace Bay squirrel page](/ns/glace-bay/squirrel-removal). For the town overview, see our [Glace Bay wildlife removal page](/ns/glace-bay-wildlife-removal). We work across the [Greater Sydney area](/ns/greater-sydney-area), and our [roofing repair service](/services/roofing) covers the work in general.
+If squirrels are behind the damage, see our [Glace Bay squirrel page](/ns/glace-bay/squirrel-removal). For the town overview, see our [Glace Bay wildlife removal page](/ns/glace-bay-wildlife-removal). We work across the [Greater Sydney area](/ns/greater-sydney-area), and our roofing repair service covers the work in general.

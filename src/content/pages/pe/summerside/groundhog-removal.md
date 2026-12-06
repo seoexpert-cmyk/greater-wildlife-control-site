@@ -57,7 +57,7 @@ Where you live in the city changes the list. In the Old Downtown, lots are small
 
 ## Our plan for a Summerside digger
 
-Where groundhogs are part of the local wildlife, our [groundhog removal service](/services/groundhog-removal) page covers the work. In Summerside the steps are the same in spirit, aimed at the real animal.
+In Summerside the steps are the same in spirit, aimed at the real animal.
 
 ### 1. Identify the digger
 

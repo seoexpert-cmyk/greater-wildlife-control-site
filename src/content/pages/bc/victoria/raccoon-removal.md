@@ -57,7 +57,7 @@ The bigger concern in a Victoria attic is the droppings. The BC SPCA warns that 
 
 ## How we get raccoons out of a Victoria house
 
-The [raccoon removal service](/services/raccoon-removal) page explains our general method. On a heritage house in Victoria, it goes like this.
+On a heritage house in Victoria, it goes like this.
 
 ### 1. Inspect the whole roofline and crawl space
 

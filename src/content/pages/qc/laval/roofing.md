@@ -86,7 +86,7 @@ Often, yes. Soffit, vent guards and fascia can be done on most winter days if th
 
 ### Do you replace whole roofs?
 
-No. We repair and reinforce animal damage. See our [roofing service page](/services/roofing) for what's included.
+No. We repair and reinforce animal damage.
 
 ### Which animal usually causes this?
 

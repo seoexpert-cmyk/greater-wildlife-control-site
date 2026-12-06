@@ -57,7 +57,7 @@ Health risks depend on the animal. Rat droppings and urine can spread disease, a
 
 ## How we handle burrowing animals
 
-Our [groundhog removal service](/services/groundhog-removal) page describes the burrow work we do in other cities. In Vancouver, the same skills go to different animals.
+In Vancouver, the same skills go to different animals.
 
 ### 1. Identify the animal
 

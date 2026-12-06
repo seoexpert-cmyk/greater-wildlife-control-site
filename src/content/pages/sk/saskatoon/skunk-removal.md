@@ -49,7 +49,7 @@ Skunks also like the edges of green space. Houses that back onto the riverbank t
 
 ## How we get a skunk out
 
-There's an overview on our [skunk removal service](/services/skunk-removal) page. On a Saskatoon job it looks like this.
+On a Saskatoon job it looks like this.
 
 ### 1. Find every opening
 

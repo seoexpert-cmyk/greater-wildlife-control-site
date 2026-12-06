@@ -101,4 +101,4 @@ Yes. Spilled seed under a feeder is easy food. If you have rats, take feeders do
 
 ### Do you handle bigger animals too?
 
-Yes. See our [Quispamsis wildlife removal page](/nb/quispamsis-wildlife-removal) and, for skunks digging up the lawn, our [Quispamsis skunk page](/nb/quispamsis/skunk-removal). The full approach is on the [pest control service page](/services/pest-control), and we cover the [Greater Saint John area](/nb/greater-saint-john-area).
+Yes. See our [Quispamsis wildlife removal page](/nb/quispamsis-wildlife-removal) and, for skunks digging up the lawn, our [Quispamsis skunk page](/nb/quispamsis/skunk-removal). The full approach is on the pest control service page, and we cover the [Greater Saint John area](/nb/greater-saint-john-area).

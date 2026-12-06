@@ -94,4 +94,4 @@ A small cleanup can be done in a day. A full insulation removal and replacement 
 
 The steps are the same, but older homes with plaster ceilings or board-sheathed attics need more care. The [Toronto raccoon removal](/on/toronto/raccoon-removal) page shows how we handle older attics in the city next door.
 
-Read more about our [restoration service](/services/restoration) or see the rest of our [Greater Toronto Area](/on/greater-toronto-area) coverage.
+Read more about our restoration service or see the rest of our [Greater Toronto Area](/on/greater-toronto-area) coverage.

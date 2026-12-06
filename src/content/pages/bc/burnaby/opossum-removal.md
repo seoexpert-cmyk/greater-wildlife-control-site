@@ -63,7 +63,7 @@ Rabies is very rare in opossums. In BC, the BC Centre for Disease Control says b
 
 ## How we get an opossum out
 
-The general method is on our [opossum removal service](/services/opossum-removal) page. In Burnaby, it goes like this.
+In Burnaby, it goes like this.
 
 ### 1. Confirm the animal
 

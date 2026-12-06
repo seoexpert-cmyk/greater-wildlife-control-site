@@ -45,7 +45,7 @@ The calendar is just as important as the building. Bats return to summer roosts 
 
 ## How I exclude bats
 
-The [bat removal service](/services/bat-removal) page covers our general method. Applied to a Brandon home, it runs in five stages.
+Applied to a Brandon home, it runs in five stages.
 
 ### 1. Find the exits
 

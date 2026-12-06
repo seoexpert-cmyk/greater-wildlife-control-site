@@ -54,7 +54,7 @@ This is the part of bird removal where homeowners most often get caught out.
 
 ## How we handle a bird problem
 
-There's more about our approach on the [bird removal service](/services/bird-removal) page. On a Beauport house, it goes like this.
+On a Beauport house, it goes like this.
 
 ### 1. Identify the bird
 

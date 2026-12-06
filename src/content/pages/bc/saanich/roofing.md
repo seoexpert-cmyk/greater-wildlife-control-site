@@ -91,4 +91,4 @@ No. Grey squirrels are invasive, and on Vancouver Island releasing an animal mor
 
 The province says native red squirrels are about half the size of greys, olive-brown to rusty red, with a white eye ring. Red squirrels are protected, so we confirm the species first.
 
-For the eviction side, see our [Saanich squirrel removal](/bc/saanich/squirrel-removal) page. We fix wildlife damage to roofs throughout the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [roofing service](/services/roofing), or visit our [Saanich wildlife removal](/bc/saanich-wildlife-removal) page.
+For the eviction side, see our [Saanich squirrel removal](/bc/saanich/squirrel-removal) page. We fix wildlife damage to roofs throughout the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our roofing service, or visit our [Saanich wildlife removal](/bc/saanich-wildlife-removal) page.

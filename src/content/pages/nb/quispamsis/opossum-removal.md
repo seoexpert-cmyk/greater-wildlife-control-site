@@ -61,7 +61,7 @@ A trail camera is the easiest way to settle the question. Point it at the gap un
 
 ## How we deal with the real animal
 
-You can read the general approach on our [opossum removal service page](/services/opossum-removal). In Quispamsis, it always starts with identification.
+In Quispamsis, it always starts with identification.
 
 ### 1. Confirm the species
 

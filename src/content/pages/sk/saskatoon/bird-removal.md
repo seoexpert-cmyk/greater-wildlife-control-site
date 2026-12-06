@@ -52,7 +52,7 @@ Bird nests and droppings aren't just a mess.
 
 ## How we deal with problem birds
 
-Our [bird removal service](/services/bird-removal) page has more on the methods. Here's the process in Saskatoon.
+Here's the process in Saskatoon.
 
 ### 1. Identify the bird and check the nest
 

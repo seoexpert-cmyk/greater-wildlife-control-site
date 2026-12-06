@@ -83,4 +83,4 @@ We repair wildlife damage on them, including trim, flashing and dormer joints. L
 
 No. We fix animal damage and prevent it from happening again.
 
-For the animals behind the damage, see our [Saint John bird removal page](/nb/saint-john/bird-removal). The full scope is on the [roofing service page](/services/roofing), and we work throughout the [Greater Saint John area](/nb/greater-saint-john-area).
+For the animals behind the damage, see our [Saint John bird removal page](/nb/saint-john/bird-removal). The full scope is on the roofing service page, and we work throughout the [Greater Saint John area](/nb/greater-saint-john-area).

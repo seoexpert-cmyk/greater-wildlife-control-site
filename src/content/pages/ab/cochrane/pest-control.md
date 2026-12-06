@@ -87,4 +87,4 @@ Sheds near grass, brush or fields are a natural shelter for deer mice. Sealing g
 
 Early spring is easiest, when a queen is just starting a nest. By late summer, a colony is large and defensive.
 
-We cover Cochrane and the wider [greater Calgary area](/ab/greater-calgary-area). Our [pest control service page](/services/pest-control) explains our approach.
+We cover Cochrane and the wider [greater Calgary area](/ab/greater-calgary-area).

@@ -95,4 +95,4 @@ Swallows and their active nests are protected under the Migratory Birds Conventi
 
 ### Do you come out to Kensington?
 
-Yes. We cover the [Greater Summerside area](/pe/greater-summerside-area), including Kensington and the farms around it. See our [wildlife control service page](/services/wildlife-control) for more.
+Yes. We cover the [Greater Summerside area](/pe/greater-summerside-area), including Kensington and the farms around it. See our [wildlife control service page](/pe/kensington-wildlife-removal) for more.

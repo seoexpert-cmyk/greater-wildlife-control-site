@@ -47,7 +47,7 @@ There's a health side too. Squirrels can bring fleas, mites and ticks into an at
 
 ## How we get squirrels out of a Saanich attic
 
-You can read more about our general approach on our [squirrel removal service](/services/squirrel-removal) page. On a Saanich job it goes like this.
+On a Saanich job it goes like this.
 
 ### 1. Identify the squirrel and find every hole
 

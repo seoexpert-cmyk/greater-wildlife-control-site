@@ -57,7 +57,7 @@ As for the law, Ontario lets a property owner, or someone acting for them, deal 
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) page covers the approach. On an Orléans job, it goes like this.
+On an Orléans job, it goes like this.
 
 ### 1. Inspect the roof and attic
 

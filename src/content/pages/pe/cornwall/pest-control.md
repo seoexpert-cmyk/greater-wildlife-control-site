@@ -95,4 +95,4 @@ No. They don't bite or breed indoors. They're just a nuisance, and sealing in la
 
 ### Do you handle wildlife too?
 
-Yes. See our [Cornwall wildlife removal page](/pe/cornwall-wildlife-removal) and our [Cornwall squirrel page](/pe/cornwall/squirrel-removal). Our [pest control service](/services/pest-control) explains the full approach, and we serve the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Yes. See our [Cornwall wildlife removal page](/pe/cornwall-wildlife-removal) and our [Cornwall squirrel page](/pe/cornwall/squirrel-removal). Our pest control service explains the full approach, and we serve the [Greater Charlottetown area](/pe/greater-charlottetown-area).

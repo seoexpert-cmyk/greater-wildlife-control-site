@@ -84,7 +84,7 @@ You can put a temporary cover over an obvious hole once you're sure nothing is i
 
 ### Do you re-roof?
 
-No. We repair animal damage and reinforce the roof against it. See our [roofing service](/services/roofing) for details.
+No. We repair animal damage and reinforce the roof against it.
 
 ### What usually causes the damage?
 

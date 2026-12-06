@@ -61,7 +61,7 @@ The confusion is understandable. Many of the people who've moved to Cornwall in 
 
 ## How we handle a digging animal
 
-Our [groundhog removal service](/services/groundhog-removal) page explains our approach where groundhogs do live. In Cornwall, we follow the animal that's actually there.
+In Cornwall, we follow the animal that's actually there.
 
 ### 1. Identify it
 

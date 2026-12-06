@@ -101,4 +101,4 @@ Red squirrels in Newfoundland are managed under provincial wildlife rules, and t
 
 ### Do you cover the area around Massey Drive?
 
-Yes, the whole [Greater Corner Brook area](/nl/greater-corner-brook-area). Our [wildlife control service](/services/wildlife-control) page explains how we work, and our [Massey Drive wildlife removal page](/nl/massey-drive-wildlife-removal) has the town overview.
+Yes, the whole [Greater Corner Brook area](/nl/greater-corner-brook-area). Our [wildlife control service](/nl/massey-drive-wildlife-removal) page explains how we work, and our [Massey Drive wildlife removal page](/nl/massey-drive-wildlife-removal) has the town overview.

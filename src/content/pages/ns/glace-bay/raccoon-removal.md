@@ -59,7 +59,7 @@ We don't rely on trapping and moving raccoons. A mother taken in spring leaves h
 
 ## How we remove raccoons from Glace Bay homes
 
-Our [raccoon removal service](/services/raccoon-removal) covers the general method. On a Glace Bay home, it goes like this.
+On a Glace Bay home, it goes like this.
 
 ### 1. Inspect the house and outbuildings
 

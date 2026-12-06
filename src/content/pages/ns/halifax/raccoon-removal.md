@@ -53,7 +53,7 @@ The bigger everyday risk is raccoon roundworm. The province warns that raccoon d
 
 ## How we get raccoons out of Halifax homes
 
-Our [raccoon removal service](/services/raccoon-removal) page explains the method in general. On the peninsula, a job looks like this.
+On the peninsula, a job looks like this.
 
 ### 1. Walk the roof and the attic
 

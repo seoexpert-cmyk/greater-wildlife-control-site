@@ -95,4 +95,4 @@ Under the Residential Property Standards By-Law, two, or three on lots over 465 
 
 ### Is it a pest or something bigger?
 
-If you're hearing scampering in the attic, it may be a red squirrel. See our [St. John's squirrel page](/nl/st-johns/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [pest control service](/services/pest-control) explains our approach. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal).
+If you're hearing scampering in the attic, it may be a red squirrel. See our [St. John's squirrel page](/nl/st-johns/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our pest control service explains our approach. For the city overview, see [St. John's wildlife removal](/nl/st-johns-wildlife-removal).

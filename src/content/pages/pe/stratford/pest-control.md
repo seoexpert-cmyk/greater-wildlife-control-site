@@ -95,4 +95,4 @@ The Town says it doesn't remove nuisance animals, including rats, and points res
 
 ### Do you handle larger animals too?
 
-Yes. See our [Stratford wildlife removal page](/pe/stratford-wildlife-removal) and, for attic noises, our [Stratford squirrel page](/pe/stratford/squirrel-removal). How we approach insects and rodents is laid out on our [pest control service page](/services/pest-control), and we work throughout the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Yes. See our [Stratford wildlife removal page](/pe/stratford-wildlife-removal) and, for attic noises, our [Stratford squirrel page](/pe/stratford/squirrel-removal). How we approach insects and rodents is laid out on our pest control service page, and we work throughout the [Greater Charlottetown area](/pe/greater-charlottetown-area).

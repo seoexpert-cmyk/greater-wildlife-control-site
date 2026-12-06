@@ -61,8 +61,6 @@ Once it's empty, we close the gap with half-inch hardware cloth, buried and bent
 
 If a skunk sprayed under the house, we treat the area with an odour neutralizer and clear out soiled bedding.
 
-More detail on each step is on our [skunk removal service](/services/skunk-removal) page.
-
 ## Winter skunks in Airdrie
 
 People are surprised to see a skunk in January. Alberta says skunks don't truly hibernate. They're inactive through the coldest months and often den together for warmth, but they come out on milder days. With chinooks bringing warm spells to this part of Alberta, a skunk can be up and about in the middle of winter.

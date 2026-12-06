@@ -55,7 +55,7 @@ Rabies is a different story here than back east. The BC Centre for Disease Contr
 
 ## How we get raccoons out of a Richmond home
 
-There's an overview on our [raccoon removal service page](/services/raccoon-removal). This is how it runs here.
+This is how it runs here.
 
 ### 1. Inspect the house and the outbuildings
 

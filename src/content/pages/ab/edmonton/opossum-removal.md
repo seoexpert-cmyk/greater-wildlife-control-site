@@ -78,4 +78,4 @@ Droppings, bedding and any spray residue are cleaned out and the area is treated
 
 ## Book an Edmonton wildlife inspection
 
-Whether the mystery animal is in a shed in Mill Woods or under a deck near the Whitemud ravine, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you what it really is before deciding how to move it. See how our [opossum removal service](/services/opossum-removal) works where opossums do live. If your suspect turns out to be the rare Edmonton raccoon, our [Toronto raccoon page](/on/toronto/raccoon-removal) shows what the same animal looks like in a city full of them.
+Whether the mystery animal is in a shed in Mill Woods or under a deck near the Whitemud ravine, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you what it really is before deciding how to move it. If your suspect turns out to be the rare Edmonton raccoon, our [Toronto raccoon page](/on/toronto/raccoon-removal) shows what the same animal looks like in a city full of them.

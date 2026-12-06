@@ -63,7 +63,7 @@ Abandoned burrows bring their own problem. Nova Scotia's nuisance skunk page not
 
 ## How we get a groundhog out
 
-Our [groundhog removal service](/services/groundhog-removal) page outlines our method in general. In Dartmouth, we follow these steps.
+In Dartmouth, we follow these steps.
 
 ### 1. Find every entrance
 

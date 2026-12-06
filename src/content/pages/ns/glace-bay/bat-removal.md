@@ -51,7 +51,7 @@ It also means timing. We don't exclude bats while pups are too young to fly. A m
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) uses one-way exclusion.
+Our bat removal service uses one-way exclusion.
 
 ### 1. Inspect and observe
 

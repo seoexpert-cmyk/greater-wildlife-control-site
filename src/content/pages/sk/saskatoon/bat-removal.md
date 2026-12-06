@@ -54,8 +54,6 @@ The Government of Saskatchewan says rabies in this province is found most often 
 
 ## How we exclude bats
 
-Our [bat removal service](/services/bat-removal) page has more on the method.
-
 ### 1. Inspect and watch the exit
 
 I go over the roof, gables, soffits, chimney flashing, siding joints and attic. Then I do an evening watch to see exactly where the bats come out. On older homes in Nutana, Varsity View or Riversdale, there are often several small gaps along the trim and around the chimney.

@@ -53,7 +53,7 @@ And never reach into a burrow. You don't know who's home, and a cornered rat or 
 
 ## How we handle burrowing animals in Saanich
 
-Our general approach is on the [groundhog removal service](/services/groundhog-removal) page. On the Island, the same approach works for whatever's actually digging.
+On the Island, the same approach works for whatever's actually digging.
 
 ### 1. Identify the digger
 

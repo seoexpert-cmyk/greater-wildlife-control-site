@@ -89,4 +89,4 @@ For a small amount, follow Alberta's bleach method. For a heavy infestation or a
 
 Yes. Alberta names sheds, barns, cabins and other outbuildings as the places where hantavirus exposure is most likely, so we follow the same wet-cleaning method there: ventilate, soak, wipe up and bag, never sweep.
 
-If squirrels caused the damage, see our [Sherwood Park squirrel removal page](/ab/sherwood-park/squirrel-removal). Sherwood Park is part of our [greater Edmonton area](/ab/greater-edmonton-area) coverage, and the [restoration service page](/services/restoration) explains the full process.
+If squirrels caused the damage, see our [Sherwood Park squirrel removal page](/ab/sherwood-park/squirrel-removal). Sherwood Park is part of our [greater Edmonton area](/ab/greater-edmonton-area) coverage, and the restoration service page explains the full process.

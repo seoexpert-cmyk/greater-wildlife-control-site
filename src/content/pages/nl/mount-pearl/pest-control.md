@@ -101,4 +101,4 @@ Rats live along river banks and travel along fences, hedges and storm drains. Ho
 
 ### What about something bigger in the attic?
 
-That may be a red squirrel. See our [Mount Pearl squirrel page](/nl/mount-pearl/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [pest control service](/services/pest-control) explains the approach. For the city overview, visit [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).
+That may be a red squirrel. See our [Mount Pearl squirrel page](/nl/mount-pearl/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our pest control service explains the approach. For the city overview, visit [Mount Pearl wildlife removal](/nl/mount-pearl-wildlife-removal).

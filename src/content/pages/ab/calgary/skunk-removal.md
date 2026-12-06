@@ -78,4 +78,4 @@ If there's been spraying, we treat the soil and any affected surfaces with an en
 
 ## Book a Calgary skunk inspection
 
-Whether it's under a back step in the northeast or a new deck in the deep south, and anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll confirm the den, keep any young with their mother, and screen it shut. Read how our [skunk removal service](/services/skunk-removal) works. If you're hearing heavier noise up in the roof instead, our [Toronto raccoon page](/on/toronto/raccoon-removal) explains how a larger animal sounds.
+Whether it's under a back step in the northeast or a new deck in the deep south, and anywhere else in the [Greater Calgary Area](/ab/greater-calgary-area), we'll confirm the den, keep any young with their mother, and screen it shut. If you're hearing heavier noise up in the roof instead, our [Toronto raccoon page](/on/toronto/raccoon-removal) explains how a larger animal sounds.

@@ -93,4 +93,4 @@ We use one-way doors and check for activity before restoration starts. If anythi
 
 ### What if I still hear noises?
 
-Start with our [Quispamsis squirrel removal page](/nb/quispamsis/squirrel-removal) or our [Quispamsis bat page](/nb/quispamsis/bat-removal). Our [restoration service](/services/restoration) explains the full process, and we work throughout the [Greater Saint John area](/nb/greater-saint-john-area).
+Start with our [Quispamsis squirrel removal page](/nb/quispamsis/squirrel-removal) or our [Quispamsis bat page](/nb/quispamsis/bat-removal). Our restoration service explains the full process, and we work throughout the [Greater Saint John area](/nb/greater-saint-john-area).

@@ -59,7 +59,7 @@ Raccoon rabies and raccoon roundworm aren't concerns in Paradise, since there ar
 
 ## How we deal with what's really there
 
-The general method is on our [raccoon removal service](/services/raccoon-removal) page. In Paradise, it works like this.
+In Paradise, it works like this.
 
 ### 1. Identify the animal
 

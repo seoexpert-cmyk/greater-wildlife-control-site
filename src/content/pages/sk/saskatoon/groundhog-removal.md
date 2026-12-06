@@ -49,8 +49,6 @@ Saskatoon sits on open prairie and parkland, with a river valley running through
 
 ## How we deal with Saskatoon gophers
 
-Our [groundhog removal service](/services/groundhog-removal) page covers the overall approach.
-
 ### 1. Identify the animal
 
 I look at the holes, the soil, the tracks and when the activity happens. Getting the animal right decides everything that follows.

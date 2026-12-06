@@ -67,7 +67,7 @@ Bats are much quieter than squirrels or raccoons. If you're hearing loud running
 
 ## How we get bats out
 
-There's more detail on our [bat exclusion service](/services/bat-removal) page. In Stoney Creek, it works like this.
+In Stoney Creek, it works like this.
 
 ### 1. Dusk watch and inspection
 

@@ -49,8 +49,6 @@ That matters for removal. A mother with a pouch full of young or babies clinging
 
 ## How we handle an opossum
 
-More detail on the general approach is on our [opossum removal service](/services/opossum-removal) page.
-
 ### 1. Confirm it's an opossum
 
 A hole under a deck can belong to a skunk, a groundhog, a raccoon or an opossum. We look at tracks, the size of the hole, the nesting material and, when needed, use a camera to confirm.

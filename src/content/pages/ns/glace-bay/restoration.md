@@ -99,4 +99,4 @@ Not if the ventilation is right. That's why we restore soffit and roof venting a
 
 ### Where do I start?
 
-Get the animal out first. See our [Glace Bay raccoon removal page](/ns/glace-bay/raccoon-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), our [restoration service](/services/restoration) page explains the work, and our [Glace Bay wildlife removal page](/ns/glace-bay-wildlife-removal) has the town overview.
+Get the animal out first. See our [Glace Bay raccoon removal page](/ns/glace-bay/raccoon-removal). We cover the whole [Greater Sydney area](/ns/greater-sydney-area), our restoration service page explains the work, and our [Glace Bay wildlife removal page](/ns/glace-bay-wildlife-removal) has the town overview.

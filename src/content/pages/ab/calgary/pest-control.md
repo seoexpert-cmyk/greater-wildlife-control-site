@@ -91,4 +91,4 @@ Nests grow all summer and peak in late summer, when wasps get pushy around food.
 
 Those are almost certainly cluster flies that crawled into the walls in fall. Chinook warmth wakes them up. Sealing gaps in late summer is the long-term fix.
 
-More on our approach is on the [pest control service page](/services/pest-control). We also work across the [greater Calgary area](/ab/greater-calgary-area), and our [Calgary wildlife removal page](/ab/calgary-wildlife-removal) covers the bigger animals.
+We also work across the [greater Calgary area](/ab/greater-calgary-area), and our [Calgary wildlife removal page](/ab/calgary-wildlife-removal) covers the bigger animals.

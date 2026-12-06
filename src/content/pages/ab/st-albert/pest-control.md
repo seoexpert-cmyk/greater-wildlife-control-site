@@ -93,4 +93,4 @@ No. Alberta has no moles. A kidney-shaped mound with the hole plugged is a north
 
 Almost certainly not. Muskrats live along the Sturgeon River, around Big Lake and in stormwater ponds, and they're often seen swimming. If it was on land near buildings or garbage and had a long, bare tail, take a photo and report it.
 
-We serve St. Albert and the [greater Edmonton area](/ab/greater-edmonton-area). The [pest control service page](/services/pest-control) has more on how we work.
+We serve St. Albert and the [greater Edmonton area](/ab/greater-edmonton-area).

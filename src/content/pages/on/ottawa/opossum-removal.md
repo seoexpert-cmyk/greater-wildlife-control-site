@@ -51,8 +51,6 @@ So from late winter to early fall, a female under your deck may be carrying youn
 
 ## How we move an opossum out
 
-Read more about our approach on the [opossum removal service](/services/opossum-removal) page.
-
 ### 1. Confirm the animal
 
 Before anything else, we make sure it's actually an opossum. Tracks, photos and droppings tell us whether we're dealing with an opossum, a raccoon or a skunk, and each one needs a different plan. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page covers how raccoons use the same deck and porch spaces.

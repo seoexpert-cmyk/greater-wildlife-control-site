@@ -63,7 +63,7 @@ And don't leave food out to tempt it away. Feeding wildlife is exactly what the 
 
 ## How we deal with the smell and its source
 
-There's more on the general approach on our [skunk removal service](/services/skunk-removal) page. In Mount Pearl, it goes like this.
+In Mount Pearl, it goes like this.
 
 ### 1. Follow the smell
 

@@ -53,8 +53,6 @@ Timing matters as well. Red squirrels stay active all winter, and a warm attic b
 
 ## How I get squirrels out
 
-The general approach is on our [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Inspect the whole house
 
 I check the roofline, vents, soffits, chimney and any garage, and note which trees and wires give squirrels a route.

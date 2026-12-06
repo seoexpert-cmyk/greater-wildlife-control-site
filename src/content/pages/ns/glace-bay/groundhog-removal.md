@@ -65,7 +65,7 @@ Finally, keep children and pets away from any hole until it's identified. Even a
 
 ## How we handle the real digger
 
-Our [groundhog removal service](/services/groundhog-removal) describes how we work where groundhogs live. In Glace Bay, we deal with the animal that's actually there.
+Our groundhog removal service describes how we work where groundhogs live. In Glace Bay, we deal with the animal that's actually there.
 
 ### 1. Identify the cause
 

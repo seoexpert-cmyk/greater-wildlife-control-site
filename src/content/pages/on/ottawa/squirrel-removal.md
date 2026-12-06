@@ -47,7 +47,7 @@ If a squirrel ends up stuck in a bathroom fan duct or a chimney, don't panic. On
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) uses the same approach in every neighbourhood.
+Our squirrel removal service uses the same approach in every neighbourhood.
 
 ### 1. Inspect the roof and attic
 

@@ -53,7 +53,7 @@ We clean droppings with respirators and wet methods so the dust doesn't go airbo
 
 ## How we deal with birds on a Victoria building
 
-The [bird removal service](/services/bird-removal) page covers our general methods. On a Victoria job, it looks like this.
+On a Victoria job, it looks like this.
 
 ### 1. Identify the species and check for nests
 

@@ -92,4 +92,4 @@ There's no established skunk population on Vancouver Island. If you smell someth
 
 No. On Vancouver Island, releasing an animal more than 1 km from where it was caught needs prior approval from a conservation officer. Eviction and exclusion are the way to go.
 
-We serve Victoria and the [Greater Victoria area](/bc/greater-victoria-area). Read about our [wildlife control service](/services/wildlife-control), or see our [Victoria squirrel removal](/bc/victoria/squirrel-removal) page if the noise is in the daytime.
+We serve Victoria and the [Greater Victoria area](/bc/greater-victoria-area). Read about our [wildlife control service](/bc/victoria-wildlife-removal), or see our [Victoria squirrel removal](/bc/victoria/squirrel-removal) page if the noise is in the daytime.

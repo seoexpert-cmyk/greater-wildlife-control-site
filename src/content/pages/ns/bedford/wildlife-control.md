@@ -99,4 +99,4 @@ New houses still have soft vents and gaps at the roof edge, and in Bedford they'
 
 ### Do you cover all of Bedford?
 
-Yes, and the rest of the [Greater Halifax area](/ns/greater-halifax-area). See our [wildlife control service](/services/wildlife-control) page for the general approach.
+Yes, and the rest of the [Greater Halifax area](/ns/greater-halifax-area). See our [wildlife control service](/ns/bedford-wildlife-removal) page for the general approach.

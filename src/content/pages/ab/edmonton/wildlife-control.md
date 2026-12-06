@@ -91,4 +91,4 @@ Yes, in small numbers. They've been reported in a few southside ravines and neig
 
 Magpies aren't protected by the federal bird act. We focus on removing what attracts them and blocking nest sites. Removing one bird without fixing the attraction just makes room for another.
 
-We work across the [greater Edmonton area](/ab/greater-edmonton-area). For more on our approach, see our [wildlife control service page](/services/wildlife-control).
+We work across the [greater Edmonton area](/ab/greater-edmonton-area). For more on our approach, see our [wildlife control service page](/ab/edmonton-wildlife-removal).

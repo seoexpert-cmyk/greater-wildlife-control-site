@@ -103,4 +103,4 @@ Foxes usually avoid people, but a fox that's been fed can become bold. Keep kids
 
 ### Do you cover nearby areas?
 
-Yes, the whole [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/services/wildlife-control) page explains how we work.
+Yes, the whole [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/nl/paradise-wildlife-removal) page explains how we work.

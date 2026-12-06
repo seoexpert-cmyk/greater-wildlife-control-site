@@ -63,7 +63,7 @@ Fresh snow makes identification easier than in any other season. Hare tracks are
 
 ## How we deal with the real culprit
 
-Our general [groundhog removal service](/services/groundhog-removal) page outlines our approach. In Massey Drive, it goes like this.
+In Massey Drive, it goes like this.
 
 ### 1. Identify the animal
 

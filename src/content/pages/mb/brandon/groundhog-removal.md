@@ -49,7 +49,7 @@ A woodchuck burrow has a main entrance with a big fan of dirt, one or more spyho
 
 ## How I handle burrowing animals
 
-Our [groundhog removal service](/services/groundhog-removal) page explains the general approach. In Brandon, it works like this.
+In Brandon, it works like this.
 
 ### 1. Identify the animal
 

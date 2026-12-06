@@ -85,4 +85,4 @@ For a few droppings, carefully follow public health advice: ventilate, wear glov
 
 ### What if mice are still getting in?
 
-Start with our [Cornwall pest control page](/pe/cornwall/pest-control) or, for larger animals, the [Cornwall raccoon page](/pe/cornwall/raccoon-removal). Our [restoration service](/services/restoration) explains the process, and we work across the [Greater Charlottetown area](/pe/greater-charlottetown-area).
+Start with our [Cornwall pest control page](/pe/cornwall/pest-control) or, for larger animals, the [Cornwall raccoon page](/pe/cornwall/raccoon-removal). Our restoration service explains the process, and we work across the [Greater Charlottetown area](/pe/greater-charlottetown-area).

@@ -61,8 +61,6 @@ Once it's empty, we close the gap with half-inch hardware cloth, buried and bent
 
 We treat any spray under the shed or house with a neutralizer and remove soiled bedding.
 
-Our [skunk removal service](/services/skunk-removal) page has more detail on each step.
-
 ## Skunks in winter
 
 Alberta says skunks don't truly hibernate. They're inactive through the coldest weather, often denning together for warmth. Females and young tend to settle in at around freezing, while males can stay active down to about minus 10. Chinooks bring warm spells to southwestern Alberta, and on a mild day a skunk can come out of its den in the middle of winter.

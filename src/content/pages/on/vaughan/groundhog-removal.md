@@ -90,4 +90,4 @@ We close the burrow and dig a trench along the base of the porch, deck or shed. 
 
 ## Fresh dirt by the porch? Let's take a look
 
-If a groundhog has moved in under your porch, deck or shed, call Greater Wildlife Control and we'll book an inspection. We'll check the calendar, walk it out and screen the structure so it stays out. We work across Vaughan and the [Greater Toronto Area](/on/greater-toronto-area). Find out more about our [groundhog removal service](/services/groundhog-removal), or see everything else we do on the [Vaughan wildlife removal page](/on/vaughan-wildlife-removal).
+If a groundhog has moved in under your porch, deck or shed, call Greater Wildlife Control and we'll book an inspection. We'll check the calendar, walk it out and screen the structure so it stays out. We work across Vaughan and the [Greater Toronto Area](/on/greater-toronto-area). Find out more about our groundhog removal service, or see everything else we do on the [Vaughan wildlife removal page](/on/vaughan-wildlife-removal).

@@ -53,8 +53,6 @@ This is the part that decides everything else.
 
 ## How we remove birds
 
-Our [bird removal service](/services/bird-removal) page covers our general approach.
-
 ### 1. Identify the bird
 
 We find out exactly which species is nesting. That tells us whether we can remove the nest now or need to wait.

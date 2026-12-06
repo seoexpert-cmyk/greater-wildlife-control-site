@@ -55,7 +55,7 @@ A word on health: red squirrels aren't a rabies concern the way foxes and bats a
 
 ## How we remove red squirrels
 
-The general process is on our [squirrel removal service](/services/squirrel-removal) page. In Mount Pearl, these are the steps.
+In Mount Pearl, these are the steps.
 
 ### 1. Inspect inside and out
 

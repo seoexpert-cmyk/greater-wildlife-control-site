@@ -97,4 +97,4 @@ Yes. Attic work isn't weather-dependent the way roof work is. If anything, winte
 
 ## Next steps
 
-If you're still hearing noises, start with our [Moncton raccoon page](/nb/moncton/raccoon-removal) to get the animal out first. Our [restoration service](/services/restoration) explains the full process, and we work across the [Greater Moncton area](/nb/greater-moncton-area).
+If you're still hearing noises, start with our [Moncton raccoon page](/nb/moncton/raccoon-removal) to get the animal out first. Our restoration service explains the full process, and we work across the [Greater Moncton area](/nb/greater-moncton-area).

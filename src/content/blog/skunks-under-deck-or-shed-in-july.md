@@ -53,4 +53,4 @@ A few other things help:
 - If the lawn is full of little holes, treat the grubs
 - Cover window wells
 
-For more on how we handle skunk jobs, see our [skunk removal service](/services/skunk-removal). In the GTA, our [Toronto skunk removal page](/on/toronto/skunk-removal) covers local rules, timing and costs.
+For more on how we handle skunk jobs, see our [skunk removal service](/on/toronto/skunk-removal). In the GTA, our [Toronto skunk removal page](/on/toronto/skunk-removal) covers local rules, timing and costs.

@@ -97,4 +97,4 @@ Not usually. Most new homes have small gaps at utility lines and garage corners.
 
 ### What about bigger animals?
 
-If you're hearing scampering in the attic, see our [Paradise squirrel page](/nl/paradise/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our [pest control service](/services/pest-control) explains the approach. For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal).
+If you're hearing scampering in the attic, see our [Paradise squirrel page](/nl/paradise/squirrel-removal). We cover the [Greater St. John's area](/nl/greater-st-johns-area), and our pest control service explains the approach. For the town overview, see [Paradise wildlife removal](/nl/paradise-wildlife-removal).

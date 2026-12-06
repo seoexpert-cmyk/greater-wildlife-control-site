@@ -53,7 +53,7 @@ Squirrels chew constantly, because their front teeth never stop growing. Once on
 
 ## How we remove squirrels
 
-Our [squirrel removal service](/services/squirrel-removal) page goes into more detail. A White City job usually runs like this.
+A White City job usually runs like this.
 
 ### 1. Trace the route in
 

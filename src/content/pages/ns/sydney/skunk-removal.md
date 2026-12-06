@@ -55,7 +55,7 @@ There's one more source of a strong smell that people sometimes blame on a skunk
 
 ## How we handle the real animal
 
-Our [skunk removal service](/services/skunk-removal) covers our method where skunks live. In Sydney, we deal with what's actually there.
+In Sydney, we deal with what's actually there.
 
 ### 1. Identify the source
 

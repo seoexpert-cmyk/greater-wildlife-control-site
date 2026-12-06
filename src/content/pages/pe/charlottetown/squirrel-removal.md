@@ -47,7 +47,7 @@ The timing of the noise tells you which squirrel it is. Red squirrels are busy f
 
 ## How we get squirrels out
 
-Our [squirrel removal service](/services/squirrel-removal) page goes into more detail. A typical Charlottetown job looks like this.
+A typical Charlottetown job looks like this.
 
 ### 1. Find every opening
 

@@ -78,4 +78,4 @@ Once it's empty, I cover the entrances and skirt the deck, shed or foundation wi
 
 ## Book an Edmonton groundhog inspection
 
-If you're on a ravine lot near the river valley or next to a berm on the edge of the city, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you whether it's a woodchuck or a gopher colony and plan the right fix. See how our [groundhog removal service](/services/groundhog-removal) works. Gophers are ground squirrels, but they behave nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).
+If you're on a ravine lot near the river valley or next to a berm on the edge of the city, anywhere in the [Greater Edmonton Area](/ab/greater-edmonton-area), I'll tell you whether it's a woodchuck or a gopher colony and plan the right fix. Gophers are ground squirrels, but they behave nothing like the tree squirrels on our [Toronto squirrel page](/on/toronto/squirrel-removal).

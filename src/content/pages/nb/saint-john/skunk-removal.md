@@ -10,8 +10,6 @@ Saint John is a rocky city. Rockwood Park alone is part of the Stonehammer UNESC
 
 On a hillside city full of old houses, there's no shortage of those. Porches on posts, steps built over open frames, sheds sitting on blocks, and decks on the downhill side of a sloping lot all leave a dry, sheltered gap at ground level. That's where most skunks I'm called about in Saint John are living.
 
-
-
 ## Where skunks settle in Saint John
 
 **Under porches and steps.** Many older homes in the North End, the South End and on the West Side have front or back porches raised on posts, with lattice or open framing underneath. Lattice breaks, gets pushed aside and never gets fixed. A skunk sees a ready-made den.
@@ -46,8 +44,6 @@ A skunk that's out in daylight, stumbling, circling or showing no fear of people
 **The law.** Skunks count as wildlife under New Brunswick's Fish and Wildlife Act. Trapping is the province's business, through the Department of Natural Resources and Energy Development, and a homeowner with a trap in mind should ask that department first. We skip the trap altogether. A one-way door lets the skunk leave and settle somewhere else in its own range.
 
 ## How we get skunks out
-
-Our [skunk removal service](/services/skunk-removal) page has the general method.
 
 ### 1. Find every opening
 

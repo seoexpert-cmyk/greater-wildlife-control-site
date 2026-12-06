@@ -67,7 +67,7 @@ European starlings, house sparrows and rock pigeons are the exceptions; the fede
 
 ## How we remove birds from Sydney buildings
 
-Our [bird removal service](/services/bird-removal) uses the same principles everywhere. In Sydney, the work goes like this.
+Our bird removal service uses the same principles everywhere. In Sydney, the work goes like this.
 
 ### 1. Identify the bird
 

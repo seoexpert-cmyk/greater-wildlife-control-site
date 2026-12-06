@@ -57,8 +57,6 @@ The bigger danger is often the nest itself. A dryer vent packed with straw traps
 
 ## How we handle a Richmond bird job
 
-There's an overview on our [bird removal service](/services/bird-removal) page.
-
 ### 1. Name the bird
 
 We identify the species and check whether the nest has eggs or young. That decides everything else.

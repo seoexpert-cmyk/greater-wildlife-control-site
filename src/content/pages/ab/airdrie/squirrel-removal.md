@@ -73,8 +73,6 @@ Once the attic is quiet, we remove the door and cover the opening with heavy har
 
 We pull out nesting material and cone debris, and replace insulation that's soiled or packed down.
 
-Our [squirrel removal service](/services/squirrel-removal) page explains each of these steps in more detail.
-
 ## Keeping squirrels off your Airdrie roof
 
 - **Trim back branches:** Alberta suggests keeping trees from growing within six feet of the house, so squirrels can't jump to the roof.

@@ -51,8 +51,6 @@ Mothballs, ammonia-soaked rags and ultrasonic devices are common home remedies f
 
 ## How we remove squirrels from Riverview homes
 
-The general process is outlined on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Find every gap
 
 Flying squirrels can use very small gaps, so a thorough inspection matters. I check every soffit corner, gable vent, roof vent, plumbing stack, roof joint and chimney. Then I inspect the attic for nests, droppings and runways.

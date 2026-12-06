@@ -65,7 +65,7 @@ If the signs don't settle it, a motion camera aimed at the den entrance for a ni
 
 ## How we handle the real animal
 
-Our [opossum removal service page](/services/opossum-removal) lays out the overall method. In Rothesay, the work looks like this.
+In Rothesay, the work looks like this.
 
 ### 1. Read the evidence
 

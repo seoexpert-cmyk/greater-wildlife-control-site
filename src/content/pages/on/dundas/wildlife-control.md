@@ -87,7 +87,7 @@ Opossums hiss and play dead but are rarely aggressive, and their low body temper
 
 ### Can you help a business on King Street?
 
-Yes. Commercial buildings get birds, bats and raccoons too, and we'll schedule around your hours. Our [wildlife control service](/services/wildlife-control) page has more on our approach.
+Yes. Commercial buildings get birds, bats and raccoons too, and we'll schedule around your hours. Our [wildlife control service](/on/dundas-wildlife-removal) page has more on our approach.
 
 ## Book a Dundas inspection
 

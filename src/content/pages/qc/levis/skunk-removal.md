@@ -51,7 +51,7 @@ One last word on the rules: the striped skunk isn't a pest you can poison. The p
 
 ## How we remove a skunk
 
-Our [skunk removal service](/services/skunk-removal) is built around getting the skunk out without leaving young behind. A typical Lévis job goes like this.
+Our skunk removal service is built around getting the skunk out without leaving young behind. A typical Lévis job goes like this.
 
 ### 1. Find every entrance
 

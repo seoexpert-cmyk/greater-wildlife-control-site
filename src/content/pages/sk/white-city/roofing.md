@@ -95,4 +95,4 @@ We repair animal-related damage and entry points. For full roof replacement afte
 
 They usually have to stay until May. We can seal other gaps and plan the exclusion.
 
-For bats in particular, see our [White City bat removal page](/sk/white-city/bat-removal). We serve the [greater Regina area](/sk/greater-regina-area); our [roofing service page](/services/roofing) has more.
+For bats in particular, see our [White City bat removal page](/sk/white-city/bat-removal). We serve the [greater Regina area](/sk/greater-regina-area); our roofing service page has more.

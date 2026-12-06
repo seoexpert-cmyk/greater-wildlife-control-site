@@ -47,7 +47,7 @@ This part matters more here than in some provinces, so I'll be direct about it.
 
 ## How we get raccoons out of Moncton homes
 
-We use the same order on every job. You can read the general version on our [raccoon removal service page](/services/raccoon-removal).
+We use the same order on every job.
 
 ### 1. Walk the roof and the attic
 

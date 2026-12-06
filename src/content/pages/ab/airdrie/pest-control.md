@@ -91,4 +91,4 @@ Those are cluster flies that crawled into the wall in fall. A warm day wakes the
 
 Yes. Underground nests are common here, often in old burrows. We handle them carefully, since disturbing one can bring out the whole colony.
 
-We serve homeowners across the [greater Calgary area](/ab/greater-calgary-area). Read more on our [pest control service page](/services/pest-control), or see our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal) for larger animals.
+We serve homeowners across the [greater Calgary area](/ab/greater-calgary-area). Read more on our pest control service page, or see our [Airdrie wildlife removal page](/ab/airdrie-wildlife-removal) for larger animals.

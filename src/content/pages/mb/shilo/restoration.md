@@ -113,4 +113,4 @@ Not always. If contamination is limited, we remove that section and blend in new
 
 Usually, yes, by removing soiled soil and material and treating the source. Masking sprays alone don't work.
 
-We work across the [greater Brandon area](/mb/greater-brandon-area). See our [restoration service page](/services/restoration).
+We work across the [greater Brandon area](/mb/greater-brandon-area).

@@ -91,4 +91,4 @@ The City says listing on the Register doesn't restrict an owner by itself. Desig
 
 No. We repair shakes damaged by animals. If the roof needs replacing, you need a roofer, and we can come back to fit guards.
 
-We repair animal damage to roofs across the [Greater Victoria area](/bc/greater-victoria-area). See our [roofing service](/services/roofing), or read our [Victoria squirrel removal](/bc/victoria/squirrel-removal) page if squirrels are the cause.
+We repair animal damage to roofs across the [Greater Victoria area](/bc/greater-victoria-area). See our roofing service, or read our [Victoria squirrel removal](/bc/victoria/squirrel-removal) page if squirrels are the cause.

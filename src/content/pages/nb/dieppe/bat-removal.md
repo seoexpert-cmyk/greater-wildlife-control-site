@@ -55,8 +55,6 @@ A shutter roost is usually smaller than an attic colony, but it can still be a m
 
 ## How we remove bats from Dieppe homes
 
-The full process is described on our [bat removal service page](/services/bat-removal).
-
 ### 1. Exit count and inspection
 
 We watch the house at dusk to see where bats leave, then inspect the entire exterior, including behind shutters, along trim and at the roof line.

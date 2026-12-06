@@ -63,8 +63,6 @@ On the law: under Ontario's rules, a skunk caught for damaging property has to b
 
 ## How we move skunks out
 
-There's more detail about our approach on our [skunk removal service](/services/skunk-removal) page.
-
 ### 1. Find the den and every way in
 
 I walk the whole perimeter of the deck, porch, shed and foundation. Skunks often have a main entrance and a second gap. I'll also check for an old groundhog burrow nearby, since skunks often move into those.

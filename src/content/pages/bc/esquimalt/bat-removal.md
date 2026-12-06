@@ -47,8 +47,6 @@ Guano is the other issue. Droppings collect over years in attics and wall spaces
 
 ## How we exclude bats from an Esquimalt house
 
-More about our methods is on our [bat removal service](/services/bat-removal) page.
-
 ### 1. Find the entry points
 
 A daytime look at the walls and roof comes first, then an evening watch to see the bats leave and count them. Older houses often have several gaps, and bats use spaces you'd never think to look at.

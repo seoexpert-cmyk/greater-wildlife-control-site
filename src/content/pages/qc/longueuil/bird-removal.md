@@ -51,7 +51,7 @@ Starlings and house sparrows are cavity nesters, and a vent duct is just a cavit
 
 ## How we handle birds in a Longueuil house
 
-You'll find our general approach on the [bird removal service page](/services/bird-removal). Here's the order on a local job.
+Here's the order on a local job.
 
 ### 1. Identify the bird
 

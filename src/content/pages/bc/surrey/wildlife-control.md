@@ -96,4 +96,4 @@ No. The City lists coyotes as a nuisance animal and points residents to Fraser H
 
 Not without a permit. Eagle nests are protected year-round under the Wildlife Act, even when empty.
 
-We serve all of Surrey and the [Greater Vancouver area](/bc/greater-vancouver-area). Learn about our [wildlife control service](/services/wildlife-control).
+We serve all of Surrey and the [Greater Vancouver area](/bc/greater-vancouver-area). Learn about our [wildlife control service](/bc/surrey-wildlife-removal).

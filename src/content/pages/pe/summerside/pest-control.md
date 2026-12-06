@@ -97,4 +97,4 @@ Over years, yes. Their galleries weaken posts and beams. Catching them early, an
 
 ### Do you handle wildlife?
 
-Yes. See our [Summerside wildlife removal page](/pe/summerside-wildlife-removal) and our [Summerside squirrel page](/pe/summerside/squirrel-removal). The full approach is on the [pest control service page](/services/pest-control), and we serve the [Greater Summerside area](/pe/greater-summerside-area).
+Yes. See our [Summerside wildlife removal page](/pe/summerside-wildlife-removal) and our [Summerside squirrel page](/pe/summerside/squirrel-removal). The full approach is on the pest control service page, and we serve the [Greater Summerside area](/pe/greater-summerside-area).

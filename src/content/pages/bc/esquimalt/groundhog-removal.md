@@ -49,7 +49,7 @@ For health, rats are the main concern. They carry disease in their droppings and
 
 ## How we deal with burrowing animals
 
-Our general approach is described on the [groundhog removal service](/services/groundhog-removal) page. In Esquimalt, it's adapted to whoever is actually digging.
+In Esquimalt, it's adapted to whoever is actually digging.
 
 ### 1. Identify the animal
 

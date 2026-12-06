@@ -80,4 +80,4 @@ We fill the hole and lay heavy wire mesh over it, buried at least 30 centimetres
 
 ## Get the digger identified
 
-We'll tell you whether it's a woodchuck, a pocket gopher or ground squirrels, explain what the rules allow, and close the space for good. Learn more about our [groundhog removal service](/services/groundhog-removal), check our [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal) for other animals we handle, or see our work across the [Greater Edmonton Area](/ab/greater-edmonton-area).
+We'll tell you whether it's a woodchuck, a pocket gopher or ground squirrels, explain what the rules allow, and close the space for good. Learn more about our groundhog removal service, check our [Sherwood Park wildlife page](/ab/sherwood-park-wildlife-removal) for other animals we handle, or see our work across the [Greater Edmonton Area](/ab/greater-edmonton-area).

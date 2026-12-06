@@ -57,8 +57,6 @@ Bird feeders deserve a mention here. A feeder hung off the deck or a window fram
 
 ## How we get squirrels out
 
-There's more about our methods on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Find every opening
 
 I check the whole roofline, every soffit corner, the ridge, vents, the garage and where utility lines come in. Squirrels usually have one main entry and a few others they've tested.

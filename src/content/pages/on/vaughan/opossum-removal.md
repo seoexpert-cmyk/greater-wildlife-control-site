@@ -88,4 +88,4 @@ Once the space is empty, we close it with galvanized steel mesh buried in an L s
 
 ## Opossum in the garage? Let's get it moving
 
-If an opossum is sleeping in your garage, stuck in a window well or settled under the porch, call Greater Wildlife Control. We'll check for young, give it a safe way out and close up the spot so it doesn't come back. We serve all of Vaughan and the wider [Greater Toronto Area](/on/greater-toronto-area). Read about our [opossum removal service](/services/opossum-removal), or see the other animals we handle on our [Vaughan wildlife removal page](/on/vaughan-wildlife-removal).
+If an opossum is sleeping in your garage, stuck in a window well or settled under the porch, call Greater Wildlife Control. We'll check for young, give it a safe way out and close up the spot so it doesn't come back. We serve all of Vaughan and the wider [Greater Toronto Area](/on/greater-toronto-area). Read about our opossum removal service, or see the other animals we handle on our [Vaughan wildlife removal page](/on/vaughan-wildlife-removal).

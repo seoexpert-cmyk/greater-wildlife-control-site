@@ -49,7 +49,7 @@ Bird droppings carry health risks of their own. Dried pigeon and starling droppi
 
 ## How we deal with birds in your home
 
-Every bird job starts with a species check. More on our process is on our [bird removal service](/services/bird-removal) page.
+Every bird job starts with a species check.
 
 ### 1. Identify the bird
 

@@ -59,7 +59,7 @@ For now, the honest answer is that the long-tailed animal in your yard is someth
 
 ## How I deal with the real animal
 
-Our [opossum removal service](/services/opossum-removal) page explains how we handle opossums where they do live. In Headingley, the steps go like this.
+In Headingley, the steps go like this.
 
 ### 1. Identify the animal
 

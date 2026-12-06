@@ -47,7 +47,7 @@ Bats don't chew their way in. They use gaps already there, often less than two c
 
 ## How we get bats out of a Kanata house
 
-Bat work is about patience. You can see more about our approach on the [bat removal service](/services/bat-removal) page.
+Bat work is about patience.
 
 ### 1. Watch the house at dusk
 

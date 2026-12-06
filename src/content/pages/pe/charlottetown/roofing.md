@@ -87,4 +87,4 @@ Yes. Check for limbs resting on or hanging over the roof after any major storm. 
 
 No. We repair wildlife damage and prevent it.
 
-If raccoons are the problem, see our [Charlottetown raccoon removal page](/pe/charlottetown/raccoon-removal). The full scope of our roof work is on the [roofing service page](/services/roofing), and we cover the [Greater Charlottetown area](/pe/greater-charlottetown-area) from our [Charlottetown wildlife removal](/pe/charlottetown-wildlife-removal) base page.
+If raccoons are the problem, see our [Charlottetown raccoon removal page](/pe/charlottetown/raccoon-removal). The full scope of our roof work is on the roofing service page, and we cover the [Greater Charlottetown area](/pe/greater-charlottetown-area) from our [Charlottetown wildlife removal](/pe/charlottetown-wildlife-removal) base page.

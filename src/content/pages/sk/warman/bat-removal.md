@@ -57,8 +57,6 @@ Bats return to the same roost each year, so a gap that let in a few bats one sum
 
 ## How we remove bats in Warman
 
-You can read about our general approach on the [bat removal service](/services/bat-removal) page.
-
 ### 1. Survey the building
 
 We inspect the roof, soffits, fascia, ridge vents, chimney and siding seams, and usually do a dusk watch to find the main exits and estimate how many bats there are.

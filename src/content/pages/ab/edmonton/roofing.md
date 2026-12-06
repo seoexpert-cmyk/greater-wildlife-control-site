@@ -91,4 +91,4 @@ No. Properly sized guards let air through while keeping animals out.
 
 Yes, but check the designation first. A Provincial Historic Resource can't be altered without the minister's written approval, and a municipal designation may have its own rules. We'll give you photos and a written scope to take to the right office.
 
-We repair roofs across the [greater Edmonton area](/ab/greater-edmonton-area). Learn more on our [roofing service page](/services/roofing).
+We repair roofs across the [greater Edmonton area](/ab/greater-edmonton-area).

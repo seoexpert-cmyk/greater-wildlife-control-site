@@ -98,4 +98,4 @@ They sting dogs and cats as readily as people. Keep pets off a suspected nest an
 
 Then it's a wildlife job. See our [Saanich squirrel removal](/bc/saanich/squirrel-removal) page.
 
-We serve Saanich and the [Greater Victoria area](/bc/greater-victoria-area). Learn more about our [pest control service](/services/pest-control).
+We serve Saanich and the [Greater Victoria area](/bc/greater-victoria-area).

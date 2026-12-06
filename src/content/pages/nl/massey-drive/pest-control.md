@@ -97,4 +97,4 @@ The province says deer mice live in western Newfoundland as far east as Badger, 
 
 ### What about bigger animals?
 
-If you're hearing heavier noises in the attic, see our [Massey Drive squirrel page](/nl/massey-drive/squirrel-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our [pest control service](/services/pest-control) explains our approach. For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal).
+If you're hearing heavier noises in the attic, see our [Massey Drive squirrel page](/nl/massey-drive/squirrel-removal). We cover the [Greater Corner Brook area](/nl/greater-corner-brook-area), and our pest control service explains our approach. For the town overview, see [Massey Drive wildlife removal](/nl/massey-drive-wildlife-removal).

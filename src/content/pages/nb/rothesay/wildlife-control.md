@@ -93,4 +93,4 @@ Yes. We use materials and profiles that suit the house and place guards where th
 
 ### Do you serve Quispamsis and Saint John too?
 
-Yes, the whole [Greater Saint John area](/nb/greater-saint-john-area). More on our methods is on the [wildlife control service page](/services/wildlife-control), and our [Rothesay bat removal page](/nb/rothesay/bat-removal) explains bat work in older houses.
+Yes, the whole [Greater Saint John area](/nb/greater-saint-john-area). More on our methods is on the [wildlife control service page](/nb/rothesay-wildlife-removal), and our [Rothesay bat removal page](/nb/rothesay/bat-removal) explains bat work in older houses.

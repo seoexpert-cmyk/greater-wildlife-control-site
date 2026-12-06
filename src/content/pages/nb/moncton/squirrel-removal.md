@@ -43,8 +43,6 @@ Squirrels aren't usually a major disease risk to people, but they cause real dam
 
 ## How we remove squirrels from Moncton homes
 
-The general steps are on our [squirrel removal service page](/services/squirrel-removal).
-
 ### 1. Find every way in
 
 Squirrels rarely use just one hole. I check gable vents, soffit corners, roof vents, plumbing stacks, the chimney and every point where a roof section meets a wall. On an older North End house I often find an active hole plus a couple of spots where the wood has been chewed but not opened yet.

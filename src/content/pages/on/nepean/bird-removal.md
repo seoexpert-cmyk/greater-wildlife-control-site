@@ -43,7 +43,7 @@ The Act doesn't cover European starlings, house sparrows or rock pigeons. Those 
 
 ## How we remove birds and seal the house
 
-Our [bird removal service](/services/bird-removal) is mainly about stopping birds from getting back in.
+Our bird removal service is mainly about stopping birds from getting back in.
 
 ### 1. Identify the species
 

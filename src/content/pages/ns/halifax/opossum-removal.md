@@ -57,7 +57,7 @@ Keep pets inside at night and keep children away from the spot. Don't put food o
 
 ## How we handle the real animal
 
-Our [opossum removal service](/services/opossum-removal) page covers how we deal with opossums where they do live. In Halifax, the work is about the animal you actually have.
+In Halifax, the work is about the animal you actually have.
 
 ### 1. Identify it
 

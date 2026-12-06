@@ -59,7 +59,7 @@ If your digger is active at night, has a long tail, or doesn't leave a big mound
 
 ## How we handle a digging animal
 
-Our [groundhog removal service](/services/groundhog-removal) page explains how we deal with groundhogs where they live. In Stratford, the plan follows the animal that's really there.
+In Stratford, the plan follows the animal that's really there.
 
 ### 1. Identify it
 

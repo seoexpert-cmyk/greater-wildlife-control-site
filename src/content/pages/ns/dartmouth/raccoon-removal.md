@@ -49,8 +49,6 @@ Our view is that trapping is rarely the right answer in a subdivision. A trapped
 
 ## How we remove raccoons in Dartmouth
 
-You can read about our general approach on the [raccoon removal service](/services/raccoon-removal) page.
-
 ### 1. Inspect the roof and the yard
 
 I check every vent, the ridge, the soffit, the chimney and the garage-to-house roof joint. Then I look under the deck and shed, since raccoons sometimes den at ground level near the lakes.

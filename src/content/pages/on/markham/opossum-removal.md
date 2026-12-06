@@ -53,7 +53,7 @@ The young can look nearly grown when they're riding on her back, which fools peo
 
 ## How we remove an opossum
 
-We don't trap and haul. The aim is to let the animal leave on its own and make sure it can't get back in. There's more on our [opossum removal service](/services/opossum-removal) page.
+We don't trap and haul. The aim is to let the animal leave on its own and make sure it can't get back in.
 
 ### 1. Walk the property
 

@@ -87,4 +87,4 @@ Small repairs and temporary closures, yes, on milder days. Some work is better d
 
 The last update we found, from 2025, had the district still going through consultation and approvals. Check with the municipality for the current boundary and rules.
 
-If squirrels are your problem, our [Dartmouth squirrel page](/ns/dartmouth/squirrel-removal) explains removal. We serve the whole [Greater Halifax area](/ns/greater-halifax-area), and our [roofing repair service](/services/roofing) covers the work in more detail. For the city overview, visit [Dartmouth wildlife removal](/ns/dartmouth-wildlife-removal).
+If squirrels are your problem, our [Dartmouth squirrel page](/ns/dartmouth/squirrel-removal) explains removal. We serve the whole [Greater Halifax area](/ns/greater-halifax-area), and our roofing repair service covers the work in more detail. For the city overview, visit [Dartmouth wildlife removal](/ns/dartmouth-wildlife-removal).

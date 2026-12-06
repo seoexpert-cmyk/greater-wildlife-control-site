@@ -55,8 +55,6 @@ Our approach doesn't need any of the risky options. A one-way door lets the squi
 
 ## How we get squirrels out
 
-There's an overview of the method on our [squirrel removal service](/services/squirrel-removal) page.
-
 ### 1. Find every hole
 
 I check the whole roofline, including the corners where soffit meets fascia, the gable vents, the roof vents and the edge of the eavestrough. On older two-storey houses I pay close attention to dormers and porch roofs. Squirrels almost always have more than one weak spot picked out, and I'd rather find the second one now than on a callback.

@@ -82,4 +82,4 @@ If you're also hearing noises in the attic, that's not a groundhog. They stay on
 
 ## Book an inspection
 
-We handle groundhogs in Lairet, Maizerets, Sainte-Foy and the rest of the [Greater Quebec City Area](/qc/greater-quebec-city-area). Read more about our [groundhog removal service](/services/groundhog-removal). Book an inspection and we'll find every hole and close them for good.
+We handle groundhogs in Lairet, Maizerets, Sainte-Foy and the rest of the [Greater Quebec City Area](/qc/greater-quebec-city-area). Book an inspection and we'll find every hole and close them for good.

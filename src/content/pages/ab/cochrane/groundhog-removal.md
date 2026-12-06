@@ -75,8 +75,6 @@ We bury mesh under patios, sheds and along walkway edges, line garden beds with 
 
 Removal alone doesn't last on a property that backs onto open grassland. Young gophers spread out in early summer looking for new ground, and a short, open lawn is an invitation. We go over the changes that make your yard less appealing, then check back the following spring, when adults first come up, to catch any new holes early.
 
-Our [groundhog removal service](/services/groundhog-removal) page explains how we deal with true groundhogs where they live.
-
 ## Making your yard less inviting to gophers
 
 Gophers choose places where they can see danger coming. Most of what works is about taking that view away.

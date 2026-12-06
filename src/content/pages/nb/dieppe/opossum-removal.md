@@ -53,8 +53,6 @@ Muskrats are active in the evening and at night, and they do sometimes wander aw
 
 ## How we handle the real animal
 
-The general approach is on our [opossum removal service page](/services/opossum-removal).
-
 ### 1. Identify the animal
 
 We look at tracks, droppings, burrows, chew marks and where the animal was seen. Mud slides and a burrow at the waterline mean muskrat. Runways along a foundation mean rats. A trail camera can confirm it.

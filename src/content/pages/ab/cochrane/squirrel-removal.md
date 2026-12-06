@@ -75,8 +75,6 @@ When the attic is quiet, we take down the door and close the hole with hardware 
 
 We remove nests, cone piles and stored food, and replace damaged insulation.
 
-There's more on each step on our [squirrel removal service](/services/squirrel-removal) page.
-
 ## Keeping squirrels off your Cochrane roof
 
 - **Cut back the trees:** the province suggests keeping trees from growing within six feet of the house.

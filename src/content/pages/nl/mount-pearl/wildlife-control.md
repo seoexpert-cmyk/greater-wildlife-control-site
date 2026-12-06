@@ -95,4 +95,4 @@ Don't feed it, and make sure pet food, garbage and compost are secured. The prov
 
 ### Do you cover nearby communities?
 
-Yes, the whole [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/services/wildlife-control) page explains how we work, and our [Mount Pearl wildlife removal page](/nl/mount-pearl-wildlife-removal) has the city overview.
+Yes, the whole [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/nl/mount-pearl-wildlife-removal) page explains how we work, and our [Mount Pearl wildlife removal page](/nl/mount-pearl-wildlife-removal) has the city overview.

@@ -88,4 +88,4 @@ We remove guano and soiled insulation with proper protection, following the prov
 
 ## Book your bat inspection early
 
-The sooner you call, the better we can plan around Alberta's rules. We'll confirm the colony, explain what's allowed, and close the house properly when the time is right. See [how our bat removal works](/services/bat-removal), or browse the other animals on our [St. Albert wildlife page](/ab/st-albert-wildlife-removal). We also serve homes throughout the [Greater Edmonton Area](/ab/greater-edmonton-area).
+The sooner you call, the better we can plan around Alberta's rules. We'll confirm the colony, explain what's allowed, and close the house properly when the time is right. Albert wildlife page](/ab/st-albert-wildlife-removal). We also serve homes throughout the [Greater Edmonton Area](/ab/greater-edmonton-area).

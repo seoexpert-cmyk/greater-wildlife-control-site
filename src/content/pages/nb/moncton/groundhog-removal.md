@@ -41,8 +41,6 @@ Groundhogs are not aggressive, but they will bite if cornered, and they can carr
 
 ## How we remove groundhogs in Moncton
 
-The general process is on our [groundhog removal service page](/services/groundhog-removal).
-
 ### 1. Find all the entrances
 
 I walk the area and mark every hole. Groundhogs nearly always have at least one back door, and if you only close the front, they just use the other. We also look for old, unused burrows that need closing.

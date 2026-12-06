@@ -55,7 +55,7 @@ Avian influenza is the other concern right now. The City's wildlife page passes 
 
 ## How we handle a bird job
 
-The overview is on our [bird removal service](/services/bird-removal) page. This is how it works in Burnaby.
+This is how it works in Burnaby.
 
 ### 1. Identify the bird and the nest stage
 

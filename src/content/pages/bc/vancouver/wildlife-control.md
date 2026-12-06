@@ -100,4 +100,4 @@ No. Those go to the province's conservation officer line. Our work is the animal
 
 Vancouver Coastal Health reported no further rabid skunks downtown in early November 2026. Bats are still the main source in BC. Treat any bite or scratch as serious and get medical advice.
 
-If you're not sure what's moving around overhead, book a look. We cover the whole [Greater Vancouver area](/bc/greater-vancouver-area), and you can read more about how our [wildlife control service](/services/wildlife-control) works before we come out.
+If you're not sure what's moving around overhead, book a look. We cover the whole [Greater Vancouver area](/bc/greater-vancouver-area), and you can read more about how our [wildlife control service](/bc/vancouver-wildlife-removal) works before we come out.

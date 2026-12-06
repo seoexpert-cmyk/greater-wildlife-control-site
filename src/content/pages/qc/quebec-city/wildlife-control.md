@@ -88,7 +88,7 @@ No. Quebec strongly discourages relocation, and the city does too. Exclusion is 
 
 ### Do you work outside Quebec City?
 
-Yes, across the [Greater Quebec City area](/qc/greater-quebec-city-area), including Beauport and Lévis. More on our [wildlife control service](/services/wildlife-control).
+Yes, across the [Greater Quebec City area](/qc/greater-quebec-city-area), including Beauport and Lévis. More on our [wildlife control service](/qc/quebec-city-wildlife-removal).
 
 ### Is winter a bad time for wildlife work?
 

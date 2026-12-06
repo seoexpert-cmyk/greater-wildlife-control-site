@@ -91,4 +91,4 @@ We aim for repairs that blend in, matching trim profiles and placing guards wher
 
 No. We repair wildlife damage and prevent it. For full replacement, talk to a roofer.
 
-For bats in cornices and eave returns, see our [Rothesay bat page](/nb/rothesay/bat-removal). Our [roofing service page](/services/roofing) covers the full scope, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).
+For bats in cornices and eave returns, see our [Rothesay bat page](/nb/rothesay/bat-removal). Our roofing service page covers the full scope, and we work across the [Greater Saint John area](/nb/greater-saint-john-area).

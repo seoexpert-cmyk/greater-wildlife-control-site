@@ -55,7 +55,7 @@ So the work follows the calendar:
 
 Bat guano can grow a fungus called *Histoplasma*. Breathing the spores in when dry droppings get disturbed can cause a lung infection called histoplasmosis. Most healthy people never notice it, but it can be serious for someone with a weak immune system.
 
-Don't sweep or vacuum a pile of guano with a household vacuum. A small amount on a deck can be wet down and wiped up with gloves and a mask. A full attic needs proper protection, a HEPA vacuum and usually new insulation. Our [restoration service](/services/restoration) covers that work.
+Don't sweep or vacuum a pile of guano with a household vacuum. A small amount on a deck can be wet down and wiped up with gloves and a mask. A full attic needs proper protection, a HEPA vacuum and usually new insulation. Our [restoration service](/on/toronto/restoration) covers that work.
 
 ## Getting help in Scarborough
 

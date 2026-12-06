@@ -62,7 +62,7 @@ For us, that means:
 
 ## How we get a skunk out from under a Markham porch or deck
 
-Our [skunk removal service](/services/skunk-removal) page goes over the full approach. On a typical Markham job, it goes like this.
+On a typical Markham job, it goes like this.
 
 ### 1. Walk the whole perimeter
 

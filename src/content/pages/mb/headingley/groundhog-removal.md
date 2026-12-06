@@ -55,7 +55,7 @@ Their calendar is unusual. The males surface first, in March, with the females a
 
 ## How I handle a burrowing animal
 
-There's an overview of our method on the [groundhog removal service](/services/groundhog-removal) page. On a Headingley property, it goes like this.
+On a Headingley property, it goes like this.
 
 ### 1. Identify the digger
 

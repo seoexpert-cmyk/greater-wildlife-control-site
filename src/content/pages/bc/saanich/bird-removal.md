@@ -51,8 +51,6 @@ Bird droppings aren't just ugly. Built-up pigeon and starling droppings can carr
 
 ## How we handle birds on a Saanich property
 
-There's more on our general approach on the [bird removal service](/services/bird-removal) page.
-
 ### 1. Identify the bird and the nest
 
 I find out what species it is and whether there's an active nest with eggs or chicks. What we find decides what's legal and when we can do it.

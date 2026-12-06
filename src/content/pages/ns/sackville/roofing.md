@@ -91,4 +91,4 @@ Heavy-gauge metal mesh fastened behind the louvre, so air still moves but animal
 
 Yes. An open, unused chimney is a raccoon den waiting to happen, and a cap keeps rain out too.
 
-If squirrels started the damage, our [Sackville squirrel page](/ns/sackville/squirrel-removal) explains removal. We serve all of the [Greater Halifax area](/ns/greater-halifax-area), and our [roofing repair service](/services/roofing) covers the work in general. For the community overview, see [Sackville wildlife removal](/ns/sackville-wildlife-removal).
+If squirrels started the damage, our [Sackville squirrel page](/ns/sackville/squirrel-removal) explains removal. We serve all of the [Greater Halifax area](/ns/greater-halifax-area), and our roofing repair service covers the work in general. For the community overview, see [Sackville wildlife removal](/ns/sackville-wildlife-removal).

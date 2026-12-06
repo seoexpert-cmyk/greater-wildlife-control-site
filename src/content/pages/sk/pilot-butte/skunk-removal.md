@@ -47,7 +47,7 @@ As for the law, skunks fall under The Wildlife Act, 1998, and the provincial Tra
 
 ## How we get a skunk out
 
-Our [skunk removal service](/services/skunk-removal) page explains the method in more depth. Here's the Pilot Butte version.
+Here's the Pilot Butte version.
 
 ### 1. Find every opening
 

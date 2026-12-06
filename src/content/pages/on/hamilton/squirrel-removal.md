@@ -71,8 +71,6 @@ The door stays on for several days. We check for new chewing at the edges of the
 
 Once the attic is clear, the door comes off and every opening gets closed with galvanized steel mesh, metal flashing and steel vent covers. Squirrels go through plastic in an afternoon, so we don't use it. We replace chewed fascia and soffit where needed, remove soiled insulation and nesting material, and flag any damaged wiring for an electrician.
 
-There's more on how we approach the job on our [squirrel removal service](/services/squirrel-removal) page.
-
 ## The law and the risks
 
 Under Ontario's Fish and Wildlife Conservation Act, a homeowner, or someone acting for them, can capture a wild animal that's damaging their property. The province says a live-captured animal must be released within 24 hours and within 1 kilometre of where it was caught. Companies like ours may catch and let go, never kill.

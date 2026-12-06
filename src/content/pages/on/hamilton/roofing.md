@@ -92,7 +92,7 @@ Close, but rarely perfect on an older roof, because the existing shingles have f
 
 No. That's how a one-hole problem turns into a three-hole problem.
 
-For the animal side, see our pages on [raccoons in Hamilton](/on/hamilton/raccoon-removal) and [Hamilton squirrel removal](/on/hamilton/squirrel-removal). We serve the whole [Greater Hamilton Area](/on/greater-hamilton-area), and our [roofing service](/services/roofing) page explains the method.
+For the animal side, see our pages on [raccoons in Hamilton](/on/hamilton/raccoon-removal) and [Hamilton squirrel removal](/on/hamilton/squirrel-removal). We serve the whole [Greater Hamilton Area](/on/greater-hamilton-area), and our roofing service page explains the method.
 
 ## Book a roof and attic inspection
 

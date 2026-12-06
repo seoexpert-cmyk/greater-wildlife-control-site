@@ -60,7 +60,7 @@ Snow and ice add to the problem over time. Ice along the eaves lifts flashing an
 
 ## How we exclude bats in Corner Brook
 
-Our [bat removal service](/services/bat-removal) page has the general picture. In Corner Brook, the steps are these.
+In Corner Brook, the steps are these.
 
 ### 1. Survey the building at dusk
 

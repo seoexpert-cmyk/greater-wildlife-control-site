@@ -97,4 +97,4 @@ I haven't found a City program for rats on private property. Treat it as the own
 
 ### Do you handle bigger animals?
 
-Yes. Our [Dieppe wildlife removal page](/nb/dieppe-wildlife-removal) covers them, and skunks under new decks are a common call, so see our [Dieppe skunk page](/nb/dieppe/skunk-removal). Our [pest control service](/services/pest-control) explains our approach, and we work throughout the [Greater Moncton area](/nb/greater-moncton-area).
+Yes. Our [Dieppe wildlife removal page](/nb/dieppe-wildlife-removal) covers them, and skunks under new decks are a common call, so see our [Dieppe skunk page](/nb/dieppe/skunk-removal). Our pest control service explains our approach, and we work throughout the [Greater Moncton area](/nb/greater-moncton-area).

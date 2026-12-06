@@ -53,7 +53,7 @@ On health: opossums are rarely linked to rabies, and the BC Centre for Disease C
 
 ## How we get an opossum out
 
-Our [opossum removal service](/services/opossum-removal) page has more on the approach. Here's the Surrey version.
+Here's the Surrey version.
 
 ### 1. Confirm it's an opossum
 

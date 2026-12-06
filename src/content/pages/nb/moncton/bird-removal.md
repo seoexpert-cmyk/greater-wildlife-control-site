@@ -43,8 +43,6 @@ Three common introduced birds are not covered by that law: the European starling
 
 ## How we remove birds and nests
 
-The general process is explained on our [bird removal service page](/services/bird-removal).
-
 ### 1. Identify the bird
 
 I look, listen and sometimes use a camera in the vent or chimney. Knowing the species tells me what the law allows and how quickly we can act.

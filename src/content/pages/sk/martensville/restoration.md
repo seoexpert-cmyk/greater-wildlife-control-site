@@ -98,4 +98,4 @@ Yes. We access through existing hatches or small openings and patch them afterwa
 
 It depends on your policy. We provide photos and a description of the damage.
 
-We work across the [greater Saskatoon area](/sk/greater-saskatoon-area). If squirrels were involved, see our [Martensville squirrel page](/sk/martensville/squirrel-removal), and for more on our process, our [restoration service page](/services/restoration).
+We work across the [greater Saskatoon area](/sk/greater-saskatoon-area). If squirrels were involved, see our [Martensville squirrel page](/sk/martensville/squirrel-removal), and for more on our process, our restoration service page.

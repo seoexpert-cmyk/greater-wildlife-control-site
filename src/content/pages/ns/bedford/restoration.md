@@ -91,4 +91,4 @@ Not always. We remove what's contaminated. On a long-term infestation, full remo
 
 ### How do I know it's flying squirrels?
 
-Noise mostly after dark, small droppings, and nests in tight spaces. Our [Bedford squirrel page](/ns/bedford/squirrel-removal) goes into more detail. We work across [Greater Halifax](/ns/greater-halifax-area), and our general [restoration service](/services/restoration) explains the work. You can also visit our [Bedford wildlife removal page](/ns/bedford-wildlife-removal).
+Noise mostly after dark, small droppings, and nests in tight spaces. Our [Bedford squirrel page](/ns/bedford/squirrel-removal) goes into more detail. We work across [Greater Halifax](/ns/greater-halifax-area), and our general restoration service explains the work. You can also visit our [Bedford wildlife removal page](/ns/bedford-wildlife-removal).

@@ -49,8 +49,6 @@ The nest doesn't stay at the opening. Starlings and sparrows push material back 
 
 ## How we remove birds from Dartmouth homes
 
-Our [bird removal service](/services/bird-removal) page covers the general approach.
-
 ### 1. Identify the bird and the nest
 
 We confirm the species and check whether the nest has eggs or young.
