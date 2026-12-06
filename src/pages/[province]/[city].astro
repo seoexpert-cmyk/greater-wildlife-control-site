@@ -31,6 +31,7 @@ const title = isHub ? coreTitle : pageTitle(coreTitle);
 const path = cityPath(city);
 const heroTitle = isHub ? `${city.name} Services` : `${city.name} Wildlife Removal`;
 const heroImage = heroFor(city);
+const heroAlt = isHub ? `Wildlife services across the ${city.name}` : heroTitle;
 const alternates = hasFrench(city)
   ? [{ hreflang: 'en-CA', href: path }, { hreflang: 'fr-CA', href: frPath(city) }, { hreflang: 'x-default', href: path }]
   : [];
@@ -42,13 +43,13 @@ const schema = [
   breadcrumbSchema(site, [['Home', '/'], ...(hub ? [[hub.name, `/${hub.province}/${hub.slug}`]] : []), [city.name, path]]),
 ];
 ---
-<Base title={title} description={description} schema={schema} image={heroImage} imageAlt={heroTitle} alternates={alternates}>
+<Base title={title} description={description} schema={schema} image={heroImage} imageAlt={heroAlt} alternates={alternates}>
   <DynamicHero
     eyebrow={isHub ? 'Regional Hub' : 'Service Area'}
     title={heroTitle}
     description={description}
     imageSrc={heroImage}
-    imageAlt={heroTitle}
+    imageAlt={heroAlt}
   />
 
   <section class="mx-auto max-w-[72rem] px-6 py-16">
