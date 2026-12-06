@@ -31,7 +31,8 @@ export const parentHubOf = (city) => (city.parentHub ? findCity(city.province, c
 export const pageTitle = (core) => `${core} | ${BRAND}`;
 
 // Public URL of a hub or city page. City pages carry the keyword phrase
-// (/on/toronto-wildlife-removal); their service pages stay at /on/toronto/<service>.
+// (/on/toronto-wildlife-removal); their service pages stay at /on/toronto/<service>,
+// except wildlife-control, whose article is shown on the city page itself.
 export const citySlug = (c) => (c.isHub ? c.slug : `${c.slug}-wildlife-removal`);
 export const cityPath = (c) => `/${c.province}/${citySlug(c)}`;
 

@@ -19,6 +19,7 @@ export function noindexPaths() {
   cache = new Set();
   for (const c of cities) {
     for (const s of services) {
+      if (s.slug === 'wildlife-control') continue; // merged into the city page
       const p = `/${c.province}/${c.slug}/${s.slug}`;
       if (!hasArticle(p)) cache.add(p);
     }
