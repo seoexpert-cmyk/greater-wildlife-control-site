@@ -13,6 +13,8 @@ import { heroFor, serviceImage, faqSchema } from '@/lib/site';
 import BRAND_FAQ from '@/data/cityBrandFaq.json';
 import AREA_NOTES from '@/data/cityAreaNotes.json';
 import CITY_INTROS from '@/data/cityIntros.json';
+import SERVICE_BULLETS from '@/data/cityServiceBullets.json';
+import CityServicesGrid from '@/components/CityServicesGrid.astro';
 import PAGE_META from '@/data/pageMeta.json';
 import { hasFrench, frPath } from '@/lib/i18n';
 
@@ -52,6 +54,12 @@ const alternates = hasFrench(city)
   : [];
 const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
 // City intros (src/data/cityIntros.json): open with problem + answer + "Greater Wildlife Control" + city in one sentence (Toronto first, Dec 2026).
+// Cities with service bullets get the services grid right after the first
+// article section (Toronto first, 7 Dec 2026).
+const serviceBullets = SERVICE_BULLETS[`/${city.province}/${city.slug}`];
+const servicesEarly = !isHub && !!serviceBullets && !!articleMain;
+const [articleFirst = '', ...articleRestParts] = articleMain.split(/^(?=##\s)/m);
+const articleRest = articleRestParts.join('');
 const cityIntro = CITY_INTROS[`/${city.province}/${city.slug}`];
 const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
 const allFaqs = [...articleFaqs, ...brandFaqs];
@@ -114,7 +122,13 @@ const schema = [
     )}
   </section>}
 
-  {articleMain && (
+  {servicesEarly ? (
+    <>
+      <ArticleSections body={articleFirst} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
+      <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} />
+      {articleRest && <ArticleSections body={articleRest} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages.slice(1)} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />}
+    </>
+  ) : articleMain && (
     <ArticleSections body={articleMain} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
   )}
 
@@ -127,33 +141,7 @@ const schema = [
     </section>
   )}
 
-  {!isHub && (
-    <section class="mx-auto max-w-[72rem] px-6 py-16">
-    <h2 class="text-2xl font-bold text-stone-900">Services available in {city.name}</h2>
-    <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {cityServices.map((s) => (
-        <a href={`/${city.province}/${city.slug}/${s.slug}`} class="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl">
-          <div class="relative aspect-[4/3] overflow-hidden bg-stone-100">
-            <img width="800" height="400" src={serviceImage(s.slug) ?? heroImage ?? "/default-hero.jpg"} alt={`${s.name} in ${city.name}`} loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent"></div>
-          </div>
-          <div class="flex flex-1 flex-col justify-between p-5">
-            <div>
-              {s.category && <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700">{s.category}</p>}
-              <p class="mt-1 text-lg font-semibold text-stone-900">{s.name} {city.name}</p>
-            </div>
-            <span class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 transition-all group-hover:gap-2">View details &rarr;</span>
-          </div>
-        </a>
-      ))}
-    </div>
-    {hub && (
-      <p class="mt-10 text-sm text-stone-600">
-        Part of our <a href={`/${hub.province}/${hub.slug}`} class="font-semibold text-emerald-700 hover:underline">{hub.name}</a> service region.
-      </p>
-    )}
-    </section>
-  )}
+  {!isHub && !servicesEarly && <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} />}
 
   {articleFaq && (
     <ArticleSections body={articleFaq} cityName={city.name} serviceName="Wildlife Removal" phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />

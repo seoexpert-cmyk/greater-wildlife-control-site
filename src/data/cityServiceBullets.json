@@ -1,0 +1,42 @@
+{
+  "/on/toronto": {
+    "raccoon-removal": [
+      "Fast response for thumping in the attic at night",
+      "Entry found at a torn soffit, roof vent or chimney",
+      "One-way door, babies placed in a warmed box for the mother",
+      "Hole sealed with steel"
+    ],
+    "squirrel-removal": [
+      "Scratching above the ceiling at sunrise",
+      "Chewed gap at the soffit or a plumbing stack",
+      "Other weak spots sealed, then a one-way door",
+      "Closed with steel mesh"
+    ],
+    "skunk-removal": [
+      "Smell or digging at the front porch, deck or shed",
+      "Den checked for young in late spring",
+      "One-way door at the den opening",
+      "Buried L-shaped mesh footing"
+    ],
+    "bat-removal": [
+      "A bat in the house or droppings under a gap",
+      "No exclusions mid-May to mid-August while pups can't fly",
+      "One-way devices on active gaps, the rest sealed"
+    ],
+    "bird-removal": [
+      "Starlings or sparrows nesting in a bathroom or dryer vent",
+      "Nest cleared from the vent and duct",
+      "Bird-proof vent cover fitted"
+    ],
+    "opossum-removal": [
+      "Den under a deck or shed near parks and ravines",
+      "One-way door so it leaves at night",
+      "Buried steel mesh screening"
+    ],
+    "groundhog-removal": [
+      "Burrow under a shed, deck or garage slab",
+      "One-way door on the main hole, back exits closed",
+      "Burrow filled and a mesh skirt installed"
+    ]
+  }
+}

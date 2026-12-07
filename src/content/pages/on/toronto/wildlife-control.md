@@ -16,46 +16,6 @@ This page covers the whole picture of wildlife control in Toronto. Which animals
 
 Wildlife control in Toronto starts with knowing which animal you're dealing with, because each one gets in, nests and leaves differently. These are the animals behind most wildlife removal calls in the city.
 
-**Raccoons**
-- Fast response for thumping in the attic at night
-- Entry found at a torn soffit, roof vent or chimney
-- One-way door, babies placed in a warmed box for the mother
-- Hole sealed with steel. Full process: [Raccoon Removal Toronto](/on/toronto/raccoon-removal)
-
-**Squirrels**
-- Scratching above the ceiling at sunrise
-- Chewed gap at the soffit or a plumbing stack
-- Other weak spots sealed, then a one-way door
-- Closed with steel mesh. More: [Squirrel Removal Toronto](/on/toronto/squirrel-removal)
-
-**Skunks**
-- Smell or digging at the front porch, deck or shed
-- Den checked for young in late spring
-- One-way door at the den opening
-- Buried L-shaped mesh footing. More: [Skunk Removal Toronto](/on/toronto/skunk-removal)
-
-**Bats**
-- A bat in the house or droppings under a gap
-- No exclusions mid-May to mid-August while pups can't fly
-- One-way devices on active gaps, the rest sealed. More: [Bat Removal Toronto](/on/toronto/bat-removal)
-
-**Birds**
-- Starlings or sparrows nesting in a bathroom or dryer vent
-- Nest cleared from the vent and duct
-- Bird-proof vent cover fitted. More: [Bird Removal Toronto](/on/toronto/bird-removal)
-
-**Opossums**
-- Den under a deck or shed near parks and ravines
-- One-way door so it leaves at night
-- Buried steel mesh screening. More: [Opossum Removal Toronto](/on/toronto/opossum-removal)
-
-**Groundhogs**
-- Burrow under a shed, deck or garage slab
-- One-way door on the main hole, back exits closed
-- Burrow filled and a mesh skirt installed. More: [Groundhog Removal Toronto](/on/toronto/groundhog-removal)
-
-Whatever the animal, Toronto wildlife removal follows the same rule: get it out humanely, then seal the opening so the problem doesn't come back next season.
-
 ## What the ravines and the housing do to the odds
 
 The ravine system is the reason a house on a quiet residential street can get a raccoon on the roof every spring. Animals travel the valleys at night and fan out into the blocks nearest the edges. The closer you are to the Humber, the Don, Taylor Creek or Highland Creek, the more traffic goes past your fence.
