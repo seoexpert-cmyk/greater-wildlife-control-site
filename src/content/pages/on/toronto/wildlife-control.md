@@ -12,7 +12,7 @@ So when someone calls about a noise in the ceiling, I'm not only thinking about 
 
 This page covers the whole picture of wildlife control in Toronto. Which animals actually cause the calls, how I inspect, how we get them out without trapping a mother away from her young, and how the house gets sealed and cleaned so it stays yours.
 
-## Wildlife control and wildlife removal in Toronto: who's getting in
+## What Do Homeowners Call Wildlife Control For?
 
 Wildlife control in Toronto starts with knowing which animal you're dealing with, because each one gets in, nests and leaves differently. These are the animals behind most wildlife removal calls in the city.
 
