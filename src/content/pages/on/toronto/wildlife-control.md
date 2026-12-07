@@ -16,19 +16,43 @@ This page covers the whole picture of wildlife control in Toronto. Which animals
 
 Wildlife control in Toronto starts with knowing which animal you're dealing with, because each one gets in, nests and leaves differently. These are the animals behind most wildlife removal calls in the city.
 
-**Raccoons.** When we get a raccoon call, most Toronto customers want someone there fast, because they've been hearing heavy thumping in the attic at night. Our wildlife technicians arrive when we say we will and start on the roof, where the entry is usually a torn soffit corner, a pushed-in roof vent or an uncapped chimney. In spring we check for a litter before anything else. A one-way door goes on the entry hole so the mother can leave to feed but can't get back in, and any babies are placed in a warmed box at the exit for her to carry off. Once the attic is empty, we seal the hole with steel, guard the other vents, and recommend locking the green bin and trimming branches that reach the roof. Our [raccoon removal in Toronto](/on/toronto/raccoon-removal) page covers attic evictions and baby season in more detail.
+**Raccoons**
+- Fast response for thumping in the attic at night
+- Entry found at a torn soffit, roof vent or chimney
+- One-way door, babies placed in a warmed box for the mother
+- Hole sealed with steel. Full process: [Raccoon Removal Toronto](/on/toronto/raccoon-removal)
 
-**Grey and black squirrels.** A squirrel call usually starts with scratching above the bedroom ceiling right after sunrise. The technician walks the roofline and finds the chewed gap, often where the soffit meets the fascia or around a plumbing stack. Every other weak spot gets sealed first so the squirrels can't chew a new way in, then a one-way door goes on the main hole. After a few days of no activity, the door comes off and the opening is closed with steel mesh. We'll also point out the street trees and overhanging branches they're using as a bridge. The details are on our [Toronto squirrel page](/on/toronto/squirrel-removal).
+**Squirrels**
+- Scratching above the ceiling at sunrise
+- Chewed gap at the soffit or a plumbing stack
+- Other weak spots sealed, then a one-way door
+- Closed with steel mesh. More: [Squirrel Removal Toronto](/on/toronto/squirrel-removal)
 
-**Skunks.** Skunk calls usually come from a smell under the front porch, deck or shed, or from small holes dug across the lawn. The technician confirms the den opening, checks whether there are young (late spring), and fits a one-way door so the skunk walks out at night and can't return. Then the base of the porch or deck gets an L-shaped steel mesh footing buried into the soil, so the next skunk can't dig under it. We usually recommend treating the lawn for grubs too, since that's what draws them in.
+**Skunks**
+- Smell or digging at the front porch, deck or shed
+- Den checked for young in late spring
+- One-way door at the den opening
+- Buried L-shaped mesh footing. More: [Skunk Removal Toronto](/on/toronto/skunk-removal)
 
-**Bats.** Bat calls often start with a bat inside the house or droppings stuck to the wall below a gap. In Toronto it's mostly big brown bats, sometimes little brown bats, which are endangered. The technician finds the gaps they use along the roofline and plans around the calendar: no exclusions from mid-May to mid-August while pups can't fly. Outside that window, one-way exclusion devices go on the active gaps, the rest of the building is sealed, and once the bats are out the last gaps are closed. Our [bat removal in Toronto](/on/toronto/bat-removal) page explains the seasons.
+**Bats**
+- A bat in the house or droppings under a gap
+- No exclusions mid-May to mid-August while pups can't fly
+- One-way devices on active gaps, the rest sealed. More: [Bat Removal Toronto](/on/toronto/bat-removal)
 
-**Birds.** A common bird call is chirping or rustling from a bathroom or dryer vent, which is almost always European starlings or house sparrows nesting in the duct. The technician clears the nest out of the vent and duct, cleans the opening, and fits a bird-proof vent cover that still lets air out. For pigeons on ledges and balconies, we look at where they roost and recommend netting or spikes that keep them off without harming them.
+**Birds**
+- Starlings or sparrows nesting in a bathroom or dryer vent
+- Nest cleared from the vent and duct
+- Bird-proof vent cover fitted. More: [Bird Removal Toronto](/on/toronto/bird-removal)
 
-**Opossums.** Opossum calls usually come from homes near the larger parks and ravines, where the City's own biodiversity series says they're now fairly common. They tend to borrow a den under a deck or shed. The technician finds the opening, sets a one-way door so the opossum leaves at night and can't get back, then screens the base of the deck or shed with buried steel mesh.
+**Opossums**
+- Den under a deck or shed near parks and ravines
+- One-way door so it leaves at night
+- Buried steel mesh screening. More: [Opossum Removal Toronto](/on/toronto/opossum-removal)
 
-**Groundhogs.** Groundhogs are less common in Toronto than they used to be, but calls still come from homes near big open green spaces and hydro corridors, usually about a burrow under a shed, deck or garage slab. The technician locates the main entrance and any back exits, puts a one-way door on the main hole and closes the others. Once the groundhog is out, the burrow is filled and the structure gets a buried steel mesh skirt so it can't dig back under.
+**Groundhogs**
+- Burrow under a shed, deck or garage slab
+- One-way door on the main hole, back exits closed
+- Burrow filled and a mesh skirt installed. More: [Groundhog Removal Toronto](/on/toronto/groundhog-removal)
 
 Whatever the animal, Toronto wildlife removal follows the same rule: get it out humanely, then seal the opening so the problem doesn't come back next season.
 
