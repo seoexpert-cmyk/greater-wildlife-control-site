@@ -12,12 +12,12 @@
     "alt": "Skunk removal in Toronto: striped skunk leaving its den under a backyard deck at dusk"
   },
   "/on/toronto/bird-removal": {
-    "src": "/images/pages/on/toronto/toronto-bird-removal-pigeon-nest-dryer-vent-guard.webp",
-    "alt": "Bird removal in Toronto: pigeon nest under a dryer vent being fitted with a guard"
+    "src": "/images/pages/on/toronto/toronto-bird-removal-starling-on-eavestrough.webp",
+    "alt": "Bird removal in Toronto: European starling perched on the eavestrough of a brick house"
   },
   "/on/toronto/bat-removal": {
-    "src": "/images/pages/on/toronto/toronto-bat-removal-bat-exclusion-gable-vent.webp",
-    "alt": "Bat removal in Toronto: bat at an attic gable vent with a one-way exclusion tube"
+    "src": "/images/pages/on/toronto/toronto-bat-removal-little-brown-bat-on-siding.webp",
+    "alt": "Bat removal in Toronto: little brown bat clinging to wooden siding under the eave"
   },
   "/on/toronto/opossum-removal": {
     "src": "/images/pages/on/toronto/toronto-opossum-removal-opossum-in-humane-trap.webp",
@@ -32,15 +32,83 @@
     "alt": "Wildlife control in Toronto: technician checking a house roofline for animal entry points"
   },
   "/on/toronto/pest-control": {
-    "src": "/images/pages/on/toronto/toronto-pest-control-sealing-basement-pipe-gap.webp",
-    "alt": "Pest control in Toronto: technician sealing a basement pipe gap against mice"
+    "src": "/images/pages/on/toronto/toronto-pest-control-house-mouse-in-basement.webp",
+    "alt": "Pest control in Toronto: house mouse on a basement floor by the foundation wall"
   },
   "/on/toronto/restoration": {
-    "src": "/images/pages/on/toronto/toronto-attic-restoration-insulation-removal.webp",
-    "alt": "Attic restoration in Toronto: removing animal-contaminated insulation from an attic"
+    "src": "/images/pages/on/toronto/toronto-attic-restoration-new-insulation.webp",
+    "alt": "Attic restoration in Toronto: attic with a fresh, even layer of new insulation"
   },
   "/on/toronto/roofing": {
-    "src": "/images/pages/on/toronto/toronto-roofing-repair-animal-damaged-roof-vent.webp",
-    "alt": "Roofing repair in Toronto: replacing an animal-damaged roof vent and shingles"
+    "src": "/images/pages/on/toronto/toronto-roofing-repair-brick-house-ladder.webp",
+    "alt": "Roofing repair in Toronto: brick house with a ladder set up for roof repairs"
+  },
+  "/on/brampton-wildlife-removal": {
+    "src": "/images/pages/on/brampton/brampton-wildlife-removal-suburban-street.webp",
+    "alt": "Wildlife removal in Brampton: service van at a home on a newer suburban street"
+  },
+  "/on/brampton/raccoon-removal": {
+    "src": "/images/pages/on/brampton/brampton-raccoon-removal-raccoon-on-eavestrough.webp",
+    "alt": "Raccoon removal in Brampton: raccoon peering over the eavestrough of a suburban home"
+  },
+  "/on/brampton/squirrel-removal": {
+    "src": "/images/pages/on/brampton/brampton-squirrel-removal-squirrel-on-maple-over-roof.webp",
+    "alt": "Squirrel removal in Brampton: grey squirrel on a maple branch over a house roof"
+  },
+  "/on/brampton/skunk-removal": {
+    "src": "/images/pages/on/brampton/brampton-skunk-removal-skunk-in-backyard.webp",
+    "alt": "Skunk removal in Brampton: striped skunk in a backyard near the creek trail"
+  },
+  "/on/brampton/bird-removal": {
+    "src": "/images/pages/on/brampton/brampton-bird-removal-starlings-on-exhaust-vent.webp",
+    "alt": "Bird removal in Brampton: two European starlings on an exhaust vent hood"
+  },
+  "/on/brampton/bat-removal": {
+    "src": "/images/pages/on/brampton/brampton-bat-removal-little-brown-bat-on-siding.webp",
+    "alt": "Bat removal in Brampton: little brown bat hanging on vinyl siding"
+  },
+  "/on/brampton/opossum-removal": {
+    "src": "/images/pages/on/brampton/brampton-opossum-removal-opossum-on-fence.webp",
+    "alt": "Opossum removal in Brampton: opossum on a backyard fence at night"
+  },
+  "/on/brampton/groundhog-removal": {
+    "src": "/images/pages/on/brampton/brampton-groundhog-removal-groundhog-by-garden.webp",
+    "alt": "Groundhog removal in Brampton: groundhog on a lawn beside a vegetable garden"
+  },
+  "/on/brampton/pest-control": {
+    "src": "/images/pages/on/brampton/brampton-pest-control-mouse-in-garage.webp",
+    "alt": "Pest control in Brampton: mouse on a shelf in a house garage"
+  },
+  "/on/brampton/restoration": {
+    "src": "/images/pages/on/brampton/brampton-attic-restoration-soiled-insulation.webp",
+    "alt": "Attic restoration in Brampton: soiled insulation and debris left by animals in an attic"
+  },
+  "/on/brampton/roofing": {
+    "src": "/images/pages/on/brampton/brampton-roofing-repair-chewed-fascia-corner.webp",
+    "alt": "Roofing repair in Brampton: animal-damaged roof corner and fascia on a house"
+  },
+  "/on/markham-wildlife-removal": {
+    "src": "/images/pages/on/markham/markham-wildlife-removal-unionville-street.webp",
+    "alt": "Wildlife removal in Markham: Unionville homes backing onto a wooded ravine"
+  },
+  "/on/markham/raccoon-removal": {
+    "src": "/images/pages/on/markham/markham-raccoon-removal-raccoon-by-green-bin.webp",
+    "alt": "Raccoon removal in Markham: raccoon beside a green bin at the side of a house"
+  },
+  "/on/markham/squirrel-removal": {
+    "src": "/images/pages/on/markham/markham-squirrel-removal-squirrel-on-roof.webp",
+    "alt": "Squirrel removal in Markham: grey squirrel on the shingles at the edge of a roof"
+  },
+  "/on/markham/skunk-removal": {
+    "src": "/images/pages/on/markham/markham-skunk-removal-skunk-at-front-porch.webp",
+    "alt": "Skunk removal in Markham: striped skunk at the front porch of a house"
+  },
+  "/on/markham/bird-removal": {
+    "src": "/images/pages/on/markham/markham-bird-removal-starling-on-roof-vent.webp",
+    "alt": "Bird removal in Markham: European starling perched on a roof vent"
+  },
+  "/on/markham/bat-removal": {
+    "src": "/images/pages/on/markham/markham-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "Bat removal in Markham: little brown bat where the soffit meets the brick wall"
   }
 }
