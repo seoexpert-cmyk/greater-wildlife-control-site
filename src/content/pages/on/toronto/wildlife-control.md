@@ -12,15 +12,15 @@ So when someone calls about a noise in the ceiling, I'm not only thinking about 
 
 This page covers the whole picture of wildlife control in Toronto. Which animals actually cause the calls, how I inspect, how we get them out without trapping a mother away from her young, and how the house gets sealed and cleaned so it stays yours.
 
-## Who's actually getting into Toronto buildings
+## Wildlife control and wildlife removal in Toronto: who's getting in
 
-Not every animal is equally likely.
+Wildlife control in Toronto starts with knowing which animal you're dealing with, because each one gets in, nests and leaves differently. These are the animals behind most wildlife removal calls in the city.
 
-**Raccoons.** Toronto is famous for them, and for good reason. They tear open soffit corners, roof vents and chimney flues, and they treat garbage night like a buffet. Our [raccoon removal in Toronto](/on/toronto/raccoon-removal) page goes deep on attic evictions and baby season.
+**Raccoons.** Toronto is famous for them, and for good reason. They tear open soffit corners, roof vents and chimney flues, and they treat garbage night like a buffet. They're the most common reason for wildlife removal from Toronto attics, and our [raccoon removal in Toronto](/on/toronto/raccoon-removal) page goes deep on attic evictions and baby season.
 
 **Grey and black squirrels.** Same species, two colours. They chew in at the roof edge, they're busy at dawn and late afternoon, and they love the mature street trees that hang over so many Toronto roofs. The details are on our [Toronto squirrel page](/on/toronto/squirrel-removal).
 
-**Skunks.** They den under porches, decks and sheds, and they dig little holes in lawns hunting grubs.
+**Skunks.** They den under porches, decks and sheds, and they dig little holes in lawns hunting grubs. Wildlife control here means getting them out from under the structure and screening it so they can't dig back in.
 
 **Bats.** Mostly big brown bats in attics and wall voids, sometimes little brown bats, which are endangered. Timing is everything with bats, so we plan those jobs around the calendar. Our [bat removal in Toronto](/on/toronto/bat-removal) page explains the seasons.
 
@@ -29,6 +29,8 @@ Not every animal is equally likely.
 **Opossums.** The City's own biodiversity series calls them a recent, natural arrival that's now fairly common in the larger parks and ravines. They borrow dens under decks and sheds.
 
 **Groundhogs.** Less common than they used to be. The City notes they were once very common and are now rarely seen, but they still turn up near big open green spaces and hydro corridors.
+
+Whatever the animal, Toronto wildlife removal follows the same rule: get it out humanely, then seal the opening so the problem doesn't come back next season.
 
 ## What the ravines and the housing do to the odds
 
