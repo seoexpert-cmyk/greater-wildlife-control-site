@@ -24,7 +24,7 @@ Then there's the housing. A big share of Toronto's homes are old: brick semis an
 
 Commercial and multi-unit buildings add a different list. Pigeons on parking garage ledges, sparrows in rooftop units, raccoons in the dumpster enclosure behind a restaurant, squirrels in the soffit of a low-rise walk-up.
 
-## Signs it's time to call
+## Signs it's time to call Wildlife Control
 
 - **Noise on a schedule:** Thumping after dark points to raccoons, quick scratching at sunrise to squirrels, and faint squeaking at dusk near the roofline to bats.
 - **Damage you can see from the sidewalk:** Torn soffit corners, a roof vent knocked sideways, chewed fascia, or nesting poking out of an exhaust hood.
