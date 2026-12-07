@@ -29,7 +29,9 @@ const DynamicHero = ({
   eyebrowIcon = 'location',
   imageSrc,
   imageAlt,
-  keepCase = false
+  keepCase = false,
+  withForm = false,
+  children
 }) => {
   const EyebrowIcon = eyebrowIcon === 'service' ? ShieldCheck : MapPin;
   return <section className="relative isolate flex min-h-[60vh] items-center overflow-hidden sm:min-h-[70vh]">
@@ -41,7 +43,8 @@ const DynamicHero = ({
       <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent" aria-hidden="true" />
 
       {/* Content sits on top of image and overlays */}
-      <div className="pointer-events-none container relative z-20 mx-auto w-full max-w-[72rem] px-6 py-20 sm:py-28">
+      <div className={`pointer-events-none container relative z-20 mx-auto w-full max-w-[72rem] px-6 ${withForm ? 'grid gap-10 py-16 sm:py-20 lg:grid-cols-2 lg:items-center lg:gap-14' : 'py-20 sm:py-28'}`}>
+        <div>
         {eyebrow && <p className="pointer-events-auto mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-emerald-300 backdrop-blur-sm">
             <EyebrowIcon className="h-3.5 w-3.5" />
             {eyebrow}
@@ -50,6 +53,9 @@ const DynamicHero = ({
           {keepCase ? title : toTitleCase(title)}
         </h1>
         {description && <p className="pointer-events-auto mt-5 max-w-2xl text-lg text-stone-200 sm:text-xl">{description}</p>}
+        {withForm && <a href="#hero-quote" className="pointer-events-auto mt-6 inline-flex items-center rounded-xl bg-emerald-500 px-6 py-3 text-base font-semibold text-emerald-950 shadow-lg transition hover:bg-emerald-400 lg:hidden">Get a free quote</a>}
+        </div>
+        {withForm && <div id="hero-quote" className="pointer-events-auto w-full max-w-md scroll-mt-24 justify-self-start lg:justify-self-end">{children}</div>}
       </div>
     </section>;
 };

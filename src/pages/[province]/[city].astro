@@ -15,6 +15,7 @@ import AREA_NOTES from '@/data/cityAreaNotes.json';
 import CITY_INTROS from '@/data/cityIntros.json';
 import SERVICE_BULLETS from '@/data/cityServiceBullets.json';
 import CityServicesGrid from '@/components/CityServicesGrid.astro';
+import InteractiveLeadForm from '@/components/InteractiveLeadForm.jsx';
 import PAGE_META from '@/data/pageMeta.json';
 import { hasFrench, frPath } from '@/lib/i18n';
 
@@ -57,6 +58,8 @@ const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
 // Cities with service bullets get the services grid right after the first
 // article section (Toronto first, 7 Dec 2026).
 const serviceBullets = SERVICE_BULLETS[`/${city.province}/${city.slug}`];
+// Homepage-style quote form in the hero (Toronto only for now, 7 Dec 2026).
+const heroForm = !isHub && city.province === 'on' && city.slug === 'toronto';
 const servicesEarly = !isHub && !!serviceBullets && !!articleMain;
 const [articleFirst = '', ...articleRestParts] = articleMain.split(/^(?=##\s)/m);
 const articleRest = articleRestParts.join('');
@@ -81,7 +84,10 @@ const schema = [
     description={description}
     imageSrc={heroImage}
     imageAlt={heroAlt}
-  />
+    withForm={heroForm}
+  >
+    {heroForm && <InteractiveLeadForm client:visible />}
+  </DynamicHero>
 
   {(isHub || cityIntro) && <section class="mx-auto max-w-[72rem] px-6 py-16">
     {isHub ? (
