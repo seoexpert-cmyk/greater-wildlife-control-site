@@ -131,7 +131,7 @@ const schema = [
   {servicesEarly ? (
     <>
       <ArticleSections body={articleFirst} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
-      <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} mergeRoofRestore={heroForm} />
+      <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} mergeRoofRestore={heroForm} heading={heroForm ? `Wildlife Removal Services Available in ${city.name}` : undefined} />
       {articleRest && <ArticleSections body={articleRest} cityName={city.name} serviceName="Wildlife Removal" images={sectionImages.slice(1)} phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />}
     </>
   ) : articleMain && (
@@ -147,7 +147,7 @@ const schema = [
     </section>
   )}
 
-  {!isHub && !servicesEarly && <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} mergeRoofRestore={heroForm} />}
+  {!isHub && !servicesEarly && <CityServicesGrid city={city} cityServices={cityServices} hub={hub} heroImage={heroImage} serviceImage={serviceImage} bullets={serviceBullets} mergeRoofRestore={heroForm} heading={heroForm ? `Wildlife Removal Services Available in ${city.name}` : undefined} />}
 
   {articleFaq && (
     <ArticleSections body={articleFaq} cityName={city.name} serviceName="Wildlife Removal" phoneDisplay={PHONE_DISPLAY} phoneTel={PHONE_TEL} />
