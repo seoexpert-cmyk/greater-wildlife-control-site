@@ -55,7 +55,7 @@ Once the space is quiet, the door comes off and the opening is repaired with gal
 
 Droppings, nesting and soiled insulation come out, and the space gets sanitised and deodorised. We come back to make sure nothing has tested the repairs.
 
-## Ontario law and Toronto's own rules
+## Ontario wildlife laws and Toronto's own rules
 
 Ontario lets a property owner, or someone working for them, deal with wild animals that are damaging their property, with limits. Anything live-captured has to be released within one kilometre of where it was caught, within 24 hours. A wildlife removal business can only capture and release, not kill. Driving a raccoon to the country isn't allowed, and it would leave any kits behind in your attic anyway.
 
