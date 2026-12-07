@@ -51,6 +51,7 @@ const alternates = hasFrench(city)
   ? [{ hreflang: 'en-CA', href: path }, { hreflang: 'fr-CA', href: frPath(city) }, { hreflang: 'x-default', href: path }]
   : [];
 const areaNote = AREA_NOTES[`/${city.province}/${city.slug}`];
+// City intros (src/data/cityIntros.json): open with problem + answer + "Greater Wildlife Control" + city in one sentence (Toronto first, Dec 2026).
 const cityIntro = CITY_INTROS[`/${city.province}/${city.slug}`];
 const brandFaqs = (BRAND_FAQ[`/${city.province}/${city.slug}`] ?? []).map(([q, a]) => ({ q, a }));
 const allFaqs = [...articleFaqs, ...brandFaqs];
