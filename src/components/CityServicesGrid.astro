@@ -1,8 +1,8 @@
 ---
 // "Services available in <city>" card grid. Optional per-city bullets
 // (src/data/cityServiceBullets.json) render under each card title.
-interface Props { city: any; cityServices: any[]; hub: any; heroImage?: string; serviceImage: (slug: string) => string | undefined; bullets?: Record<string, string[]>; mergeRoofRestore?: boolean; heading?: string }
-const { city, cityServices, hub, heroImage, serviceImage, bullets = {}, mergeRoofRestore = false, heading } = Astro.props;
+interface Props { city: any; cityServices: any[]; hub: any; heroImage?: string; serviceImage: (slug: string) => string | undefined; bullets?: Record<string, string[]>; mergeRoofRestore?: boolean; heading?: string; mergedImage?: { src: string; alt: string } }
+const { city, cityServices, hub, heroImage, serviceImage, bullets = {}, mergeRoofRestore = false, heading, mergedImage } = Astro.props;
 // mergeRoofRestore: Roofing + Restoration share one card with two plain titles
 // and two separate links (Toronto, 7 Dec 2026).
 const list = mergeRoofRestore ? cityServices.filter((s) => s.slug !== 'restoration') : cityServices;
@@ -14,7 +14,7 @@ const base = `/${city.province}/${city.slug}`;
       {list.map((s) => mergeRoofRestore && s.slug === 'roofing' ? (
         <div class="flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm">
           <div class="relative aspect-[4/3] overflow-hidden bg-stone-100">
-            <img width="800" height="400" src={serviceImage('roofing') ?? heroImage ?? "/default-hero.jpg"} alt={`Roofing repairs and attic restoration in ${city.name}`} loading="lazy" class="h-full w-full object-cover" />
+            <img width="800" height="400" src={mergedImage?.src ?? serviceImage('roofing') ?? heroImage ?? "/default-hero.jpg"} alt={mergedImage?.alt ?? `Roofing repairs and attic restoration in ${city.name}`} loading="lazy" class="h-full w-full object-cover" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent"></div>
           </div>
           <div class="flex flex-1 flex-col justify-between p-5">
