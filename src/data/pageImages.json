@@ -198,5 +198,93 @@
   "/on/oakville/bat-removal": {
     "src": "/images/pages/on/oakville/oakville-bat-removal-little-brown-bat-on-window-trim.webp",
     "alt": "Bat removal in Oakville: little brown bat on white window trim"
+  },
+  "/on/oakville/opossum-removal": {
+    "src": "/images/pages/on/oakville/oakville-opossum-removal-opossum-on-fence-rail.webp",
+    "alt": "Opossum removal in Oakville: opossum walking along a backyard fence rail at dusk"
+  },
+  "/on/oakville/groundhog-removal": {
+    "src": "/images/pages/on/oakville/oakville-groundhog-removal-groundhog-by-shed-burrow.webp",
+    "alt": "Groundhog removal in Oakville: groundhog beside its burrow next to a garden shed"
+  },
+  "/on/oakville/pest-control": {
+    "src": "/images/pages/on/oakville/oakville-pest-control-mouse-in-garage.webp",
+    "alt": "Pest control in Oakville: house mouse on a garage floor by storage bins"
+  },
+  "/on/oakville/restoration": {
+    "src": "/images/pages/on/oakville/oakville-attic-restoration-fresh-blown-insulation.webp",
+    "alt": "Attic restoration in Oakville: attic with fresh blown-in insulation after cleanup"
+  },
+  "/on/oakville/roofing": {
+    "src": "/images/pages/on/oakville/oakville-roofing-repair-brick-home-from-street.webp",
+    "alt": "Roofing repair in Oakville: two-storey brick home with a grey asphalt shingle roof, seen from the street"
+  },
+  "/on/vaughan-wildlife-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-wildlife-removal-homes-near-humber-valley.webp",
+    "alt": "Wildlife removal in Vaughan: brick homes backing onto the Humber River valley"
+  },
+  "/on/vaughan/raccoon-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-raccoon-removal-raccoon-by-chimney.webp",
+    "alt": "Raccoon removal in Vaughan: raccoon on a roof beside a brick chimney"
+  },
+  "/on/vaughan/squirrel-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-squirrel-removal-squirrel-on-soffit-corner.webp",
+    "alt": "Squirrel removal in Vaughan: grey squirrel on the soffit corner of a brick house"
+  },
+  "/on/vaughan/skunk-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-skunk-removal-skunk-under-deck-steps.webp",
+    "alt": "Skunk removal in Vaughan: striped skunk under backyard deck steps"
+  },
+  "/on/vaughan/bird-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-bird-removal-starlings-on-roof-ridge.webp",
+    "alt": "Bird removal in Vaughan: European starlings on a roof ridge"
+  },
+  "/on/vaughan/bat-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-bat-removal-little-brown-bat-on-brick.webp",
+    "alt": "Bat removal in Vaughan: little brown bat clinging to a brick wall"
+  },
+  "/on/vaughan/opossum-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-opossum-removal-opossum-by-garden-shed.webp",
+    "alt": "Opossum removal in Vaughan: opossum beside a backyard garden shed"
+  },
+  "/on/vaughan/groundhog-removal": {
+    "src": "/images/pages/on/vaughan/vaughan-groundhog-removal-groundhog-in-vegetable-garden.webp",
+    "alt": "Groundhog removal in Vaughan: groundhog eating in a backyard vegetable garden"
+  },
+  "/on/vaughan/pest-control": {
+    "src": "/images/pages/on/vaughan/vaughan-pest-control-rat-along-foundation.webp",
+    "alt": "Pest control in Vaughan: Norway rat along a house foundation"
+  },
+  "/on/vaughan/restoration": {
+    "src": "/images/pages/on/vaughan/vaughan-attic-restoration-attic-before-cleanup.webp",
+    "alt": "Attic restoration in Vaughan: attic with flattened, soiled insulation before cleanup"
+  },
+  "/on/vaughan/roofing": {
+    "src": "/images/pages/on/vaughan/vaughan-roofing-repair-shingle-roof-brick-home.webp",
+    "alt": "Roofing repair in Vaughan: large brick home with a dark asphalt shingle roof, seen from the street"
+  },
+  "/on/hamilton-wildlife-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-wildlife-removal-homes-below-escarpment.webp",
+    "alt": "Wildlife removal in Hamilton: older brick homes below the wooded escarpment"
+  },
+  "/on/hamilton/raccoon-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-raccoon-removal-raccoon-on-porch-roof.webp",
+    "alt": "Raccoon removal in Hamilton: raccoon on the porch roof of an older brick house"
+  },
+  "/on/hamilton/squirrel-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-squirrel-removal-squirrel-by-roofline.webp",
+    "alt": "Squirrel removal in Hamilton: grey squirrel on a branch beside an older house roofline"
+  },
+  "/on/hamilton/skunk-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-skunk-removal-skunk-on-front-lawn.webp",
+    "alt": "Skunk removal in Hamilton: striped skunk on a front lawn at night"
+  },
+  "/on/hamilton/bird-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-bird-removal-starlings-on-chimney.webp",
+    "alt": "Bird removal in Hamilton: European starlings perched on a brick chimney"
+  },
+  "/on/hamilton/bat-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-bat-removal-little-brown-bat-on-siding.webp",
+    "alt": "Bat removal in Hamilton: little brown bat resting on the painted siding of an older house"
   }
 }
