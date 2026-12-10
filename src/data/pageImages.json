@@ -286,5 +286,177 @@
   "/on/hamilton/bat-removal": {
     "src": "/images/pages/on/hamilton/hamilton-bat-removal-little-brown-bat-on-siding.webp",
     "alt": "Bat removal in Hamilton: little brown bat resting on the painted siding of an older house"
+  },
+  "/on/hamilton/opossum-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-opossum-removal-opossum-by-porch-steps.webp",
+    "alt": "Opossum removal in Hamilton: opossum beside the steps of an older brick porch"
+  },
+  "/on/hamilton/groundhog-removal": {
+    "src": "/images/pages/on/hamilton/hamilton-groundhog-removal-groundhog-at-garden-edge.webp",
+    "alt": "Groundhog removal in Hamilton: groundhog at the edge of a backyard garden near the escarpment"
+  },
+  "/on/hamilton/pest-control": {
+    "src": "/images/pages/on/hamilton/hamilton-pest-control-mouse-in-pantry.webp",
+    "alt": "Pest control in Hamilton: house mouse on a pantry shelf in an older home"
+  },
+  "/on/hamilton/restoration": {
+    "src": "/images/pages/on/hamilton/hamilton-attic-restoration-older-attic-cleaned.webp",
+    "alt": "Attic restoration in Hamilton: cleaned attic of an older house with new insulation"
+  },
+  "/on/hamilton/roofing": {
+    "src": "/images/pages/on/hamilton/hamilton-roofing-repair-older-brick-house-roof.webp",
+    "alt": "Roofing repair in Hamilton: older brick house with a steep shingle roof seen from the street"
+  },
+  "/on/burlington-wildlife-removal": {
+    "src": "/images/pages/on/burlington/burlington-wildlife-removal-homes-by-escarpment-creek.webp",
+    "alt": "Wildlife removal in Burlington: homes along a wooded creek running down from the escarpment"
+  },
+  "/on/burlington/raccoon-removal": {
+    "src": "/images/pages/on/burlington/burlington-raccoon-removal-raccoon-on-deck-railing.webp",
+    "alt": "Raccoon removal in Burlington: raccoon on a backyard deck railing"
+  },
+  "/on/burlington/squirrel-removal": {
+    "src": "/images/pages/on/burlington/burlington-squirrel-removal-squirrel-on-eavestrough.webp",
+    "alt": "Squirrel removal in Burlington: grey squirrel on a house eavestrough"
+  },
+  "/on/burlington/skunk-removal": {
+    "src": "/images/pages/on/burlington/burlington-skunk-removal-skunk-by-garden-shed.webp",
+    "alt": "Skunk removal in Burlington: striped skunk beside a garden shed"
+  },
+  "/on/burlington/bird-removal": {
+    "src": "/images/pages/on/burlington/burlington-bird-removal-starlings-on-roof-vent.webp",
+    "alt": "Bird removal in Burlington: European starlings perched near a roof vent"
+  },
+  "/on/burlington/bat-removal": {
+    "src": "/images/pages/on/burlington/burlington-bat-removal-little-brown-bat-on-trim.webp",
+    "alt": "Bat removal in Burlington: little brown bat resting on white house trim"
+  },
+  "/on/burlington/opossum-removal": {
+    "src": "/images/pages/on/burlington/burlington-opossum-removal-opossum-under-hedge.webp",
+    "alt": "Opossum removal in Burlington: opossum at the base of a backyard hedge"
+  },
+  "/on/burlington/groundhog-removal": {
+    "src": "/images/pages/on/burlington/burlington-groundhog-removal-groundhog-by-fence.webp",
+    "alt": "Groundhog removal in Burlington: groundhog beside a backyard fence"
+  },
+  "/on/burlington/pest-control": {
+    "src": "/images/pages/on/burlington/burlington-pest-control-mouse-by-baseboard.webp",
+    "alt": "Pest control in Burlington: house mouse along a kitchen baseboard"
+  },
+  "/on/burlington/restoration": {
+    "src": "/images/pages/on/burlington/burlington-attic-restoration-attic-with-new-insulation.webp",
+    "alt": "Attic restoration in Burlington: attic with new insulation and clear walkway"
+  },
+  "/on/burlington/roofing": {
+    "src": "/images/pages/on/burlington/burlington-roofing-repair-bungalow-roof.webp",
+    "alt": "Roofing repair in Burlington: bungalow with an asphalt shingle roof seen from the street"
+  },
+  "/on/dundas-wildlife-removal": {
+    "src": "/images/pages/on/dundas/dundas-wildlife-removal-houses-below-dundas-valley.webp",
+    "alt": "Wildlife removal in Dundas: older homes at the foot of the wooded escarpment"
+  },
+  "/on/dundas/raccoon-removal": {
+    "src": "/images/pages/on/dundas/dundas-raccoon-removal-raccoon-by-stone-wall.webp",
+    "alt": "Raccoon removal in Dundas: raccoon beside an old stone garden wall"
+  },
+  "/on/dundas/squirrel-removal": {
+    "src": "/images/pages/on/dundas/dundas-squirrel-removal-squirrel-on-old-roof.webp",
+    "alt": "Squirrel removal in Dundas: grey squirrel on the roof edge of an older house"
+  },
+  "/on/dundas/skunk-removal": {
+    "src": "/images/pages/on/dundas/dundas-skunk-removal-skunk-on-lawn-at-dusk.webp",
+    "alt": "Skunk removal in Dundas: striped skunk crossing a lawn at dusk"
+  },
+  "/on/dundas/bird-removal": {
+    "src": "/images/pages/on/dundas/dundas-bird-removal-starling-on-gutter.webp",
+    "alt": "Bird removal in Dundas: European starling perched on a gutter"
+  },
+  "/on/dundas/bat-removal": {
+    "src": "/images/pages/on/dundas/dundas-bat-removal-little-brown-bat-on-stone.webp",
+    "alt": "Bat removal in Dundas: little brown bat clinging to a stone house wall"
+  },
+  "/on/dundas/opossum-removal": {
+    "src": "/images/pages/on/dundas/dundas-opossum-removal-opossum-by-stone-wall.webp",
+    "alt": "Opossum removal in Dundas: opossum at the base of an old stone wall at dusk"
+  },
+  "/on/dundas/groundhog-removal": {
+    "src": "/images/pages/on/dundas/dundas-groundhog-removal-groundhog-by-burrow.webp",
+    "alt": "Groundhog removal in Dundas: groundhog standing beside its burrow under a backyard deck"
+  },
+  "/on/dundas/pest-control": {
+    "src": "/images/pages/on/dundas/dundas-pest-control-mouse-by-stone-foundation.webp",
+    "alt": "Pest control in Dundas: house mouse beside the fieldstone foundation of an older home"
+  },
+  "/on/dundas/restoration": {
+    "src": "/images/pages/on/dundas/dundas-attic-restoration-older-attic-new-insulation.webp",
+    "alt": "Attic restoration in Dundas: older wood-rafter attic with fresh blown-in insulation"
+  },
+  "/on/dundas/roofing": {
+    "src": "/images/pages/on/dundas/dundas-roofing-repair-stone-house-roof.webp",
+    "alt": "Roofing repair in Dundas: older stone house with a dark shingle roof in autumn"
+  },
+  "/on/stoney-creek-wildlife-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-wildlife-removal-homes-below-escarpment.webp",
+    "alt": "Wildlife removal in Stoney Creek: newer homes and fields below the wooded escarpment"
+  },
+  "/on/stoney-creek/raccoon-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-raccoon-removal-raccoon-under-deck.webp",
+    "alt": "Raccoon removal in Stoney Creek: raccoon looking out from under a backyard deck at night"
+  },
+  "/on/stoney-creek/squirrel-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-squirrel-removal-squirrel-on-fence-post.webp",
+    "alt": "Squirrel removal in Stoney Creek: grey squirrel on a backyard fence post in autumn"
+  },
+  "/on/stoney-creek/skunk-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-skunk-removal-skunk-by-farm-field.webp",
+    "alt": "Skunk removal in Stoney Creek: striped skunk on a lawn beside a farm field at sunset"
+  },
+  "/on/stoney-creek/bird-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-bird-removal-starlings-on-dryer-vent.webp",
+    "alt": "Bird removal in Stoney Creek: two European starlings perched on a dryer vent"
+  },
+  "/on/stoney-creek/bat-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "Bat removal in Stoney Creek: little brown bat on siding just under the soffit"
+  },
+  "/on/stoney-creek/opossum-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-opossum-removal-opossum-on-driveway.webp",
+    "alt": "Opossum removal in Stoney Creek: opossum crossing a driveway at night"
+  },
+  "/on/stoney-creek/groundhog-removal": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-groundhog-removal-groundhog-by-vineyard.webp",
+    "alt": "Groundhog removal in Stoney Creek: groundhog eating greens beside vineyard rows"
+  },
+  "/on/stoney-creek/pest-control": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-pest-control-mouse-by-birdseed.webp",
+    "alt": "Pest control in Stoney Creek: house mouse in a garage corner beside a bag of birdseed"
+  },
+  "/on/stoney-creek/restoration": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-attic-restoration-new-batt-insulation.webp",
+    "alt": "Attic restoration in Stoney Creek: attic with new batt insulation and a centre walkway"
+  },
+  "/on/stoney-creek/roofing": {
+    "src": "/images/pages/on/stoney-creek/stoney-creek-roofing-repair-newer-brick-house-roof.webp",
+    "alt": "Roofing repair in Stoney Creek: newer brick house with an asphalt shingle roof"
+  },
+  "/on/ottawa-wildlife-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-wildlife-removal-older-brick-homes-glebe.webp",
+    "alt": "Wildlife removal in Ottawa: older brick homes with porches on a tree-lined street"
+  },
+  "/on/ottawa/raccoon-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-raccoon-removal-raccoon-on-snowy-porch-roof.webp",
+    "alt": "Raccoon removal in Ottawa: raccoon on the snowy porch roof of a brick house at night"
+  },
+  "/on/ottawa/squirrel-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-squirrel-removal-squirrel-on-snowy-eavestrough.webp",
+    "alt": "Squirrel removal in Ottawa: grey squirrel on a snowy eavestrough in winter"
+  },
+  "/on/ottawa/skunk-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-skunk-removal-skunk-by-porch-steps.webp",
+    "alt": "Skunk removal in Ottawa: striped skunk beside the back porch steps of an older house"
+  },
+  "/on/ottawa/bird-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-bird-removal-starling-on-chimney.webp",
+    "alt": "Bird removal in Ottawa: European starling perched on a brick chimney above the city"
   }
 }

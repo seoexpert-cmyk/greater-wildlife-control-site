@@ -9,5 +9,8 @@
   "/on/greater-hamilton-area": { "description": "Wildlife services across the Greater Hamilton Area, from Burlington and Dundas to Stoney Creek. Pick your city and book a local technician." },
   "/on/hamilton": { "description": "Hamilton wildlife removal from the lower city to the Mountain and escarpment. Raccoons, squirrels, skunks and bats removed humanely, entry points sealed." },
   "/on/burlington": { "description": "Burlington wildlife removal from Roseland to Alton Village, where escarpment creeks bring in raccoons, skunks and opossums. Humane removal, gaps sealed." },
-  "/on/dundas": { "description": "Dundas wildlife removal by the Dundas Valley and Spencer Creek. Raccoons, skunks, squirrels and bats removed humanely and entry points sealed." }
+  "/on/dundas": { "description": "Dundas wildlife removal by the Dundas Valley and Spencer Creek. Raccoons, skunks, squirrels and bats removed humanely and entry points sealed." },
+  "/on/stoney-creek": { "description": "Stoney Creek wildlife removal where new subdivisions meet orchards, vineyards and farmland. Skunks, groundhogs and raccoons removed humanely, gaps sealed." },
+  "/on/greater-ottawa-area": { "description": "Wildlife services across the Greater Ottawa Area, from Kanata and Nepean to Orleans. Pick your city and book a local technician for removal and repairs." },
+  "/on/ottawa": { "description": "Ottawa wildlife removal in the Glebe, Sandy Hill and New Edinburgh, along the Rideau Canal and river corridors. Humane removal, entry points sealed." }
 }
