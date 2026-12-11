@@ -12,5 +12,7 @@
   "/on/dundas": { "description": "Dundas wildlife removal by the Dundas Valley and Spencer Creek. Raccoons, skunks, squirrels and bats removed humanely and entry points sealed." },
   "/on/stoney-creek": { "description": "Stoney Creek wildlife removal where new subdivisions meet orchards, vineyards and farmland. Skunks, groundhogs and raccoons removed humanely, gaps sealed." },
   "/on/greater-ottawa-area": { "description": "Wildlife services across the Greater Ottawa Area, from Kanata and Nepean to Orleans. Pick your city and book a local technician for removal and repairs." },
-  "/on/ottawa": { "description": "Ottawa wildlife removal in the Glebe, Sandy Hill and New Edinburgh, along the Rideau Canal and river corridors. Humane removal, entry points sealed." }
+  "/on/ottawa": { "description": "Ottawa wildlife removal in the Glebe, Sandy Hill and New Edinburgh, along the Rideau Canal and river corridors. Humane removal, entry points sealed." },
+  "/on/kanata": { "description": "Kanata wildlife removal from Beaverbrook's green space to Kanata North and Fernbank. Squirrels, raccoons and skunks removed humanely, gaps sealed." },
+  "/on/nepean": { "description": "Nepean wildlife removal in Bells Corners, Lynwood Village and Barrhaven, where Greenbelt and Stony Swamp animals visit homes. Humane removal, gaps sealed." }
 }
