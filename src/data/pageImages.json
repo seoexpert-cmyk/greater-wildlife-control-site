@@ -458,5 +458,181 @@
   "/on/ottawa/bird-removal": {
     "src": "/images/pages/on/ottawa/ottawa-bird-removal-starling-on-chimney.webp",
     "alt": "Bird removal in Ottawa: European starling perched on a brick chimney above the city"
+  },
+  "/on/ottawa/bat-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-bat-removal-little-brown-bat-on-brick.webp",
+    "alt": "Bat removal in Ottawa: little brown bat on red brick just below a wooden eave"
+  },
+  "/on/ottawa/opossum-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-opossum-removal-opossum-in-snow-by-fence.webp",
+    "alt": "Opossum removal in Ottawa: opossum crossing snow beside a backyard fence at dusk"
+  },
+  "/on/ottawa/groundhog-removal": {
+    "src": "/images/pages/on/ottawa/ottawa-groundhog-removal-groundhog-by-foundation.webp",
+    "alt": "Groundhog removal in Ottawa: groundhog at its burrow beside a house foundation"
+  },
+  "/on/ottawa/pest-control": {
+    "src": "/images/pages/on/ottawa/ottawa-pest-control-mouse-by-bread-box.webp",
+    "alt": "Pest control in Ottawa: house mouse on a kitchen counter beside a bread box"
+  },
+  "/on/ottawa/restoration": {
+    "src": "/images/pages/on/ottawa/ottawa-attic-restoration-older-attic-new-insulation.webp",
+    "alt": "Attic restoration in Ottawa: older board-sheathed attic with new blown-in insulation"
+  },
+  "/on/ottawa/roofing": {
+    "src": "/images/pages/on/ottawa/ottawa-roofing-repair-brick-house-with-dormer.webp",
+    "alt": "Roofing repair in Ottawa: older red brick house with a steep roof and dormer in winter"
+  },
+  "/on/kanata-wildlife-removal": {
+    "src": "/images/pages/on/kanata/kanata-wildlife-removal-homes-by-green-space-path.webp",
+    "alt": "Wildlife removal in Kanata: homes beside a wooded green space and walking path"
+  },
+  "/on/kanata/raccoon-removal": {
+    "src": "/images/pages/on/kanata/kanata-raccoon-removal-raccoon-by-garbage-bin.webp",
+    "alt": "Raccoon removal in Kanata: raccoon beside a green garbage bin at night"
+  },
+  "/on/kanata/squirrel-removal": {
+    "src": "/images/pages/on/kanata/kanata-squirrel-removal-red-squirrel-on-deck.webp",
+    "alt": "Squirrel removal in Kanata: red squirrel on a deck railing among pine trees"
+  },
+  "/on/kanata/skunk-removal": {
+    "src": "/images/pages/on/kanata/kanata-skunk-removal-skunk-by-garden-bed.webp",
+    "alt": "Skunk removal in Kanata: striped skunk along a front garden bed at dusk"
+  },
+  "/on/kanata/bird-removal": {
+    "src": "/images/pages/on/kanata/kanata-bird-removal-starling-on-eavestrough.webp",
+    "alt": "Bird removal in Kanata: European starling perched on a house eavestrough"
+  },
+  "/on/kanata/bat-removal": {
+    "src": "/images/pages/on/kanata/kanata-bat-removal-little-brown-bat-by-window.webp",
+    "alt": "Bat removal in Kanata: little brown bat on grey siding beside a window"
+  },
+  "/on/kanata/opossum-removal": {
+    "src": "/images/pages/on/kanata/kanata-opossum-removal-opossum-under-shed.webp",
+    "alt": "Opossum removal in Kanata: opossum peeking out from under a garden shed at night"
+  },
+  "/on/kanata/groundhog-removal": {
+    "src": "/images/pages/on/kanata/kanata-groundhog-removal-groundhog-on-lawn.webp",
+    "alt": "Groundhog removal in Kanata: groundhog sitting up on a backyard lawn by the garden"
+  },
+  "/on/kanata/pest-control": {
+    "src": "/images/pages/on/kanata/kanata-pest-control-mouse-on-basement-shelf.webp",
+    "alt": "Pest control in Kanata: mouse on a basement storage shelf"
+  },
+  "/on/kanata/restoration": {
+    "src": "/images/pages/on/kanata/kanata-attic-restoration-truss-attic-new-insulation.webp",
+    "alt": "Attic restoration in Kanata: truss attic with fresh blown-in insulation"
+  },
+  "/on/kanata/roofing": {
+    "src": "/images/pages/on/kanata/kanata-roofing-repair-two-storey-house-roof.webp",
+    "alt": "Roofing repair in Kanata: newer two-storey house with a grey shingle roof in early winter"
+  },
+  "/on/nepean-wildlife-removal": {
+    "src": "/images/pages/on/nepean/nepean-wildlife-removal-bungalow-by-woods.webp",
+    "alt": "Wildlife removal in Nepean: brick bungalow backing onto woods in autumn"
+  },
+  "/on/nepean/raccoon-removal": {
+    "src": "/images/pages/on/nepean/nepean-raccoon-removal-raccoon-on-fence.webp",
+    "alt": "Raccoon removal in Nepean: raccoon climbing over a backyard fence at night"
+  },
+  "/on/nepean/squirrel-removal": {
+    "src": "/images/pages/on/nepean/nepean-squirrel-removal-squirrel-by-chimney.webp",
+    "alt": "Squirrel removal in Nepean: grey squirrel on a snowy roof edge beside a chimney"
+  },
+  "/on/nepean/skunk-removal": {
+    "src": "/images/pages/on/nepean/nepean-skunk-removal-skunk-by-deck-lattice.webp",
+    "alt": "Skunk removal in Nepean: striped skunk beside the lattice under a back deck"
+  },
+  "/on/nepean/bird-removal": {
+    "src": "/images/pages/on/nepean/nepean-bird-removal-starlings-on-tv-antenna.webp",
+    "alt": "Bird removal in Nepean: two European starlings on a rooftop TV antenna"
+  },
+  "/on/nepean/bat-removal": {
+    "src": "/images/pages/on/nepean/nepean-bat-removal-little-brown-bat-on-siding.webp",
+    "alt": "Bat removal in Nepean: little brown bat clinging to white siding under the soffit"
+  },
+  "/on/nepean/opossum-removal": {
+    "src": "/images/pages/on/nepean/nepean-opossum-removal-opossum-by-backyard-fence.webp",
+    "alt": "Opossum removal in Nepean: Virginia opossum walking along a backyard fence in autumn leaves"
+  },
+  "/on/nepean/groundhog-removal": {
+    "src": "/images/pages/on/nepean/nepean-groundhog-removal-groundhog-at-burrow-by-shed.webp",
+    "alt": "Groundhog removal in Nepean: groundhog at its burrow beside a backyard shed"
+  },
+  "/on/nepean/pest-control": {
+    "src": "/images/pages/on/nepean/nepean-pest-control-mouse-by-pet-food-bowl.webp",
+    "alt": "Pest control in Nepean: house mouse by a pet food bowl on a kitchen floor"
+  },
+  "/on/nepean/restoration": {
+    "src": "/images/pages/on/nepean/nepean-attic-restoration-new-blown-in-insulation.webp",
+    "alt": "Attic restoration in Nepean: attic with fresh blown-in insulation under wooden rafters"
+  },
+  "/on/nepean/roofing": {
+    "src": "/images/pages/on/nepean/nepean-roofing-repair-brick-house-autumn.webp",
+    "alt": "Roofing repair in Nepean: brick house with asphalt shingle roof and autumn trees"
+  },
+  "/on/orleans-wildlife-removal": {
+    "src": "/images/pages/on/orleans/orleans-wildlife-removal-homes-by-wooded-green-space.webp",
+    "alt": "Wildlife removal in Orléans: street of family homes beside wooded green space in autumn"
+  },
+  "/on/orleans/raccoon-removal": {
+    "src": "/images/pages/on/orleans/orleans-raccoon-removal-raccoon-by-roof-vent.webp",
+    "alt": "Raccoon removal in Orléans: raccoon on a house roof beside a roof vent at dusk"
+  },
+  "/on/orleans/squirrel-removal": {
+    "src": "/images/pages/on/orleans/orleans-squirrel-removal-squirrel-on-snowy-feeder.webp",
+    "alt": "Squirrel removal in Orléans: grey squirrel on a snowy backyard bird feeder"
+  },
+  "/on/orleans/skunk-removal": {
+    "src": "/images/pages/on/orleans/orleans-skunk-removal-skunk-by-front-steps.webp",
+    "alt": "Skunk removal in Orléans: striped skunk walking beside concrete front steps at dusk"
+  },
+  "/on/orleans/bird-removal": {
+    "src": "/images/pages/on/orleans/orleans-bird-removal-starlings-on-eavestrough.webp",
+    "alt": "Bird removal in Orléans: two European starlings on an eavestrough near a roof vent"
+  },
+  "/on/orleans/bat-removal": {
+    "src": "/images/pages/on/orleans/orleans-bat-removal-little-brown-bat-under-fascia.webp",
+    "alt": "Bat removal in Orléans: little brown bat under a wooden fascia board at dusk"
+  },
+  "/on/orleans/opossum-removal": {
+    "src": "/images/pages/on/orleans/orleans-opossum-removal-opossum-on-patio-at-night.webp",
+    "alt": "Opossum removal in Orléans: Virginia opossum on a backyard patio at night"
+  },
+  "/on/orleans/groundhog-removal": {
+    "src": "/images/pages/on/orleans/orleans-groundhog-removal-groundhog-in-vegetable-garden.webp",
+    "alt": "Groundhog removal in Orléans: groundhog standing in a lettuce garden by a fence"
+  },
+  "/on/orleans/pest-control": {
+    "src": "/images/pages/on/orleans/orleans-pest-control-mouse-by-birdseed-bag.webp",
+    "alt": "Pest control in Orléans: house mouse beside a bag of birdseed in a garage"
+  },
+  "/on/orleans/restoration": {
+    "src": "/images/pages/on/orleans/orleans-attic-restoration-new-batt-insulation.webp",
+    "alt": "Attic restoration in Orléans: attic with new pink batt insulation between the joists"
+  },
+  "/on/orleans/roofing": {
+    "src": "/images/pages/on/orleans/orleans-roofing-repair-two-storey-house-roof.webp",
+    "alt": "Roofing repair in Orléans: two-storey house with grey shingle roof and double garage"
+  },
+  "/qc/montreal-wildlife-removal": {
+    "src": "/images/pages/qc/montreal/montreal-wildlife-removal-triplex-street-autumn.webp",
+    "alt": "Wildlife removal in Montreal: street of brick triplexes with outdoor staircases in autumn"
+  },
+  "/qc/montreal/raccoon-removal": {
+    "src": "/images/pages/qc/montreal/montreal-raccoon-removal-raccoon-on-back-balcony.webp",
+    "alt": "Raccoon removal in Montreal: raccoon on a wooden back balcony of a brick building"
+  },
+  "/qc/montreal/squirrel-removal": {
+    "src": "/images/pages/qc/montreal/montreal-squirrel-removal-squirrel-on-iron-railing.webp",
+    "alt": "Squirrel removal in Montreal: grey squirrel on a wrought-iron balcony railing"
+  },
+  "/qc/montreal/skunk-removal": {
+    "src": "/images/pages/qc/montreal/montreal-skunk-removal-skunk-in-city-backyard.webp",
+    "alt": "Skunk removal in Montreal: striped skunk walking through a narrow city backyard at dusk"
+  },
+  "/qc/montreal/bird-removal": {
+    "src": "/images/pages/qc/montreal/montreal-bird-removal-starling-on-brick-cornice.webp",
+    "alt": "Bird removal in Montreal: European starling on the cornice of an old brick building"
   }
 }

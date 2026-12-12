@@ -14,5 +14,8 @@
   "/on/greater-ottawa-area": { "description": "Wildlife services across the Greater Ottawa Area, from Kanata and Nepean to Orleans. Pick your city and book a local technician for removal and repairs." },
   "/on/ottawa": { "description": "Ottawa wildlife removal in the Glebe, Sandy Hill and New Edinburgh, along the Rideau Canal and river corridors. Humane removal, entry points sealed." },
   "/on/kanata": { "description": "Kanata wildlife removal from Beaverbrook's green space to Kanata North and Fernbank. Squirrels, raccoons and skunks removed humanely, gaps sealed." },
-  "/on/nepean": { "description": "Nepean wildlife removal in Bells Corners, Lynwood Village and Barrhaven, where Greenbelt and Stony Swamp animals visit homes. Humane removal, gaps sealed." }
+  "/on/nepean": { "description": "Nepean wildlife removal in Bells Corners, Lynwood Village and Barrhaven, where Greenbelt and Stony Swamp animals visit homes. Humane removal, gaps sealed." },
+  "/on/orleans": { "description": "Orléans wildlife removal from Convent Glen to Avalon and Chapel Hill, between Petrie Island's wetlands and Mer Bleue. Humane removal, gaps sealed." },
+  "/qc/greater-montreal-area": { "description": "Wildlife services across the Greater Montreal Area, from Laval to Longueuil and Brossard. Pick your city and book a local technician for removal." },
+  "/qc/montreal": { "description": "Montreal wildlife removal in the Plateau, Rosemont, Villeray and Verdun, near Mount Royal. Raccoons and squirrels removed humanely, gaps sealed." }
 }
