@@ -634,5 +634,93 @@
   "/qc/montreal/bird-removal": {
     "src": "/images/pages/qc/montreal/montreal-bird-removal-starling-on-brick-cornice.webp",
     "alt": "Bird removal in Montreal: European starling on the cornice of an old brick building"
+  },
+  "/qc/montreal/bat-removal": {
+    "src": "/images/pages/qc/montreal/montreal-bat-removal-little-brown-bat-on-brick-wall.webp",
+    "alt": "Bat removal in Montreal: little brown bat on a red brick wall under a wooden cornice"
+  },
+  "/qc/montreal/opossum-removal": {
+    "src": "/images/pages/qc/montreal/montreal-opossum-removal-opossum-by-backyard-shed.webp",
+    "alt": "Opossum removal in Montreal: Virginia opossum beside a backyard shed at dusk"
+  },
+  "/qc/montreal/groundhog-removal": {
+    "src": "/images/pages/qc/montreal/montreal-groundhog-removal-groundhog-by-park-path.webp",
+    "alt": "Groundhog removal in Montreal: groundhog sitting on the grass beside a park path"
+  },
+  "/qc/montreal/pest-control": {
+    "src": "/images/pages/qc/montreal/montreal-pest-control-mouse-by-bread-on-counter.webp",
+    "alt": "Pest control in Montreal: house mouse beside a loaf of bread on a wooden kitchen counter"
+  },
+  "/qc/montreal/restoration": {
+    "src": "/images/pages/qc/montreal/montreal-attic-restoration-flat-roof-crawl-space-insulation.webp",
+    "alt": "Attic restoration in Montreal: low flat-roof crawl space with fresh blown-in insulation"
+  },
+  "/qc/montreal/roofing": {
+    "src": "/images/pages/qc/montreal/montreal-roofing-repair-brick-duplex-with-cornice.webp",
+    "alt": "Roofing repair in Montreal: brick duplex with a wooden cornice and outdoor staircase"
+  },
+  "/qc/brossard-wildlife-removal": {
+    "src": "/images/pages/qc/brossard/brossard-wildlife-removal-bungalow-street-autumn.webp",
+    "alt": "Wildlife removal in Brossard: street of bungalows and split-levels under autumn maples"
+  },
+  "/qc/brossard/raccoon-removal": {
+    "src": "/images/pages/qc/brossard/brossard-raccoon-removal-raccoon-on-condo-balcony.webp",
+    "alt": "Raccoon removal in Brossard: raccoon on a condo balcony railing in the evening"
+  },
+  "/qc/brossard/squirrel-removal": {
+    "src": "/images/pages/qc/brossard/brossard-squirrel-removal-squirrel-on-roof-edge.webp",
+    "alt": "Squirrel removal in Brossard: grey squirrel on the edge of a shingle roof by the eavestrough"
+  },
+  "/qc/brossard/skunk-removal": {
+    "src": "/images/pages/qc/brossard/brossard-skunk-removal-skunk-on-front-lawn.webp",
+    "alt": "Skunk removal in Brossard: striped skunk crossing a front lawn at dusk"
+  },
+  "/qc/brossard/bird-removal": {
+    "src": "/images/pages/qc/brossard/brossard-bird-removal-starling-on-dryer-vent.webp",
+    "alt": "Bird removal in Brossard: European starling perched on a dryer vent hood on a house wall"
+  },
+  "/qc/brossard/bat-removal": {
+    "src": "/images/pages/qc/brossard/brossard-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "Bat removal in Brossard: little brown bat roosting in the gap under a wooden soffit"
+  },
+  "/qc/brossard/opossum-removal": {
+    "src": "/images/pages/qc/brossard/brossard-opossum-removal-opossum-by-wooded-yard.webp",
+    "alt": "Opossum removal in Brossard: Virginia opossum in autumn leaves at the edge of a wooded yard"
+  },
+  "/qc/brossard/groundhog-removal": {
+    "src": "/images/pages/qc/brossard/brossard-groundhog-removal-groundhog-under-deck.webp",
+    "alt": "Groundhog removal in Brossard: groundhog peeking out from under a wooden deck"
+  },
+  "/qc/brossard/pest-control": {
+    "src": "/images/pages/qc/brossard/brossard-pest-control-mouse-on-pantry-shelf.webp",
+    "alt": "Pest control in Brossard: house mouse on a pantry shelf beside a cereal box"
+  },
+  "/qc/brossard/restoration": {
+    "src": "/images/pages/qc/brossard/brossard-attic-restoration-new-batt-insulation.webp",
+    "alt": "Attic restoration in Brossard: attic with new batt insulation under wooden rafters"
+  },
+  "/qc/brossard/roofing": {
+    "src": "/images/pages/qc/brossard/brossard-roofing-repair-brick-bungalow-with-carport.webp",
+    "alt": "Roofing repair in Brossard: brick bungalow with a shingle roof and carport"
+  },
+  "/qc/laval-wildlife-removal": {
+    "src": "/images/pages/qc/laval/laval-wildlife-removal-bungalow-street-autumn.webp",
+    "alt": "Wildlife removal in Laval: street of postwar bungalows with wide eaves in autumn"
+  },
+  "/qc/laval/raccoon-removal": {
+    "src": "/images/pages/qc/laval/laval-raccoon-removal-raccoon-under-bungalow-eave.webp",
+    "alt": "Raccoon removal in Laval: raccoon on a roof edge under a wide bungalow eave at dusk"
+  },
+  "/qc/laval/squirrel-removal": {
+    "src": "/images/pages/qc/laval/laval-squirrel-removal-squirrel-on-fence-top.webp",
+    "alt": "Squirrel removal in Laval: grey squirrel on a wooden fence top with autumn maples behind"
+  },
+  "/qc/laval/skunk-removal": {
+    "src": "/images/pages/qc/laval/laval-skunk-removal-skunk-by-bungalow-steps.webp",
+    "alt": "Skunk removal in Laval: striped skunk beside the front steps of a brick bungalow at dusk"
+  },
+  "/qc/laval/bird-removal": {
+    "src": "/images/pages/qc/laval/laval-bird-removal-starlings-on-roof-vent.webp",
+    "alt": "Bird removal in Laval: three European starlings on a roof vent at the ridge"
   }
 }
