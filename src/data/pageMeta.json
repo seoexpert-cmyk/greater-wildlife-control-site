@@ -19,5 +19,8 @@
   "/qc/greater-montreal-area": { "description": "Wildlife services across the Greater Montreal Area, from Laval to Longueuil and Brossard. Pick your city and book a local technician for removal." },
   "/qc/montreal": { "description": "Montreal wildlife removal in the Plateau, Rosemont, Villeray and Verdun, near Mount Royal. Raccoons and squirrels removed humanely, gaps sealed." },
   "/qc/brossard": { "description": "Brossard wildlife removal from the older lettered sectors to DIX30 and Solar Uniquartier, next to the Bois de Brossard. Humane removal, gaps sealed." },
-  "/qc/laval": { "description": "Laval wildlife removal in Chomedey, Duvernay, Pont-Viau and Sainte-Rose. Skunks under steps and raccoons in wide bungalow eaves removed humanely." }
+  "/qc/laval": { "description": "Laval wildlife removal in Chomedey, Duvernay, Pont-Viau and Sainte-Rose. Skunks under steps and raccoons in wide bungalow eaves removed humanely." },
+  "/qc/longueuil": { "description": "Longueuil wildlife removal from Vieux-Longueuil to Saint-Hubert and Greenfield Park. Raccoons, skunks and squirrels evicted on site and entry gaps sealed." },
+  "/qc/greater-quebec-city-area": { "description": "Wildlife services across the Greater Quebec City Area, from Beauport to Lévis on the south shore. Choose your city and book a local technician today." },
+  "/qc/quebec-city": { "description": "Quebec City wildlife removal from Limoilou and Sainte-Foy to Charlesbourg. After 300 cm of snow, animals hunt for warm attics. Humane removal, gaps sealed." }
 }

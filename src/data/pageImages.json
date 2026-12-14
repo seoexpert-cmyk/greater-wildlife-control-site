@@ -722,5 +722,93 @@
   "/qc/laval/bird-removal": {
     "src": "/images/pages/qc/laval/laval-bird-removal-starlings-on-roof-vent.webp",
     "alt": "Bird removal in Laval: three European starlings on a roof vent at the ridge"
+  },
+  "/qc/laval/bat-removal": {
+    "src": "/images/pages/qc/laval/laval-bat-removal-little-brown-bat-behind-shutter.webp",
+    "alt": "Bat removal in Laval: little brown bat roosting behind a wooden window shutter at dusk"
+  },
+  "/qc/laval/opossum-removal": {
+    "src": "/images/pages/qc/laval/laval-opossum-removal-opossum-along-backyard-fence.webp",
+    "alt": "Opossum removal in Laval: Virginia opossum walking along a backyard privacy fence in autumn"
+  },
+  "/qc/laval/groundhog-removal": {
+    "src": "/images/pages/qc/laval/laval-groundhog-removal-groundhog-by-shed-burrow.webp",
+    "alt": "Groundhog removal in Laval: groundhog beside a fresh burrow dug next to a shed foundation"
+  },
+  "/qc/laval/pest-control": {
+    "src": "/images/pages/qc/laval/laval-pest-control-mouse-in-basement-laundry-room.webp",
+    "alt": "Pest control in Laval: house mouse on a basement laundry room floor beside the washer"
+  },
+  "/qc/laval/restoration": {
+    "src": "/images/pages/qc/laval/laval-attic-restoration-pink-blown-in-insulation.webp",
+    "alt": "Attic restoration in Laval: bungalow attic with a fresh layer of pink blown-in insulation"
+  },
+  "/qc/laval/roofing": {
+    "src": "/images/pages/qc/laval/laval-roofing-repair-split-level-house-new-shingles.webp",
+    "alt": "Roofing repair in Laval: split-level house with a new grey asphalt shingle roof in autumn"
+  },
+  "/qc/longueuil-wildlife-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-wildlife-removal-south-shore-street-autumn.webp",
+    "alt": "Wildlife removal in Longueuil: quiet South Shore residential street with maples in autumn"
+  },
+  "/qc/longueuil/raccoon-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-raccoon-removal-raccoon-under-back-deck.webp",
+    "alt": "Raccoon removal in Longueuil: raccoon peering out from under a backyard deck at twilight"
+  },
+  "/qc/longueuil/squirrel-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-squirrel-removal-squirrel-on-chimney.webp",
+    "alt": "Squirrel removal in Longueuil: grey squirrel sitting on top of a brick chimney"
+  },
+  "/qc/longueuil/skunk-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-skunk-removal-skunk-by-garden-shed.webp",
+    "alt": "Skunk removal in Longueuil: striped skunk walking beside a backyard garden shed at dusk"
+  },
+  "/qc/longueuil/bird-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-bird-removal-starling-on-exhaust-vent.webp",
+    "alt": "Bird removal in Longueuil: European starling perched on a kitchen exhaust vent on house siding"
+  },
+  "/qc/longueuil/bat-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-bat-removal-little-brown-bat-on-gable-vent.webp",
+    "alt": "Bat removal in Longueuil: little brown bat clinging to a wooden attic gable vent"
+  },
+  "/qc/longueuil/opossum-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-opossum-removal-opossum-under-deck-at-night.webp",
+    "alt": "Opossum removal in Longueuil: Virginia opossum peeking out from under a backyard deck at night"
+  },
+  "/qc/longueuil/groundhog-removal": {
+    "src": "/images/pages/qc/longueuil/longueuil-groundhog-removal-groundhog-in-vegetable-garden.webp",
+    "alt": "Groundhog removal in Longueuil: groundhog standing in a backyard vegetable garden"
+  },
+  "/qc/longueuil/pest-control": {
+    "src": "/images/pages/qc/longueuil/longueuil-pest-control-mouse-in-kitchen-cupboard.webp",
+    "alt": "Pest control in Longueuil: house mouse inside a kitchen cupboard next to a chewed cereal box"
+  },
+  "/qc/longueuil/restoration": {
+    "src": "/images/pages/qc/longueuil/longueuil-attic-restoration-blown-in-cellulose.webp",
+    "alt": "Attic restoration in Longueuil: restored attic with fresh blown-in cellulose insulation"
+  },
+  "/qc/longueuil/roofing": {
+    "src": "/images/pages/qc/longueuil/longueuil-roofing-repair-brick-semi-detached-new-shingles.webp",
+    "alt": "Roofing repair in Longueuil: brick semi-detached house with a new black shingle roof"
+  },
+  "/qc/quebec-city-wildlife-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-wildlife-removal-limoilou-street-winter.webp",
+    "alt": "Wildlife removal in Quebec City: snowy Limoilou street of brick triplexes with outdoor staircases"
+  },
+  "/qc/quebec-city/raccoon-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-raccoon-removal-raccoon-in-snow-by-house.webp",
+    "alt": "Raccoon removal in Quebec City: raccoon walking through fresh snow along a house wall"
+  },
+  "/qc/quebec-city/squirrel-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-squirrel-removal-squirrel-on-snowy-railing.webp",
+    "alt": "Squirrel removal in Quebec City: grey squirrel sitting on a snow-covered deck railing"
+  },
+  "/qc/quebec-city/skunk-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-skunk-removal-skunk-by-foundation-spring.webp",
+    "alt": "Skunk removal in Quebec City: striped skunk by a house foundation among melting snow in spring"
+  },
+  "/qc/quebec-city/bird-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-bird-removal-starlings-on-snowy-gutter.webp",
+    "alt": "Bird removal in Quebec City: two European starlings on a snowy roof gutter of a stone house"
   }
 }
