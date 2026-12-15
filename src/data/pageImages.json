@@ -810,5 +810,93 @@
   "/qc/quebec-city/bird-removal": {
     "src": "/images/pages/qc/quebec-city/quebec-city-bird-removal-starlings-on-snowy-gutter.webp",
     "alt": "Bird removal in Quebec City: two European starlings on a snowy roof gutter of a stone house"
+  },
+  "/qc/quebec-city/bat-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-bat-removal-little-brown-bat-on-stone-wall.webp",
+    "alt": "Bat removal in Quebec City: little brown bat on the fieldstone wall of an old stone house"
+  },
+  "/qc/quebec-city/opossum-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-opossum-removal-porcupine-by-backyard-shed.webp",
+    "alt": "Opossum removal in Quebec City: porcupine by a backyard shed, an animal often mistaken for an opossum here"
+  },
+  "/qc/quebec-city/groundhog-removal": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-groundhog-removal-groundhog-under-garden-shed.webp",
+    "alt": "Groundhog removal in Quebec City: groundhog at a burrow dug under a wooden garden shed"
+  },
+  "/qc/quebec-city/pest-control": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-pest-control-deer-mouse-in-attic.webp",
+    "alt": "Pest control in Quebec City: deer mouse on an attic floor joist beside insulation"
+  },
+  "/qc/quebec-city/restoration": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-attic-restoration-old-house-blown-in-insulation.webp",
+    "alt": "Attic restoration in Quebec City: old house attic with fresh blown-in insulation under wooden roof boards"
+  },
+  "/qc/quebec-city/roofing": {
+    "src": "/images/pages/qc/quebec-city/quebec-city-roofing-repair-red-metal-roof-with-dormers.webp",
+    "alt": "Roofing repair in Quebec City: traditional house with a red sheet-metal roof and dormers in winter"
+  },
+  "/qc/beauport-wildlife-removal": {
+    "src": "/images/pages/qc/beauport/beauport-wildlife-removal-heritage-houses-autumn.webp",
+    "alt": "Wildlife removal in Beauport: old stone and wood houses along a heritage road in autumn"
+  },
+  "/qc/beauport/raccoon-removal": {
+    "src": "/images/pages/qc/beauport/beauport-raccoon-removal-raccoon-on-garbage-bin.webp",
+    "alt": "Raccoon removal in Beauport: raccoon on a garbage bin beside a garage at night"
+  },
+  "/qc/beauport/squirrel-removal": {
+    "src": "/images/pages/qc/beauport/beauport-squirrel-removal-squirrel-by-roof-vent.webp",
+    "alt": "Squirrel removal in Beauport: grey squirrel on a shingled roof next to a plumbing vent"
+  },
+  "/qc/beauport/skunk-removal": {
+    "src": "/images/pages/qc/beauport/beauport-skunk-removal-skunk-digging-lawn.webp",
+    "alt": "Skunk removal in Beauport: striped skunk digging for grubs in a front lawn at dusk"
+  },
+  "/qc/beauport/bird-removal": {
+    "src": "/images/pages/qc/beauport/beauport-bird-removal-starling-on-eavestrough.webp",
+    "alt": "Bird removal in Beauport: European starling perched on a bungalow eavestrough"
+  },
+  "/qc/beauport/bat-removal": {
+    "src": "/images/pages/qc/beauport/beauport-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "Bat removal in Beauport: little brown bat hanging on wood siding just below the roof soffit"
+  },
+  "/qc/beauport/opossum-removal": {
+    "src": "/images/pages/qc/beauport/beauport-opossum-removal-norway-rat-by-garage.webp",
+    "alt": "Opossum removal in Beauport: Norway rat by a garage wall, often mistaken for an opossum here"
+  },
+  "/qc/beauport/groundhog-removal": {
+    "src": "/images/pages/qc/beauport/beauport-groundhog-removal-groundhog-on-ravine-slope.webp",
+    "alt": "Groundhog removal in Beauport: groundhog on a grassy slope at the edge of a wooded ravine"
+  },
+  "/qc/beauport/pest-control": {
+    "src": "/images/pages/qc/beauport/beauport-pest-control-mouse-by-birdseed-in-garage.webp",
+    "alt": "Pest control in Beauport: house mouse on a garage shelf next to spilled birdseed"
+  },
+  "/qc/beauport/restoration": {
+    "src": "/images/pages/qc/beauport/beauport-attic-restoration-new-batt-insulation.webp",
+    "alt": "Attic restoration in Beauport: bungalow attic with new batt insulation between the joists"
+  },
+  "/qc/beauport/roofing": {
+    "src": "/images/pages/qc/beauport/beauport-roofing-repair-bungalow-new-shingles.webp",
+    "alt": "Roofing repair in Beauport: 1960s bungalow with a new brown shingle roof in autumn"
+  },
+  "/qc/levis-wildlife-removal": {
+    "src": "/images/pages/qc/levis/levis-wildlife-removal-new-street-by-cornfield.webp",
+    "alt": "Wildlife removal in Lévis: new residential street backing onto a cornfield"
+  },
+  "/qc/levis/raccoon-removal": {
+    "src": "/images/pages/qc/levis/levis-raccoon-removal-raccoon-on-fence-by-cornfield.webp",
+    "alt": "Raccoon removal in Lévis: raccoon climbing a backyard fence post beside a cornfield at dusk"
+  },
+  "/qc/levis/squirrel-removal": {
+    "src": "/images/pages/qc/levis/levis-squirrel-removal-squirrel-on-bird-feeder.webp",
+    "alt": "Squirrel removal in Lévis: grey squirrel sitting on a backyard bird feeder in autumn"
+  },
+  "/qc/levis/skunk-removal": {
+    "src": "/images/pages/qc/levis/levis-skunk-removal-skunk-along-house-foundation.webp",
+    "alt": "Skunk removal in Lévis: striped skunk walking along a house foundation by a flower bed"
+  },
+  "/qc/levis/bird-removal": {
+    "src": "/images/pages/qc/levis/levis-bird-removal-starling-on-roof-antenna.webp",
+    "alt": "Bird removal in Lévis: European starling perched on a rooftop antenna"
   }
 }
