@@ -21,5 +21,13 @@
   "/on/toronto/squirrel-removal": {
     "src": "/images/pages/on/toronto/toronto-squirrel-removal-eastern-grey-squirrel-close-up.webp",
     "alt": "Squirrel removal in Toronto: close-up of an eastern grey squirrel"
+  },
+  "/on/toronto/groundhog-removal": {
+    "src": "/images/pages/on/toronto/toronto-groundhog-removal-groundhog-at-burrow-by-foundation.webp",
+    "alt": "Groundhog removal in Toronto: groundhog standing at its burrow dug beside a house foundation"
+  },
+  "/on/toronto/bat-removal": {
+    "src": "/images/pages/on/toronto/toronto-bat-removal-bat-hanging-from-attic-rafter.webp",
+    "alt": "Bat removal in Toronto: bat hanging from a wooden rafter in an attic"
   }
 }
