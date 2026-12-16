@@ -29,5 +29,10 @@
   "/on/toronto/bat-removal": {
     "src": "/images/pages/on/toronto/toronto-bat-removal-bat-hanging-from-attic-rafter.webp",
     "alt": "Bat removal in Toronto: bat hanging from a wooden rafter in an attic"
+  },
+  "/on/toronto/pest-control": {
+    "src": "/images/pages/on/toronto/toronto-pest-control-technician-inspecting-for-mice-with-flashlight.webp",
+    "alt": "Pest control in Toronto: technician checking under a kitchen stove with a flashlight for signs of mice",
+    "position": "center 30%"
   }
 }
