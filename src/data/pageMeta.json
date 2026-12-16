@@ -24,5 +24,8 @@
   "/qc/greater-quebec-city-area": { "description": "Wildlife services across the Greater Quebec City Area, from Beauport to Lévis on the south shore. Choose your city and book a local technician today." },
   "/qc/quebec-city": { "description": "Quebec City wildlife removal from Limoilou and Sainte-Foy to Charlesbourg. After 300 cm of snow, animals hunt for warm attics. Humane removal, gaps sealed." },
   "/qc/beauport": { "description": "Beauport wildlife removal from the old houses on Avenue Royale to the 1960s bungalows above, near the Montmorency ravines. Humane removal, gaps sealed." },
-  "/qc/levis": { "description": "Lévis wildlife removal in Vieux-Lévis, Lauzon, Saint-Nicolas and Saint-Étienne, where new streets back onto fields. Animals removed humanely, gaps sealed." }
+  "/qc/levis": { "description": "Lévis wildlife removal in Vieux-Lévis, Lauzon, Saint-Nicolas and Saint-Étienne, where new streets back onto fields. Animals removed humanely, gaps sealed." },
+  "/bc/greater-vancouver-area": { "description": "Wildlife services across the Greater Vancouver Area, from Vancouver and Burnaby to Richmond and Surrey. Pick your city and book a local technician today." },
+  "/bc/vancouver": { "description": "Vancouver wildlife removal for character houses, laneway garages and strata buildings, from Kitsilano to East Van. Raccoons, rats, skunks and bats handled." },
+  "/bc/burnaby": { "description": "Burnaby wildlife removal for homes and strata buildings near Burnaby Mountain, Deer Lake and Central Park. Raccoons, rats, squirrels and bats removed." }
 }
