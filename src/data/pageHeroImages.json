@@ -1,0 +1,25 @@
+{
+  "/on/toronto/skunk-removal": {
+    "src": "/images/pages/on/toronto/toronto-skunk-removal-mother-skunk-with-kits-in-den.webp",
+    "alt": "Skunk removal in Toronto: mother striped skunk with her young kits in a den",
+    "position": "center 40%"
+  },
+  "/on/toronto/bird-removal": {
+    "src": "/images/pages/on/toronto/toronto-bird-removal-pigeon-over-balcony-bird-spikes.webp",
+    "alt": "Bird removal in Toronto: pigeon flying off a condo balcony ledge fitted with bird spikes",
+    "position": "center 40%"
+  },
+  "/on/toronto/opossum-removal": {
+    "src": "/images/pages/on/toronto/toronto-opossum-removal-opossum-under-backyard-deck.webp",
+    "alt": "Opossum removal in Toronto: Virginia opossum coming out from under a backyard deck at dusk"
+  },
+  "/on/toronto/raccoon-removal": {
+    "src": "/images/pages/on/toronto/toronto-raccoon-removal-young-raccoon.webp",
+    "alt": "Raccoon removal in Toronto: young raccoon standing and facing the camera",
+    "position": "center 28%"
+  },
+  "/on/toronto/squirrel-removal": {
+    "src": "/images/pages/on/toronto/toronto-squirrel-removal-eastern-grey-squirrel-close-up.webp",
+    "alt": "Squirrel removal in Toronto: close-up of an eastern grey squirrel"
+  }
+}

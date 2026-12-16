@@ -29,6 +29,7 @@ const DynamicHero = ({
   eyebrowIcon = 'location',
   imageSrc,
   imageAlt,
+  imagePosition,
   keepCase = false,
   withForm = false,
   children
@@ -36,7 +37,7 @@ const DynamicHero = ({
   const EyebrowIcon = eyebrowIcon === 'service' ? ShieldCheck : MapPin;
   return <section className="relative isolate flex min-h-[60vh] items-center overflow-hidden sm:min-h-[70vh]">
       {/* Database-driven image: dynamic routes (city/service templates) share this component, so the image must come from data, not the visual editor */}
-      <img src={imageSrc || "/default-hero.jpg"} alt={imageAlt || title || ""} className="absolute inset-0 z-0 h-full w-full object-cover object-center" fetchpriority="high" />
+      <img src={imageSrc || "/default-hero.jpg"} alt={imageAlt || title || ""} className="absolute inset-0 z-0 h-full w-full object-cover object-center" style={imagePosition ? { objectPosition: imagePosition } : undefined} fetchpriority="high" />
       
       {/* Overlay darkest on the left behind the text, lighter on the right so the image (e.g. the GREATER map pin) stays visible */}
       <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-r from-slate-950/80 via-slate-950/45 to-slate-950/10" aria-hidden="true" />
