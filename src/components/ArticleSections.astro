@@ -15,10 +15,12 @@ interface Props {
   cityName: string;
   serviceName: string;
   images?: { src: string; alt: string }[];
+  // Pin an image to the section whose H2 contains `match` (case-insensitive); the pinned image replaces that section's sequential one.
+  sectionImages?: { match: string; src: string; alt: string }[];
   phoneDisplay: string;
   phoneTel: string;
 }
-const { body, cityName, serviceName, images = [], phoneDisplay, phoneTel } = Astro.props;
+const { body, cityName, serviceName, images = [], sectionImages = [], phoneDisplay, phoneTel } = Astro.props;
 
 const md = await createMarkdownProcessor();
 const toHtml = async (s: string) => (await md.render(s.trim())).code;
@@ -89,7 +91,9 @@ for (const part of parts) {
   }
 
   const hasCards = blocks.some((b) => b.type !== 'html');
-  const image = !hasCards && imgIndex < images.length && blocks.length ? images[imgIndex++] : undefined;
+  const pinned = sectionImages.find((p) => title.toLowerCase().includes(p.match.toLowerCase()));
+  const seq = !hasCards && imgIndex < images.length && blocks.length ? images[imgIndex++] : undefined;
+  const image = pinned ? { src: pinned.src, alt: pinned.alt } : seq;
   sections.push({ title, blocks, image });
 }
 

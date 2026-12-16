@@ -1,0 +1,14 @@
+{
+  "/on/toronto/pest-control": [
+    {
+      "match": "pesticides",
+      "src": "/images/pages/on/toronto/toronto-rat-control-black-roof-rat.webp",
+      "alt": "Rat control in Toronto: black rat, also called a roof rat"
+    },
+    {
+      "match": "wasps",
+      "src": "/images/pages/on/toronto/toronto-wasp-removal-yellowjacket-wasp.webp",
+      "alt": "Wasp removal in Toronto: close-up of a yellowjacket wasp"
+    }
+  ]
+}
