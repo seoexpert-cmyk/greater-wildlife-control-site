@@ -898,5 +898,89 @@
   "/qc/levis/bird-removal": {
     "src": "/images/pages/qc/levis/levis-bird-removal-starling-on-roof-antenna.webp",
     "alt": "Bird removal in Lévis: European starling perched on a rooftop antenna"
+  },
+  "/qc/levis/bat-removal": {
+    "src": "/images/pages/qc/levis/levis-bat-removal-little-brown-bat-beside-window-trim.webp",
+    "alt": "Bat removal in Lévis: a little brown bat clinging to vinyl siding beside a window"
+  },
+  "/qc/levis/opossum-removal": {
+    "src": "/images/pages/qc/levis/levis-opossum-removal-muskrat-swimming-in-pond.webp",
+    "alt": "Opossum removal in Lévis: a muskrat, often mistaken for an opossum here, swimming in a pond near new homes"
+  },
+  "/qc/levis/groundhog-removal": {
+    "src": "/images/pages/qc/levis/levis-groundhog-removal-groundhog-by-burrow-near-hayfield.webp",
+    "alt": "Groundhog removal in Lévis: a groundhog standing by its burrow at a yard fence next to a hayfield"
+  },
+  "/qc/levis/pest-control": {
+    "src": "/images/pages/qc/levis/levis-pest-control-house-mouse-in-basement-cold-room.webp",
+    "alt": "Pest control in Lévis: a house mouse on a basement cold room shelf beside jars and potatoes"
+  },
+  "/qc/levis/restoration": {
+    "src": "/images/pages/qc/levis/levis-attic-restoration-new-batt-insulation-with-walkway.webp",
+    "alt": "Attic restoration in Lévis: new batt insulation laid between joists with a plywood walkway"
+  },
+  "/qc/levis/roofing": {
+    "src": "/images/pages/qc/levis/levis-roofing-repair-steel-roof-house-by-river.webp",
+    "alt": "Roofing repair in Lévis: a steel-roofed house near the St. Lawrence with a roofer on top"
+  },
+  "/bc/vancouver-wildlife-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-wildlife-removal-raccoon-in-laneway-garage-roof.webp",
+    "alt": "Wildlife removal in Vancouver: a raccoon looking out of a laneway garage roof hatch in the rain"
+  },
+  "/bc/vancouver/raccoon-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-raccoon-removal-raccoon-tearing-up-lawn.webp",
+    "alt": "Raccoon removal in Vancouver: a raccoon tearing up a front lawn of a Craftsman house in fall"
+  },
+  "/bc/vancouver/squirrel-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-squirrel-removal-grey-squirrel-on-cedar-roof-edge.webp",
+    "alt": "Squirrel removal in Vancouver: an eastern grey squirrel on the cedar-shingle roof edge of an older house"
+  },
+  "/bc/vancouver/skunk-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-skunk-removal-skunk-under-character-house-porch.webp",
+    "alt": "Skunk removal in Vancouver: a striped skunk coming out from under the porch steps of a character house"
+  },
+  "/bc/vancouver/bird-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-bird-removal-starling-on-gutter-mountain-view.webp",
+    "alt": "Bird removal in Vancouver: a European starling on a house gutter with the North Shore mountains behind"
+  },
+  "/bc/vancouver/bat-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "Bat removal in Vancouver: a little brown bat hanging under the soffit of an East Vancouver house"
+  },
+  "/bc/vancouver/opossum-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-opossum-removal-opossum-along-backyard-fence.webp",
+    "alt": "Opossum removal in Vancouver: a Virginia opossum walking along a backyard fence beside a deck at night"
+  },
+  "/bc/vancouver/groundhog-removal": {
+    "src": "/images/pages/bc/vancouver/vancouver-groundhog-removal-cottontail-by-hole-under-shed.webp",
+    "alt": "Groundhog removal in Vancouver: an eastern cottontail, often mistaken for a groundhog here, by a hole under a shed"
+  },
+  "/bc/vancouver/pest-control": {
+    "src": "/images/pages/bc/vancouver/vancouver-pest-control-norway-rat-by-compost-bin-in-lane.webp",
+    "alt": "Pest control in Vancouver: a Norway rat beside a compost bin in a wet back lane"
+  },
+  "/bc/vancouver/restoration": {
+    "src": "/images/pages/bc/vancouver/vancouver-attic-restoration-blown-in-cellulose-insulation.webp",
+    "alt": "Attic restoration in Vancouver: fresh blown-in cellulose insulation in an older house attic"
+  },
+  "/bc/vancouver/roofing": {
+    "src": "/images/pages/bc/vancouver/vancouver-roofing-repair-vancouver-special-with-ladder.webp",
+    "alt": "Roofing repair in Vancouver: a Vancouver Special house with a roofer and ladder, mountains behind"
+  },
+  "/bc/burnaby-wildlife-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-wildlife-removal-raccoon-on-fence-by-forest.webp",
+    "alt": "Wildlife removal in Burnaby: a raccoon walking a townhouse fence with Burnaby Mountain forest behind"
+  },
+  "/bc/burnaby/raccoon-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-raccoon-removal-raccoon-on-deck-railing-at-dusk.webp",
+    "alt": "Raccoon removal in Burnaby: a raccoon on a deck railing at dusk with a lake and forest behind"
+  },
+  "/bc/burnaby/squirrel-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-squirrel-removal-grey-squirrel-on-power-line-to-roof.webp",
+    "alt": "Squirrel removal in Burnaby: an eastern grey squirrel running along a power line toward a house roof"
+  },
+  "/bc/burnaby/skunk-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-skunk-removal-skunk-digging-lawn-at-night.webp",
+    "alt": "Skunk removal in Burnaby: a striped skunk digging up a front lawn at night"
   }
 }
