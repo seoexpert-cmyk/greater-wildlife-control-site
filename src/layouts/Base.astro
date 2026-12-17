@@ -3,6 +3,7 @@ import '@/styles.css';
 import SiteHeader from '@/components/SiteHeader.jsx';
 import SiteFooter from '@/components/SiteFooter.jsx';
 import MobileStickyBar from '@/components/MobileStickyBar.jsx';
+import SocialLinks, { SOCIAL_LINKS } from '@/components/SocialLinks.jsx';
 import { noindexPaths } from '@/lib/noindex.mjs';
 
 interface Props {
@@ -42,6 +43,7 @@ const business = {
     addressCountry: 'CA',
   },
   areaServed: 'CA',
+  sameAs: SOCIAL_LINKS.map((l) => l.href),
 };
 ---
 <!doctype html>
@@ -73,6 +75,12 @@ const business = {
   <body>
     {bare ? <slot /> : (
       <div class="flex min-h-[100dvh] flex-col bg-stone-50">
+        <div class="bg-stone-900 text-stone-300">
+          <div class="mx-auto flex max-w-[90rem] items-center justify-end gap-3 px-4 py-1.5 sm:px-6">
+            <span class="text-[11px] font-medium uppercase tracking-wider">{lang === 'fr' ? 'Suivez-nous' : 'Follow us'}</span>
+            <SocialLinks size="h-3.5 w-3.5" linkClass="text-stone-300 hover:text-orange-400" />
+          </div>
+        </div>
         <SiteHeader client:load lang={lang} altHref={alternates.find((a) => a.hreflang !== 'x-default' && !a.hreflang.startsWith(lang))?.href} />
         <main class="flex-1 pb-20 sm:pb-0"><slot /></main>
         <SiteFooter />
