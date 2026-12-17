@@ -982,5 +982,93 @@
   "/bc/burnaby/skunk-removal": {
     "src": "/images/pages/bc/burnaby/burnaby-skunk-removal-skunk-digging-lawn-at-night.webp",
     "alt": "Skunk removal in Burnaby: a striped skunk digging up a front lawn at night"
+  },
+  "/bc/burnaby/bird-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-bird-removal-starling-on-roof-vent.webp",
+    "alt": "Bird removal in Burnaby: a European starling perched on a roof vent with evergreens behind"
+  },
+  "/bc/burnaby/bat-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-bat-removal-little-brown-bat-under-soffit-corner.webp",
+    "alt": "Bat removal in Burnaby: a little brown bat roosting where the siding meets the soffit"
+  },
+  "/bc/burnaby/opossum-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-opossum-removal-opossum-under-deck-by-lake.webp",
+    "alt": "Opossum removal in Burnaby: a Virginia opossum beside a deck near a lakeside marsh"
+  },
+  "/bc/burnaby/groundhog-removal": {
+    "src": "/images/pages/bc/burnaby/burnaby-groundhog-removal-rabbit-by-burrow-under-patio.webp",
+    "alt": "Groundhog removal in Burnaby: a rabbit, often mistaken for a groundhog here, by a burrow under a patio"
+  },
+  "/bc/burnaby/pest-control": {
+    "src": "/images/pages/bc/burnaby/burnaby-pest-control-roof-rat-on-fence-by-ivy.webp",
+    "alt": "Pest control in Burnaby: a roof rat running along a fence beside an ivy-covered wall"
+  },
+  "/bc/burnaby/restoration": {
+    "src": "/images/pages/bc/burnaby/burnaby-attic-restoration-new-loose-fill-insulation.webp",
+    "alt": "Attic restoration in Burnaby: new loose-fill insulation spread evenly in a split-level house attic"
+  },
+  "/bc/burnaby/roofing": {
+    "src": "/images/pages/bc/burnaby/burnaby-roofing-repair-split-level-house-with-ladder.webp",
+    "alt": "Roofing repair in Burnaby: a split-level house with a ladder and roofer, Douglas firs behind"
+  },
+  "/bc/richmond-wildlife-removal": {
+    "src": "/images/pages/bc/richmond/richmond-wildlife-removal-raccoon-by-drainage-ditch.webp",
+    "alt": "Wildlife removal in Richmond: a raccoon walking beside a drainage ditch behind houses near farmland"
+  },
+  "/bc/richmond/raccoon-removal": {
+    "src": "/images/pages/bc/richmond/richmond-raccoon-removal-raccoon-on-garbage-cart.webp",
+    "alt": "Raccoon removal in Richmond: a raccoon sitting on a green garbage cart beside a house at dusk"
+  },
+  "/bc/richmond/squirrel-removal": {
+    "src": "/images/pages/bc/richmond/richmond-squirrel-removal-grey-squirrel-under-cherry-blossoms.webp",
+    "alt": "Squirrel removal in Richmond: an eastern grey squirrel on a fence post under cherry blossoms"
+  },
+  "/bc/richmond/skunk-removal": {
+    "src": "/images/pages/bc/richmond/richmond-skunk-removal-skunk-from-under-raised-porch.webp",
+    "alt": "Skunk removal in Richmond: a striped skunk coming out from under a raised porch"
+  },
+  "/bc/richmond/bird-removal": {
+    "src": "/images/pages/bc/richmond/richmond-bird-removal-starlings-over-farmland.webp",
+    "alt": "Bird removal in Richmond: two European starlings perched above flat farmland near homes"
+  },
+  "/bc/richmond/bat-removal": {
+    "src": "/images/pages/bc/richmond/richmond-bat-removal-little-brown-bat-on-shed-by-dike.webp",
+    "alt": "Bat removal in Richmond: a little brown bat on the wall of an old shed by the Steveston dike"
+  },
+  "/bc/richmond/opossum-removal": {
+    "src": "/images/pages/bc/richmond/richmond-opossum-removal-opossum-by-shed-near-blueberry-field.webp",
+    "alt": "Opossum removal in Richmond: a Virginia opossum beside a shed next to a blueberry field"
+  },
+  "/bc/richmond/groundhog-removal": {
+    "src": "/images/pages/bc/richmond/richmond-groundhog-removal-feral-rabbit-on-dike.webp",
+    "alt": "Groundhog removal in Richmond: a feral rabbit, often mistaken for a groundhog here, by its burrow on a dike"
+  },
+  "/bc/richmond/pest-control": {
+    "src": "/images/pages/bc/richmond/richmond-pest-control-norway-rat-beside-shed.webp",
+    "alt": "Pest control in Richmond: a Norway rat beside a backyard garden shed"
+  },
+  "/bc/richmond/restoration": {
+    "src": "/images/pages/bc/richmond/richmond-attic-restoration-new-batt-insulation-in-trusses.webp",
+    "alt": "Attic restoration in Richmond: new batt insulation laid between roof trusses in a newer house"
+  },
+  "/bc/richmond/roofing": {
+    "src": "/images/pages/bc/richmond/richmond-roofing-repair-two-storey-house-roofer-on-roof.webp",
+    "alt": "Roofing repair in Richmond: a roofer working on a two-storey house roof with mountains behind"
+  },
+  "/bc/surrey-wildlife-removal": {
+    "src": "/images/pages/bc/surrey/surrey-wildlife-removal-raccoon-on-footbridge-over-creek.webp",
+    "alt": "Wildlife removal in Surrey: a raccoon crossing a footbridge over a creek ravine behind homes"
+  },
+  "/bc/surrey/raccoon-removal": {
+    "src": "/images/pages/bc/surrey/surrey-raccoon-removal-raccoon-climbing-downspout.webp",
+    "alt": "Raccoon removal in Surrey: a raccoon climbing a downspout on a stucco house at dusk"
+  },
+  "/bc/surrey/squirrel-removal": {
+    "src": "/images/pages/bc/surrey/surrey-squirrel-removal-grey-squirrel-on-deck-railing.webp",
+    "alt": "Squirrel removal in Surrey: an eastern grey squirrel eating on a deck railing"
+  },
+  "/bc/surrey/skunk-removal": {
+    "src": "/images/pages/bc/surrey/surrey-skunk-removal-skunk-by-shed-near-cloverdale-field.webp",
+    "alt": "Skunk removal in Surrey: a striped skunk beside a shed at the edge of a Cloverdale field"
   }
 }

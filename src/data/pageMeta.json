@@ -27,5 +27,7 @@
   "/qc/levis": { "description": "Lévis wildlife removal in Vieux-Lévis, Lauzon, Saint-Nicolas and Saint-Étienne, where new streets back onto fields. Animals removed humanely, gaps sealed." },
   "/bc/greater-vancouver-area": { "description": "Wildlife services across the Greater Vancouver Area, from Vancouver and Burnaby to Richmond and Surrey. Pick your city and book a local technician today." },
   "/bc/vancouver": { "description": "Vancouver wildlife removal for character houses, laneway garages and strata buildings, from Kitsilano to East Van. Raccoons, rats, skunks and bats handled." },
-  "/bc/burnaby": { "description": "Burnaby wildlife removal for homes and strata buildings near Burnaby Mountain, Deer Lake and Central Park. Raccoons, rats, squirrels and bats removed." }
+  "/bc/burnaby": { "description": "Burnaby wildlife removal for homes and strata buildings near Burnaby Mountain, Deer Lake and Central Park. Raccoons, rats, squirrels and bats removed." },
+  "/bc/richmond": { "description": "Richmond wildlife removal for homes near the dikes, ditches and farmland of Steveston, Hamilton and East Richmond. Raccoons, skunks, rats and bats removed." },
+  "/bc/surrey": { "description": "Surrey wildlife removal near the ravines, creeks and farm edges of Cloverdale, Fleetwood and South Surrey. Raccoons, opossums, skunks and rats removed." }
 }
