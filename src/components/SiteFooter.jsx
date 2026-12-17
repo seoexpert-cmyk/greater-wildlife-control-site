@@ -1,5 +1,6 @@
 import React from 'react';
 import { serviceUrl } from '@/lib/serviceUrl';
+import SocialLinks from '@/components/SocialLinks.jsx';
 import CITIES from '@/data/cities.json';
 import SERVICES from '@/data/services.json';
 import { humanizeSlug, provinceLabel } from '@/lib/formatSlug';
@@ -11,9 +12,15 @@ const SiteFooter = () => {
     return (
         <footer className="border-t border-stone-800 bg-stone-900 py-12 text-stone-400">
             <div className="mx-auto max-w-[90rem] px-6">
-                <div className="mb-10 flex items-center gap-3 pb-8 border-b border-stone-800">
-                    <img src="/gwc-logo.png" alt="Greater Wildlife Control" className="h-12 w-12" />
-                    <span className="text-lg font-bold tracking-tight text-stone-100">Greater Wildlife Control</span>
+                <div className="mb-10 flex flex-col gap-5 pb-8 border-b border-stone-800 sm:flex-row sm:items-center sm:justify-between">
+                    <div className="flex items-center gap-3">
+                        <img src="/gwc-logo.png" alt="Greater Wildlife Control" className="h-12 w-12" />
+                        <span className="text-lg font-bold tracking-tight text-stone-100">Greater Wildlife Control</span>
+                    </div>
+                    <div className="flex items-center gap-4">
+                        <span className="text-xs font-semibold uppercase tracking-wide text-stone-200">Follow us</span>
+                        <SocialLinks size="h-5 w-5" className="gap-4" linkClass="text-stone-400 hover:text-orange-400" />
+                    </div>
                 </div>
                 <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
                     <div>
