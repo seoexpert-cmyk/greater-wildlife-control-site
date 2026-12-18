@@ -29,5 +29,8 @@
   "/bc/vancouver": { "description": "Vancouver wildlife removal for character houses, laneway garages and strata buildings, from Kitsilano to East Van. Raccoons, rats, skunks and bats handled." },
   "/bc/burnaby": { "description": "Burnaby wildlife removal for homes and strata buildings near Burnaby Mountain, Deer Lake and Central Park. Raccoons, rats, squirrels and bats removed." },
   "/bc/richmond": { "description": "Richmond wildlife removal for homes near the dikes, ditches and farmland of Steveston, Hamilton and East Richmond. Raccoons, skunks, rats and bats removed." },
-  "/bc/surrey": { "description": "Surrey wildlife removal near the ravines, creeks and farm edges of Cloverdale, Fleetwood and South Surrey. Raccoons, opossums, skunks and rats removed." }
+  "/bc/surrey": { "description": "Surrey wildlife removal near the ravines, creeks and farm edges of Cloverdale, Fleetwood and South Surrey. Raccoons, opossums, skunks and rats removed." },
+  "/bc/greater-victoria-area": { "description": "Wildlife services across the Greater Victoria Area, from Saanich and Esquimalt to the downtown core. Pick your city and book a local technician today." },
+  "/bc/victoria": { "description": "Raccoons in heritage rooflines, grey squirrels in the attic or rats in the walls? Greater Wildlife Control removes wildlife from Victoria homes and shops." },
+  "/bc/esquimalt": { "description": "Raccoons off the beach, otters under the dock or gulls on a flat roof? Greater Wildlife Control handles wildlife removal for Esquimalt homes by the water." }
 }
