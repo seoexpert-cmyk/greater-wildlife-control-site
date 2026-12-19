@@ -10,6 +10,7 @@ import PAGE_IMAGES from '@/data/pageImages.json';
 import PAGE_HERO_IMAGES from '@/data/pageHeroImages.json';
 import PAGE_SECTION_IMAGES from '@/data/pageSectionImages.json';
 import LeadCaptureForm from '@/components/LeadCaptureForm.jsx';
+import InteractiveLeadForm from '@/components/InteractiveLeadForm.jsx';
 import ArticleSections from '@/components/ArticleSections.astro';
 import {
   cities, services, findCity, parentHubOf, pageTitle, breadcrumbSchema, extractFaqs, faqSchema,
@@ -44,6 +45,11 @@ const path = `/${city.province}/${city.slug}/${service.slug}`;
 // Owner-supplied per-page hero (src/data/pageHeroImages.json) wins over the article/city hero
 const pageHero = PAGE_HERO_IMAGES[`/${city.province}/${city.slug}/${service.slug}`];
 const heroImage = pageHero?.src ?? article?.data.hero_image ?? heroFor(city);
+// Same 3-option quote form as the Toronto page hero (Wildlife / Pests /
+// Inspection) on the animal pages linked from the main menu, which all point
+// to Toronto (src/lib/serviceUrl.js). Owner asked 19 Dec 2026.
+const MENU_ANIMALS = ['raccoon-removal', 'squirrel-removal', 'skunk-removal', 'bat-removal', 'bird-removal', 'opossum-removal', 'groundhog-removal'];
+const heroForm = city.province === 'on' && city.slug === 'toronto' && MENU_ANIMALS.includes(service.slug);
 const otherServices = services.filter((s) => s.slug !== service.slug && s.slug !== 'wildlife-control');
 // Side images for article sections (stock site photos, alt text tied to this page).
 const pageImage = PAGE_IMAGES[path];
@@ -82,7 +88,10 @@ const schema = [
     imageSrc={heroImage}
     imageAlt={pageHero?.alt ?? h1}
     imagePosition={pageHero?.position}
-  />
+    withForm={heroForm}
+  >
+    {heroForm && <InteractiveLeadForm client:visible />}
+  </DynamicHero>
 
   {article ? (
     <>
