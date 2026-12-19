@@ -32,5 +32,8 @@
   "/bc/surrey": { "description": "Surrey wildlife removal near the ravines, creeks and farm edges of Cloverdale, Fleetwood and South Surrey. Raccoons, opossums, skunks and rats removed." },
   "/bc/greater-victoria-area": { "description": "Wildlife services across the Greater Victoria Area, from Saanich and Esquimalt to the downtown core. Pick your city and book a local technician today." },
   "/bc/victoria": { "description": "Raccoons in heritage rooflines, grey squirrels in the attic or rats in the walls? Greater Wildlife Control removes wildlife from Victoria homes and shops." },
-  "/bc/esquimalt": { "description": "Raccoons off the beach, otters under the dock or gulls on a flat roof? Greater Wildlife Control handles wildlife removal for Esquimalt homes by the water." }
+  "/bc/esquimalt": { "description": "Raccoons off the beach, otters under the dock or gulls on a flat roof? Greater Wildlife Control handles wildlife removal for Esquimalt homes by the water." },
+  "/bc/saanich": { "description": "Saanich wildlife removal from Gordon Head decks to farm coops near Elk Lake. Raccoons, mink, grey squirrels, rats and bats removed from homes and barns." },
+  "/ab/greater-calgary-area": { "description": "Wildlife services across the Greater Calgary Area, from Airdrie and Cochrane to the city's inner suburbs. Pick your city and book a local technician today." },
+  "/ab/calgary": { "description": "Skunks in window wells, red squirrels in soffits or magpies in vents? Greater Wildlife Control removes wildlife from Calgary homes and businesses." }
 }

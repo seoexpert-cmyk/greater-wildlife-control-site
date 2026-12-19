@@ -1150,5 +1150,85 @@
   "/bc/esquimalt/raccoon-removal": {
     "src": "/images/pages/bc/esquimalt/esquimalt-raccoon-removal-beach-low-tide.webp",
     "alt": "Raccoon foraging on an Esquimalt beach at low tide, raccoon removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/squirrel-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-squirrel-removal-grey-squirrel-fence.webp",
+    "alt": "Eastern grey squirrel on a backyard fence in Esquimalt, squirrel removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/skunk-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-skunk-removal-mink-dock-lookalike.webp",
+    "alt": "American mink on a dock in Esquimalt, often mistaken for a skunk here, skunk removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/bird-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-bird-removal-pigeons-harbour-ledge.webp",
+    "alt": "Rock pigeons on a building ledge by Esquimalt harbour, bird removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/bat-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-bat-removal-little-brown-bat-siding.webp",
+    "alt": "Little brown bat under window trim on an older Esquimalt house, bat removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/opossum-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-opossum-removal-norway-rat-lookalike.webp",
+    "alt": "Norway rat on a seawall in Esquimalt, often mistaken for an opossum here, opossum removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/groundhog-removal": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-groundhog-removal-feral-rabbit-burrow.webp",
+    "alt": "Feral rabbit at a burrow in Esquimalt, often mistaken for a groundhog here, groundhog removal in Esquimalt, BC"
+  },
+  "/bc/esquimalt/pest-control": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-pest-control-backyard-chicken-coop.webp",
+    "alt": "Backyard chicken coop behind an Esquimalt home, pest control in Esquimalt, BC"
+  },
+  "/bc/esquimalt/restoration": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-crawl-space-restoration-vapour-barrier.webp",
+    "alt": "Crawl space with new vapour barrier under an Esquimalt house, restoration in Esquimalt, BC"
+  },
+  "/bc/esquimalt/roofing": {
+    "src": "/images/pages/bc/esquimalt/esquimalt-roofing-flat-roof-waterfront.webp",
+    "alt": "Flat membrane roof on a waterfront home in Esquimalt, roof repairs in Esquimalt, BC"
+  },
+  "/bc/saanich-wildlife-removal": {
+    "src": "/images/pages/bc/saanich/saanich-wildlife-removal-home-by-farmland.webp",
+    "alt": "Suburban home backing onto farmland in Saanich, wildlife removal in Saanich, BC"
+  },
+  "/bc/saanich/raccoon-removal": {
+    "src": "/images/pages/bc/saanich/saanich-raccoon-removal-farm-shed.webp",
+    "alt": "Raccoon in the doorway of a farm shed in Saanich, raccoon removal in Saanich, BC"
+  },
+  "/bc/saanich/squirrel-removal": {
+    "src": "/images/pages/bc/saanich/saanich-squirrel-removal-grey-squirrel-roof-edge.webp",
+    "alt": "Eastern grey squirrel on a roof edge under firs in Saanich, squirrel removal in Saanich, BC"
+  },
+  "/bc/saanich/skunk-removal": {
+    "src": "/images/pages/bc/saanich/saanich-skunk-removal-mink-coop-lookalike.webp",
+    "alt": "American mink by a chicken coop in Saanich, often mistaken for a skunk here, skunk removal in Saanich, BC"
+  },
+  "/bc/saanich/bird-removal": {
+    "src": "/images/pages/bc/saanich/saanich-bird-removal-starling-barn-eave.webp",
+    "alt": "European starling at a barn eave in Saanich, bird removal in Saanich, BC"
+  },
+  "/bc/saanich/bat-removal": {
+    "src": "/images/pages/bc/saanich/saanich-bat-removal-little-brown-bat-barn.webp",
+    "alt": "Little brown bat hanging in an old barn in Saanich, bat removal in Saanich, BC"
+  },
+  "/bc/saanich/opossum-removal": {
+    "src": "/images/pages/bc/saanich/saanich-opossum-removal-norway-rat-compost-lookalike.webp",
+    "alt": "Norway rat by a compost bin in Saanich, often mistaken for an opossum here, opossum removal in Saanich, BC"
+  },
+  "/bc/saanich/groundhog-removal": {
+    "src": "/images/pages/bc/saanich/saanich-groundhog-removal-feral-rabbit-farm-edge.webp",
+    "alt": "Feral rabbit at a farm field edge in Saanich, often mistaken for a groundhog here, groundhog removal in Saanich, BC"
+  },
+  "/bc/saanich/pest-control": {
+    "src": "/images/pages/bc/saanich/saanich-pest-control-european-fire-ants.webp",
+    "alt": "European fire ants on a lawn mound in Saanich, pest control in Saanich, BC"
+  },
+  "/bc/saanich/restoration": {
+    "src": "/images/pages/bc/saanich/saanich-barn-restoration-cleaned-loft.webp",
+    "alt": "Cleaned barn loft after droppings removal in Saanich, restoration in Saanich, BC"
+  },
+  "/bc/saanich/roofing": {
+    "src": "/images/pages/bc/saanich/saanich-roofing-house-under-oaks-and-firs.webp",
+    "alt": "House roof under Garry oaks and firs in Saanich, roof repairs in Saanich, BC"
   }
 }
