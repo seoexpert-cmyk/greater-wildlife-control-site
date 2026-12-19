@@ -10,5 +10,12 @@
       "src": "/images/pages/on/toronto/toronto-wasp-removal-yellowjacket-wasp.webp",
       "alt": "Wasp removal in Toronto: close-up of a yellowjacket wasp"
     }
+  ],
+  "/on/toronto/raccoon-removal": [
+    {
+      "match": "Sealing up",
+      "src": "/images/pages/on/toronto/toronto-raccoon-removal-prevention-steel-roof-vent-guards.webp",
+      "alt": "Raccoon prevention in Toronto: steel mesh guards installed over roof vents on a home"
+    }
   ]
 }
