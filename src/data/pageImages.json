@@ -1230,5 +1230,93 @@
   "/bc/saanich/roofing": {
     "src": "/images/pages/bc/saanich/saanich-roofing-house-under-oaks-and-firs.webp",
     "alt": "House roof under Garry oaks and firs in Saanich, roof repairs in Saanich, BC"
+  },
+  "/ab/calgary-wildlife-removal": {
+    "src": "/images/pages/ab/calgary/calgary-wildlife-removal-stucco-home.webp",
+    "alt": "Stucco home in a Calgary neighbourhood, wildlife removal in Calgary, AB"
+  },
+  "/ab/calgary/raccoon-removal": {
+    "src": "/images/pages/ab/calgary/calgary-raccoon-removal-bow-river.webp",
+    "alt": "Raccoon on the bank of the Bow River, raccoon removal in Calgary, AB"
+  },
+  "/ab/calgary/squirrel-removal": {
+    "src": "/images/pages/ab/calgary/calgary-squirrel-removal-grey-squirrel-elm.webp",
+    "alt": "Grey squirrel on an elm branch, squirrel removal in Calgary, AB"
+  },
+  "/ab/calgary/skunk-removal": {
+    "src": "/images/pages/ab/calgary/calgary-skunk-removal-window-well.webp",
+    "alt": "Striped skunk beside a basement window well, skunk removal in Calgary, AB"
+  },
+  "/ab/calgary/bird-removal": {
+    "src": "/images/pages/ab/calgary/calgary-bird-removal-northern-flicker-stucco.webp",
+    "alt": "Northern flicker on stucco siding, bird removal in Calgary, AB"
+  },
+  "/ab/calgary/bat-removal": {
+    "src": "/images/pages/ab/calgary/calgary-bat-removal-little-brown-bat-fascia.webp",
+    "alt": "Little brown bat on a roof fascia board, bat removal in Calgary, AB"
+  },
+  "/ab/calgary/opossum-removal": {
+    "src": "/images/pages/ab/calgary/calgary-opossum-removal-porcupine-lookalike.webp",
+    "alt": "Porcupine in a yard, often mistaken for an opossum here, opossum removal in Calgary, AB"
+  },
+  "/ab/calgary/groundhog-removal": {
+    "src": "/images/pages/ab/calgary/calgary-groundhog-removal-richardsons-ground-squirrel.webp",
+    "alt": "Richardson's ground squirrel at its burrow, often mistaken for a groundhog here, groundhog removal in Calgary, AB"
+  },
+  "/ab/calgary/pest-control": {
+    "src": "/images/pages/ab/calgary/calgary-pest-control-deer-mouse-window-sill.webp",
+    "alt": "Deer mouse on a window sill, pest control in Calgary, AB"
+  },
+  "/ab/calgary/restoration": {
+    "src": "/images/pages/ab/calgary/calgary-attic-restoration-new-insulation.webp",
+    "alt": "Attic with new insulation after cleanup, attic restoration in Calgary, AB"
+  },
+  "/ab/calgary/roofing": {
+    "src": "/images/pages/ab/calgary/calgary-roofing-new-shingles-after-hail.webp",
+    "alt": "Home with new shingles after a hailstorm, roofing in Calgary, AB"
+  },
+  "/ab/airdrie-wildlife-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-wildlife-removal-new-subdivision-home.webp",
+    "alt": "New home in an Airdrie subdivision, wildlife removal in Airdrie, AB"
+  },
+  "/ab/airdrie/raccoon-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-raccoon-removal-stormwater-pond.webp",
+    "alt": "Raccoon by a stormwater pond with cattails, raccoon removal in Airdrie, AB"
+  },
+  "/ab/airdrie/squirrel-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-squirrel-removal-red-squirrel-spruce.webp",
+    "alt": "Red squirrel on a spruce branch, squirrel removal in Airdrie, AB"
+  },
+  "/ab/airdrie/skunk-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-skunk-removal-under-deck.webp",
+    "alt": "Striped skunk under a backyard deck, skunk removal in Airdrie, AB"
+  },
+  "/ab/airdrie/bird-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-bird-removal-barn-swallow-pond.webp",
+    "alt": "Barn swallow perched near a pond, bird removal in Airdrie, AB"
+  },
+  "/ab/airdrie/bat-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-bat-removal-little-brown-bat-soffit.webp",
+    "alt": "Little brown bat under a house soffit, bat removal in Airdrie, AB"
+  },
+  "/ab/airdrie/opossum-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-opossum-removal-porcupine-lookalike.webp",
+    "alt": "Porcupine beside a garden shed, often mistaken for an opossum here, opossum removal in Airdrie, AB"
+  },
+  "/ab/airdrie/groundhog-removal": {
+    "src": "/images/pages/ab/airdrie/airdrie-groundhog-removal-richardsons-ground-squirrels.webp",
+    "alt": "Two Richardson's ground squirrels in a lawn, often mistaken for groundhogs here, groundhog removal in Airdrie, AB"
+  },
+  "/ab/airdrie/pest-control": {
+    "src": "/images/pages/ab/airdrie/airdrie-pest-control-paper-wasp-nest.webp",
+    "alt": "Paper wasp nest under a roof eave, pest control in Airdrie, AB"
+  },
+  "/ab/airdrie/restoration": {
+    "src": "/images/pages/ab/airdrie/airdrie-attic-restoration-new-insulation.webp",
+    "alt": "Attic with fresh insulation after cleanup, attic restoration in Airdrie, AB"
+  },
+  "/ab/airdrie/roofing": {
+    "src": "/images/pages/ab/airdrie/airdrie-roofing-new-shingles-storm-sky.webp",
+    "alt": "Row of Airdrie homes with new shingles under a storm sky, roofing in Airdrie, AB"
   }
 }
