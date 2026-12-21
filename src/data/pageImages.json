@@ -1318,5 +1318,93 @@
   "/ab/airdrie/roofing": {
     "src": "/images/pages/ab/airdrie/airdrie-roofing-new-shingles-storm-sky.webp",
     "alt": "Row of Airdrie homes with new shingles under a storm sky, roofing in Airdrie, AB"
+  },
+  "/ab/cochrane-wildlife-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-wildlife-removal-foothills-home.webp",
+    "alt": "Wood-sided home on a hillside lot below the foothills, wildlife removal in Cochrane, AB"
+  },
+  "/ab/cochrane/raccoon-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-raccoon-removal-bow-river-bank.webp",
+    "alt": "Raccoon on the gravel bank of the Bow River, raccoon removal in Cochrane, AB"
+  },
+  "/ab/cochrane/squirrel-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-squirrel-removal-red-squirrel-deck-railing.webp",
+    "alt": "Red squirrel holding a spruce cone on a deck railing, squirrel removal in Cochrane, AB"
+  },
+  "/ab/cochrane/skunk-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-skunk-removal-garden-shed.webp",
+    "alt": "Striped skunk beside a garden shed, skunk removal in Cochrane, AB"
+  },
+  "/ab/cochrane/bird-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-bird-removal-northern-flicker-siding.webp",
+    "alt": "Northern flicker clinging to wood siding, bird removal in Cochrane, AB"
+  },
+  "/ab/cochrane/bat-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-bat-removal-little-brown-bat-barn-board.webp",
+    "alt": "Little brown bat on weathered wood siding, bat removal in Cochrane, AB"
+  },
+  "/ab/cochrane/opossum-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-opossum-removal-packrat-lookalike.webp",
+    "alt": "Bushy-tailed woodrat (packrat) in a shed, often mistaken for an opossum here, opossum removal in Cochrane, AB"
+  },
+  "/ab/cochrane/groundhog-removal": {
+    "src": "/images/pages/ab/cochrane/cochrane-groundhog-removal-richardsons-ground-squirrel-foothills.webp",
+    "alt": "Richardson's ground squirrel at its burrow in foothills grassland, often mistaken for a groundhog here, groundhog removal in Cochrane, AB"
+  },
+  "/ab/cochrane/pest-control": {
+    "src": "/images/pages/ab/cochrane/cochrane-pest-control-carpenter-ant-deck.webp",
+    "alt": "Carpenter ant on a weathered deck board, pest control in Cochrane, AB"
+  },
+  "/ab/cochrane/restoration": {
+    "src": "/images/pages/ab/cochrane/cochrane-attic-restoration-blown-in-insulation.webp",
+    "alt": "Attic with fresh blown-in insulation after cleanup, attic restoration in Cochrane, AB"
+  },
+  "/ab/cochrane/roofing": {
+    "src": "/images/pages/ab/cochrane/cochrane-roofing-new-shingles-foothills.webp",
+    "alt": "Home with a new asphalt shingle roof below the foothills, roofing in Cochrane, AB"
+  },
+  "/ab/edmonton-wildlife-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-wildlife-removal-mature-street-home.webp",
+    "alt": "Two-storey home on a mature tree-lined street, wildlife removal in Edmonton, AB"
+  },
+  "/ab/edmonton/raccoon-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-raccoon-removal-river-valley-ravine.webp",
+    "alt": "Raccoon among aspens in a river valley ravine, raccoon removal in Edmonton, AB"
+  },
+  "/ab/edmonton/squirrel-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-squirrel-removal-red-squirrel-roof-edge.webp",
+    "alt": "Red squirrel on a shingled roof edge by a spruce, squirrel removal in Edmonton, AB"
+  },
+  "/ab/edmonton/skunk-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-skunk-removal-ravine-backyard.webp",
+    "alt": "Striped skunk on a backyard lawn at a ravine edge, skunk removal in Edmonton, AB"
+  },
+  "/ab/edmonton/bird-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-bird-removal-black-billed-magpie-gutter.webp",
+    "alt": "Black-billed magpie perched on a roof gutter, bird removal in Edmonton, AB"
+  },
+  "/ab/edmonton/bat-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-bat-removal-little-brown-bat-eave.webp",
+    "alt": "Little brown bat on trim under a house eave, bat removal in Edmonton, AB"
+  },
+  "/ab/edmonton/opossum-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-opossum-removal-porcupine-under-deck.webp",
+    "alt": "Porcupine under a backyard deck, often mistaken for an opossum here, opossum removal in Edmonton, AB"
+  },
+  "/ab/edmonton/groundhog-removal": {
+    "src": "/images/pages/ab/edmonton/edmonton-groundhog-removal-woodchuck-river-valley.webp",
+    "alt": "Woodchuck at its burrow on a river valley slope, groundhog removal in Edmonton, AB"
+  },
+  "/ab/edmonton/pest-control": {
+    "src": "/images/pages/ab/edmonton/edmonton-pest-control-carpenter-ant-window-frame.webp",
+    "alt": "Carpenter ant on a damp, decayed window frame, pest control in Edmonton, AB"
+  },
+  "/ab/edmonton/restoration": {
+    "src": "/images/pages/ab/edmonton/edmonton-attic-restoration-batt-insulation.webp",
+    "alt": "Attic with new batt insulation after cleanup, attic restoration in Edmonton, AB"
+  },
+  "/ab/edmonton/roofing": {
+    "src": "/images/pages/ab/edmonton/edmonton-roofing-new-shingles-winter-bungalow.webp",
+    "alt": "Bungalow with a new shingle roof in winter, roofing in Edmonton, AB"
   }
 }

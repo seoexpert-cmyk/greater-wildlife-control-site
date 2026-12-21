@@ -36,5 +36,8 @@
   "/bc/saanich": { "description": "Saanich wildlife removal from Gordon Head decks to farm coops near Elk Lake. Raccoons, mink, grey squirrels, rats and bats removed from homes and barns." },
   "/ab/greater-calgary-area": { "description": "Wildlife services across the Greater Calgary Area, from Airdrie and Cochrane to the city's inner suburbs. Pick your city and book a local technician today." },
   "/ab/calgary": { "description": "Skunks in window wells, red squirrels in soffits or magpies in vents? Greater Wildlife Control removes wildlife from Calgary homes and businesses." },
-  "/ab/airdrie": { "description": "Skunks under new decks, gophers in the lawn or a porcupine by the shed? Greater Wildlife Control removes wildlife from Airdrie homes on the old prairie." }
+  "/ab/airdrie": { "description": "Skunks under new decks, gophers in the lawn or a porcupine by the shed? Greater Wildlife Control removes wildlife from Airdrie homes on the old prairie." },
+  "/ab/cochrane": { "description": "Skunks under sheds, red squirrels in soffits or gophers in the yard? Greater Wildlife Control removes small wildlife from Cochrane homes and cabins." },
+  "/ab/greater-edmonton-area": { "description": "Wildlife services across the Greater Edmonton Area, from Sherwood Park and St. Albert to the valley suburbs. Book a local technician near you today." },
+  "/ab/edmonton": { "description": "Magpies in vents, red squirrels in the attic or a porcupine under the deck? Greater Wildlife Control removes wildlife from Edmonton homes and yards." }
 }
