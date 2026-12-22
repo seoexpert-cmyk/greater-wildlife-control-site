@@ -1406,5 +1406,61 @@
   "/ab/edmonton/roofing": {
     "src": "/images/pages/ab/edmonton/edmonton-roofing-new-shingles-winter-bungalow.webp",
     "alt": "Bungalow with a new shingle roof in winter, roofing in Edmonton, AB"
+  },
+  "/ab/sherwood-park-wildlife-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-wildlife-removal-spruce-lined-home.webp",
+    "alt": "Two-storey home beside tall spruce trees, wildlife removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/raccoon-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-raccoon-removal-backyard-fence.webp",
+    "alt": "Raccoon on a lawn by a backyard fence at dusk, raccoon removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/squirrel-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-squirrel-removal-red-squirrel-spruce.webp",
+    "alt": "Red squirrel on a mature spruce branch, squirrel removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/skunk-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-skunk-removal-under-deck.webp",
+    "alt": "Striped skunk coming out from under a backyard deck, skunk removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/bird-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-bird-removal-european-starling-vent.webp",
+    "alt": "European starling perched on a house exhaust vent, bird removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/bat-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-bat-removal-little-brown-bat-siding.webp",
+    "alt": "Little brown bat on siding under a soffit, bat removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/opossum-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-opossum-removal-porcupine-lookalike.webp",
+    "alt": "Porcupine crossing a backyard lawn, often mistaken for an opossum here, opossum removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/groundhog-removal": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-groundhog-removal-woodchuck-acreage.webp",
+    "alt": "Woodchuck in tall grass by aspen trees, groundhog removal in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/pest-control": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-pest-control-pocket-gopher-mound.webp",
+    "alt": "Northern pocket gopher on a fresh soil mound in a lawn, pest control in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/restoration": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-attic-restoration-cellulose-insulation.webp",
+    "alt": "Attic with fresh blown-in cellulose insulation after cleanup, attic restoration in Sherwood Park, AB"
+  },
+  "/ab/sherwood-park/roofing": {
+    "src": "/images/pages/ab/sherwood-park/sherwood-park-roofing-new-architectural-shingles.webp",
+    "alt": "Two-storey home with a new architectural shingle roof, roofing in Sherwood Park, AB"
+  },
+  "/ab/st-albert-wildlife-removal": {
+    "src": "/images/pages/ab/st-albert/st-albert-wildlife-removal-river-trail-bungalow.webp",
+    "alt": "Bungalow beside a river valley walking trail, wildlife removal in St. Albert, AB"
+  },
+  "/ab/st-albert/raccoon-removal": {
+    "src": "/images/pages/ab/st-albert/st-albert-raccoon-removal-sturgeon-river.webp",
+    "alt": "Raccoon at the edge of the Sturgeon River among willows, raccoon removal in St. Albert, AB"
+  },
+  "/ab/st-albert/squirrel-removal": {
+    "src": "/images/pages/ab/st-albert/st-albert-squirrel-removal-northern-flying-squirrel.webp",
+    "alt": "Northern flying squirrel on a tree trunk at night, squirrel removal in St. Albert, AB"
   }
 }
