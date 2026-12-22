@@ -25,7 +25,7 @@ const SERVICE_GROUPS = [
 ];
 
 const PROVINCE_HUBS = [
-  { name: 'Ontario', code: 'on', hubs: [['greater-toronto-area', 'Greater Toronto Area'], ['greater-ottawa-area', 'Greater Ottawa Area'], ['greater-hamilton-area', 'Greater Hamilton Area']] },
+  { name: 'Ontario', code: 'on', hubs: [['greater-toronto-area', 'Greater Toronto Area'], ['toronto-wildlife-removal', 'Toronto'], ['greater-ottawa-area', 'Greater Ottawa Area'], ['greater-hamilton-area', 'Greater Hamilton Area']] },
   { name: 'Quebec', code: 'qc', hubs: [['greater-montreal-area', 'Greater Montreal Area'], ['greater-quebec-city-area', 'Greater Quebec City Area']] },
   { name: 'British Columbia', code: 'bc', hubs: [['greater-vancouver-area', 'Greater Vancouver Area'], ['greater-victoria-area', 'Greater Victoria Area']] },
   { name: 'Alberta', code: 'ab', hubs: [['greater-calgary-area', 'Greater Calgary Area'], ['greater-edmonton-area', 'Greater Edmonton Area']] },
@@ -117,7 +117,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
                       <div>
                         <p className="mb-3 text-sm font-bold text-stone-900">Additional Services</p>
                         <ul className="space-y-2.5">
-                          {[['restoration', 'Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
+                          {[['restoration', 'Attic Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
                             <li key={slug}>
                               <a href={serviceUrl(slug)} onClick={() => setMegaOpen(false)} className="text-sm text-stone-600 transition hover:text-emerald-700">{label}</a>
                             </li>
@@ -231,7 +231,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
             <div>
               <p className="mb-2 text-sm font-bold text-stone-900">Additional Services</p>
               <ul className="space-y-2">
-                {[['restoration', 'Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
+                {[['restoration', 'Attic Restoration'], ['roofing', 'Roofing']].map(([slug, label]) => (
                   <li key={slug}><a href={serviceUrl(slug)} onClick={() => setMobileOpen(false)} className="text-sm text-stone-600">{label}</a></li>
                 ))}
               </ul>

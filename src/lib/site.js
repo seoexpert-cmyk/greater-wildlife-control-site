@@ -25,7 +25,12 @@ export const extraServices = EXTRA_SERVICE_SLUGS.map((slug) => ({
 
 export const findCity = (province, slug) => CITIES.find((c) => c.province === province && c.slug === slug);
 export const findService = (slug) => [...SERVICES, ...extraServices].find((s) => s.slug === slug);
-export const childCities = (hub) => CITIES.filter((c) => c.province === hub.province && c.parentHub === hub.slug);
+// The hub's main city (Toronto for the Greater Toronto Area) is listed first.
+export const childCities = (hub) => {
+  const main = hub.slug.replace(/^greater-/, '').replace(/-area$/, '');
+  const list = CITIES.filter((c) => c.province === hub.province && c.parentHub === hub.slug);
+  return [...list.filter((c) => c.slug === main), ...list.filter((c) => c.slug !== main)];
+};
 export const parentHubOf = (city) => (city.parentHub ? findCity(city.province, city.parentHub) : undefined);
 
 export const pageTitle = (core) => `${core} | ${BRAND}`;

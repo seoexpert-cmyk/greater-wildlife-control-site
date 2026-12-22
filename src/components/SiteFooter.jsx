@@ -5,6 +5,10 @@ import CITIES from '@/data/cities.json';
 import SERVICES from '@/data/services.json';
 import { humanizeSlug, provinceLabel } from '@/lib/formatSlug';
 
+// Clearer link words for the two service pages linked from every page
+// (internal linking plan, 22 Dec 2026).
+const FOOTER_LABELS = { 'wildlife-control': 'Wildlife Removal Toronto', restoration: 'Attic Restoration' };
+
 const SiteFooter = () => {
     const hubAreas = CITIES.filter((c) => c.isHub).map((c) => ({ id: `${c.province}-${c.slug}`, province_code: c.province, city_slug: c.slug, name: c.name }));
     const services = SERVICES.map((s) => ({ id: s.slug, service_slug: s.slug, name: s.name }));
@@ -34,6 +38,11 @@ const SiteFooter = () => {
                                     >
                                         {a.name}, {provinceLabel(a.province_code)}
                                     </a>
+                                    {a.id === 'on-greater-toronto-area' && (
+                                        <a href="/on/toronto-wildlife-removal" className="mt-2 block text-sm transition hover:text-emerald-400">
+                                            Toronto, {provinceLabel('on')}
+                                        </a>
+                                    )}
                                 </li>
                             ))}
                         </ul>
@@ -47,7 +56,7 @@ const SiteFooter = () => {
                                         href={serviceUrl(s.service_slug)}
                                         className="text-sm transition hover:text-emerald-400"
                                     >
-                                        {humanizeSlug(s.service_slug)}
+                                        {FOOTER_LABELS[s.service_slug] ?? humanizeSlug(s.service_slug)}
                                     </a>
                                 </li>
                             ))}

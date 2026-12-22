@@ -88,7 +88,7 @@ Not until you're sure nothing is inside. Sealing in a mother or her young is cru
 
 ### Do you work outside the old city?
 
-Yes. We cover Etobicoke, North York and Scarborough too, and the rest of the [Greater Toronto Area](/on/greater-toronto-area). You can read more about our approach on the [wildlife control service](/on/toronto-wildlife-removal) page.
+Yes. We cover Etobicoke, North York and Scarborough too, and the rest of the Greater Toronto Area.
 
 ### How long does a typical job take?
 
