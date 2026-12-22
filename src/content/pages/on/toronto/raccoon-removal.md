@@ -8,7 +8,7 @@ source: "Surfer 16703254"
 
 If you're hearing something heavy walking across the ceiling around 9 or 10 at night, and then again just before sunrise, that's almost always a raccoon. Squirrels keep daytime hours and they're light on their feet. Raccoons sound like somebody dragged a bag of laundry across your attic.
 
-Toronto is about as good as it gets for a raccoon, which is why raccoon removal in Toronto keeps us busy pretty much all year. There's food on every street on garbage night, there are ravines to travel along, and there are a lot of older houses with soft wood soffits and roof vents that pop off with one good pull. So we see this constantly, from the Annex and Leslieville out to North York and Scarborough.
+Toronto is about as good as it gets for a raccoon, which is why raccoon removal in Toronto keeps us busy pretty much all year. There's food on every street on garbage night, there are ravines to travel along, and there are a lot of older houses with soft wood soffits and roof vents that pop off with one good pull. So we see this constantly, from the Annex and Leslieville out to North York and Scarborough. The same crew handles the rest of our [Toronto wildlife removal service](/on/toronto-wildlife-removal), so one visit can cover anything else you find up there.
 
 We'll also cover the part most people skip, which is sealing the house so you aren't calling us again next spring.
 
