@@ -39,5 +39,7 @@
   "/ab/airdrie": { "description": "Skunks under new decks, gophers in the lawn or a porcupine by the shed? Greater Wildlife Control removes wildlife from Airdrie homes on the old prairie." },
   "/ab/cochrane": { "description": "Skunks under sheds, red squirrels in soffits or gophers in the yard? Greater Wildlife Control removes small wildlife from Cochrane homes and cabins." },
   "/ab/greater-edmonton-area": { "description": "Wildlife services across the Greater Edmonton Area, from Sherwood Park and St. Albert to the valley suburbs. Book a local technician near you today." },
-  "/ab/edmonton": { "description": "Magpies in vents, red squirrels in the attic or a porcupine under the deck? Greater Wildlife Control removes wildlife from Edmonton homes and yards." }
+  "/ab/edmonton": { "description": "Magpies in vents, red squirrels in the attic or a porcupine under the deck? Greater Wildlife Control removes wildlife from Edmonton homes and yards." },
+  "/ab/sherwood-park": { "description": "Skunks under the deck, red squirrels in the spruce or a porcupine in the yard? Greater Wildlife Control removes wildlife and seals Sherwood Park homes." },
+  "/ab/st-albert": { "description": "Raccoons on the Sturgeon, skunks under the steps or flying squirrels in the attic? Greater Wildlife Control removes wildlife from St. Albert homes." }
 }
