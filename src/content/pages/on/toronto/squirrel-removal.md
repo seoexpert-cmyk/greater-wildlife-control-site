@@ -8,7 +8,7 @@ source: "Surfer 16708955"
 
 Squirrels are early risers. If the noise in your ceiling starts right around first light, goes quiet through the middle of the day, then picks up again late in the afternoon, you're almost certainly sharing the house with a grey squirrel. And around here, that's a very common thing to be dealing with.
 
-Squirrel removal in Toronto is steady work for us because this city is built for them. You've got big old trees on nearly every residential street, houses packed close together, and a lot of rooflines that have been through fifty or a hundred winters. A squirrel can go from a maple branch to your eavestrough in one jump and be chewing on your soffit five minutes later.
+Squirrel removal in Toronto is steady work for us because this city is built for them. You've got big old trees on nearly every residential street, houses packed close together, and a lot of rooflines that have been through fifty or a hundred winters. A squirrel can go from a maple branch to your eavestrough in one jump and be chewing on your soffit five minutes later. If the noise turns out to be something else, the same crew handles [wildlife removal across Toronto](/on/toronto-wildlife-removal) for the other animals that get into city houses.
 
 I'm going to go over how to tell it's squirrels and not something else, where they get in on a typical Toronto house, why baby season changes how we do the job, what removal and cleanup actually involve, and what it tends to cost. No poison, no trapping as the first move. Just getting them out and making sure the house stays closed.
 

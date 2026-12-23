@@ -8,7 +8,7 @@ source: "Surfer 16732405"
 
 If you've ever stood in the backyard around sunset and watched something small and quick drop out from under your roofline, then another, then a few more, you've got bats. Birds don't fly like that. Bats flutter and jink around like they can't decide where they're going, and they show up right when the birds are calling it a night.
 
-We do a lot of bat removal in Toronto, and nearly every job starts the same way. Somebody notices dark specks on a windowsill or the deck railing, or hears a faint scratching and squeaking behind the bedroom wall just after dark. People expect a bat job to be about catching bats. Mostly it isn't. It's about the calendar, finding every gap on the house, and letting the bats leave on their own so they can't get back in.
+We do a lot of bat removal in Toronto, and nearly every job starts the same way. Somebody notices dark specks on a windowsill or the deck railing, or hears a faint scratching and squeaking behind the bedroom wall just after dark. People expect a bat job to be about catching bats. Mostly it isn't. It's about the calendar, finding every gap on the house, and letting the bats leave on their own so they can't get back in. If the evidence points to a different animal, [our Toronto team](/on/toronto-wildlife-removal) handles that job too.
 
 ## Is it a colony or one lost bat?
 

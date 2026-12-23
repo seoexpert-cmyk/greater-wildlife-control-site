@@ -34,7 +34,7 @@ Mice are the ones people underestimate. In townhouses around Springdale, a commo
 
 Most of what we do is residential: detached homes, semis, townhouses and condos, with animals in the attic, inside walls, in the chimney, in the garage or under the deck. Every visit covers the attic, the walls and the outside of the house, because the hole you can see is rarely the only one. When the attic has been soiled, we can take out contaminated insulation, sanitize and deal with the smell.
 
-Businesses get a different mix. Bats under the roof deck of a warehouse, birds nesting in rooftop ventilation units or behind a sign, rats moving through the utility rooms of an office or a plaza. There's a lot of that kind of building in Brampton's industrial parks, and we schedule the work so your staff and customers aren't tripping over us.
+Businesses get a different mix. Bats under the roof deck of a warehouse, birds nesting in rooftop ventilation units or behind a sign, rats moving through the utility rooms of an office or a plaza. There's a lot of that kind of building in Brampton's industrial parks, and we schedule the work so your staff and customers aren't tripping over us. Owners with buildings on both sides of the city line can book the same crews through our [wildlife removal in Toronto](/on/toronto-wildlife-removal) page.
 
 ## How wildlife control in Brampton works, start to finish
 
