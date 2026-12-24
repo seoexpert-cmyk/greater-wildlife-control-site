@@ -17,5 +17,27 @@
       "src": "/images/pages/on/toronto/toronto-raccoon-removal-prevention-steel-roof-vent-guards.webp",
       "alt": "Raccoon prevention in Toronto: steel mesh guards installed over roof vents on a home"
     }
+  ],
+  "/on/toronto/bird-removal": [
+    {
+      "match": "Which birds",
+      "src": "/images/pages/on/toronto/toronto-bird-removal-european-starling-close-up.webp",
+      "alt": "Toronto bird removal: close-up of a European starling, a common bird removal call"
+    },
+    {
+      "match": "Birds in vents",
+      "src": "/images/pages/on/toronto/toronto-bird-removal-dryer-vent-bird-droppings.webp",
+      "alt": "Toronto bird removal: broken dryer vent cover with bird droppings below it"
+    },
+    {
+      "match": "geese on lawns",
+      "src": "/images/pages/on/toronto/toronto-bird-removal-canada-geese-crossing-road.webp",
+      "alt": "Toronto bird removal: Canada geese crossing a city street"
+    },
+    {
+      "match": "come back",
+      "src": "/images/pages/on/toronto/toronto-bird-removal-starlings-on-window-ledge.webp",
+      "alt": "Toronto bird removal: two European starlings on a window ledge"
+    }
   ]
 }
