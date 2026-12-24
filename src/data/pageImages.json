@@ -1490,5 +1490,53 @@
   "/ab/st-albert/restoration": {
     "src": "/images/pages/ab/st-albert/st-albert-attic-restoration-new-fibreglass-batts.webp",
     "alt": "Attic restoration in St. Albert: bungalow attic with fresh fibreglass insulation batts between the joists"
+  },
+  "/ab/st-albert/roofing": {
+    "src": "/images/pages/ab/st-albert/st-albert-roofing-new-shingles-two-storey-house.webp",
+    "alt": "Roofing in St. Albert: two-storey house with a new dark shingle roof and a ladder set at the eave"
+  },
+  "/mb/winnipeg-wildlife-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-wildlife-control-character-home-ladder-at-eaves.webp",
+    "alt": "Wildlife removal in Winnipeg: work van and ladder at a character home on an elm-lined street"
+  },
+  "/mb/winnipeg/raccoon-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-raccoon-removal-raccoon-on-back-lane-garage-roof.webp",
+    "alt": "Raccoon removal in Winnipeg: raccoon on a garage roof beside a back lane"
+  },
+  "/mb/winnipeg/squirrel-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-squirrel-removal-grey-squirrel-on-chewed-soffit.webp",
+    "alt": "Squirrel removal in Winnipeg: grey squirrel clinging to a chewed soffit corner on an older house"
+  },
+  "/mb/winnipeg/skunk-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-skunk-removal-skunk-by-backyard-shed.webp",
+    "alt": "Skunk removal in Winnipeg: striped skunk beside a garden shed in a backyard"
+  },
+  "/mb/winnipeg/bird-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-bird-removal-starlings-at-dryer-vent.webp",
+    "alt": "Bird removal in Winnipeg: European starlings nesting in a dryer vent on house siding"
+  },
+  "/mb/winnipeg/bat-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-bat-removal-little-brown-bat-by-gable-vent.webp",
+    "alt": "Bat removal in Winnipeg: little brown bat on brick beside an attic gable vent at dusk"
+  },
+  "/mb/winnipeg/opossum-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-opossum-removal-raccoon-under-backyard-deck.webp",
+    "alt": "Raccoon peeking from under a backyard deck, often mistaken for an opossum here, opossum removal in Winnipeg, MB"
+  },
+  "/mb/winnipeg/groundhog-removal": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-groundhog-removal-woodchuck-burrow-under-fence.webp",
+    "alt": "Groundhog removal in Winnipeg: woodchuck at a burrow dug under a backyard garden fence"
+  },
+  "/mb/winnipeg/pest-control": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-pest-control-house-mouse-on-fieldstone-basement-wall.webp",
+    "alt": "Pest control in Winnipeg: house mouse on the ledge of an old fieldstone basement wall"
+  },
+  "/mb/winnipeg/restoration": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-attic-restoration-blown-in-cellulose.webp",
+    "alt": "Attic restoration in Winnipeg: older attic with a fresh layer of blown-in cellulose insulation"
+  },
+  "/mb/winnipeg/roofing": {
+    "src": "/images/pages/mb/winnipeg/winnipeg-roofing-bungalow-new-shingles-ladder.webp",
+    "alt": "Roofing in Winnipeg: bungalow with a new brown shingle roof and a ladder set at the eave"
   }
 }
