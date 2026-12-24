@@ -36,7 +36,7 @@ In spring and early summer, assume there are young until you know otherwise. Lis
 
 1. **Inspect.** We look at the whole deck, steps and any hot tub or shed nearby to find every opening.
 2. **Get the raccoon out.** Outside baby season, a one-way door goes on the main opening and the raccoon leaves on her own to feed. With kits, we either wait until they're old enough to follow her out, or remove the kits by hand and place them in a warm box by the deck so the mother can move them herself.
-3. **Screen the deck.** Once it's empty, we dig a trench around the open sides, usually about 30 cm down, and attach heavy galvanized mesh to the frame. The bottom is bent outward in an L so anything digging at the edge hits wire.
+3. **Screen the deck.** Once it's empty, we dig a trench around the open sides, usually about 30 cm down, and attach heavy galvanized mesh to the frame. The bottom is bent outward in an L so anything digging at the edge hits wire. The same screening keeps out skunks and groundhogs, and it is part of our [Toronto wildlife removal service](/on/toronto-wildlife-removal) for any animal living under a deck.
 4. **Clean up.** Raccoon droppings can carry roundworm eggs, so the latrine area gets removed and treated.
 
 ## Keeping them away

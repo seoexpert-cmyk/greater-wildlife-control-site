@@ -32,7 +32,7 @@ Vaughan sits between farmland, river valleys and fast-growing neighbourhoods. Th
 
 North and west, there's still farmland and natural area. Block 41, between Teston Road, Pine Valley Drive, Kirby Road and Weston Road, is a mix of farm fields, estate homes and remnant natural areas, with about 40 per cent of the land in natural features, mostly Greenbelt along the East Purpleville Creek valley. As fields become subdivisions, groundhogs, skunks and mice that lived there look for new homes.
 
-Then there's the older side of the city. Woodbridge, Maple, Thornhill and Kleinburg-Nashville each have heritage conservation districts, with older homes and mature trees that give squirrels and raccoons plenty of access.
+Then there's the older side of the city. Woodbridge, Maple, Thornhill and Kleinburg-Nashville each have heritage conservation districts, with older homes and mature trees that give squirrels and raccoons plenty of access. South of Steeles Avenue the same kind of housing carries on into the city, where our [Toronto wildlife removal](/on/toronto-wildlife-removal) crews take the calls.
 
 ## Signs you've got a wildlife problem
 
