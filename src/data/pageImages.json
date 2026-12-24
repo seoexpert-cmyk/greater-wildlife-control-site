@@ -1538,5 +1538,49 @@
   "/mb/winnipeg/roofing": {
     "src": "/images/pages/mb/winnipeg/winnipeg-roofing-bungalow-new-shingles-ladder.webp",
     "alt": "Roofing in Winnipeg: bungalow with a new brown shingle roof and a ladder set at the eave"
+  },
+  "/mb/headingley-wildlife-removal": {
+    "src": "/images/pages/mb/headingley/headingley-wildlife-control-acreage-house-and-barn.webp",
+    "alt": "Wildlife removal in Headingley: acreage house, red barn and machine shed with a work truck in the drive"
+  },
+  "/mb/headingley/raccoon-removal": {
+    "src": "/images/pages/mb/headingley/headingley-raccoon-removal-raccoon-in-barn-doorway.webp",
+    "alt": "Raccoon removal in Headingley: raccoon standing in the doorway of a red barn on an acreage"
+  },
+  "/mb/headingley/squirrel-removal": {
+    "src": "/images/pages/mb/headingley/headingley-squirrel-removal-red-squirrel-on-shed-roof.webp",
+    "alt": "Squirrel removal in Headingley: red squirrel on the metal roof of an acreage shed"
+  },
+  "/mb/headingley/skunk-removal": {
+    "src": "/images/pages/mb/headingley/headingley-skunk-removal-skunk-under-acreage-shed.webp",
+    "alt": "Skunk removal in Headingley: striped skunk coming out from under a shed on an acreage"
+  },
+  "/mb/headingley/bird-removal": {
+    "src": "/images/pages/mb/headingley/headingley-bird-removal-starlings-on-barn-roof.webp",
+    "alt": "Bird removal in Headingley: European starlings perched on the roof ridge of a barn"
+  },
+  "/mb/headingley/bat-removal": {
+    "src": "/images/pages/mb/headingley/headingley-bat-removal-little-brown-bat-on-barn-board.webp",
+    "alt": "Bat removal in Headingley: little brown bat clinging to a barn board under the eave at dusk"
+  },
+  "/mb/headingley/opossum-removal": {
+    "src": "/images/pages/mb/headingley/headingley-opossum-removal-muskrat-on-assiniboine-bank.webp",
+    "alt": "Muskrat at the Assiniboine River edge, often mistaken for an opossum here, opossum removal in Headingley, MB"
+  },
+  "/mb/headingley/groundhog-removal": {
+    "src": "/images/pages/mb/headingley/headingley-groundhog-removal-richardsons-ground-squirrel-burrow.webp",
+    "alt": "Richardson's ground squirrel at its burrow in a field, often mistaken for a groundhog, groundhog removal in Headingley, MB"
+  },
+  "/mb/headingley/pest-control": {
+    "src": "/images/pages/mb/headingley/headingley-pest-control-deer-mouse-in-shed.webp",
+    "alt": "Pest control in Headingley: deer mouse on a workbench shelf inside a garden shed"
+  },
+  "/mb/headingley/restoration": {
+    "src": "/images/pages/mb/headingley/headingley-attic-restoration-farmhouse-fibreglass-batts.webp",
+    "alt": "Attic restoration in Headingley: farmhouse attic with fresh fibreglass insulation batts"
+  },
+  "/mb/headingley/roofing": {
+    "src": "/images/pages/mb/headingley/headingley-roofing-acreage-house-new-shingles.webp",
+    "alt": "Roofing in Headingley: acreage house with a new charcoal shingle roof"
   }
 }
