@@ -16,7 +16,7 @@ Bird removal in Burnaby comes down to two questions. Which bird is it, and is th
 
 Two sets of rules apply in Burnaby.
 
-**The BC Wildlife Act.** The province says all birds are wildlife with full protection under the Act. It's an offence to possess, take, injure or destroy a bird or its eggs unless a permit or the regulations allow it. Schedule C of the Designation and Exemption Regulation lists the exceptions: European starlings, house sparrows, rock doves (pigeons), brown-headed cowbirds, crows other than the common raven, and black-billed magpies.
+**The BC Wildlife Act.** The province says all birds are wildlife with full protection under the Act. It's an offence to possess, take, injure or destroy a bird or its eggs unless a permit or the regulations allow it. Schedule C of the Designation and Exemption Regulation lists the exceptions: European starlings, house sparrows, rock doves (pigeons), brown-headed cowbirds, crows other than the common raven, and black-billed magpies. Provincial rules vary, but the hands-on vent work doesn't, and our [bird removal in Toronto](/on/toronto/bird-removal) page shows a typical starling job.
 
 **The federal Migratory Birds Convention Act.** It protects most native birds, including songbirds, swallows, gulls and geese, along with their nests and eggs. Starlings, house sparrows and rock pigeons aren't covered, and neither are crows.
 

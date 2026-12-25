@@ -16,7 +16,7 @@ All that birdlife is part of what makes the Township a nice place to live, right
 
 **Rock pigeons.** Pigeons like ledges, balcony railings, the undersides of solar panels and covered parking. In apartment buildings, one tenant feeding pigeons can bring a flock to the whole building.
 
-**European starlings and house sparrows.** Both nest in cavities, and older houses offer plenty: dryer vents, bathroom fan vents, gaps in soffits and loose flashing. They return to the same spots year after year.
+**European starlings and house sparrows.** Both nest in cavities, and older houses offer plenty: dryer vents, bathroom fan vents, gaps in soffits and loose flashing. They return to the same spots year after year. Our [bird removal in Toronto](/on/toronto/bird-removal) page shows the same kind of older-house vent job from start to finish.
 
 **Canada geese.** Geese graze the lawns of waterfront parks and leave droppings everywhere. They're protected by federal law, and Esquimalt's bylaw specifically bans feeding them.
 

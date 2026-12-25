@@ -14,7 +14,7 @@ In a municipality with a nature sanctuary in the middle of it, getting the speci
 
 ## Which birds cause trouble in Saanich
 
-**European starlings.** Saanich lists the starling as an invasive species. Starlings nest in cavities, which in a suburb means dryer vents, bathroom and kitchen fan vents, soffit gaps and holes in barn walls. They're noisy, messy and persistent, and they'll pack a vent with grass and twigs until it's blocked.
+**European starlings.** Saanich lists the starling as an invasive species. Starlings nest in cavities, which in a suburb means dryer vents, bathroom and kitchen fan vents, soffit gaps and holes in barn walls. They're noisy, messy and persistent, and they'll pack a vent with grass and twigs until it's blocked. How we clear a packed vent and guard it is explained in more detail on our [Toronto bird removal service](/on/toronto/bird-removal) page.
 
 **House sparrows.** Also listed as invasive by Saanich. They nest in vents, under loose flashing, in eavestrough corners and in barns and greenhouses, and raise more than one brood a season.
 

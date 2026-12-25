@@ -33,7 +33,7 @@ The town today is five former communities (Rothesay, Renforth, Fairvale, East Ri
 
 Here's who I usually find:
 
-- **European starlings.** The number one vent bird. Starlings only nest in cavities, and a dryer, stove or fan vent is a perfect one. They can perch or hover and lift a flap to get past it. They're bold, they'll keep trying a vent they like, and they pack it with grass and whatever else they find.
+- **European starlings.** The number one vent bird. Starlings only nest in cavities, and a dryer, stove or fan vent is a perfect one. They can perch or hover and lift a flap to get past it. They're bold, they'll keep trying a vent they like, and they pack it with grass and whatever else they find. That's why a flap alone isn't enough, and why our [Toronto bird removal](/on/toronto/bird-removal) page recommends a proper guard instead.
 - **House sparrows.** Smaller and messier. They'll stuff soffit gaps, gutter corners, light fixtures and vent hoods with a loose ball of grass and feathers.
 - **Rock pigeons.** Less of a house problem than starlings, but they show up on wide ledges, flat roof sections and under decks, and the droppings build up fast.
 - **Chimney swifts.** Small, dark, cigar-shaped birds that spend almost their whole lives flying. They glue their nests to the inside of a chimney with saliva. Older masonry chimneys in town are the kind they use.

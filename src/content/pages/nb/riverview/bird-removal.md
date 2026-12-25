@@ -16,7 +16,7 @@ Because Riverview is full of homes surrounded by mature trees, and close to the 
 
 **Woodpeckers.** Downy woodpeckers, hairy woodpeckers and northern flickers are common in treed neighbourhoods. They drum on siding, trim, eavestroughs and chimney caps in spring to announce their territory, and they sometimes drill holes in wood siding or trim. Flickers in particular can make large holes.
 
-**European starlings.** Starlings nest in cavities. They take over woodpecker holes and also nest in dryer, bathroom and kitchen vents with broken flaps. A starling nest can fill a vent duct and block airflow.
+**European starlings.** Starlings nest in cavities. They take over woodpecker holes and also nest in dryer, bathroom and kitchen vents with broken flaps. A starling nest can fill a vent duct and block airflow. Our [Toronto bird removal page](/on/toronto/bird-removal) walks through how a blocked duct gets cleared and sealed.
 
 **House sparrows.** House sparrows nest in soffit gaps, light fixtures and corners of carports and garages.
 

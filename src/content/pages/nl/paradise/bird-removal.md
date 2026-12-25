@@ -14,7 +14,7 @@ This page covers the birds that cause trouble in Paradise homes, the federal rul
 
 ## The birds behind most Paradise calls
 
-**European starlings.** Starlings nest in cavities and love vent ducts. They're dark, glossy and loud, and they bring a lot of material with them.
+**European starlings.** Starlings nest in cavities and love vent ducts. They're dark, glossy and loud, and they bring a lot of material with them. For a closer look at how a packed vent duct gets cleared, see how [bird removal in Toronto](/on/toronto/bird-removal) is handled.
 
 **House sparrows.** Sparrows take vents, gaps under eavestroughs, light fixtures and the corners of garages and sheds. Where there's one pair, there are often more close by.
 

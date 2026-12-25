@@ -14,7 +14,7 @@ The tricky part is that some birds are protected by law and some aren't.
 
 ## The birds behind most calls
 
-**European starlings.** Starlings nest in cavities and love vents. They're the most common bird we pull out of dryer and bath fan vents. They're noisy, messy and come back to the same hole each spring.
+**European starlings.** Starlings nest in cavities and love vents. They're the most common bird we pull out of dryer and bath fan vents. They're noisy, messy and come back to the same hole each spring. If you want to see how a vent job runs from start to finish, our [Toronto bird removal](/on/toronto/bird-removal) page lays it out.
 
 **House sparrows.** Sparrows build bulky nests behind gutters, in soffit gaps and in light fixtures. They nest early and often.
 

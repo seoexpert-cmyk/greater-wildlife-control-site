@@ -14,7 +14,7 @@ The first question on every job is which bird it is, because the law treats them
 
 ## The birds we see most in Cornwall
 
-**European starlings.** The most common bird in vents. Starlings nest in cavities and will squeeze into a dryer or bath fan vent with a broken flap. They're loud and messy and come back to the same hole year after year.
+**European starlings.** The most common bird in vents. Starlings nest in cavities and will squeeze into a dryer or bath fan vent with a broken flap. They're loud and messy and come back to the same hole year after year. The same clean-out and guard process is explained on our [Toronto bird removal service](/on/toronto/bird-removal) page.
 
 **House sparrows.** Sparrows nest behind gutters, in soffit gaps, in light fixtures and in the eaves of sheds and barns. They start early in spring and may nest several times a year.
 

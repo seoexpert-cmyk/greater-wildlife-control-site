@@ -14,7 +14,7 @@ This page sorts that out, along with the City's own nesting-season rules and how
 
 ## The birds that cause trouble in Surrey homes
 
-**European starlings.** Starlings are cavity nesters. They'll squeeze into a dryer vent, bathroom fan vent, gap in the soffit or the end of a gutter and pack it with grass and twigs. Nestlings are loud, and a full nest in a dryer vent blocks the airflow.
+**European starlings.** Starlings are cavity nesters. They'll squeeze into a dryer vent, bathroom fan vent, gap in the soffit or the end of a gutter and pack it with grass and twigs. Nestlings are loud, and a full nest in a dryer vent blocks the airflow. A dryer vent job like that is described step by step on our [Toronto bird removal page](/on/toronto/bird-removal).
 
 **House sparrows.** Smaller, but with the same habits. They love the gaps behind signs and light fixtures, and the open ends of vinyl soffit and J-channel on newer houses in Fleetwood, Clayton and Grandview.
 

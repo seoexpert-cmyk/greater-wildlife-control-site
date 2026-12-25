@@ -14,7 +14,7 @@ Before anything is moved, the first question is always which bird it is. Most na
 
 ## Which birds cause trouble in Massey Drive
 
-**European starlings.** Dark, glossy, noisy birds that nest in any cavity they can find. A vent hood without a guard, an open soffit corner or a gap in the gable is exactly what they look for in spring.
+**European starlings.** Dark, glossy, noisy birds that nest in any cavity they can find. A vent hood without a guard, an open soffit corner or a gap in the gable is exactly what they look for in spring. Starlings act the same way in every Canadian city, which is why the vent guards described on our [bird removal in Toronto](/on/toronto/bird-removal) page work here too.
 
 **House sparrows.** Small brown birds that build bulky nests in vents, light fixtures, gutters and sheltered corners. Like starlings, they can raise more than one brood a season.
 

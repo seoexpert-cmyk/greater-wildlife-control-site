@@ -16,7 +16,7 @@ Here's a guide to North Sydney's problem birds, what the law allows and how we k
 
 **Gulls.** The harbour keeps gulls close. They nest and roost on flat or low-slope roofs, especially near the water or wherever food is easy to find.
 
-**European starlings.** The most common bird in vents. Starlings nest in cavities and fill dryer, bathroom and kitchen vents with grass and twigs, which blocks airflow.
+**European starlings.** The most common bird in vents. Starlings nest in cavities and fill dryer, bathroom and kitchen vents with grass and twigs, which blocks airflow. Our [bird removal in Toronto](/on/toronto/bird-removal) page covers the same vent problem in a bigger city, if you want to compare notes.
 
 **House sparrows.** They tuck nests behind gutters, under loose trim, in soffit gaps and around signs and light fixtures.
 

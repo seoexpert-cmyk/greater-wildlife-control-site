@@ -12,7 +12,7 @@ The result is usually noise first: rustling and scratching in the wall, then a c
 
 ## Which birds end up in Mount Pearl walls
 
-**European starlings** are the most frequent vent nesters I deal with. They're glossy, dark and noisy, and they'll pack a vent duct with twigs, grass and litter.
+**European starlings** are the most frequent vent nesters I deal with. They're glossy, dark and noisy, and they'll pack a vent duct with twigs, grass and litter. The nesting season and the fix are much the same across the country; our [Toronto bird removal service](/on/toronto/bird-removal) page shows a typical vent clean-out.
 
 **House sparrows** like the same spots, plus gaps behind eavestroughs, inside light fixtures and in the corners of garages and carports.
 

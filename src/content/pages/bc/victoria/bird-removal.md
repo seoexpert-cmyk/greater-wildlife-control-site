@@ -22,7 +22,7 @@ Gull nests on a roof also mean defensive parents. Anyone who goes up to service 
 
 Victoria's Old Town and Chinatown are full of late-1800s and early-1900s commercial buildings with cornices, window hoods, sign brackets and recessed doorways. To a rock pigeon, those are cliff ledges. Pigeons roost and nest on them year-round, and the droppings build up on sills, awnings and sidewalks below.
 
-Out in the neighbourhoods, starlings and house sparrows take over. A dryer vent with a broken flap or a gap at the end of a soffit in Fernwood or Fairfield is a ready-made nest cavity in spring.
+Out in the neighbourhoods, starlings and house sparrows take over. A dryer vent with a broken flap or a gap at the end of a soffit in Fernwood or Fairfield is a ready-made nest cavity in spring. The fix for those vents is the same one we use in Ontario, covered on our [Toronto bird removal](/on/toronto/bird-removal) page.
 
 Crows are the third regular. Northwestern crows, now usually treated as the same species as the American crow, nest in street trees and big hedges all over the city. They don't usually nest on houses, but they tear open garbage bags, pick at roof moss looking for insects and defend their nests hard in late spring. Most of the time the answer with crows is managing food and garbage, not removal.
 

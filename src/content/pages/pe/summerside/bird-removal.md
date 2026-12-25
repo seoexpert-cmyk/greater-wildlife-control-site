@@ -12,7 +12,7 @@ The ones I get called about are the birds that move into buildings: a starling i
 
 ## The birds behind most Summerside calls
 
-**European starlings.** Starlings nest in holes, and a house has plenty: dryer vents, bathroom and kitchen exhaust vents, and gaps behind fascia boards. They come back to the same hole year after year, and their nests can block a vent completely.
+**European starlings.** Starlings nest in holes, and a house has plenty: dryer vents, bathroom and kitchen exhaust vents, and gaps behind fascia boards. They come back to the same hole year after year, and their nests can block a vent completely. The guards we fit on Summerside homes are the same ones described on our [Toronto bird removal](/on/toronto/bird-removal) page.
 
 **House sparrows.** Sparrows wedge bulky nests of grass, feathers and litter into any gap they can reach, including openings in soffits, behind signs and under the edges of flat roofs.
 

@@ -14,7 +14,7 @@ The species matters more than anything else on a bird job, because federal law p
 
 ## The birds that cause trouble in Corner Brook
 
-**European starlings.** Glossy black birds with speckles in fall and a yellow bill in spring. They're cavity nesters, which means a vent pipe, an open soffit corner or a gap behind fascia looks like a perfect hole to them. They're noisy, messy and persistent.
+**European starlings.** Glossy black birds with speckles in fall and a yellow bill in spring. They're cavity nesters, which means a vent pipe, an open soffit corner or a gap behind fascia looks like a perfect hole to them. They're noisy, messy and persistent. The way we clear and guard those holes is the same here as in Ontario, and our [Toronto bird removal](/on/toronto/bird-removal) page walks through a vent job step by step.
 
 **House sparrows.** Small, brown and grey, and also fond of vents, signs and any sheltered ledge. Like starlings, they can raise more than one brood in a season.
 

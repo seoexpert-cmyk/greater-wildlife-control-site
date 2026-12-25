@@ -12,7 +12,7 @@ Most birds around Kensington don't cause any trouble. The ones that do are usual
 
 ## Who's nesting in Kensington buildings
 
-**European starlings.** Starlings nest in cavities. A dryer vent with a broken flap, a bathroom fan vent or a gap behind fascia will do. Once they've found a spot, they come back every year.
+**European starlings.** Starlings nest in cavities. A dryer vent with a broken flap, a bathroom fan vent or a gap behind fascia will do. Once they've found a spot, they come back every year. Our [bird removal in Toronto](/on/toronto/bird-removal) page shows what that yearly return looks like on a house and how a vent guard ends it.
 
 **House sparrows.** Sparrows stuff loose nests of grass, straw and feathers into any gap they can reach: soffits, eaves, vents and the corners of barns and sheds.
 

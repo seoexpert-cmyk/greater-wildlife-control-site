@@ -18,7 +18,7 @@ Here's a look at the birds behind most Sydney calls, what the law allows and how
 
 **Rock pigeons.** Downtown ledges, older storefronts, church towers and signs give pigeons places to roost and nest. Droppings build up below them on sidewalks, entrances and window ledges.
 
-**European starlings.** These are the main vent invaders. Starlings nest in cavities, so a dryer, bathroom or kitchen vent is ideal. They fill it with grass and twigs, which can block airflow.
+**European starlings.** These are the main vent invaders. Starlings nest in cavities, so a dryer, bathroom or kitchen vent is ideal. They fill it with grass and twigs, which can block airflow. Vent nests look the same in Sydney as they do in Ontario, and our [Toronto bird removal page](/on/toronto/bird-removal) explains how we remove them and fit a guard.
 
 **House sparrows.** They nest behind gutters, in soffit gaps, around signs and light fixtures, and anywhere there's a small sheltered pocket.
 

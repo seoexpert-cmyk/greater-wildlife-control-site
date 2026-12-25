@@ -16,7 +16,7 @@ The tricky part is the law. Several of the birds that cause trouble on Quispamsi
 
 **Woodpeckers.** Downy, hairy and pileated woodpeckers, and northern flickers, all live in the area's forests. They drum on houses to mark territory in spring, and they dig into siding when they hear insects inside it or want a nesting hole. Wood siding, cedar shakes and trim boards take the most damage, but they'll drum on vinyl, metal flashing and chimney caps too, because the sound carries.
 
-**European starlings.** Starlings nest in holes and will use any opening they can get into: dryer vents, bathroom and kitchen vents, gaps in soffits and the space behind loose siding.
+**European starlings.** Starlings nest in holes and will use any opening they can get into: dryer vents, bathroom and kitchen vents, gaps in soffits and the space behind loose siding. Each of those openings gets the same treatment our [bird removal in Toronto](/on/toronto/bird-removal) page describes: clear the nest, clean the duct, then guard it.
 
 **House sparrows.** They pack small gaps with grass and feathers, often in soffits, light fixtures and gutters.
 

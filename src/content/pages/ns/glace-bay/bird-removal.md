@@ -14,7 +14,7 @@ Here's a look at the birds behind Glace Bay calls, the rules that apply and how 
 
 ## The birds we deal with in Glace Bay
 
-**European starlings.** The most common vent nester. Starlings look for cavities, and a dryer or bathroom vent fits the bill. They pack it with grass and twigs, which can block airflow and create a fire risk in a dryer vent.
+**European starlings.** The most common vent nester. Starlings look for cavities, and a dryer or bathroom vent fits the bill. They pack it with grass and twigs, which can block airflow and create a fire risk in a dryer vent. The steps for clearing that kind of vent are laid out on our [Toronto bird removal](/on/toronto/bird-removal) page, and the same steps apply in Glace Bay.
 
 **House sparrows.** These nest in small pockets behind gutters, under loose trim, in soffit gaps and around light fixtures.
 
