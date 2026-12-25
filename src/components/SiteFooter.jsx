@@ -90,11 +90,6 @@ const SiteFooter = () => {
                                     Blog
                                 </a>
                             </li>
-                            <li>
-                                <a href="/partner" className="text-sm transition hover:text-emerald-400">
-                                    Partner Portal
-                                </a>
-                            </li>
                         </ul>
                     </div>
                     <div>
