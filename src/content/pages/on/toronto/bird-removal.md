@@ -8,7 +8,7 @@ source: "Surfer 16722819"
 
 If your bathroom fan has started chirping, it isn't the motor. Some bird has found the vent hood on the outside wall, pushed past the flap, and is building a nest in the duct. Same goes for a dryer that's suddenly taking two cycles to dry a load, or a scratchy, fluttery sound in the soffit every morning in May.
 
-Most of the bird removal in Toronto we do is exactly that kind of thing: starlings and house sparrows in vents and soffits on houses, and pigeons on balconies, ledges and rooftop units on condos and commercial buildings. Now and then it's gulls on a flat roof near the lake. The work isn't complicated, but there are a few rules you need to know about, because a lot of birds and their nests are protected by law and the season matters.
+Most of the bird removal in Toronto we do is exactly that kind of thing: starlings and house sparrows in vents and soffits on houses, and pigeons on balconies, ledges and rooftop units on condos and commercial buildings. Now and then it's gulls on a flat roof near the lake. The work isn't complicated, but there are a few rules you need to know about, because a lot of birds and their nests are protected by law and the season matters. If the scratching turns out to be a squirrel or a raccoon instead, [our Toronto team](/on/toronto-wildlife-removal) handles that on the same visit.
 
 Below is what I'd tell you on a site visit: which birds cause the trouble, what you're allowed to do about them, how we get them out, and how we keep them from coming straight back.
 

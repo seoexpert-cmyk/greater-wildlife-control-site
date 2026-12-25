@@ -38,7 +38,7 @@ If a dog got sprayed in your own yard, the skunk is almost certainly living ther
 
 ## When removal is safe
 
-Usually from late July into August. Once the kits are following their mother out every night, we can fit a one-way door on the main opening. The family leaves to feed and can't get back in. We check for a few nights to make sure nothing is still inside, often by smoothing the soil in front of the door and reading the tracks.
+Usually from late July into August. Once the kits are following their mother out every night, we can fit a one-way door on the main opening. The family leaves to feed and can't get back in. We check for a few nights to make sure nothing is still inside, often by smoothing the soil in front of the door and reading the tracks. Our [wildlife removal in Toronto](/on/toronto-wildlife-removal) crews follow the same timing for any den with young under a deck or shed.
 
 If it's earlier in the season and the young aren't moving yet, there are two options. We can wait, or, where the kits can be reached safely, we can lift them out into a warm box beside the entrance and let the mother carry them off herself.
 
