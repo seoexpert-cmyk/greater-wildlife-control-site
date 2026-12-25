@@ -22,7 +22,24 @@ Below is what I'd tell you on a site visit: which birds cause the trouble, what 
 
 **Canada geese.** Mostly a problem in parks, on condo courtyards and around corporate lawns with a pond. They're aggressive in spring and leave a startling amount of droppings.
 
+**Woodpeckers.** Northern flickers and downy woodpeckers drum on siding, eaves, fascia and trim, and on stucco houses they do real damage. There's a section on that below.
+
 Why does the species matter so much? Because the law treats them very differently, and because each one goes after a different part of the building.
+
+## Signs you have a bird problem
+
+Birds aren't shy about it, but the early signs are easy to write off as something else. These are the ones worth checking:
+
+- **Chirping, scratching or fluttering** in a wall, the attic, a soffit or behind a vent, usually loudest early in the morning
+- **Droppings** piling up on a balcony, window ledge, deck, walkway or below a vent outlet
+- **Nest material** like grass, twigs, feathers or plastic sticking out of a vent hood, soffit gap or eavestrough
+- **A vent flap stuck half open**, or a dryer or bathroom fan that suddenly isn't moving air the way it used to
+- **Blocked or overflowing eavestroughs** and downspouts when it hasn't rained much
+- **Tiny mites** on windowsills, walls or ceilings near a vent or the attic hatch, often right after young birds have left a nest
+- **Round holes** in stucco, siding or trim, or a steady drumming sound on the outside wall
+- **The same birds coming back** to one ledge, corner or roofline day after day
+
+One sign on its own can be nothing. Two or three together, especially noise plus nest material at a vent, almost always means birds are using the spot.
 
 ## Is it legal to remove a bird's nest in Toronto?
 
@@ -59,6 +76,23 @@ For vents, the fix is usually:
 5. Install a sturdy metal vent guard that lets air out but keeps birds from getting in.
 
 The cheap plastic covers from the hardware store tend to crack in the cold or clog with lint. I'd skip them.
+
+## Woodpeckers in stucco walls
+
+Most of the woodpecker calls we get in Toronto come from stucco houses. A stucco finish is often a thin layer of hard coating over foam insulation board, and to a woodpecker that wall sounds hollow. Northern flickers in particular drum on it to announce their territory in spring, and once they break through the coating, they keep going into the foam underneath.
+
+The hole you see from the ground is usually about 1.5 inches across. Behind it can be a much bigger void, carved out under the coating and dug several inches or more down into the styrofoam. From the outside it looks like a small repair. Open it up and it's a cavity big enough to nest in.
+
+That's the part people don't expect. Once the woodpecker moves on, other birds move in. House finches, house sparrows and starlings will take over an empty woodpecker cavity, so a hole left open for a season usually ends up with a nest in it, and more droppings and noise inside the wall. Water gets in too, which is bad news for the foam and the wall behind it.
+
+Woodpeckers are native birds and are covered by the federal Migratory Birds Convention Act, so an active nest can't be disturbed. What we do:
+
+1. Check every hole for an active nest, whether it's the woodpecker or a finch or sparrow that moved in later.
+2. Wait for young to leave if a nest is active, then clear out the nest material and debris from the cavity.
+3. Fill or cover the void so there's no space left behind the coating, and seal the opening so nothing can get back in. Larger damaged areas are best patched by a stucco contractor so the finish matches.
+4. Make the wall less appealing where the bird keeps returning, with netting or other deterrents over the spot it favours.
+
+The earlier a woodpecker hole gets dealt with, the smaller the repair. Waiting a season usually means a bigger cavity and a second set of birds to work around.
 
 ## Pigeons on the balcony
 
@@ -126,6 +160,25 @@ For ledges, signs, parapets and rooflines:
 
 Plastic owls, scare balloons, reflective tape and sound boxes. City pigeons figure them out in a week or two. They can help as part of a bigger plan, but on their own they're money down the drain.
 
+## Commercial bird control in Toronto
+
+Commercial bird problems are a big share of the work in this city, and they tend to be bigger and more public than a nest in a dryer vent. Pigeons on a storefront sign or an entrance canopy, gulls on a warehouse roof, sparrows nesting inside a loading dock, or droppings building up around rooftop units on an office tower.
+
+The properties we see most often:
+
+- **Condo and apartment buildings.** Balconies, parking garages, roof decks and mechanical penthouses. We work with property managers and boards so the netting and hardware fit the building's rules.
+- **Restaurants and food businesses.** Birds near entrances, patios, dumpsters and receiving doors are a health inspection problem, not only a cleaning one. Keeping them out of loading areas comes first.
+- **Warehouses and manufacturing.** Birds get in through open bay doors and nest on beams, racking and light fixtures. Netting under the roof deck and strip curtains on doors keep them out of the building.
+- **Offices and retail.** Ledges, signs and canopies get spikes, bird wire or electric track, chosen so they don't spoil the look of the building from the street.
+
+We can schedule work early in the morning, after hours or on weekends to stay out of the way of tenants and customers, and we document what was installed for your records. For more on how we handle businesses, see our [commercial wildlife services](/services/commercial).
+
+## Bird removal across Toronto neighbourhoods
+
+The bird problem changes a bit depending on where you are in the city. Downtown, midtown and along the waterfront it's mostly pigeons on condo balconies, ledges and parking structures, plus gulls on flat roofs near the lake. In **North York** and **Scarborough**, with more detached houses and townhomes, the calls lean toward starlings and sparrows in dryer and bathroom vents, nests in soffits and eavestroughs, and woodpeckers on stucco and siding. **Etobicoke** gets a mix of both, with older split-levels full of vent nests and lakeshore buildings dealing with gulls.
+
+We also handle bird jobs past the city line, including Mississauga, Brampton, Vaughan and Markham.
+
 ## Gulls on flat roofs and geese on lawns
 
 Big flat roofs near the lake, from Etobicoke's waterfront to the Port Lands, get gulls every spring. They nest right on the gravel or the membrane, and once eggs are down you're into permit territory. The answer is planning ahead: netting or wire grids over the parts of the roof they like, and starting in late winter before they settle in.
@@ -189,6 +242,9 @@ We can, but I'd be honest with you that they'll be back. An empty vent or an ope
 
 **What if a bird is actually inside the house?**
 Close the door to that room, open a window, turn off the lights inside and leave it alone for a while. Most birds will find the bright opening. If it's trapped in a wall, a chimney or the attic, call us instead of opening things up yourself.
+
+**Why are there so many birds in Toronto?**
+Location is a big part of it. Toronto sits where the Atlantic and Mississippi flyways meet, and migrating birds follow the Lake Ontario shoreline and the ravines through the city every spring and fall. The City's own [Birds of Toronto guide](https://www.toronto.ca/wp-content/uploads/2020/05/8ea3-City-Planning-Birds-of-Toronto-Biodiversity-Series.pdf) counts 369 species recorded in Toronto. The birds that cause most building problems, pigeons, starlings and house sparrows, are introduced species that stay all year and do well in the city because there's plenty of food from people and endless ledges, vents and roofs to nest on. Gulls and geese stay close to the lake and parks, and migrants pass through mostly in May and again in September and October. Pigeon numbers downtown may not be as steady as they look, though: since spring 2026 there have been reports of sick and dead pigeons in the downtown core, and in December 2026 the City sent birds to the Canadian Wildlife Health Cooperative for testing, with no cause confirmed yet ([CP24, Dec. 11, 2026](https://www.cp24.com/local/toronto/2026/12/11/what-is-happening-to-torontos-pigeons-no-one-knows-for-sure/)). If you find a sick or dead pigeon, the City asks you to report it to 311.
 
 **Do you work outside Toronto?**
 Yes, we cover the GTA, including North York, Scarborough and Etobicoke, and the surrounding cities.
