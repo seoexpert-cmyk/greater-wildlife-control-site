@@ -45,5 +45,7 @@
   "/mb/greater-winnipeg-area": { "description": "Wildlife services across the Greater Winnipeg Area, from Headingley and West St Paul to the river suburbs. Book a local technician near you today." },
   "/mb/winnipeg": { "description": "Raccoons by the Red River, squirrels in the attic or bats in the walls? Greater Wildlife Control removes wildlife from Winnipeg homes and yards." },
   "/mb/headingley": { "description": "Raccoons in the barn, skunks under the shed or bats in the attic? Greater Wildlife Control removes wildlife from Headingley homes and acreages." },
-  "/mb/west-st-paul": { "description": "Skunks under new decks, squirrels in soffits or raccoons from the Red River trees? Greater Wildlife Control removes wildlife from West St Paul homes." }
+  "/mb/west-st-paul": { "description": "Skunks under new decks, squirrels in soffits or raccoons from the Red River trees? Greater Wildlife Control removes wildlife from West St Paul homes." },
+  "/mb/greater-brandon-area": { "description": "Wildlife services across the Greater Brandon Area, from the Assiniboine River neighbourhoods out to Shilo. Book a local technician near you today." },
+  "/mb/brandon": { "description": "Skunks by the Assiniboine, squirrels in the attic or bats in the walls? Greater Wildlife Control removes wildlife from Brandon homes and yards." }
 }
