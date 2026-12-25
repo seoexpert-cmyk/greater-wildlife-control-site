@@ -17,7 +17,7 @@ export default defineConfig({
       // Pages without real content are noindexed and kept out of the sitemap.
       filter: (page) => {
         const path = new URL(page).pathname.replace(/\/$/, '') || '/';
-        return !noindexPaths().has(path) && path !== '/partner' && path !== '/404';
+        return !noindexPaths().has(path) && path !== '/404';
       },
     }),
   ],
