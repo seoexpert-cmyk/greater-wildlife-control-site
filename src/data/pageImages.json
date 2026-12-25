@@ -1582,5 +1582,49 @@
   "/mb/headingley/roofing": {
     "src": "/images/pages/mb/headingley/headingley-roofing-acreage-house-new-shingles.webp",
     "alt": "Roofing in Headingley: acreage house with a new charcoal shingle roof"
+  },
+  "/mb/west-st-paul-wildlife-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-wildlife-control-suburban-house-with-ladder.webp",
+    "alt": "Wildlife removal in West St. Paul: newer suburban house with a work van and a ladder set against the eaves"
+  },
+  "/mb/west-st-paul/raccoon-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-raccoon-removal-raccoon-at-cottonwood-tree.webp",
+    "alt": "Raccoon removal in West St. Paul: raccoon at the base of a cottonwood tree in a backyard near the Red River"
+  },
+  "/mb/west-st-paul/squirrel-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-squirrel-removal-red-squirrel-on-roof-edge.webp",
+    "alt": "Squirrel removal in West St. Paul: red squirrel on the edge of a house roof beside a spruce tree"
+  },
+  "/mb/west-st-paul/skunk-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-skunk-removal-skunk-under-new-deck.webp",
+    "alt": "Skunk removal in West St. Paul: striped skunk coming out from under a new backyard deck"
+  },
+  "/mb/west-st-paul/bird-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-bird-removal-starlings-on-roof-ridge.webp",
+    "alt": "Bird removal in West St. Paul: European starlings perched along the roof edge of a house"
+  },
+  "/mb/west-st-paul/bat-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-bat-removal-little-brown-bat-under-eave.webp",
+    "alt": "Bat removal in West St. Paul: little brown bat clinging to wood siding under a house eave at dusk"
+  },
+  "/mb/west-st-paul/opossum-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-opossum-removal-muskrat-on-red-river-bank.webp",
+    "alt": "Muskrat on the Red River bank, often mistaken for an opossum here, opossum removal in West St. Paul, MB"
+  },
+  "/mb/west-st-paul/groundhog-removal": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-groundhog-removal-woodchuck-at-yard-burrow.webp",
+    "alt": "Groundhog removal in West St. Paul: woodchuck sitting up beside its burrow at the edge of a backyard"
+  },
+  "/mb/west-st-paul/pest-control": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-pest-control-deer-mouse-in-garage.webp",
+    "alt": "Pest control in West St. Paul: deer mouse on a wooden shelf beside paint cans in a garage"
+  },
+  "/mb/west-st-paul/restoration": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-attic-restoration-fresh-fibreglass-insulation.webp",
+    "alt": "Attic restoration in West St. Paul: attic with fresh fibreglass insulation laid between the joists"
+  },
+  "/mb/west-st-paul/roofing": {
+    "src": "/images/pages/mb/west-st-paul/west-st-paul-roofing-new-charcoal-shingle-roof.webp",
+    "alt": "Roofing in West St. Paul: newer two-storey house with a new charcoal shingle roof"
   }
 }
