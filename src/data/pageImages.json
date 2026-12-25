@@ -1626,5 +1626,49 @@
   "/mb/west-st-paul/roofing": {
     "src": "/images/pages/mb/west-st-paul/west-st-paul-roofing-new-charcoal-shingle-roof.webp",
     "alt": "Roofing in West St. Paul: newer two-storey house with a new charcoal shingle roof"
+  },
+  "/mb/brandon-wildlife-removal": {
+    "src": "/images/pages/mb/brandon/brandon-wildlife-control-bungalow-with-work-van.webp",
+    "alt": "Wildlife removal in Brandon: 1950s bungalow under elm trees with a work van at the curb"
+  },
+  "/mb/brandon/squirrel-removal": {
+    "src": "/images/pages/mb/brandon/brandon-squirrel-removal-red-squirrel-on-bungalow-roof.webp",
+    "alt": "Squirrel removal in Brandon: red squirrel on the roof edge of a bungalow beside a spruce tree"
+  },
+  "/mb/brandon/raccoon-removal": {
+    "src": "/images/pages/mb/brandon/brandon-raccoon-removal-raccoon-by-backyard-fence.webp",
+    "alt": "Raccoon removal in Brandon: raccoon by a backyard fence with Assiniboine valley cottonwoods behind"
+  },
+  "/mb/brandon/skunk-removal": {
+    "src": "/images/pages/mb/brandon/brandon-skunk-removal-skunk-by-garden-shed.webp",
+    "alt": "Skunk removal in Brandon: striped skunk on a backyard lawn beside a garden shed at dusk"
+  },
+  "/mb/brandon/bird-removal": {
+    "src": "/images/pages/mb/brandon/brandon-bird-removal-starlings-on-bungalow-roof.webp",
+    "alt": "Bird removal in Brandon: European starlings perched along the roof edge of a bungalow"
+  },
+  "/mb/brandon/bat-removal": {
+    "src": "/images/pages/mb/brandon/brandon-bat-removal-little-brown-bat-under-eave.webp",
+    "alt": "Bat removal in Brandon: little brown bat clinging to wood siding under a bungalow eave at dusk"
+  },
+  "/mb/brandon/opossum-removal": {
+    "src": "/images/pages/mb/brandon/brandon-opossum-removal-muskrat-on-assiniboine-bank.webp",
+    "alt": "Muskrat on the Assiniboine River bank, often mistaken for an opossum here, opossum removal in Brandon, MB"
+  },
+  "/mb/brandon/groundhog-removal": {
+    "src": "/images/pages/mb/brandon/brandon-groundhog-removal-richardsons-ground-squirrel-at-burrow.webp",
+    "alt": "Richardson's ground squirrel at its burrow in a backyard, often mistaken for a groundhog, groundhog removal in Brandon, MB"
+  },
+  "/mb/brandon/pest-control": {
+    "src": "/images/pages/mb/brandon/brandon-pest-control-deer-mouse-in-basement.webp",
+    "alt": "Pest control in Brandon: deer mouse on a basement floor beside a storage box and shelf"
+  },
+  "/mb/brandon/restoration": {
+    "src": "/images/pages/mb/brandon/brandon-attic-restoration-bungalow-fibreglass-insulation.webp",
+    "alt": "Attic restoration in Brandon: bungalow attic with fresh fibreglass insulation between the joists"
+  },
+  "/mb/brandon/roofing": {
+    "src": "/images/pages/mb/brandon/brandon-roofing-bungalow-new-charcoal-shingles.webp",
+    "alt": "Roofing in Brandon: 1950s bungalow with a new charcoal shingle roof under elm trees"
   }
 }
