@@ -14,7 +14,7 @@ So Kanata has two wildlife stories. The older, treed neighbourhoods have tree an
 
 ## Two kinds of Kanata wildlife
 
-**In the established neighbourhoods: tree animals.** Beaverbrook, Glen Cairn and the older parts of Kanata Lakes have tall trees right over the roof. That means grey and red squirrels in the soffits and attics, flying squirrels at night, and raccoons that use the trees to reach the roof. Our [Kanata squirrel page](/on/kanata/squirrel-removal) covers the differences between the squirrel species.
+**In the established neighbourhoods: tree animals.** Beaverbrook, Glen Cairn and the older parts of Kanata Lakes have tall trees right over the roof. That means grey and red squirrels in the soffits and attics, flying squirrels at night, and raccoons that use the trees to reach the roof, much like the older tree-lined streets that keep [Toronto wildlife removal](/on/toronto-wildlife-removal) crews busy. Our [Kanata squirrel page](/on/kanata/squirrel-removal) covers the differences between the squirrel species.
 
 **On the new edge: ground animals.** In Kanata North, Fernbank and the edges of Bridlewood and Kanata West, homes sit beside fields, hydro corridors and construction. Groundhogs dig under decks and sheds, and skunks move into their empty burrows. See [Kanata groundhog removal](/on/kanata/groundhog-removal).
 

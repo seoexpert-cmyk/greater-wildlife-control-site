@@ -97,6 +97,6 @@ Halton Region asks for carts to be out by 7 a.m. and no earlier than 5 p.m. the 
 
 ### Is it the same process you use in Toronto?
 
-Yes. Our [Toronto raccoon removal](/on/toronto/raccoon-removal) page walks through an attic eviction in detail, and you can see our other [Greater Toronto Area](/on/greater-toronto-area) cities too.
+Yes. Oakville jobs follow the same steps as our [wildlife removal Toronto](/on/toronto-wildlife-removal) jobs, and our [Toronto raccoon removal](/on/toronto/raccoon-removal) page walks through an attic eviction in detail, and you can see our other [Greater Toronto Area](/on/greater-toronto-area) cities too.
 
 Learn more about our [wildlife control service](/on/oakville-wildlife-removal).

@@ -82,4 +82,4 @@ Raccoons don't truly hibernate. They sleep through cold spells and live off fat 
 
 ## Book an inspection in Markham
 
-If you're in Unionville, Markham Village, Thornhill, Cornell, Berczy Village or anywhere else in the city, Greater Wildlife Control will find out how the raccoons are getting in, keep any kits with their mother, and seal the house so they stay out. We work across the [Greater Toronto Area](/on/greater-toronto-area), and the same steps that keep a [Toronto raccoon family](/on/toronto/raccoon-removal) out of an attic work here. Book an inspection and I'll go over what I find.
+If you're in Unionville, Markham Village, Thornhill, Cornell, Berczy Village or anywhere else in the city, Greater Wildlife Control will find out how the raccoons are getting in, keep any kits with their mother, and seal the house so they stay out. We work across the [Greater Toronto Area](/on/greater-toronto-area), including [wildlife removal Toronto](/on/toronto-wildlife-removal) jobs just south of Steeles, and the same steps that keep a [Toronto raccoon family](/on/toronto/raccoon-removal) out of an attic work here. Book an inspection and I'll go over what I find.
