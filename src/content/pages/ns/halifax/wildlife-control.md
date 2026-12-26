@@ -12,7 +12,7 @@ This page covers which animals actually cause problems in Halifax, how I find th
 
 ## The animals behind most Halifax calls
 
-Nova Scotia's mainland has a full set of the usual urban animals, and Halifax gets all of them.
+Halifax has its fair share of wildlife problems, maybe not the volume a team doing [wildlife removal in Toronto](/on/toronto-wildlife-removal) sees, but Nova Scotia's mainland gives the city the full set of usual urban animals.
 
 **Raccoons** are the heaviest hitters. The province says they den in hollow trees, old buildings and chimneys, and in towns they use attics, sheds and storm sewers. Around Point Pleasant Park, the Public Gardens and the Northwest Arm, mature trees put them within easy reach of a roof. Our [Halifax raccoon page](/ns/halifax/raccoon-removal) goes deeper on kit season and latrines.
 

@@ -14,7 +14,7 @@ This page is the overview: which animals actually generate wildlife control call
 
 ## The usual suspects, by part of town
 
-**Lower city.** Older brick houses from Kirkendall to Crown Point, built tight together with years of additions on the back. Raccoons and squirrels are what I expect first. Starlings and house sparrows go for bathroom and dryer vents on the street-facing walls.
+**Lower city.** Older brick houses from Kirkendall to Crown Point, built tight together with years of additions on the back. Raccoons and squirrels are what I expect first, the same pair that keeps [Toronto wildlife removal](/on/toronto-wildlife-removal) crews busy in the older neighbourhoods up the QEW. Starlings and house sparrows go for bathroom and dryer vents on the street-facing walls.
 
 **The Mountain.** Mostly newer housing, bigger lots, hydro corridors along the edges. More squirrels in the roof vents and soffit corners, more skunks under decks, and the odd groundhog digging under a shed.
 

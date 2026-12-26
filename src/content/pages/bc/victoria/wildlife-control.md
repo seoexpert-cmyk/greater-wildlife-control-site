@@ -14,7 +14,7 @@ What Victoria does have is plenty of raccoons, an introduced grey squirrel popul
 
 ## Who we deal with in Victoria
 
-**Raccoons.** Native to the Island and common from Fairfield and James Bay to Fernwood and Vic West. They den in attics, under porches and in the crawl spaces of older houses. Our [Victoria raccoon removal](/bc/victoria/raccoon-removal) page has more.
+**Raccoons.** Native to the Island and common from Fairfield and James Bay to Fernwood and Vic West, though not at the numbers [Toronto](/on/toronto-wildlife-removal) is known for, where raccoons are an everyday wildlife problem. They den in attics, under porches and in the crawl spaces of older houses. Our [Victoria raccoon removal](/bc/victoria/raccoon-removal) page has more.
 
 **Eastern grey squirrels.** Not native. They were introduced to the Victoria region separately from the mainland population, with an escape from a game farm on the Island in 1966, and they've since spread through residential areas. The native red squirrel is smaller and protected.
 

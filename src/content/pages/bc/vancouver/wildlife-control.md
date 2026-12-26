@@ -14,7 +14,7 @@ That mix is why wildlife control here starts with identification, not traps. Eac
 
 These are the animals behind most of our calls in the city, roughly in the order we hear about them.
 
-**Raccoons.** The Park Board says Stanley Park's raccoons now come out in daylight to scavenge and take food from people. They don't stay in the park. Raccoons work the back lanes, climb garages onto low roofs and end up in attics, crawl spaces and under porches. Our [Vancouver raccoon removal](/bc/vancouver/raccoon-removal) page goes deeper on them.
+**Raccoons.** The Park Board says Stanley Park's raccoons now come out in daylight to scavenge and take food from people. They don't stay in the park. Raccoons work the back lanes much like they do in [Toronto](/on/toronto-wildlife-removal), Canada's big-city hub for wildlife problems, climbing garages onto low roofs and ending up in attics, crawl spaces and under porches. Our [Vancouver raccoon removal](/bc/vancouver/raccoon-removal) page goes deeper on them.
 
 **Eastern grey squirrels.** They aren't native. The province traces them to squirrels given to Stanley Park as a gift in 1909, and they're now established across the Vancouver area. They chew into soffits and roof vents and nest in attics and walls.
 

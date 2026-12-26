@@ -26,7 +26,7 @@ That doesn't mean St. John's homes are left alone. Red squirrels, brought to the
 
 ## What people mistake for raccoons and skunks here
 
-People who've moved from the mainland sometimes call about a raccoon in the attic or a skunk under the deck. In St. John's, it's always something else. Heavy thumping in the attic at night may be a red squirrel that's louder than you'd expect, or rats. A musky smell under a porch is more likely a mink or a fox marking territory, and a gas-like smell indoors should be checked as a possible leak first. We identify the real animal before we do anything.
+People who've moved from the mainland, especially from a wildlife hub like [Toronto](/on/toronto-wildlife-removal), sometimes call about a raccoon in the attic or a skunk under the deck. In St. John's, it's always something else. Heavy thumping in the attic at night may be a red squirrel that's louder than you'd expect, or rats. A musky smell under a porch is more likely a mink or a fox marking territory, and a gas-like smell indoors should be checked as a possible leak first. We identify the real animal before we do anything.
 
 ## Signs of wildlife in a St. John's home
 
