@@ -8,7 +8,7 @@ source: "Surfer 16716016"
 
 A skunk living under your deck usually lets you know in one of two ways. Either there's a musky, burnt-rubber smell in the basement that wasn't there last week, or you walk out one morning and the lawn is covered in little cone-shaped divots, like someone went over it with an apple corer. That's a skunk digging for grubs.
 
-Skunk removal in Toronto is a big part of what we do from early spring through fall. Skunks are pretty predictable. They want a dark, dry hole near food, and they'll leave if you give them a way out and take the hole away. The bad news is they won't leave on their own, and most of the tricks people try first, like mothballs, ammonia or a shovel full of dirt in the hole, either don't work or make things worse. If the smell or the digging turns out to have another cause, [Greater Wildlife Control in Toronto](/on/toronto-wildlife-removal) handles that visit too.
+Skunk removal in Toronto is a big part of what we do from early spring through fall. Skunks are pretty predictable. They want a dark, dry hole near food, and they'll leave if you give them a way out and take the hole away. The bad news is they won't leave on their own, and most of the tricks people try first, like mothballs, ammonia or a shovel full of dirt in the hole, either don't work or make things worse. If the smell or the digging turns out to have another cause, our [wildlife removal across Toronto](/on/toronto-wildlife-removal) covers that visit too.
 
 I'll go through it the way I would in your back yard: how to tell it's really a skunk, why spring jobs look different from fall ones, what to do when the dog gets sprayed, and how we get them out and keep them out.
 
