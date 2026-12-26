@@ -1670,5 +1670,49 @@
   "/mb/brandon/roofing": {
     "src": "/images/pages/mb/brandon/brandon-roofing-bungalow-new-charcoal-shingles.webp",
     "alt": "Roofing in Brandon: 1950s bungalow with a new charcoal shingle roof under elm trees"
+  },
+  "/mb/shilo-wildlife-removal": {
+    "src": "/images/pages/mb/shilo/shilo-wildlife-control-house-near-jack-pines.webp",
+    "alt": "Wildlife removal in Shilo: single-storey family house near jack pines with a work van out front and a ladder at the eaves"
+  },
+  "/mb/shilo/raccoon-removal": {
+    "src": "/images/pages/mb/shilo/shilo-raccoon-removal-raccoon-by-backyard-fence.webp",
+    "alt": "Raccoon removal in Shilo, MB: raccoon beside a backyard fence on sandy grass at dusk"
+  },
+  "/mb/shilo/squirrel-removal": {
+    "src": "/images/pages/mb/shilo/shilo-squirrel-removal-red-squirrel-on-spruce-by-roof.webp",
+    "alt": "Squirrel removal in Shilo, MB: red squirrel on a spruce branch beside a house roofline"
+  },
+  "/mb/shilo/skunk-removal": {
+    "src": "/images/pages/mb/shilo/shilo-skunk-removal-skunk-by-backyard-deck.webp",
+    "alt": "Skunk removal in Shilo, MB: striped skunk on a sandy lawn beside a backyard deck at dusk"
+  },
+  "/mb/shilo/bird-removal": {
+    "src": "/images/pages/mb/shilo/shilo-bird-removal-starlings-on-roof-edge.webp",
+    "alt": "Bird removal in Shilo, MB: two European starlings perched on a shingled roof edge"
+  },
+  "/mb/shilo/bat-removal": {
+    "src": "/images/pages/mb/shilo/shilo-bat-removal-little-brown-bat-under-roof-edge.webp",
+    "alt": "Bat removal in Shilo, MB: little brown bat clinging to the fascia board at a roof edge at dusk"
+  },
+  "/mb/shilo/opossum-removal": {
+    "src": "/images/pages/mb/shilo/shilo-opossum-removal-porcupine-in-backyard.webp",
+    "alt": "Porcupine in a Shilo backyard, often mistaken for an opossum here, opossum removal in Shilo, MB"
+  },
+  "/mb/shilo/groundhog-removal": {
+    "src": "/images/pages/mb/shilo/shilo-groundhog-removal-ground-squirrel-by-burrow.webp",
+    "alt": "Richardson's ground squirrel by its burrow in a Shilo yard, often mistaken for a groundhog, groundhog removal in Shilo, MB"
+  },
+  "/mb/shilo/pest-control": {
+    "src": "/images/pages/mb/shilo/shilo-pest-control-foundation-inspection-bungalow.webp",
+    "alt": "Pest control in Shilo, MB: technician inspecting a bungalow foundation by a basement window"
+  },
+  "/mb/shilo/restoration": {
+    "src": "/images/pages/mb/shilo/shilo-restoration-attic-house-with-work-van.webp",
+    "alt": "Attic restoration in Shilo, MB: work van and technician at a single-storey house with a gable attic vent"
+  },
+  "/mb/shilo/roofing": {
+    "src": "/images/pages/mb/shilo/shilo-roofing-new-shingles-house-with-ladder.webp",
+    "alt": "Roofing in Shilo, MB: single-storey house with shingle bundles on the lawn and a ladder at the eaves"
   }
 }
