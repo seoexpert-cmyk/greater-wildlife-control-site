@@ -44,4 +44,4 @@ A colony that's been in an attic for years can leave a lot of guano in the insul
 
 ## Where we work
 
-Thornhill homes west of Yonge are covered by our [Vaughan bat removal](/on/vaughan/bat-removal) team, and homes east of Yonge by our [Markham bat removal](/on/markham/bat-removal) team. It's the same crew and the same process either way.
+Thornhill homes west of Yonge are covered by our [Vaughan bat removal](/on/vaughan/bat-removal) team, and homes east of Yonge by our [Markham bat removal](/on/markham/bat-removal) team. It's the same crew and the same process either way. South of Steeles Avenue you're in [Toronto](/on/toronto-wildlife-removal), and that side of the line is covered too.

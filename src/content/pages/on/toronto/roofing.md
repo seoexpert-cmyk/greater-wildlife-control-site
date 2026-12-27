@@ -8,7 +8,7 @@ source: "Claude draft"
 
 I'm not the person to call for a brand new roof on your Toronto house. I'm the person to call when a raccoon peeled back the corner of your soffit, a squirrel chewed through the fascia above the bay window, or something tore the cap off a roof vent and rain has been getting in ever since.
 
-That's what roofing means for us: repairing the damage animals do to roofs, and building those spots back stronger than they were. Shingles, soffit, fascia, vents, flashing, chimney caps and the roof deck underneath. Then steel guards, so the next animal that tests the repair gives up.
+That's what roofing means for us: repairing the damage animals do to roofs, and building those spots back stronger than they were. Shingles, soffit, fascia, vents, flashing, chimney caps and the roof deck underneath. Then steel guards, so the next animal that tests the repair gives up. Most of these repairs follow a [Toronto wildlife removal](/on/toronto-wildlife-removal) job, once the animal is out.
 
 Toronto roofs make this interesting. The housing is old, the trees are big, and many houses have three or four roof surfaces stacked on one lot.
 
