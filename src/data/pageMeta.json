@@ -48,5 +48,7 @@
   "/mb/west-st-paul": { "description": "Skunks under new decks, squirrels in soffits or raccoons from the Red River trees? Greater Wildlife Control removes wildlife from West St Paul homes." },
   "/mb/greater-brandon-area": { "description": "Wildlife services across the Greater Brandon Area, from the Assiniboine River neighbourhoods out to Shilo. Book a local technician near you today." },
   "/mb/brandon": { "description": "Skunks by the Assiniboine, squirrels in the attic or bats in the walls? Greater Wildlife Control removes wildlife from Brandon homes and yards." },
-  "/mb/shilo": { "description": "Ground squirrels in sandy yards, skunks under decks or bats in the attic? Greater Wildlife Control removes wildlife from Shilo and CFB Shilo homes." }
+  "/mb/shilo": { "description": "Ground squirrels in sandy yards, skunks under decks or bats in the attic? Greater Wildlife Control removes wildlife from Shilo and CFB Shilo homes." },
+  "/sk/greater-regina-area": { "description": "Wildlife services across the Greater Regina Area, from the Wascana Creek corridor out to Pilot Butte and White City. Book a local technician today." },
+  "/sk/regina": { "description": "Skunks under the deck, ground squirrels in the yard or bats in the attic? Greater Wildlife Control removes wildlife from Regina homes and businesses." }
 }
