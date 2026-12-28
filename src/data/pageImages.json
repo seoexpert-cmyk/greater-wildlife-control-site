@@ -1758,5 +1758,49 @@
   "/sk/regina/roofing": {
     "src": "/images/pages/sk/regina/regina-roofing-bungalow-new-shingles-ladder.webp",
     "alt": "Roofing in Regina: bungalow with new shingles, shingle bundles on the lawn and a ladder at the eaves"
+  },
+  "/sk/pilot-butte-wildlife-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-wildlife-control-new-prairie-home.webp",
+    "alt": "Wildlife removal in Pilot Butte, SK: newer prairie home with young trees and a work van in the driveway"
+  },
+  "/sk/pilot-butte/raccoon-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-raccoon-removal-raccoon-by-backyard-fence.webp",
+    "alt": "Raccoon removal in Pilot Butte, SK: raccoon beside a backyard fence of a newer home"
+  },
+  "/sk/pilot-butte/squirrel-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-squirrel-removal-red-squirrel-on-spruce-by-roof.webp",
+    "alt": "Squirrel removal in Pilot Butte, SK: red squirrel on a young spruce beside a house roofline"
+  },
+  "/sk/pilot-butte/skunk-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-skunk-removal-skunk-by-backyard-deck.webp",
+    "alt": "Skunk removal in Pilot Butte, SK: striped skunk on a backyard lawn beside a deck at dusk"
+  },
+  "/sk/pilot-butte/bird-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-bird-removal-starlings-on-roof-edge.webp",
+    "alt": "Bird removal in Pilot Butte, SK: three European starlings perched along a roof edge"
+  },
+  "/sk/pilot-butte/bat-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-bat-removal-little-brown-bat-on-fascia.webp",
+    "alt": "Bat removal in Pilot Butte, SK: little brown bat clinging to the fascia board at a roof edge at dusk"
+  },
+  "/sk/pilot-butte/opossum-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-opossum-removal-porcupine-in-backyard.webp",
+    "alt": "Porcupine in a Pilot Butte backyard, often mistaken for an opossum here, opossum removal in Pilot Butte, SK"
+  },
+  "/sk/pilot-butte/groundhog-removal": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-groundhog-removal-ground-squirrel-by-burrow.webp",
+    "alt": "Richardson's ground squirrel by its burrow in a Pilot Butte yard, often mistaken for a groundhog, groundhog removal in Pilot Butte, SK"
+  },
+  "/sk/pilot-butte/pest-control": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-pest-control-foundation-inspection.webp",
+    "alt": "Pest control in Pilot Butte, SK: technician inspecting a home foundation by a basement window"
+  },
+  "/sk/pilot-butte/restoration": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-restoration-attic-insulation-delivery.webp",
+    "alt": "Attic restoration in Pilot Butte, SK: technician carrying insulation up the walkway of a newer prairie home with a work van"
+  },
+  "/sk/pilot-butte/roofing": {
+    "src": "/images/pages/sk/pilot-butte/pilot-butte-roofing-new-shingles-ladder.webp",
+    "alt": "Roofing in Pilot Butte, SK: newer prairie home with new shingles, shingle bundles on the driveway and a ladder at the eaves"
   }
 }
