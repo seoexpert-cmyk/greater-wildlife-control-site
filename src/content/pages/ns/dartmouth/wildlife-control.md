@@ -86,3 +86,7 @@ Not necessarily. Bats feed over open water. But if you see them leaving your roo
 ### Do you serve the rest of HRM?
 
 Yes, we cover the whole [Greater Halifax area](/ns/greater-halifax-area). Our [wildlife control service](/ns/dartmouth-wildlife-removal) page explains the approach in general terms.
+
+### Where else in Canada do you work?
+
+Outside Dartmouth, we also do [Toronto wildlife removal](/on/toronto-wildlife-removal), plus bird and squirrel removal in Kanata, Lévis and Airdrie.

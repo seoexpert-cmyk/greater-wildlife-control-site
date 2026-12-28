@@ -93,3 +93,7 @@ No. Saskatchewan allows one-way exits only in May and September, with a free per
 ### Do you cover Martensville and Warman?
 
 Yes, and the rest of the [greater Saskatoon area](/sk/greater-saskatoon-area). See our [wildlife control service page](/sk/saskatoon-wildlife-removal) for more.
+
+### Do you service areas outside Saskatoon?
+
+Yes. We also do [Toronto wildlife removal](/on/toronto-wildlife-removal), as well as squirrel and bird removal in Richmond, Brampton and Mount Pearl.

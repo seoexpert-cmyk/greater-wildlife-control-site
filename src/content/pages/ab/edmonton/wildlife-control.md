@@ -92,3 +92,7 @@ Yes, in small numbers. They've been reported in a few southside ravines and neig
 Magpies aren't protected by the federal bird act. We focus on removing what attracts them and blocking nest sites. Removing one bird without fixing the attraction just makes room for another.
 
 We work across the [greater Edmonton area](/ab/greater-edmonton-area). For more on our approach, see our [wildlife control service page](/ab/edmonton-wildlife-removal).
+
+### What other cities do you cover?
+
+Edmonton is one of them. We also work in [Toronto](/on/toronto-wildlife-removal), and we do bat and squirrel removal in Saanich, Mississauga and Corner Brook.

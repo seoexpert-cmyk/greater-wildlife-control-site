@@ -96,3 +96,7 @@ Don't feed it, and make sure pet food, garbage and compost are secured. The prov
 ### Do you cover nearby communities?
 
 Yes, the whole [Greater St. John's area](/nl/greater-st-johns-area). Our [wildlife control service](/nl/mount-pearl-wildlife-removal) page explains how we work, and our [Mount Pearl wildlife removal page](/nl/mount-pearl-wildlife-removal) has the city overview.
+
+### Do you work anywhere besides Mount Pearl?
+
+Yes. We also do [Toronto wildlife removal](/on/toronto-wildlife-removal), plus bat and bird removal in Stoney Creek, Headingley and Kensington.

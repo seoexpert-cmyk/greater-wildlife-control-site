@@ -102,3 +102,7 @@ We prefer exclusion. Trapping is regulated provincially, moved animals often die
 ### Do you work in Dieppe and Riverview too?
 
 Yes. We cover the whole [Greater Moncton area](/nb/greater-moncton-area). More on how we work is on our [wildlife control service page](/nb/moncton-wildlife-removal), and if squirrels are the issue, see the [Moncton squirrel page](/nb/moncton/squirrel-removal).
+
+### Do you cover other cities too?
+
+Yes. We also do [Toronto wildlife removal](/on/toronto-wildlife-removal), as well as raccoon and skunk removal in Orleans, Brossard and Bedford.

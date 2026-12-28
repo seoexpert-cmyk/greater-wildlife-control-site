@@ -103,3 +103,7 @@ Yes. We cover the whole island. For the wider area, see our [Greater Montreal se
 ### What's the difference between this and your animal pages?
 
 This is the general [wildlife control service](/qc/montreal-wildlife-removal). Each animal page, like the one for [squirrels in Montreal](/qc/montreal/squirrel-removal), goes into that species in detail.
+
+### What other areas do you service besides Montreal?
+
+Montreal is one of many cities we cover. We also do [Toronto wildlife removal](/on/toronto-wildlife-removal), as well as squirrel and raccoon removal in Halifax, Winnipeg and Victoria.

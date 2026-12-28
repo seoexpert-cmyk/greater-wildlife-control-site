@@ -99,3 +99,7 @@ No. Report aggressive coyotes or bears to the province's line at 1-877-952-7277.
 The province's feeding ban covers dangerous species like bears and coyotes, not raccoons. But feeding raccoons is exactly what drove the overpopulation on Burnaby Mountain, and feeding birds in parks is already illegal under City rules.
 
 We work across the [Greater Vancouver area](/bc/greater-vancouver-area). Read how our [wildlife control service](/bc/burnaby-wildlife-removal) works, or book an inspection.
+
+### Is Burnaby the only place you work?
+
+No. We handle jobs in [Toronto](/on/toronto-wildlife-removal) too, and we do squirrel and bat removal in Saskatoon, St. John's and Quebec City.

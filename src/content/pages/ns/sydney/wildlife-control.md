@@ -90,3 +90,7 @@ Keep garbage and pet food away from steps and doors, as a provincial biologist a
 ### Do you cover the rest of CBRM?
 
 Yes. We work across the [Greater Sydney area](/ns/greater-sydney-area). Our [wildlife control service](/ns/sydney-wildlife-removal) page explains the approach in general.
+
+### What other areas do you serve besides Sydney?
+
+Our crews also work in [Toronto](/on/toronto-wildlife-removal), and we do bat and squirrel removal in Nepean, Beauport and Sherwood Park.

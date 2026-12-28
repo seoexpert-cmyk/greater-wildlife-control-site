@@ -93,3 +93,7 @@ Yes, across the [Greater Quebec City area](/qc/greater-quebec-city-area), includ
 ### Is winter a bad time for wildlife work?
 
 It's a busy time, not a bad one. Snow shows us exactly where animals go, and most young aren't born until spring.
+
+### Do you work outside Quebec City?
+
+Yes. Our crews work in [Toronto](/on/toronto-wildlife-removal) and across the country, with bat and bird removal in Calgary, Moncton and Charlottetown.

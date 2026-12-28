@@ -104,3 +104,7 @@ With one-way doors, it leaves on its own and finds another spot. That's why seal
 Yes. Attic cleanup and insulation are covered on our restoration pages.
 
 We work across the [greater Brandon area](/mb/greater-brandon-area). For animal-by-animal help, see our [Brandon wildlife removal page](/mb/brandon-wildlife-removal), and for the full service, our [wildlife control service page](/mb/brandon-wildlife-removal).
+
+### Do you only work in Brandon?
+
+No. We take calls in [Toronto](/on/toronto-wildlife-removal) as well, and we do skunk and squirrel removal in Edmonton, Oakville and Rothesay.

@@ -98,3 +98,7 @@ Spring, when raccoons and squirrels have young in attics, and fall, when animals
 ### Do you work outside the city?
 
 Yes. We cover the [Greater Charlottetown area](/pe/greater-charlottetown-area), including Stratford and Cornwall. See our [wildlife control service page](/pe/charlottetown-wildlife-removal) for more on how we work.
+
+### What other areas does your team service?
+
+Charlottetown is one stop on a long list. We also do [Toronto wildlife removal](/on/toronto-wildlife-removal), along with skunk and raccoon removal in Sackville, Riverview and Martensville.

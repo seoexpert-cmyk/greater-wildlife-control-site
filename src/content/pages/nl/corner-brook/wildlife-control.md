@@ -98,3 +98,7 @@ Stay inside, bring in feeders and secure garbage, and report it to the province'
 ### Do you cover nearby communities?
 
 Yes, the whole [Greater Corner Brook area](/nl/greater-corner-brook-area). Our [wildlife control service](/nl/corner-brook-wildlife-removal) page explains how we work.
+
+### Which other areas do you look after?
+
+Besides Corner Brook, we take jobs in [Toronto](/on/toronto-wildlife-removal), and we do squirrel and bat removal in Burlington, White City and Cornwall.

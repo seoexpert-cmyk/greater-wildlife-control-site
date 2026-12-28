@@ -96,3 +96,7 @@ Not from a maternity roost. Alberta protects roosting bats from June 1 to Septem
 ### Do you work outside the city?
 
 Yes. We cover the [greater Calgary area](/ab/greater-calgary-area), and you can read about our approach on the main [wildlife control service page](/ab/calgary-wildlife-removal).
+
+### Where else do you provide service?
+
+Outside Calgary, we also do [Toronto wildlife removal](/on/toronto-wildlife-removal), along with squirrel and bird removal in Vancouver, Hamilton and Sydney.

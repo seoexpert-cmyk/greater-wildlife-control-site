@@ -96,3 +96,7 @@ We work on commercial and institutional buildings as well as homes. For larger b
 ### Do you cover Kensington too?
 
 Yes, the whole [Greater Summerside area](/pe/greater-summerside-area). Our [wildlife control service page](/pe/summerside-wildlife-removal) explains the method in more detail.
+
+### Do you serve areas outside Summerside?
+
+Yes. We also work in [Toronto](/on/toronto-wildlife-removal), and we do bird and squirrel removal in Paradise, Warman and West St. Paul.
