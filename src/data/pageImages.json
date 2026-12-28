@@ -1714,5 +1714,49 @@
   "/mb/shilo/roofing": {
     "src": "/images/pages/mb/shilo/shilo-roofing-new-shingles-house-with-ladder.webp",
     "alt": "Roofing in Shilo, MB: single-storey house with shingle bundles on the lawn and a ladder at the eaves"
+  },
+  "/sk/regina-wildlife-removal": {
+    "src": "/images/pages/sk/regina/regina-wildlife-control-home-on-elm-lined-street.webp",
+    "alt": "Wildlife removal in Regina: two-storey home on an elm-lined street with a work van at the curb"
+  },
+  "/sk/regina/raccoon-removal": {
+    "src": "/images/pages/sk/regina/regina-raccoon-removal-raccoon-by-back-lane-fence.webp",
+    "alt": "Raccoon removal in Regina: raccoon beside a back lane fence and garbage bin"
+  },
+  "/sk/regina/squirrel-removal": {
+    "src": "/images/pages/sk/regina/regina-squirrel-removal-red-squirrel-on-elm-by-roof.webp",
+    "alt": "Squirrel removal in Regina: red squirrel on an elm branch beside a house roofline"
+  },
+  "/sk/regina/skunk-removal": {
+    "src": "/images/pages/sk/regina/regina-skunk-removal-skunk-by-backyard-deck.webp",
+    "alt": "Skunk removal in Regina: striped skunk on a backyard lawn beside a deck at dusk"
+  },
+  "/sk/regina/bird-removal": {
+    "src": "/images/pages/sk/regina/regina-bird-removal-starlings-on-roof-edge.webp",
+    "alt": "Bird removal in Regina: three European starlings perched along a shingled roof edge"
+  },
+  "/sk/regina/bat-removal": {
+    "src": "/images/pages/sk/regina/regina-bat-removal-little-brown-bat-on-fascia.webp",
+    "alt": "Bat removal in Regina: little brown bat clinging to the fascia board at a roof edge at dusk"
+  },
+  "/sk/regina/opossum-removal": {
+    "src": "/images/pages/sk/regina/regina-opossum-removal-porcupine-in-backyard.webp",
+    "alt": "Porcupine in a Regina backyard, often mistaken for an opossum here, opossum removal in Regina, SK"
+  },
+  "/sk/regina/groundhog-removal": {
+    "src": "/images/pages/sk/regina/regina-groundhog-removal-ground-squirrel-by-burrow.webp",
+    "alt": "Richardson's ground squirrel by its burrow in a Regina yard, often mistaken for a groundhog, groundhog removal in Regina, SK"
+  },
+  "/sk/regina/pest-control": {
+    "src": "/images/pages/sk/regina/regina-pest-control-foundation-inspection.webp",
+    "alt": "Pest control in Regina: technician inspecting a home foundation by a basement window"
+  },
+  "/sk/regina/restoration": {
+    "src": "/images/pages/sk/regina/regina-restoration-attic-insulation-delivery.webp",
+    "alt": "Attic restoration in Regina: technician carrying insulation up the driveway of a two-storey home with a work van"
+  },
+  "/sk/regina/roofing": {
+    "src": "/images/pages/sk/regina/regina-roofing-bungalow-new-shingles-ladder.webp",
+    "alt": "Roofing in Regina: bungalow with new shingles, shingle bundles on the lawn and a ladder at the eaves"
   }
 }
