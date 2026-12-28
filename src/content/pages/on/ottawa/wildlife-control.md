@@ -16,7 +16,7 @@ This page covers what we see, why bats deserve extra attention here, and how we 
 
 **Bats.** The animal with the biggest health implications here. Big brown bats are the ones most often found in houses, and they're the species that most often tests positive for rabies here. See [bats in Ottawa homes](/on/ottawa/bat-removal).
 
-**Raccoons.** In attics, chimneys and the spaces under porches, especially in the Glebe, Sandy Hill and other older neighbourhoods. More on our [Ottawa raccoon page](/on/ottawa/raccoon-removal).
+**Raccoons.** In attics, chimneys and the spaces under porches, especially in the Glebe, Sandy Hill and other older neighbourhoods, the same kind of housing that keeps [wildlife removal in Toronto](/on/toronto-wildlife-removal) busy all year. More on our [Ottawa raccoon page](/on/ottawa/raccoon-removal).
 
 **Squirrels.** Grey squirrels, many of them the black colour form, are everywhere. The Ottawa Field-Naturalists' Club notes they climb brick buildings with ease.
 

@@ -14,7 +14,7 @@ This is our overview of wildlife control in Burlington: what we see, how we deal
 
 ## What we see, era by era
 
-**1920s and older: Roseland and downtown.** Tudor, English cottage and Arts and Crafts houses under a canopy of boulevard trees planted a century ago, plus Victorian houses near Brant Street. Mature trees over the roof mean squirrels, and the complicated rooflines give raccoons plenty of seams to pull at.
+**1920s and older: Roseland and downtown.** Tudor, English cottage and Arts and Crafts houses under a canopy of boulevard trees planted a century ago, plus Victorian houses near Brant Street. Mature trees over the roof mean squirrels, and the complicated rooflines give raccoons plenty of seams to pull at, much like the century-old streets of [Toronto](/on/toronto-wildlife-removal), a hub of urban wildlife problems.
 
 **Postwar: Aldershot and the older south end.** Bungalows, raised ranches and Cape Cods on wide lots. Low roofs and deep lots let raccoons and skunks move easily, and Aldershot backs onto the RBG's marshes and forest.
 

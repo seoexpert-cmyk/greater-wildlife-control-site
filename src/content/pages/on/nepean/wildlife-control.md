@@ -16,7 +16,7 @@ This page is the overview: who's moving in where, how we deal with it, and what 
 
 **Bells Corners, Lynwood Village and Westcliffe Estates.** Surrounded by Greenbelt forest, beaver ponds and wetland. Raccoons, skunks, squirrels and bats are all regulars. Sixty-year-old houses have had time to develop gaps at the roofline.
 
-**Craig Henry, Centrepointe and Briargreen.** 1970s and 1980s houses with mature trees. Squirrels and raccoons at the roof, skunks under decks.
+**Craig Henry, Centrepointe and Briargreen.** 1970s and 1980s houses with mature trees. Squirrels and raccoons at the roof, skunks under decks, a quieter version of what [Toronto wildlife removal](/on/toronto-wildlife-removal) crews see in that city's postwar suburbs.
 
 **Barrhaven.** Much of it built since the mid-2000s, with lots of townhouses. Squirrels can move along continuous rooflines, and houses near the Jock River, the Rideau and the farm edges see skunks, groundhogs and raccoons.
 
