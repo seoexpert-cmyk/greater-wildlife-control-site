@@ -14,7 +14,7 @@ The Hamilton Conservation Authority's species guide for the Dundas Valley lists 
 
 ## The animals behind Dundas wildlife calls
 
-**Raccoons.** The animal most people expect, and for good reason. They den in attics, chimneys and the spaces under porches, and in spring females look for a dry spot to have kits.
+**Raccoons.** The animal most people expect, and for good reason. Dundas isn't the raccoon hub that [Toronto wildlife removal](/on/toronto-wildlife-removal) crews know, but the valley's old trees and houses give them plenty of room. They den in attics, chimneys and the spaces under porches, and in spring females look for a dry spot to have kits.
 
 **Grey and flying squirrels.** Grey squirrels come in at the roofline during the day. Southern flying squirrels are smaller, nocturnal, and can overwinter in groups in an attic, so the noise is at night and easy to mistake for mice. More on both on our [Dundas squirrel page](/on/dundas/squirrel-removal).
 

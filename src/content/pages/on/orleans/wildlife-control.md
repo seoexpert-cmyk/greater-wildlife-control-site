@@ -18,7 +18,7 @@ This page covers what animals cause problems in Orléans homes, how we deal with
 
 **Bats.** Little brown and big brown bats both feed over wetlands and rivers. Houses near Petrie Island, the river and Mer Bleue are in good bat country. See [bats in Orléans](/on/orleans/bat-removal).
 
-**Squirrels.** Grey squirrels, black and grey, are abundant. Red squirrels are common too, especially near conifers and the ravines.
+**Squirrels.** Grey squirrels, black and grey, are abundant, though not at the density of [Toronto](/on/toronto-wildlife-removal), where squirrels are one of the most common wildlife problems in the city. Red squirrels are common too, especially near conifers and the ravines.
 
 **Skunks and groundhogs.** Under decks, porches and sheds, particularly in neighbourhoods that border the Greenbelt or open land, like Chapel Hill and Avalon.
 

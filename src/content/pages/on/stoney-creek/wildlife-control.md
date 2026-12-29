@@ -18,7 +18,7 @@ This page covers which animals we deal with in Stoney Creek, how a wildlife cont
 
 **Skunks.** Hinterland Who's Who notes that skunks mostly move into abandoned groundhog and fox dens, which is why the two so often show up in the same yard. See [skunks in Stoney Creek](/on/stoney-creek/skunk-removal).
 
-**Raccoons.** In attics, chimneys and under decks, all over Stoney Creek, from the older lower city to newer streets on the Mountain.
+**Raccoons.** In attics, chimneys and under decks, all over Stoney Creek, from the older lower city to newer streets on the Mountain. Stoney Creek gets fewer raccoon calls than our crews doing [wildlife removal in Toronto](/on/toronto-wildlife-removal), but enough to keep us busy every spring.
 
 **Squirrels.** Mostly near the wooded parts of the escarpment, such as around Felker's Falls, the Devil's Punchbowl and Battlefield Park.
 
