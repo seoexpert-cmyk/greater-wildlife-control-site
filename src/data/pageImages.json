@@ -1802,5 +1802,49 @@
   "/sk/pilot-butte/roofing": {
     "src": "/images/pages/sk/pilot-butte/pilot-butte-roofing-new-shingles-ladder.webp",
     "alt": "Roofing in Pilot Butte, SK: newer prairie home with new shingles, shingle bundles on the driveway and a ladder at the eaves"
+  },
+  "/sk/white-city-wildlife-removal": {
+    "src": "/images/pages/sk/white-city/white-city-wildlife-control-new-two-storey-home.webp",
+    "alt": "White City wildlife removal: newer two-storey home with a double garage in White City, Saskatchewan"
+  },
+  "/sk/white-city/raccoon-removal": {
+    "src": "/images/pages/sk/white-city/white-city-raccoon-removal-raccoon-by-backyard-fence.webp",
+    "alt": "White City raccoon removal: raccoon beside a backyard fence at a White City home"
+  },
+  "/sk/white-city/squirrel-removal": {
+    "src": "/images/pages/sk/white-city/white-city-squirrel-removal-red-squirrel-on-deck-railing.webp",
+    "alt": "White City squirrel removal: red squirrel on a deck railing at a White City home"
+  },
+  "/sk/white-city/skunk-removal": {
+    "src": "/images/pages/sk/white-city/white-city-skunk-removal-skunk-by-backyard-shed-at-dusk.webp",
+    "alt": "White City skunk removal: striped skunk by a backyard shed at dusk in White City"
+  },
+  "/sk/white-city/bird-removal": {
+    "src": "/images/pages/sk/white-city/white-city-bird-removal-starlings-on-roof-ridge.webp",
+    "alt": "White City bird removal: four European starlings on the roof ridge of a White City home"
+  },
+  "/sk/white-city/bat-removal": {
+    "src": "/images/pages/sk/white-city/white-city-bat-removal-little-brown-bat-under-soffit.webp",
+    "alt": "White City bat removal: little brown bat on the siding under the soffit of a White City home"
+  },
+  "/sk/white-city/opossum-removal": {
+    "src": "/images/pages/sk/white-city/white-city-opossum-removal-porcupine-by-shelterbelt.webp",
+    "alt": "White City opossum removal: porcupine by a shelterbelt, often mistaken for an opossum here in White City"
+  },
+  "/sk/white-city/groundhog-removal": {
+    "src": "/images/pages/sk/white-city/white-city-groundhog-removal-ground-squirrel-by-lawn-burrow.webp",
+    "alt": "White City groundhog removal: Richardson's ground squirrel by a lawn burrow, often mistaken for a groundhog in White City"
+  },
+  "/sk/white-city/pest-control": {
+    "src": "/images/pages/sk/white-city/white-city-pest-control-foundation-check-across-lawn.webp",
+    "alt": "White City pest control: technician checking the foundation of a White City home, seen from across the lawn"
+  },
+  "/sk/white-city/restoration": {
+    "src": "/images/pages/sk/white-city/white-city-restoration-work-van-in-driveway.webp",
+    "alt": "White City attic restoration: technician unloading a work van in the driveway of a White City home"
+  },
+  "/sk/white-city/roofing": {
+    "src": "/images/pages/sk/white-city/white-city-roofing-new-shingles-with-ladder.webp",
+    "alt": "White City roofing: new asphalt shingles on a White City bungalow with a ladder set at the eavestrough"
   }
 }
