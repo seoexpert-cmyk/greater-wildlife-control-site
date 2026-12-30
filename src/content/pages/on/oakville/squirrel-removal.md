@@ -12,7 +12,7 @@ I see it most in Glen Abbey, River Oaks, College Park and Joshua Creek, and on t
 
 ## Clues that point to a squirrel
 
-Start with the clock. Squirrels work daylight hours, busiest early in the morning and again late in the afternoon. The typical call is somebody hearing quick scrabbling over the bedroom while they're making coffee and nothing at all once the house goes to bed. Slow, heavy movement at night is far more likely a raccoon. A faint, constant scratch inside a wall usually means mice.
+Start with the clock. Squirrels work daylight hours, busiest early in the morning and again late in the afternoon. The typical call is somebody hearing quick scrabbling over the bedroom while they're making coffee and nothing at all once the house goes to bed. Slow, heavy movement at night is far more likely a raccoon. A faint, constant scratch inside a wall usually means mice. It's the same daily rhythm our crews hear in older [Markham](/on/markham-wildlife-removal) neighbourhoods like Unionville, where mature trees hang over the roof.
 
 Other things that point to squirrels:
 

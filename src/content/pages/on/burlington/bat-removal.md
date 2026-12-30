@@ -14,7 +14,7 @@ Bat removal isn't about catching bats. It's about timing, finding very small gap
 
 ## Why bats live near Burlington homes
 
-Bats need insects to eat and somewhere warm and tight to roost. Burlington has plenty of both.
+Bats need insects to eat and somewhere warm and tight to roost. Burlington has plenty of both. So does [wildlife removal in Markham](/on/markham-wildlife-removal), where Rouge National Urban Park has recorded seven of Ontario's eight bat species.
 
 The insects come from water. Burlington sits on Lake Ontario and Burlington Bay, and the City manages about 93 kilometres of creeks inside its urban boundary. On the west side, the Royal Botanical Gardens' Hendrie Valley ponds and Cootes Paradise wetlands are right next to Aldershot. RBG lists the little brown myotis among the mammals found on its lands. Further north, the Niagara Escarpment and Mount Nemo add forest and cliff edges.
 
