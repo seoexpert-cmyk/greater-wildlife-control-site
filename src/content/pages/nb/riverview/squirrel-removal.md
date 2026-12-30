@@ -16,7 +16,7 @@ Most people in Riverview have never seen a flying squirrel. They're active only 
 
 **Northern flying squirrels** are greyish-brown on top and pale underneath, with large dark eyes. They're active only after dark. In an attic, you'll hear them running, rolling nuts or gliding and landing with a soft thump in the night.
 
-Knowing which one you have matters because flying squirrels can use smaller gaps and are more likely to be in a group.
+Knowing which one you have matters because flying squirrels can use smaller gaps and are more likely to be in a group. Toronto gets fewer flying squirrels and far more greys, which our [squirrel removal](/on/toronto/squirrel-removal) page for that city covers.
 
 ## Why Riverview homes attract squirrels
 

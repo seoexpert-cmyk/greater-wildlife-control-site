@@ -12,7 +12,7 @@ You may know it as a woodchuck. Either way, it's a native here, and Fundy Nation
 
 ## Getting to know the neighbour
 
-A groundhog is a big, heavy-set member of the squirrel family. Adults are about the size of a large cat, brown with a frosted look, with a short tail and small round ears. They're out during the day, mostly morning and late afternoon, and they eat grass, clover, dandelions and anything in a vegetable garden.
+A groundhog is a big, heavy-set member of the squirrel family. Adults are about the size of a large cat, brown with a frosted look, with a short tail and small round ears. They're out during the day, mostly morning and late afternoon, and they eat grass, clover, dandelions and anything in a vegetable garden. They're the same [groundhogs](/on/toronto/groundhog-removal) that dig under sheds across Toronto, on the same daytime schedule.
 
 They're serious hibernators. A Quispamsis groundhog goes underground in the fall and stays there until early spring. When it comes out, it's hungry and looking for a mate, and that's when a lot of new digging starts.
 

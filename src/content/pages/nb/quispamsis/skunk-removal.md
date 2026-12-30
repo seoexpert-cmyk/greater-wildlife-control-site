@@ -22,7 +22,7 @@ The Town of Quispamsis leaves skunk removal on private property to the homeowner
 
 **Food left out.** Compost carts, pet food on the deck and fallen birdseed all keep a skunk coming back.
 
-Skunks also tend to move in under structures in late winter and early spring, when females are looking for a safe place to have their young. A space that sat empty all winter can have a skunk family in it by June, so the time to close up a deck or shed is before that, not after.
+Skunks also tend to move in under structures in late winter and early spring, when females are looking for a safe place to have their young. A space that sat empty all winter can have a skunk family in it by June, so the time to close up a deck or shed is before that, not after. The same spring timing drives [skunk removal in Toronto](/on/toronto/skunk-removal), where most dens are under decks and sheds too.
 
 ## Signs you have a skunk
 

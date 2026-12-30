@@ -33,7 +33,7 @@ Many Riverview homes have had additions over the years: a sunroom on the back, a
 
 ## Rabies, safety and the law
 
-Skunks can carry rabies. In New Brunswick, raccoon rabies has crossed from Maine into the southwest and western parts of the province several times, and the province has used surveillance and vaccine baiting there. Riverview hasn't been part of those outbreaks, but caution is still wise.
+Skunks can carry rabies. In New Brunswick, raccoon rabies has crossed from Maine into the southwest and western parts of the province several times, and the province has used surveillance and vaccine baiting there. Riverview hasn't been part of those outbreaks, but caution is still wise. Ontario has handled rabies in [skunks](/on/toronto/skunk-removal) the same way, which is why our Toronto crews take the same care.
 
 **What to watch for:** a skunk that's out in daylight and acting oddly, staggering, unusually aggressive or showing no fear.
 

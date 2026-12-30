@@ -14,7 +14,7 @@ This page covers how to tell a skunk is living on your property, what PEI's rule
 
 ## Where Summerside skunks make their dens
 
-Skunks don't climb much and they don't chew into houses. They look for a sheltered spot at ground level that's already there, then dig to make it comfortable.
+Skunks don't climb much and they don't chew into houses. They look for a sheltered spot at ground level that's already there, then dig to make it comfortable. That's true from PEI to Ontario, and our [Toronto skunk removal](/on/toronto/skunk-removal) page shows the same ground-level dens under city decks and porches.
 
 **Porches on older houses.** Many of the houses in Summerside's Heritage District have front or wraparound porches built on posts, with lattice or open framing around the base. Once the lattice breaks or rots at the bottom, the dry space underneath is a ready-made den.
 

@@ -12,7 +12,7 @@ Raccoons found their way into that picture fairly recently. Parks Canada lists t
 
 ## Why Glace Bay suits raccoons
 
-The province's raccoon guidance describes daytime dens in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, attics, sheds and storm sewers. Glace Bay has all of those, plus a few features of its own.
+The province's raccoon guidance describes daytime dens in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, attics, sheds and storm sewers. Glace Bay has all of those, plus a few features of its own. It's a smaller version of the mix that makes [raccoon removal in Toronto](/on/toronto/raccoon-removal) such a steady job.
 
 **Marsh, bog and wet woods.** The low-lying land at the foot of Glace Bay's hills is marsh and bog, with patches of forest and swamp around town. Wet ground means frogs, insects and other easy food, and brushy edges mean cover close to backyards.
 

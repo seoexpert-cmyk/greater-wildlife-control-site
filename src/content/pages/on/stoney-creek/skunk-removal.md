@@ -12,7 +12,7 @@ Skunks do well across Stoney Creek, but I see the most trouble on the Mountain. 
 
 ## Why skunks live so close to people here
 
-Skunks don't usually dig their own dens. Hinterland Who's Who says they mostly take over old burrows dug by groundhogs, foxes and similar animals, or settle in stumps, rock piles and spaces under houses, porches and cellars. That last part is the problem in a subdivision.
+Skunks don't usually dig their own dens. Hinterland Who's Who says they mostly take over old burrows dug by groundhogs, foxes and similar animals, or settle in stumps, rock piles and spaces under houses, porches and cellars. That last part is the problem in a subdivision. Our [Markham wildlife removal](/on/markham-wildlife-removal) crews see the same thing on newer streets near the Rouge, where old groundhog burrows turn into skunk dens.
 
 On the Mountain, a lot of homes went up in the 1990s and 2000s, and most of them have a deck or a raised porch built on posts. That leaves a dry, sheltered gap underneath with one or two easy ways in. To a skunk, it's a ready-made den.
 

@@ -31,7 +31,7 @@ Skunks have been on the Nova Scotia mainland a long time, though not without int
 
 ## Skunk season in Sackville
 
-The province's skunk guidance lays out the year.
+The province's skunk guidance lays out the year. The calendar is close to what our [skunk removal](/on/toronto/skunk-removal) crews follow in Toronto.
 
 Skunks become active again in late February and mate in February or March. After about two months, a litter of four to seven young is born blind. The young are weaned at around seven weeks and travel with their mother through the summer before they disperse in the fall.
 

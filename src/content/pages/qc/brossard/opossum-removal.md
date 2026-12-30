@@ -12,7 +12,7 @@ I haven't found a published count of opossums in Brossard itself, and they're st
 
 ## Is it really an opossum?
 
-When people tell me they've seen "a giant rat" in the garage or under the steps at night, there's a fair chance it was an opossum. To tell:
+When people tell me they've seen "a giant rat" in the garage or under the steps at night, there's a fair chance it was an opossum. To tell: Toronto homeowners say the same thing, and our [opossums](/on/toronto/opossum-removal) page there has a quick guide to telling them apart.
 
 **The face.** Long, pointed and white, with dark eyes and thin, almost hairless ears.
 

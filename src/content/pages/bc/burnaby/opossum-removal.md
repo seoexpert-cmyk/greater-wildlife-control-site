@@ -14,7 +14,7 @@ This page explains how to tell, where opossums would most likely turn up in Burn
 
 ## First, make sure it's an opossum
 
-The province describes the Virginia opossum as roughly the size of a house cat, with grizzled grey fur, a pale pointed face, black ears with light tips, black lower legs with white toes, and a long, mostly hairless tail that looks scaly. It's the only marsupial in Canada.
+The province describes the Virginia opossum as roughly the size of a house cat, with grizzled grey fur, a pale pointed face, black ears with light tips, black lower legs with white toes, and a long, mostly hairless tail that looks scaly. It's the only marsupial in Canada. Toronto has the same visitors now, and our [opossum removal](/on/toronto/opossum-removal) page there explains what to do when one moves in.
 
 What usually gets mistaken for one in Burnaby:
 

@@ -12,7 +12,7 @@ That's worth saying plainly because Surrey is good bat country. The City counts 
 
 ## Why Surrey houses attract bats
 
-Bats need two things: insects to eat and a warm, tight space to roost. Surrey supplies both.
+Bats need two things: insects to eat and a warm, tight space to roost. Surrey supplies both. Toronto does too, which is why [bat removal](/on/toronto/bat-removal) there runs on the same pup-season calendar.
 
 **Water everywhere.** The Serpentine and Nicomekl rivers wind through the south and east of the city. Green Timbers Lake sits in the middle of an urban forest near City Centre. The Serpentine Wildlife Management Area in South Surrey packs many different habitats into 150 hectares beside the Serpentine River. On summer evenings bats feed over all of these, and the houses closest to them are the first places they look for a roost.
 

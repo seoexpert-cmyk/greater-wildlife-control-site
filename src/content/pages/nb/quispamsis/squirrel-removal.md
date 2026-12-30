@@ -20,7 +20,7 @@ Below I'll go through which squirrels you're dealing with, how they get into Qui
 
 **Northern flying squirrels** are the surprise for a lot of homeowners. They're active only at night, they glide from tall trees to the roof, and in winter they huddle together in groups. Wooded lots like the ones around Quispamsis are ideal habitat. If you hear soft scratching and squeaking at 2 a.m. in January, that's likely them.
 
-If what you're hearing is heavy and mostly late at night, it could be a raccoon. Our [Quispamsis raccoon removal page](/nb/quispamsis/raccoon-removal) covers that.
+If what you're hearing is heavy and mostly late at night, it could be a raccoon. Our [Quispamsis raccoon removal page](/nb/quispamsis/raccoon-removal) covers that. For a look at daytime [squirrel](/on/toronto/squirrel-removal) noise in a much busier city, our Toronto page walks through the signs.
 
 ## How squirrels get into Quispamsis homes
 

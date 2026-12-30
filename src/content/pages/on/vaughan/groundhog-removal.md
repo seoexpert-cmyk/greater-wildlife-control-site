@@ -19,7 +19,7 @@ So groundhog removal in Vaughan tends to look a bit different from what you'd se
 - **Extra holes with no pile:** Smaller openings a few metres away with no soil around them. These are lookout or escape holes connected to the same burrow.
 - **Concrete moving:** A front porch slab that's started to crack or tip, a step pulling away from the house, or interlock pavers dipping along the edge of the driveway.
 
-A groundhog is actually the largest member of the squirrel family in Ontario, but it lives underground, not in your roof. If you're hearing scratching in the attic early in the morning, that's its tree-climbing cousin, and our page on [what attic squirrels sound like](/on/toronto/squirrel-removal) will help you tell.
+A groundhog is actually the largest member of the squirrel family in Ontario, but it lives underground, not in your roof. If you're hearing scratching in the attic early in the morning, that's its tree-climbing cousin, and our page on [what attic squirrels sound like](/on/toronto/squirrel-removal) will help you tell. Next door, [Markham wildlife removal](/on/markham-wildlife-removal) crews see the same groundhogs along the farm edges north of Major Mackenzie.
 
 ## Why newer Vaughan homes are easy digging
 

@@ -12,7 +12,7 @@ That's a Virginia opossum, North America's only marsupial, and it's a fairly rec
 
 ## How opossums reached Longueuil
 
-Opossums are moving north. In 2022, CBC reported sightings across Montreal's South Shore, naming Saint-Jean-sur-Richelieu, Varennes, Otterburn Park, the area around Mont-Saint-Hilaire, and the Saint-Hubert sector of Longueuil. Biologists quoted in that story pointed to milder winters and to the easy food that cities offer.
+Opossums are moving north. In 2022, CBC reported sightings across Montreal's South Shore, naming Saint-Jean-sur-Richelieu, Varennes, Otterburn Park, the area around Mont-Saint-Hilaire, and the Saint-Hubert sector of Longueuil. Biologists quoted in that story pointed to milder winters and to the easy food that cities offer. The same pattern shows up in Toronto, where [opossum removal](/on/toronto/opossum-removal) calls have grown around the ravines.
 
 Quebec's wildlife ministry has said the population has grown since 2000. Reporting by Noovo in 2023 traced the first Quebec sightings back to 1976, with the animal now established around Saint-Jean-sur-Richelieu and across Montérégie and Estrie, and stray individuals turning up as far away as Trois-Rivières and the Laurentians.
 

@@ -28,7 +28,7 @@ This page covers the birds that cause trouble in Sackville, how to tell them apa
 
 ## Why older subdivision vents are such a problem
 
-Houses built in the 1970s and 1980s often have exhaust vents ending in a simple plastic flap or louvre. After decades of sun and cold, the plastic gets brittle, flaps stick open and louvres crack. A starling pushes through, and the duct behind becomes a nest.
+Houses built in the 1970s and 1980s often have exhaust vents ending in a simple plastic flap or louvre. After decades of sun and cold, the plastic gets brittle, flaps stick open and louvres crack. A starling pushes through, and the duct behind becomes a nest. Starlings do the same thing on Toronto houses, and our [birds](/on/toronto/bird-removal) page for that city explains the guard we fit afterward.
 
 Dryer vents are the biggest concern. A nest in a dryer vent traps lint and heat, and that's a fire risk. Bathroom fan vents blocked by nesting material can also push moisture back into the house, which can lead to mould around the fan.
 

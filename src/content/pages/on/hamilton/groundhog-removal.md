@@ -31,7 +31,7 @@ Groundhog calls here come in two flavours: a burrow under a shed or deck in a ba
 - **Sinking or tilting:** A shed corner, deck footing, patio stone or step that's started to settle or tip.
 - **A sharp whistle:** A loud warning whistle when the groundhog spots you and drops into the burrow.
 
-The groundhog is the biggest member of the squirrel family in Ontario, but it's nothing like its tree-climbing cousins. If the noise is in your attic, see our [Toronto squirrel removal](/on/toronto/squirrel-removal) page instead.
+The groundhog is the biggest member of the squirrel family in Ontario, but it's nothing like its tree-climbing cousins. If the noise is in your attic, see our [Toronto squirrel removal](/on/toronto/squirrel-removal) page instead. Groundhogs are just as common at the other end of the GTA, around the fields that edge [Markham](/on/markham-wildlife-removal).
 
 ## Why a burrow is more than a nuisance
 

@@ -14,7 +14,7 @@ So let's talk about what I'd tell you if I were standing in your backyard lookin
 
 ## Thumps at dusk, chirps in May
 
-Raccoons are big animals. A grown one can weigh as much as a small dog, so when it moves across an attic you hear real weight: thumps, dragging, the odd bang against a rafter. It usually starts around dusk when the animal heads out to eat, then you get another round in the early morning hours when it comes home to sleep.
+Raccoons are big animals. A grown one can weigh as much as a small dog, so when it moves across an attic you hear real weight: thumps, dragging, the odd bang against a rafter. It usually starts around dusk when the animal heads out to eat, then you get another round in the early morning hours when it comes home to sleep. Homeowners in [Markham](/on/markham-wildlife-removal) describe the same pattern, especially in houses near the Rouge valley.
 
 Squirrels are different. They're daytime animals and they're light, so it's quick scratching and running in the morning and late afternoon. If you're hearing it at 3 a.m., it's very unlikely to be a squirrel.
 

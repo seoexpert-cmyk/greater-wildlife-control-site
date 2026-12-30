@@ -22,7 +22,7 @@ Below is what I look for on Dundas homes in particular, how we get a raccoon out
 
 ## Old rooflines are the real issue
 
-Take the streets around Melville Street, just north of downtown. The City's heritage study of that area counted 424 properties and found that about three quarters of the buildings went up between 1870 and 1930, with older ones from the 1830s onward clustered at the east end. Queen Anne houses there have irregular roofs, front-facing gables, overhanging eaves and verandahs. There are plenty of small worker's cottages, too.
+Take the streets around Melville Street, just north of downtown. The City's heritage study of that area counted 424 properties and found that about three quarters of the buildings went up between 1870 and 1930, with older ones from the 1830s onward clustered at the east end. Queen Anne houses there have irregular roofs, front-facing gables, overhanging eaves and verandahs. There are plenty of small worker's cottages, too. Historic districts in [Markham](/on/markham-wildlife-removal), like Markham Village and Unionville, have the same kind of old rooflines and verandahs.
 
 On a ladder, that means:
 

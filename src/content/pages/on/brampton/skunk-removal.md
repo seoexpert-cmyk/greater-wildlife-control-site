@@ -25,7 +25,7 @@ The smell is the obvious one, but a faint skunk smell around the deck can be a s
 
 ### The creek edge
 
-Heart Lake, the Community Forest the City planted with the conservation authority along Etobicoke Creek at Elgin Woods, and the long trail corridors in between give skunks somewhere to rest and something to eat. Skunks love insects, and white grubs are a favourite. A soft lawn right next to a valley is a buffet.
+Heart Lake, the Community Forest the City planted with the conservation authority along Etobicoke Creek at Elgin Woods, and the long trail corridors in between give skunks somewhere to rest and something to eat. Skunks love insects, and white grubs are a favourite. A soft lawn right next to a valley is a buffet. The same signs hold in [Markham](/on/markham-wildlife-removal), where skunks favour the newer subdivisions beside open fields.
 
 ### Decks on every new lot
 

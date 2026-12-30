@@ -31,7 +31,7 @@ That somewhere is often a house. Esquimalt has a long building history, from ear
 
 ## Esquimalt's feeding rule and the provincial law
 
-Esquimalt's bylaw names raccoons outright. Section 52 of the Township's Animal Management Bylaw says no one may intentionally feed or leave food out to feed wildlife, in particular deer, raccoons, eastern grey squirrels or Canada geese. Feeding a raccoon on your back step isn't just a bad idea here. It's against the bylaw.
+Esquimalt's bylaw names raccoons outright. Section 52 of the Township's Animal Management Bylaw says no one may intentionally feed or leave food out to feed wildlife, in particular deer, raccoons, eastern grey squirrels or Canada geese. Feeding a raccoon on your back step isn't just a bad idea here. It's against the bylaw. Toronto deals with the same habit on a much bigger scale, and its [raccoon removal](/on/toronto/raccoon-removal) work starts with the same advice: never feed them.
 
 At the provincial level, the [Wildlife Act](https://www.bclaws.gov.bc.ca/civix/document/id/consol24/consol24/00_96488_01) requires a permit to capture or kill a raccoon. The province waives that for landowners dealing with a raccoon that's damaging their property, but poison is an offence for any wildlife.
 
