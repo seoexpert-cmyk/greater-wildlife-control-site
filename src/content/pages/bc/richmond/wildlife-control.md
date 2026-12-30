@@ -14,7 +14,7 @@ Here's who we deal with in Richmond, what's protected, and how we get animals ou
 
 ## Richmond's wildlife, sorted
 
-**Raccoons.** The City's raccoon guide says they're common in residential areas and parks and den in attics, chimneys and crawl spaces. They move into houses, garages and sheds to get out of bad weather. Our [Richmond raccoon removal](/bc/richmond/raccoon-removal) page has the full story.
+**Raccoons.** The City's raccoon guide says they're common in residential areas and parks and den in attics, chimneys and crawl spaces. They move into houses, garages and sheds to get out of bad weather. Richmond sees fewer than our [Toronto wildlife removal](/on/toronto-wildlife-removal) crews deal with, but they're the most common call here too. Our [Richmond raccoon removal](/bc/richmond/raccoon-removal) page has the full story.
 
 **Striped skunks.** The City says they've likely lived in Richmond as long as the city has existed. They den under sheds, crawl spaces and raised porches.
 

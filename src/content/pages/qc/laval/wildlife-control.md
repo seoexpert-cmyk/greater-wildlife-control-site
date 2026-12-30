@@ -16,7 +16,7 @@ Here's which animals I see most in Laval, how a job goes from first visit to fin
 
 **The two rivers.** Both shorelines are wildlife corridors. The Parc de la Rivière-des-Mille-Îles organisation counts 86 species at risk along the Mille Îles, including three bats, and the river has a provincial wildlife refuge. Houses near the water in Sainte-Rose and Fabreville and along the south side facing Montreal see more raccoons, skunks and bats than the middle of the island.
 
-**The woods.** Bois Papineau covers more than 100 hectares with maple groves, marsh and a stream. Bois de l'Équerre is one of the last large urban forests in Laval. Neighbourhoods that touch either one have squirrels and raccoons moving out every evening.
+**The woods.** Bois Papineau covers more than 100 hectares with maple groves, marsh and a stream. Bois de l'Équerre is one of the last large urban forests in Laval. Neighbourhoods that touch either one have squirrels and raccoons moving out every evening, a pattern Laval shares with the ravine streets of [Toronto](/on/toronto-wildlife-removal), one of Canada's busiest cities for wildlife problems.
 
 **The housing.** The City of Laval's own design guide describes the classic local bungalow: one storey on a raised foundation, a four-sided hipped roof and wide overhangs. Those overhangs mean a lot of soffit, and soffit is where squirrels and raccoons get in. The raised foundation leaves room under front steps and porches for skunks.
 

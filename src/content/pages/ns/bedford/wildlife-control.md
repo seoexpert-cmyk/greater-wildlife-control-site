@@ -12,7 +12,7 @@ That layout shapes almost every wildlife call I get here. Houses on hillside lot
 
 ## Which animals cause trouble in Bedford
 
-**Red squirrels** top the list. Hemlock Ravine lists red squirrels among its wildlife, and the conifers that run through Bedford's ravines and backyards feed them all year. They don't hibernate, and they're happy to move into a warm attic.
+**Red squirrels** top the list. Hemlock Ravine lists red squirrels among its wildlife, and the conifers that run through Bedford's ravines and backyards feed them all year. They don't hibernate, and they're happy to move into a warm attic. Bedford has its fair share, though nothing like the squirrel volume behind [wildlife removal in Toronto](/on/toronto-wildlife-removal).
 
 **Northern flying squirrels** live in the same woods. They're nocturnal and small, and many people who hear them think they have mice.
 
