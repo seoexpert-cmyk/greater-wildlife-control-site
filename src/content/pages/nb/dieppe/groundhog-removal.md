@@ -24,7 +24,7 @@ Groundhogs, also called woodchucks, are found throughout New Brunswick.
 
 **Older yards too.** It isn't only the newest streets. In older parts of Dieppe, a shed on blocks at the back of a deep lot, or a garden near a hedge, can draw a groundhog in just the same. The difference is that in an older yard, the burrow has often been there for years before anyone notices it, and the tunnels can be extensive.
 
-Groundhogs also take their time choosing a site. A young one dispersing in midsummer may dig several starter holes across a few yards before it settles on one. If you see a fresh hole appear and then get abandoned, it may be worth closing it right away so the groundhog doesn't come back to it.
+Groundhogs also take their time choosing a site. A young one dispersing in midsummer may dig several starter holes across a few yards before it settles on one. If you see a fresh hole appear and then get abandoned, it may be worth closing it right away so the groundhog doesn't come back to it. New subdivisions in Toronto's suburbs see the same thing, and [groundhog removal in Toronto](/on/toronto/groundhog-removal) often starts with an abandoned test hole.
 
 ## Signs of a groundhog in your yard
 

@@ -14,7 +14,7 @@ So a colony on your property is worth keeping alive, even if it can't stay where
 
 ## Bats in this part of the Island
 
-Of the six bat species UPEI has recorded on PEI, the one I find in buildings around Kensington is the little brown myotis. The full list adds the northern myotis, big brown bat, hoary bat, silver-haired bat and eastern red bat, the last confirmed only in 2020.
+Of the six bat species UPEI has recorded on PEI, the one I find in buildings around Kensington is the little brown myotis. The full list adds the northern myotis, big brown bat, hoary bat, silver-haired bat and eastern red bat, the last confirmed only in 2020. Ontario has most of the same species, and our [bat removal](/on/toronto/bat-removal) page for Toronto explains which ones move into houses there.
 
 The Province counts two species as known breeders on the Island. Hoary and red bats are tree bats that migrate south, so a barn or attic isn't their style. The myotis bats stay and hibernate, and that's the habit that exposed them to white-nose syndrome.
 

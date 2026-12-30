@@ -20,7 +20,7 @@ Before we touch anything, we identify the bird. Federal law protects most native
 
 **Rock pigeons on ledges.** Pigeons roost on flat ledges, beams and rooftop equipment on commercial buildings. Their droppings build up below.
 
-Pigeons and gulls also sometimes gather on large roofs and in parking lots near restaurants and grocery stores, where dropped food is easy to find. Keeping waste bins closed and lids down makes those spots less attractive.
+Pigeons and gulls also sometimes gather on large roofs and in parking lots near restaurants and grocery stores, where dropped food is easy to find. Keeping waste bins closed and lids down makes those spots less attractive. Toronto's plazas have the same problem with gulls and pigeons, covered on our [Toronto bird removal](/on/toronto/bird-removal) page.
 
 ## Signs you have a bird problem
 

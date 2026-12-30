@@ -12,7 +12,7 @@ The Town of Quispamsis is clear that dealing with raccoons, skunks and rats on p
 
 ## Why raccoons like the Kennebecasis Valley
 
-Quispamsis runs along the lower Kennebecasis River, with the Hammond River along its northeastern edge. Between the two rivers there's a lot of woods, wetland and stream, and plenty of it runs right up behind people's back lots.
+Quispamsis runs along the lower Kennebecasis River, with the Hammond River along its northeastern edge. Between the two rivers there's a lot of woods, wetland and stream, and plenty of it runs right up behind people's back lots. Toronto's ravines do the same job for city [raccoons](/on/toronto/raccoon-removal), which is why the two places see similar den sites.
 
 **Rivers and shorelines.** Raccoons feed along water: crayfish, frogs, eggs, anything washed up. The Kennebecasis shoreline around Meenan's Cove and Gondola Point, and the banks of the Hammond River, are natural raccoon country.
 

@@ -32,7 +32,7 @@ Of course, Rothesay isn't only old estates. The town took in Renforth, Fairvale,
 
 **Newer homes.** In the newer subdivisions, the problem spots are more often plastic roof vents, soffit corners and the space under decks.
 
-Older houses also tend to have attic spaces that connect to each other through knee walls, eaves and the space over additions. A raccoon that gets in at one end can move a long way inside, so the noise isn't always right above the entry.
+Older houses also tend to have attic spaces that connect to each other through knee walls, eaves and the space over additions. A raccoon that gets in at one end can move a long way inside, so the noise isn't always right above the entry. Older Toronto houses have the same problem, and our [Toronto raccoon removal](/on/toronto/raccoon-removal) page shows how crews track a raccoon through a long attic.
 
 ## Signs of a raccoon
 

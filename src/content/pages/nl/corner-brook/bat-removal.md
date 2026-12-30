@@ -14,7 +14,7 @@ Below I'll explain which bats live around Corner Brook, why white-nose syndrome 
 
 ## Bats of western Newfoundland
 
-The province confirms three bat species on the island: the little brown bat, the northern long-eared bat and the hoary bat. The little brown bat is the one most often found in buildings. The hoary bat roosts in trees and rarely comes near a house.
+The province confirms three bat species on the island: the little brown bat, the northern long-eared bat and the hoary bat. The little brown bat is the one most often found in buildings. The hoary bat roosts in trees and rarely comes near a house. Little brown bats turn up in Toronto too, so [bat removal in Toronto](/on/toronto/bat-removal) follows the same exclusion timing.
 
 Little brown bats spend summer in buildings or trees and winter hibernating in cold, frost-free places such as caves, old mine workings, cellars and tunnels. In spring, females gather into maternity colonies, often in warm attics, and each usually has one pup in June or July. Pups can fly at about three weeks old.
 

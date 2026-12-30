@@ -33,7 +33,7 @@ John's houses, what the federal rules say, and how we clear and protect a buildi
 
 ## Why St. John's houses invite birds
 
-The weather here is hard on the outside of a building. Strong winds and wet, salty air work on vent flaps, plastic louvres and trim until they crack, stick open or fall off. A dryer vent with a broken flap is the most common bird entry I find in the city.
+The weather here is hard on the outside of a building. Strong winds and wet, salty air work on vent flaps, plastic louvres and trim until they crack, stick open or fall off. A dryer vent with a broken flap is the most common bird entry I find in the city. It's the number one entry on Toronto houses as well, and our [Toronto bird removal](/on/toronto/bird-removal) page shows the vent guard that fixes it.
 
 The older wooden row houses downtown have plenty of trim, cornices and small gaps where wood has shrunk or moved, and many have had vents cut into them over the years for bathrooms and kitchens. In newer neighbourhoods, it's more often the gap where the roof meets the gable end, or vent hoods with no guard at all.
 

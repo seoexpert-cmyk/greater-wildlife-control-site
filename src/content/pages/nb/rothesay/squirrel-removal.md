@@ -32,7 +32,7 @@ Below are the clues, the usual ways in on Rothesay houses, and the way we close 
 
 **Boathouses and garages.** Outbuildings near the Kennebecasis shoreline often have open eaves and lofts. Squirrels nest there and chew on stored boat covers, cushions and life jackets.
 
-Newer homes in town aren't immune. On houses with vinyl soffit and plastic roof vents, squirrels push up soffit panels at the corners or chew straight through a vent. The fix is different, but the approach is the same.
+Newer homes in town aren't immune. On houses with vinyl soffit and plastic roof vents, squirrels push up soffit panels at the corners or chew straight through a vent. The fix is different, but the approach is the same. The same goes for [squirrel removal in Toronto](/on/toronto/squirrel-removal), where older wood trim and newer vinyl sit side by side on the same street.
 
 ## Signs of squirrels
 

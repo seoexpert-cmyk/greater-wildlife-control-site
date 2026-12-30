@@ -14,7 +14,7 @@ So if you think you've seen one, you may be right. But on most Richmond calls ab
 
 ## Is it really an opossum?
 
-The province's alert describes the Virginia opossum as roughly house-cat sized, with a whitish face, black ears with pale tips, a long, scaly, nearly hairless tail, and black legs with white toes. It's the only marsupial in Canada. Adult males run about 2.7 kilograms and females about 2.1.
+The province's alert describes the Virginia opossum as roughly house-cat sized, with a whitish face, black ears with pale tips, a long, scaly, nearly hairless tail, and black legs with white toes. It's the only marsupial in Canada. Adult males run about 2.7 kilograms and females about 2.1. Toronto now has them too, and [opossum removal in Toronto](/on/toronto/opossum-removal) follows the same humane approach.
 
 The usual stand-ins in Richmond:
 

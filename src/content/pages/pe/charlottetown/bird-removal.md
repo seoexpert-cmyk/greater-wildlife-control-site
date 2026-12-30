@@ -22,7 +22,7 @@ The harbour makes a difference too. Charlottetown sits where three rivers meet t
 
 ## Why older Charlottetown buildings attract nesting birds
 
-The Great George Street area is a National Historic Site, and its streets mix wooden houses from the 1820s to the 1860s with brick buildings and later commercial blocks. Around that core, the city's older neighbourhoods are full of wood houses that have been updated many times. Each update tends to add an opening. A dryer vent gets cut through old siding, a bathroom fan gets vented out the soffit, or a new gutter is hung on an old fascia board that doesn't sit quite flat.
+The Great George Street area is a National Historic Site, and its streets mix wooden houses from the 1820s to the 1860s with brick buildings and later commercial blocks. Around that core, the city's older neighbourhoods are full of wood houses that have been updated many times. Each update tends to add an opening. A dryer vent gets cut through old siding, a bathroom fan gets vented out the soffit, or a new gutter is hung on an old fascia board that doesn't sit quite flat. Those same small gaps are where most [bird removal in Toronto](/on/toronto/bird-removal) starts, on houses of every age.
 
 Those are the holes birds use. A starling looks for a dark cavity about the size of its body, and a vent duct with a broken flap is exactly that. House sparrows look for a ledge with a roof over it, which describes the gap behind many gutters.
 

@@ -28,7 +28,7 @@ This page walks through the birds that cause trouble in Bedford, what the rules 
 
 ## Older homes and newer homes need different fixes
 
-On the older streets near the Bedford Highway, birds tend to use gaps that time has opened: a gutter that has pulled away from the fascia, a loose piece of trim at a gable end, or an old chimney with no cap. Fixing those spots is part carpentry, part bird-proofing.
+On the older streets near the Bedford Highway, birds tend to use gaps that time has opened: a gutter that has pulled away from the fascia, a loose piece of trim at a gable end, or an old chimney with no cap. Fixing those spots is part carpentry, part bird-proofing. It's the same mix of work our [bird removal](/on/toronto/bird-removal) crews do in Toronto.
 
 On the newer subdivisions up the hill, the trouble is usually the vents. Houses built in recent decades have more exhaust openings, and many of them end in a simple plastic flap or louvre on the siding. Starlings and sparrows learn quickly that a flap can be pushed open. Once a pair has nested in one, they'll often try the vents next door too, so a whole street can have the same problem in the same spring. A metal guard with the right spacing fixes it without blocking airflow.
 

@@ -14,7 +14,7 @@ This page covers why skunks pick the yards they do here, when the young are born
 
 ## The chafer beetle changed the skunk calls
 
-The City says the European chafer beetle has spread through Greater Vancouver since 2001 and reached Richmond around 2012. Its larvae live in lawn soil and eat grass roots. To a skunk, a lawn full of them is a buffet. The City's guide calls the larvae rich in fat and protein and says skunks often dig lawns up to get at them.
+The City says the European chafer beetle has spread through Greater Vancouver since 2001 and reached Richmond around 2012. Its larvae live in lawn soil and eat grass roots. To a skunk, a lawn full of them is a buffet. The City's guide calls the larvae rich in fat and protein and says skunks often dig lawns up to get at them. Toronto lawns get dug up for the same reason, and our [Toronto skunk](/on/toronto/skunk-removal) page covers grub damage there.
 
 That puts a skunk in your yard every night for weeks. Once it's coming that often, the next step is finding a den close by, and the City lists the urban ones: spaces under sheds, crawl spaces and raised porches.
 

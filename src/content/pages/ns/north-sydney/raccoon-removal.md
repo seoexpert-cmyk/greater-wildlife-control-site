@@ -12,7 +12,7 @@ Raccoons are a much more recent arrival. Parks Canada says they moved onto Cape 
 
 ## Raccoons in a harbour town
 
-Nova Scotia's raccoon guidance describes raccoons resting by day in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, in mature trees, attics, sheds and storm sewers. A harbour town like North Sydney checks most of those boxes.
+Nova Scotia's raccoon guidance describes raccoons resting by day in hollow trees, dense brush, rock crevices, old buildings, barns and chimneys, and in towns, in mature trees, attics, sheds and storm sewers. A harbour town like North Sydney checks most of those boxes. Big cities check them too; [raccoon removal](/on/toronto/raccoon-removal) in Toronto is built around the same attics, sheds and storm sewers.
 
 **The shoreline.** Raccoons forage along water, picking through the tideline, wharves and the edges of yards near the harbour. A raccoon that spends the night along the shore can be on a nearby roof before dawn.
 

@@ -14,7 +14,7 @@ This page lays that calendar out, along with the rules, the health points and ho
 
 ## The bats you're likely to have
 
-Three bat species have been confirmed on the island of Newfoundland: the little brown bat, the northern long-eared bat and the hoary bat. The province says the little brown bat is the most common and the one most often found in buildings. Hoary bats roost in trees and rarely come into homes.
+Three bat species have been confirmed on the island of Newfoundland: the little brown bat, the northern long-eared bat and the hoary bat. The province says the little brown bat is the most common and the one most often found in buildings. Hoary bats roost in trees and rarely come into homes. Little brown bats are behind many [Toronto bat removal](/on/toronto/bat-removal) calls too, along with big brown bats.
 
 Little brown bats eat flying insects, including moths, beetles, flies and mosquitoes, and they hunt in the first hours after sunset and again before dawn. They're drawn to water and tree lines, where insects gather.
 

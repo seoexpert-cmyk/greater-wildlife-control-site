@@ -12,7 +12,7 @@ The trouble starts when the burrow ends up under something you care about. A she
 
 ## Where groundhogs settle in Sackville
 
-The Shubenacadie Wildlife Park, run by the province, says groundhogs are common in fields, fence rows and rock piles. In Sackville, that means a few typical spots.
+The Shubenacadie Wildlife Park, run by the province, says groundhogs are common in fields, fence rows and rock piles. In Sackville, that means a few typical spots. In Toronto it's the ravine edges and big back lots, covered on our [groundhog removal](/on/toronto/groundhog-removal) page for the city.
 
 **Back lots near green space.** Yards that border the park, the river or wooded strips between streets give groundhogs cover close to lawns.
 

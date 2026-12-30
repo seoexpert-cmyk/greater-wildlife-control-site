@@ -12,7 +12,7 @@ North Sydney has plenty of those roofs. The town was incorporated in 1885 and gr
 
 ## Meet the two squirrels
 
-Nova Scotia's nuisance squirrel guidance identifies the red squirrel and the northern flying squirrel as the species that move into buildings.
+Nova Scotia's nuisance squirrel guidance identifies the red squirrel and the northern flying squirrel as the species that move into buildings. Toronto's calls are mostly grey squirrels instead, and our [Toronto squirrel removal](/on/toronto/squirrel-removal) page explains how that changes the job.
 
 **Red squirrels** are active during daylight hours all year, sheltering only during storms or very cold spells. They breed in March and again in July, with young born in April and August. Inside a house they use whatever opening exists, gnaw it larger, then shred insulation and chew wires.
 

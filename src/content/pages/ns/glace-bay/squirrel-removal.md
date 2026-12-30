@@ -12,7 +12,7 @@ The squirrels come from the spruce and mixed woods that ring the town. Around Bi
 
 ## Two squirrels and two sets of rules
 
-Nova Scotia's nuisance squirrel guidance identifies two species that move into houses: the red squirrel and the northern flying squirrel.
+Nova Scotia's nuisance squirrel guidance identifies two species that move into houses: the red squirrel and the northern flying squirrel. In Ontario cities it's mostly grey [squirrels](/on/toronto/squirrel-removal) instead, but the entry points and the sealing are much the same.
 
 **Red squirrels** are active during the day all year, except during storms and the coldest weather. They breed in March and July, with young born in April and August. They'll use an existing gap and gnaw it bigger, then tear up insulation and chew wiring.
 

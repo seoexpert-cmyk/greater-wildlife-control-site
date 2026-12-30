@@ -20,7 +20,7 @@ I get groundhog calls from every part of Lévis, but most come from these edge n
 
 **Short trips for food.** If there's food nearby, a groundhog usually stays within 15 to 90 metres of its burrow. A garden full of beans, lettuce and squash can keep one in your yard all summer.
 
-Season matters on the farm side of the city. Groundhogs hibernate underground through the winter and come up hungry in late winter or early spring, and the province recommends starting control then and repeating it through the summer. If you back onto a field, the best time to check your shed and deck for fresh digging is right after the snow melts, before any young are born.
+Season matters on the farm side of the city. Groundhogs hibernate underground through the winter and come up hungry in late winter or early spring, and the province recommends starting control then and repeating it through the summer. If you back onto a field, the best time to check your shed and deck for fresh digging is right after the snow melts, before any young are born. The same advice applies to [Toronto groundhog removal](/on/toronto/groundhog-removal), where yards that back onto parks and ravines get the most digging.
 
 Not every big hole in a Lévis yard is a groundhog, though. Skunks dig smaller, tidier dens under decks, and rats leave clusters of small holes near compost and foundations. We identify the digger before choosing a method, because each one needs a different plan.
 

@@ -12,7 +12,7 @@ They're real, and they're here to stay. The province says the Virginia opossum's
 
 ## An introduced animal with a long history here
 
-The Virginia opossum isn't native to BC. The Invasive Species Council of BC says it was introduced to Washington State in 1925 and has been in southern BC since 1949. It's North America's only marsupial. The young are born tiny, finish growing in the mother's pouch, and later ride on her back.
+The Virginia opossum isn't native to BC. The Invasive Species Council of BC says it was introduced to Washington State in 1925 and has been in southern BC since 1949. It's North America's only marsupial. The young are born tiny, finish growing in the mother's pouch, and later ride on her back. Opossums have spread into southern Ontario in the same way, and our [Toronto opossum removal](/on/toronto/opossum-removal) page covers what that looks like in a big city.
 
 The province says opossums in BC breed twice a year, with litters of five to seven young. They eat almost anything: small mammals, amphibians, bird eggs, insects, slugs, fruit and leaves, and in towns, garbage and pet food left outside.
 

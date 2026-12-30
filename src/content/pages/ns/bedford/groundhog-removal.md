@@ -12,7 +12,7 @@ When a groundhog moves onto a Bedford lot, the first sign is usually a mound of 
 
 ## A groundhog's year in Bedford
 
-The Shubenacadie Wildlife Park, run by the province, calls the groundhog one of only two true hibernators in Nova Scotia. Groundhogs go underground from late September until spring. During hibernation their body temperature drops to about 3 degrees Celsius and their heart rate falls from around 80 beats a minute to about five.
+The Shubenacadie Wildlife Park, run by the province, calls the groundhog one of only two true hibernators in Nova Scotia. Groundhogs go underground from late September until spring. During hibernation their body temperature drops to about 3 degrees Celsius and their heart rate falls from around 80 beats a minute to about five. Toronto groundhogs keep the same schedule, and our [Toronto groundhog removal](/on/toronto/groundhog-removal) page explains how we handle burrows under decks and sheds.
 
 When they wake up, they eat bark and twigs until green plants come in. They mate soon after emerging, and the young are born in May. A litter can be one to eight, and the young stay in the burrow for up to six weeks before they start to come out.
 

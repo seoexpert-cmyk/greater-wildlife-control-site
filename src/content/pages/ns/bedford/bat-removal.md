@@ -12,7 +12,7 @@ The situation for bats in Nova Scotia is serious. White-nose syndrome has wiped 
 
 ## What happened to Nova Scotia's bats
 
-White-nose syndrome is a fungal disease that attacks bats during hibernation. It was first noticed in New York in 2006 and reached Nova Scotia and New Brunswick around 2011. CBC reported in 2025 that little brown and northern long-eared bats in Nova Scotia have dropped by more than 90 percent. A researcher quoted there said populations may have levelled off, but recovery could take decades because a female has only one pup a year.
+White-nose syndrome is a fungal disease that attacks bats during hibernation. It was first noticed in New York in 2006 and reached Nova Scotia and New Brunswick around 2011. CBC reported in 2025 that little brown and northern long-eared bats in Nova Scotia have dropped by more than 90 percent. A researcher quoted there said populations may have levelled off, but recovery could take decades because a female has only one pup a year. Ontario's [bats](/on/toronto/bat-removal) took the same hit from white-nose syndrome, which is why both provinces protect them.
 
 That's why the bats that end up in Bedford attics are so important. A summer maternity colony in a roof may hold a good share of the surviving females in that part of the province.
 
