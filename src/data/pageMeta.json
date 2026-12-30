@@ -52,5 +52,7 @@
   "/sk/greater-regina-area": { "description": "Wildlife services across the Greater Regina Area, from the Wascana Creek corridor out to Pilot Butte and White City. Book a local technician today." },
   "/sk/regina": { "description": "Skunks under the deck, ground squirrels in the yard or bats in the attic? Greater Wildlife Control removes wildlife from Regina homes and businesses." },
   "/sk/pilot-butte": { "description": "Ground squirrels in the lawn or a skunk under the deck? Greater Wildlife Control removes wildlife from Pilot Butte homes on the prairie east of Regina." },
-  "/sk/white-city": { "description": "Porcupines in the shelterbelt or bats behind the siding? Greater Wildlife Control removes wildlife from White City homes on Highway 1 east of Regina." }
+  "/sk/white-city": { "description": "Porcupines in the shelterbelt or bats behind the siding? Greater Wildlife Control removes wildlife from White City homes on Highway 1 east of Regina." },
+  "/sk/greater-saskatoon-area": { "description": "Wildlife services across the Greater Saskatoon Area, from the river valley neighbourhoods out to Martensville and Warman. Book a local technician today." },
+  "/sk/saskatoon": { "description": "Raccoons in the attic, skunks under the deck or bats in the walls? Greater Wildlife Control removes wildlife from Saskatoon homes and businesses." }
 }
