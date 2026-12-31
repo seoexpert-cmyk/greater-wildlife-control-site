@@ -1886,5 +1886,49 @@
   "/sk/saskatoon/roofing": {
     "src": "/images/pages/sk/saskatoon/saskatoon-roofing-new-shingles-with-ladder.webp",
     "alt": "Saskatoon roofing: new asphalt shingles on a Saskatoon home with a ladder set at the eavestrough"
+  },
+  "/sk/saskatoon/restoration": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-restoration-work-van-at-curb.webp",
+    "alt": "Saskatoon attic restoration: technician at the front door of a Saskatoon home with a work van at the curb"
+  },
+  "/sk/martensville-wildlife-removal": {
+    "src": "/images/pages/sk/martensville/martensville-wildlife-control-bungalow-on-crescent.webp",
+    "alt": "Martensville wildlife removal: newer bungalow on a quiet crescent in Martensville, Saskatchewan"
+  },
+  "/sk/martensville/raccoon-removal": {
+    "src": "/images/pages/sk/martensville/martensville-raccoon-removal-raccoon-by-garage-bin.webp",
+    "alt": "Martensville raccoon removal: raccoon by a garbage bin beside the garage of a Martensville home"
+  },
+  "/sk/martensville/squirrel-removal": {
+    "src": "/images/pages/sk/martensville/martensville-squirrel-removal-red-squirrel-on-fence-post.webp",
+    "alt": "Martensville squirrel removal: red squirrel on a backyard fence post at a Martensville home"
+  },
+  "/sk/martensville/skunk-removal": {
+    "src": "/images/pages/sk/martensville/martensville-skunk-removal-skunk-by-backyard-deck.webp",
+    "alt": "Martensville skunk removal: striped skunk beside a backyard deck at a Martensville home"
+  },
+  "/sk/martensville/bird-removal": {
+    "src": "/images/pages/sk/martensville/martensville-bird-removal-starlings-on-backyard-fence.webp",
+    "alt": "Martensville bird removal: five European starlings on a backyard fence at a Martensville home"
+  },
+  "/sk/martensville/bat-removal": {
+    "src": "/images/pages/sk/martensville/martensville-bat-removal-little-brown-bat-by-gable-vent.webp",
+    "alt": "Martensville bat removal: little brown bat on the siding by a gable vent of a Martensville home"
+  },
+  "/sk/martensville/opossum-removal": {
+    "src": "/images/pages/sk/martensville/martensville-opossum-removal-porcupine-crossing-lawn.webp",
+    "alt": "Martensville opossum removal: porcupine crossing a backyard lawn, often mistaken for an opossum in Martensville"
+  },
+  "/sk/martensville/groundhog-removal": {
+    "src": "/images/pages/sk/martensville/martensville-groundhog-removal-ground-squirrels-by-burrows.webp",
+    "alt": "Martensville groundhog removal: Richardson's ground squirrels by their burrows, often mistaken for groundhogs in Martensville"
+  },
+  "/sk/martensville/pest-control": {
+    "src": "/images/pages/sk/martensville/martensville-pest-control-home-on-open-prairie-lot.webp",
+    "alt": "Martensville pest control: newer home on an open prairie lot at the edge of Martensville"
+  },
+  "/sk/martensville/restoration": {
+    "src": "/images/pages/sk/martensville/martensville-restoration-work-van-in-driveway.webp",
+    "alt": "Martensville attic restoration: technician at the front door of a Martensville home with a work van in the driveway"
   }
 }
