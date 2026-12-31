@@ -14,7 +14,7 @@ Raccoons are only part of the picture. Albert, what the City and province will a
 
 ## The animals behind St. Albert calls
 
-**Raccoons.** The City's environmental coordinator has said raccoons are drawn to stormwater facilities, ravines and Big Lake. They shelter in decks, porches, front steps, attics, chimneys and sheds. A University of Alberta biologist said a raccoon family seen near Big Lake in 2022 suggests a breeding population is taking hold. See our [St. Albert raccoon page](/ab/st-albert/raccoon-removal).
+**Raccoons.** The City's environmental coordinator has said raccoons are drawn to stormwater facilities, ravines and Big Lake. They shelter in decks, porches, front steps, attics, chimneys and sheds. A University of Alberta biologist said a raccoon family seen near Big Lake in 2022 suggests a breeding population is taking hold. That's still a long way from [Toronto](/on/toronto-wildlife-removal), where raccoons are one of the city's most common wildlife problems. See our [St. Albert raccoon page](/ab/st-albert/raccoon-removal).
 
 **Skunks.** The City says skunks are found throughout St. Albert. They den under sheds, decks, porches and front steps. Our [St. Albert skunk page](/ab/st-albert/skunk-removal) covers them in detail.
 

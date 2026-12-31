@@ -14,7 +14,7 @@ I'll be careful about what I claim. I don't have local counts for any species in
 
 ## The animals behind Headingley calls
 
-**Raccoons.** Manitoba says raccoons are abundant in southern Manitoba, and it notes high raccoon populations in the Winnipeg region near the Red and Assiniboine rivers. A home on the Assiniboine in Headingley is on the same river corridor. Raccoons den in attics, chimneys, garages and outbuildings. Our [Headingley raccoon removal page](/mb/headingley/raccoon-removal) covers den removal and kits.
+**Raccoons.** Manitoba says raccoons are abundant in southern Manitoba, and it notes high raccoon populations in the Winnipeg region near the Red and Assiniboine rivers. A home on the Assiniboine in Headingley is on the same river corridor. Raccoons den in attics, chimneys, garages and outbuildings. Headingley has its share, though not the volume behind [wildlife removal in Toronto](/on/toronto-wildlife-removal). Our [Headingley raccoon removal page](/mb/headingley/raccoon-removal) covers den removal and kits.
 
 **Skunks.** They den under decks, sheds, porches and outbuildings. In 2025, five of the ten rabies-positive animals found in Manitoba were striped skunks. See our [Headingley skunk page](/mb/headingley/skunk-removal).
 

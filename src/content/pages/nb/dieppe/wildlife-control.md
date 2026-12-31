@@ -16,7 +16,7 @@ This page covers which animals cause problems in Dieppe, why new and established
 
 **Raccoons** follow the river and the marsh edges and move into neighbourhoods at night. They go for roof vents, soffit corners and the open space under new decks. Our [Dieppe raccoon page](/nb/dieppe/raccoon-removal) covers them in detail.
 
-**Skunks** love the loose fill and open framing under decks, sheds and front steps in new subdivisions. Soft, recently graded soil is easy digging.
+**Skunks** love the loose fill and open framing under decks, sheds and front steps in new subdivisions. Soft, recently graded soil is easy digging, the same reason new suburbs keep [Toronto wildlife removal](/on/toronto-wildlife-removal) crews busy with skunk calls.
 
 **Red squirrels** move in from the woodlots that still border many streets. They chew into attics through vents and the ends of ridge vents.
 
