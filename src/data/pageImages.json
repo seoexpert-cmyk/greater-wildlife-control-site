@@ -1846,5 +1846,45 @@
   "/sk/white-city/roofing": {
     "src": "/images/pages/sk/white-city/white-city-roofing-new-shingles-with-ladder.webp",
     "alt": "White City roofing: new asphalt shingles on a White City bungalow with a ladder set at the eavestrough"
+  },
+  "/sk/saskatoon-wildlife-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-wildlife-control-character-home-on-elm-street.webp",
+    "alt": "Saskatoon wildlife removal: two-storey character home on an elm-lined street in Saskatoon"
+  },
+  "/sk/saskatoon/raccoon-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-raccoon-removal-raccoon-by-backyard-fence.webp",
+    "alt": "Saskatoon raccoon removal: raccoon beside a backyard fence at a Saskatoon home"
+  },
+  "/sk/saskatoon/squirrel-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-squirrel-removal-red-squirrel-on-elm-by-roof.webp",
+    "alt": "Saskatoon squirrel removal: red squirrel on an elm branch over the roof of a Saskatoon home"
+  },
+  "/sk/saskatoon/skunk-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-skunk-removal-skunk-by-front-steps.webp",
+    "alt": "Saskatoon skunk removal: striped skunk by the front steps of a Saskatoon bungalow"
+  },
+  "/sk/saskatoon/bird-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-bird-removal-starlings-on-roof-vent.webp",
+    "alt": "Saskatoon bird removal: three European starlings on and beside a roof vent of a Saskatoon home"
+  },
+  "/sk/saskatoon/bat-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-bat-removal-little-brown-bat-on-fascia.webp",
+    "alt": "Saskatoon bat removal: little brown bat on the roof fascia of a Saskatoon home"
+  },
+  "/sk/saskatoon/opossum-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-opossum-removal-porcupine-under-spruce.webp",
+    "alt": "Saskatoon opossum removal: porcupine under a backyard spruce, often mistaken for an opossum in Saskatoon"
+  },
+  "/sk/saskatoon/groundhog-removal": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-groundhog-removal-ground-squirrel-in-burrow.webp",
+    "alt": "Saskatoon groundhog removal: Richardson's ground squirrel at its burrow, often mistaken for a groundhog in Saskatoon"
+  },
+  "/sk/saskatoon/pest-control": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-pest-control-foundation-inspection.webp",
+    "alt": "Saskatoon pest control: technician inspecting the foundation of a Saskatoon home, seen from the backyard"
+  },
+  "/sk/saskatoon/roofing": {
+    "src": "/images/pages/sk/saskatoon/saskatoon-roofing-new-shingles-with-ladder.webp",
+    "alt": "Saskatoon roofing: new asphalt shingles on a Saskatoon home with a ladder set at the eavestrough"
   }
 }
