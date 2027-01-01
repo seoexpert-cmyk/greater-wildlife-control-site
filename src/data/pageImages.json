@@ -1930,5 +1930,45 @@
   "/sk/martensville/restoration": {
     "src": "/images/pages/sk/martensville/martensville-restoration-work-van-in-driveway.webp",
     "alt": "Martensville attic restoration: technician at the front door of a Martensville home with a work van in the driveway"
+  },
+  "/sk/martensville/roofing": {
+    "src": "/images/pages/sk/martensville/martensville-roofing-bungalow-shingle-roof.webp",
+    "alt": "Martensville roof repair: asphalt shingle roof on a newer Martensville bungalow"
+  },
+  "/sk/warman-wildlife-removal": {
+    "src": "/images/pages/sk/warman/warman-wildlife-control-two-storey-home.webp",
+    "alt": "Warman wildlife removal: newer two-storey home on a quiet street in Warman, Saskatchewan"
+  },
+  "/sk/warman/raccoon-removal": {
+    "src": "/images/pages/sk/warman/warman-raccoon-removal-raccoon-by-garbage-bin.webp",
+    "alt": "Warman raccoon removal: raccoon beside a garbage bin next to the garage of a Warman home"
+  },
+  "/sk/warman/squirrel-removal": {
+    "src": "/images/pages/sk/warman/warman-squirrel-removal-red-squirrel-on-deck-railing.webp",
+    "alt": "Warman squirrel removal: red squirrel on a backyard deck railing at a Warman home"
+  },
+  "/sk/warman/skunk-removal": {
+    "src": "/images/pages/sk/warman/warman-skunk-removal-skunk-by-backyard-shed.webp",
+    "alt": "Warman skunk removal: striped skunk beside a backyard shed at a Warman home"
+  },
+  "/sk/warman/bird-removal": {
+    "src": "/images/pages/sk/warman/warman-bird-removal-starlings-on-roof-gutter.webp",
+    "alt": "Warman bird removal: European starlings perched on the roof gutter of a Warman home"
+  },
+  "/sk/warman/bat-removal": {
+    "src": "/images/pages/sk/warman/warman-bat-removal-little-brown-bat-below-soffit.webp",
+    "alt": "Warman bat removal: little brown bat on the siding below the soffit of a Warman home"
+  },
+  "/sk/warman/opossum-removal": {
+    "src": "/images/pages/sk/warman/warman-opossum-removal-porcupine-by-backyard-fence.webp",
+    "alt": "Warman opossum removal: porcupine by a backyard fence, often mistaken for an opossum in Warman"
+  },
+  "/sk/warman/groundhog-removal": {
+    "src": "/images/pages/sk/warman/warman-groundhog-removal-ground-squirrels-at-field-edge.webp",
+    "alt": "Warman groundhog removal: Richardson's ground squirrels by their burrows at the edge of town, often mistaken for groundhogs in Warman"
+  },
+  "/sk/warman/pest-control": {
+    "src": "/images/pages/sk/warman/warman-pest-control-stone-front-bungalow.webp",
+    "alt": "Warman pest control: newer stone-front bungalow with a wide lawn in Warman, Saskatchewan"
   }
 }
