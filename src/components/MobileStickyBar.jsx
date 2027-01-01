@@ -12,7 +12,7 @@ const MobileStickyBar = ({ lang = 'en' }) => (
     >
       <Phone className="h-4 w-4" />
       {UI[lang].call}
-    </a>
+    </a>{' '}
     <a
       href="#lead-capture"
       className="flex flex-1 items-center justify-center gap-2 bg-emerald-700 py-3.5 text-sm font-semibold text-white"

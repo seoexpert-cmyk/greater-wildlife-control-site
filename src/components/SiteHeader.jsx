@@ -169,7 +169,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
               </div>
             )}
           </div>
-        </nav>
+        </nav>{' '}
 
         <div className="flex items-center gap-3">
           {altHref && (
@@ -189,7 +189,7 @@ const SiteHeader = ({ lang = 'en', altHref = '' }) => {
           >
             <Phone className="h-4 w-4" />
             1 (800) 264-9416
-          </a>
+          </a>{' '}
           <a
             href="#lead-capture"
             className="hidden items-center gap-2 rounded-full bg-emerald-700 sm:flex px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-800"

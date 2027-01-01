@@ -38,7 +38,7 @@ const ContactPage = () => {
                                             className="text-lg font-semibold text-stone-900 transition hover:text-emerald-700"
                                         >
                                             1 (800) 264-9416
-                                        </a>
+                                        </a>{' '}
                                     </div>
                                 </div>
 

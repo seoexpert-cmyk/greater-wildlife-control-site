@@ -123,16 +123,16 @@ const SiteFooter = () => {
                             1600-2300 Yonge St<br />
                             Toronto, ON M4P 1E4<br />
                             Canada
-                        </p>
+                        </p>{' '}
                         <a
                             href="tel:18002649416"
-                            className="mt-3 inline-block text-sm font-semibold text-stone-200 transition hover:text-emerald-400"
+                            className="mt-3 block w-fit text-sm font-semibold text-stone-200 transition hover:text-emerald-400"
                         >
                             1 (800) 264-9416
-                        </a>
+                        </a>{' '}
                         <a
                             href="mailto:contact@greaterwildlifecontrol.ca"
-                            className="mt-2 inline-block text-sm font-semibold text-stone-200 transition hover:text-emerald-400"
+                            className="mt-2 block w-fit text-sm font-semibold text-stone-200 transition hover:text-emerald-400"
                         >
                             contact@greaterwildlifecontrol.ca
                         </a>
