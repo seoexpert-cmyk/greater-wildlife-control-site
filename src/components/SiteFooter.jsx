@@ -90,6 +90,11 @@ const SiteFooter = () => {
                                     Blog
                                 </a>
                             </li>
+                            <li>
+                                <a href="/faq" className="text-sm transition hover:text-emerald-400">
+                                    FAQ
+                                </a>
+                            </li>
                         </ul>
                     </div>
                     <div>

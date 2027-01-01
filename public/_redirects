@@ -2,6 +2,7 @@
 # dynamic (limit 100).
 
 /sitemap.xml /sitemap-index.xml 301
+/faqs /faq 301
 /ab/greater-calgary /ab/greater-calgary-area 301
 /ab/greater-edmonton /ab/greater-edmonton-area 301
 /bc/greater-vancouver /bc/greater-vancouver-area 301

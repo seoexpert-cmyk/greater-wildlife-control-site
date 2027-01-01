@@ -1,0 +1,91 @@
+---
+import Base from '@/layouts/Base.astro';
+import { PHONE_DISPLAY, PHONE_TEL, breadcrumbSchema } from '@/lib/site.js';
+
+// Two columns of 12: Toronto on the left (first on phones), national on the right.
+// Keep every question to one line and every answer to two lines at most.
+const toronto = [
+  ['Who do I call about a sick raccoon in Toronto?', 'Keep kids and pets away and call 311, which handles sick and injured wildlife in Toronto. For healthy animals in your home, call us.'],
+  ['Who helps an injured or orphaned animal in Toronto?', 'Call the Toronto Wildlife Centre hotline at 416-631-0662 before you touch or move the animal.'],
+  ['Why does Toronto have so many raccoons?', 'Ravines, big old trees and food on every street on garbage night give them shelter and easy meals across the city.'],
+  ['How do I keep raccoons out of my green bin?', 'Keep the lid locked, set the bin out on collection morning if you can, and bring it back in the same day.'],
+  ['How fast can you get to my Toronto home?', 'In most of Toronto we offer same-day or next-day visits. Call us and we will book the earliest time open.'],
+  ['Which parts of Toronto do you cover?', 'All of it, including Scarborough, North York, Etobicoke, East York, York and the downtown core.'],
+  ['Do you serve the rest of the GTA?', 'Yes. We also cover Mississauga, Brampton, Vaughan, Markham and Oakville, with Burlington and Hamilton close by.'],
+  ['Can you release the animal far from my house?', 'No. Ontario rules say wildlife must be released within 1 km of where it was caught, within 24 hours.'],
+  ['Can I use poison on animals in Toronto?', 'No. Poisoning wildlife is illegal in Ontario, and it puts pets and other animals at risk.'],
+  ['When is wildlife baby season in Toronto?', 'Mostly spring into early summer. Mothers nest in attics and under decks, so removal has to keep the young with her.'],
+  ['Do Toronto condos and rentals get wildlife problems?', 'Yes, often pigeons and raccoons on balconies. In a rental, ask your landlord first; the City says to call 311 if they don’t act.'],
+  ['Do you work on Toronto businesses?', 'Yes. We handle offices, restaurants, warehouses, stores and condo buildings as well as houses.'],
+];
+
+const canada = [
+  ['Which provinces do you serve?', 'Ontario, Quebec, British Columbia, Alberta, Saskatchewan, Manitoba, Nova Scotia, New Brunswick, PEI and Newfoundland and Labrador.'],
+  ['Which cities do you serve?', 'Over 60 cities from Victoria to St. John’s, including Vancouver, Calgary, Winnipeg, Ottawa, Montreal and Halifax.'],
+  ['What if my town isn’t listed?', 'Call us with your address. We will tell you whether a technician covers your area.'],
+  ['Are wildlife rules the same in every province?', 'No. Each province sets its own trapping, release and species rules, and our technicians follow the local ones.'],
+  ['Are the same animals found across Canada?', 'No. There are no raccoons or skunks on the island of Newfoundland, and opossums live only in parts of Ontario, Quebec and BC.'],
+  ['Are your technicians local?', 'Yes. Greater Wildlife Control is a franchise network, so the technician who visits works in your own city.'],
+  ['Is your wildlife removal humane?', 'Yes. We use one-way doors and live traps where the rules allow, and we never use poison.'],
+  ['How do you stop animals from coming back?', 'We seal every entry point and add vent covers, chimney caps and steel mesh where needed.'],
+  ['Do you repair the damage animals cause?', 'Yes. We repair chewed roofing, soffits and vents, and replace soiled insulation in the attic.'],
+  ['How much does wildlife removal cost?', 'It depends on the animal, how it got in and the repairs needed. Call or use the form for a free quote.'],
+  ['Are your Quebec pages in French?', 'Yes. Every Quebec city page has a French version. Use the FR switch at the top of the page.'],
+  ['How do I book a visit?', `Call ${PHONE_DISPLAY} or send the form on any page. Your request goes to the team that covers your city.`],
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [...toronto, ...canada].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+
+const columns = [
+  { heading: 'Toronto', items: toronto },
+  { heading: 'Across Canada', items: canada },
+];
+---
+<Base
+  title="Wildlife Removal FAQ Toronto and Canada | Greater Wildlife Control"
+  description="Short answers to common wildlife removal questions in Toronto, from 311 and green bins to release rules, plus how our service works in cities across Canada."
+  schema={[faqSchema, breadcrumbSchema(Astro.site!.origin, [['Home', '/'], ['FAQ', '/faq']])]}
+>
+  <section class="px-6 pb-16 pt-12">
+    <div class="mx-auto max-w-6xl">
+      <h1 class="text-3xl font-bold text-stone-900 sm:text-4xl">Wildlife Removal FAQ</h1>
+      <p class="mt-3 max-w-3xl text-stone-600">Quick answers for Toronto homeowners and for customers in cities across Canada. Click a question to see the answer.</p>
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-2">
+        {columns.map((col) => (
+          <div>
+            <h2 class="text-xl font-bold text-stone-900">{col.heading}</h2>
+            <div class="mt-4 divide-y divide-stone-200 rounded-2xl border border-stone-200 bg-white">
+              {col.items.map(([q, a]) => (
+                <details name="gwc-faq" class="faq-item group px-5 py-4">
+                  <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-stone-900">
+                    {q}
+                    <span class="shrink-0 text-lg leading-none text-emerald-700 transition group-open:rotate-45">+</span>
+                  </summary>
+                  <p class="mt-2 text-sm text-stone-600">{a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <p class="mt-10 text-stone-700">
+        Still have a question? Call <a href={`tel:${PHONE_TEL}`} class="font-semibold text-emerald-700 hover:underline">{PHONE_DISPLAY}</a> or <a href="/contact" class="font-semibold text-emerald-700 hover:underline">send us a message</a>.
+      </p>
+    </div>
+  </section>
+
+  <script>
+    // Only one answer open at a time, across both columns. Newer browsers do
+    // this from the shared name attribute; this covers older ones.
+    const items = document.querySelectorAll<HTMLDetailsElement>('details.faq-item');
+    items.forEach((d) => d.addEventListener('toggle', () => {
+      if (d.open) items.forEach((o) => { if (o !== d) o.open = false; });
+    }));
+  </script>
+</Base>
