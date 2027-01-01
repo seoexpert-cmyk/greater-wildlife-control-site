@@ -14,7 +14,7 @@ Here's who we deal with in Saanich, what the rules are, and how we work.
 
 ## Saanich's wildlife, in and out of the boundary
 
-**Raccoons.** Native and common. They raid poultry and ponds on farm properties and den in attics, crawl spaces and under decks in the suburbs. Our [Saanich raccoon removal](/bc/saanich/raccoon-removal) page goes into detail.
+**Raccoons.** Native and common. They raid poultry and ponds on farm properties and den in attics, crawl spaces and under decks in the suburbs. It's a smaller version of the raccoon work behind [Toronto wildlife removal](/on/toronto-wildlife-removal), with more farmland in the mix. Our [Saanich raccoon removal](/bc/saanich/raccoon-removal) page goes into detail.
 
 **Eastern grey squirrels.** The District lists them as invasive in Garry oak ecosystems. They escaped from a game farm on Vancouver Island in 1966 and now nest in roofs, attics and chimneys. The native red squirrel is protected and smaller.
 

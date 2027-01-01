@@ -14,7 +14,7 @@ Old cottage lots, converted homes, farmland-turned-subdivision and wooded creek 
 
 ## Who's in Stratford backyards
 
-Prince Edward Island has a shorter wildlife list than the mainland, so it helps to know what you're likely dealing with.
+Prince Edward Island has a shorter wildlife list than the mainland, nothing like the mix behind [wildlife removal in Toronto](/on/toronto-wildlife-removal), so it helps to know what you're likely dealing with.
 
 **Raccoons** were introduced to PEI for fur farming in the early 1900s and are now common. A CBC story on nuisance raccoons and skunks on the Island centred on a raccoon case in Stratford. They den in attics, sheds and under decks. Our [Stratford raccoon page](/pe/stratford/raccoon-removal) goes into more detail.
 

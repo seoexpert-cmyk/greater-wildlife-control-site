@@ -12,7 +12,7 @@ The right way to handle wildlife in a house was never to trap and drive it away.
 
 ## Three boroughs, three kinds of house
 
-Longueuil is a merger of very different places, and the wildlife calls follow the housing.
+Longueuil is a merger of very different places, and the wildlife calls follow the housing, much as they do across the old and new neighbourhoods of [Toronto](/on/toronto-wildlife-removal), a city with no shortage of wildlife problems.
 
 **Le Vieux-Longueuil.** The old town grew from Charles Le Moyne's 1657 land grant, and rue Saint-Charles still follows the old chemin du Roi along the river. The City of Longueuil's heritage study counts hundreds of heritage buildings here, some from the 1700s. Old timber, steep roofs, dormers and chimneys mean squirrels, bats and birds. Farther from the core, the postwar suburbs of the old Montréal-Sud and Ville de Jacques-Cartier are full of bungalows with skunks under the steps.
 
