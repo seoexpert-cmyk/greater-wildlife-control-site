@@ -16,7 +16,7 @@ The other part is what's around the houses. The Sackville River runs through the
 
 **Groundhogs** dig in along the edges where lawns meet field, fence row or rock, and sometimes under sheds and decks. Nova Scotia's wildlife park describes them as common in fields and fence rows, and they hibernate from late September until spring. See our [Sackville groundhog page](/ns/sackville/groundhog-removal).
 
-**Raccoons** move along the river and park edges and den in attics, chimneys and sheds. Older wood-stove chimneys are a common way in.
+**Raccoons** move along the river and park edges and den in attics, chimneys and sheds. Older wood-stove chimneys are a common way in. Sackville sees fewer than the raccoon-heavy streets behind [wildlife removal in Toronto](/on/toronto-wildlife-removal), but enough to keep us busy.
 
 **Red squirrels and northern flying squirrels** come from the woods in and around Sackville Lakes Provincial Park, which lists red squirrels among its wildlife.
 

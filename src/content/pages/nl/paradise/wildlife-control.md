@@ -12,7 +12,7 @@ Paradise, like the rest of the island of Newfoundland, has no raccoons, no skunk
 
 ## Animals that cause calls in Paradise
 
-**Red squirrels** are the most common attic animal. They were introduced to Newfoundland in 1963 and now live in most wooded areas. New houses built at the edge of the woods are a short jump from their trees. See our [Paradise squirrel page](/nl/paradise/squirrel-removal).
+**Red squirrels** are the most common attic animal. They were introduced to Newfoundland in 1963 and now live in most wooded areas. New houses built at the edge of the woods are a short jump from their trees. They're a different species from the grey squirrels behind most [Toronto wildlife removal](/on/toronto-wildlife-removal) calls, but they get in the same way. See our [Paradise squirrel page](/nl/paradise/squirrel-removal).
 
 **Bats** roost in attics and behind trim in summer. The ponds around Paradise produce plenty of insects, which bats feed on at night. See our [Paradise bat page](/nl/paradise/bat-removal).
 

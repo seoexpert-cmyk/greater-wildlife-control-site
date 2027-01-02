@@ -16,7 +16,7 @@ A city that has grown that fast has a little of everything: an older core around
 
 I'll be clear about what I know and don't. I haven't found local counts for any species in Warman, so I'm relying on provincial information and what the City of Saskatoon reports just down the highway.
 
-**Skunks.** The province says rabies in Saskatchewan is most often found in skunks. They den under decks, sheds and porches, and Warman has plenty of all three. Our [Warman skunk removal page](/sk/warman/skunk-removal) has the details.
+**Skunks.** The province says rabies in Saskatchewan is most often found in skunks. They den under decks, sheds and porches, and Warman has plenty of all three, even if it's a long way from [Toronto](/on/toronto-wildlife-removal), a hub of urban wildlife problems. Our [Warman skunk removal page](/sk/warman/skunk-removal) has the details.
 
 **Raccoons.** The City of Saskatoon describes raccoons as common in Saskatoon and well adapted to urban life, and Warman is only 20 kilometres away. When I get a call about heavy movement in a Warman attic, I treat it as a possible raccoon until I see otherwise. See our [Warman raccoon page](/sk/warman/raccoon-removal).
 
