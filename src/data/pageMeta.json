@@ -56,5 +56,7 @@
   "/sk/greater-saskatoon-area": { "description": "Wildlife services across the Greater Saskatoon Area, from the river valley neighbourhoods out to Martensville and Warman. Book a local technician today." },
   "/sk/saskatoon": { "description": "Raccoons in the attic, skunks under the deck or bats in the walls? Greater Wildlife Control removes wildlife from Saskatoon homes and businesses." },
   "/sk/martensville": { "description": "Ground squirrels in the yard or bats in the attic? Greater Wildlife Control removes wildlife from Martensville homes just north of Saskatoon." },
-  "/sk/warman": { "description": "Skunks under the deck or bats in the attic? Greater Wildlife Control removes wildlife from Warman homes on Highway 11, just north of Saskatoon." }
+  "/sk/warman": { "description": "Skunks under the deck or bats in the attic? Greater Wildlife Control removes wildlife from Warman homes on Highway 11, just north of Saskatoon." },
+  "/ns/greater-halifax-area": { "description": "Wildlife services across the Greater Halifax Area, from Dartmouth and Bedford to Sackville and the peninsula. Book a local technician near you today." },
+  "/ns/halifax": { "description": "Raccoons in the attic, squirrels in the soffit or birds in a vent? Greater Wildlife Control removes wildlife from Halifax homes and businesses." }
 }
